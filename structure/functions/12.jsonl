@@ -13,4 +13,3 @@
 {"@id":"VarFormatCurrency","symbol_ids":["VarFormatCurrency"]}
 {"@id":"VarR4FromCy","symbol_ids":["VarR4FromCy"]}
 {"@id":"`dllmain_dispatch'::`1'::filt$0","symbol_ids":["`dllmain_dispatch'::`1'::filt$0"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$20","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$20"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 7 member(s).
 class CProxyWrapper {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CProxyWrapper@@UEAAKXZ
     virtual unsigned long Release();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CProxyWrapper@@QEAA@XZ
+    ~CProxyWrapper();
 };

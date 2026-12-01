@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 9 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 10 member(s).
 class OLE_TYPEMGR {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,6 +13,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LookupRefdTypeLib@OLE_TYPEMGR@@QEAAPEAUITypeLib@@PEAUREFLIBATTR@@@Z
     ITypeLib * LookupRefdTypeLib(REFLIBATTR *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LookupTypeLib@OLE_TYPEMGR@@QEAAPEAUITypeLib@@PEBGW4tagSYSKIND@@@Z
+    ITypeLib * LookupTypeLib(unsigned short const *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?RefLibAttrOfLoadedTypeLib@OLE_TYPEMGR@@QEAAPEAUREFLIBATTR@@PEAUITypeLib@@@Z
     REFLIBATTR * RefLibAttrOfLoadedTypeLib(ITypeLib *);

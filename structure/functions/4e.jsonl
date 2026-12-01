@@ -11,6 +11,7 @@
 {"@id":"?UM921@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM921@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM969@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM969@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"OaBuildVersion","symbol_ids":["OaBuildVersion"]}
+{"@id":"STGMEDIUM_UserSize_XFG","symbol_ids":["STGMEDIUM_UserSize_XFG"]}
 {"@id":"VarDecFromI4","symbol_ids":["VarDecFromI4"]}
 {"@id":"disp_gcvt","symbol_ids":["disp_gcvt"]}
 {"@id":"memmove","symbol_ids":["memmove"]}

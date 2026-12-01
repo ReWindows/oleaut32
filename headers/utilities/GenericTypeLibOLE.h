@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 71 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 72 member(s).
 class GenericTypeLibOLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -197,6 +197,9 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z
     long Write(STREAM *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Write@GenericTypeLibOLE@@IEAAJXZ
+    long Write();
     // Category: Method | Source: PDB Internal
     // Symbol: ?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z
     long WriteString(STREAM *, unsigned int);

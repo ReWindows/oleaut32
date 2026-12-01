@@ -9,4 +9,5 @@
 {"@id":"?UM983@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM983@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WriteSeek@CTypeLib2@@QEAAJK@Z","symbol_ids":["?WriteSeek@CTypeLib2@@QEAAJK@Z"]}
 {"@id":"ITypeInfo_GetVarDesc_Proxy","symbol_ids":["ITypeInfo_GetVarDesc_Proxy"]}
+{"@id":"ITypeInfo_ReleaseFuncDesc_Proxy","symbol_ids":["ITypeInfo_ReleaseFuncDesc_Proxy"]}
 {"@id":"VarDecFromI8","symbol_ids":["VarDecFromI8"]}

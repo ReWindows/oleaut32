@@ -8,4 +8,3 @@
 {"@id":"IAdviseSinkEx_RemoteOnSave_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnSave_Thunk"]}
 {"@id":"VarR8FromDec","symbol_ids":["VarR8FromDec"]}
 {"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2"]}
-{"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$3","symbol_ids":["`RefCountMap<unsigned short *>::Increment'::`1'::dtor$3"]}

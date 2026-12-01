@@ -19,4 +19,3 @@
 {"@id":"VarI2FromI8","symbol_ids":["VarI2FromI8"]}
 {"@id":"VarUI2FromDate","symbol_ids":["VarUI2FromDate"]}
 {"@id":"__stdio_common_vswprintf_s","symbol_ids":["__stdio_common_vswprintf_s","_o___stdio_common_vswprintf_s"]}
-{"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$3","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$3"]}

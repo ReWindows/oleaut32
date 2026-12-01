@@ -2,6 +2,6 @@
 {"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"SafeArrayAllocDescriptor","symbol_ids":["SafeArrayAllocDescriptor"]}
 {"@id":"VarUI1FromCy","symbol_ids":["VarUI1FromCy"]}
-{"@id":"VarUI1FromI2","symbol_ids":["VarUI1FromI2","VarUI1FromUI2"]}
+{"@id":"VarUI1FromI2","symbol_ids":["VarUI1FromI2"]}
 {"@id":"__imp_load_HWND_UserUnmarshalExt","symbol_ids":["__imp_load_HWND_UserUnmarshalExt"]}
 {"@id":"capture_current_context","symbol_ids":["capture_current_context"]}

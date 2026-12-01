@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 8 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 9 member(s).
 class SafeBuffer {
 public:
     // Category: Method | Source: PDB Internal

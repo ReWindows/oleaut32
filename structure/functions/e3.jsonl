@@ -1,9 +1,12 @@
+{"@id":"??0bad_array_new_length@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_array_new_length@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??1IMPMGR@@QEAA@XZ","symbol_ids":["??1IMPMGR@@QEAA@XZ"]}
 {"@id":"??_GCProxUniv@@QEAAPEAXI@Z","symbol_ids":["??_GCProxUniv@@QEAAPEAXI@Z"]}
-{"@id":"?GetAlignment@GENPROJ_TYPEBIND@@UEAAGXZ","symbol_ids":["?GetAlignment@GENPROJ_TYPEBIND@@UEAAGXZ","?GetCbSize@GENPROJ_TYPEBIND@@UEAAGXZ"]}
+{"@id":"?GetAlignment@GENPROJ_TYPEBIND@@UEAAGXZ","symbol_ids":["?GetAlignment@GENPROJ_TYPEBIND@@UEAAGXZ"]}
 {"@id":"?GetCbSizeVft@DYN_TYPEBIND@@UEAAGXZ","symbol_ids":["?GetCbSizeVft@DYN_TYPEBIND@@UEAAGXZ"]}
+{"@id":"?GetIDsOfNames@STL_TYPEINFO@@UEAAJPEAPEAGIPEAJ@Z","symbol_ids":["?GetIDsOfNames@STL_TYPEINFO@@UEAAJPEAPEAGIPEAJ@Z"]}
 {"@id":"?GetNames@CPTITypeInfoImpl@@UEAAJJPEAPEAGIPEAI@Z","symbol_ids":["?GetNames@CPTITypeInfoImpl@@UEAAJJPEAPEAGIPEAI@Z"]}
 {"@id":"?GetTypeInfo@IMPMGR@@QEAAJIW4DEPEND_KIND@@PEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfo@IMPMGR@@QEAAJIW4DEPEND_KIND@@PEAPEAUITypeInfo@@@Z"]}
+{"@id":"?GetUnmarshalClass@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z","symbol_ids":["?GetUnmarshalClass@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"]}
 {"@id":"?IsNameHname@CTypeInfo2@@QEAAJPEAGKKHPEAPEAUNameEntry@@PEAJ@Z","symbol_ids":["?IsNameHname@CTypeInfo2@@QEAAJPEAGKKHPEAPEAUNameEntry@@PEAJ@Z"]}
 {"@id":"?ReleaseDesc@@YAXPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z","symbol_ids":["?ReleaseDesc@@YAXPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"]}
 {"@id":"?SetVersion@GenericTypeLibOLE@@UEAAJGG@Z","symbol_ids":["?SetVersion@GenericTypeLibOLE@@UEAAJGG@Z"]}
@@ -14,6 +17,8 @@
 {"@id":"?UM719@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM719@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM891@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM891@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"GetDayNameInfo","symbol_ids":["GetDayNameInfo"]}
+{"@id":"IEnumOleUndoUnits_RemoteNext_Thunk","symbol_ids":["IEnumOleUndoUnits_RemoteNext_Thunk"]}
+{"@id":"ITypeInfo_AddressOfMember_Proxy","symbol_ids":["ITypeInfo_AddressOfMember_Proxy"]}
 {"@id":"LoadRegTypeLibOfSzGuid_WithSyskind","symbol_ids":["LoadRegTypeLibOfSzGuid_WithSyskind"]}
 {"@id":"ObjectStublessClient19","symbol_ids":["ObjectStublessClient19"]}
 {"@id":"__std_type_info_destroy_list","symbol_ids":["__std_type_info_destroy_list","_o___std_type_info_destroy_list"]}

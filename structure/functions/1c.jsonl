@@ -1,9 +1,9 @@
+{"@id":"?OpenStorage@GTLibStorage@@UEAAJPEBGPEAUIStorage@@KPEAPEAGKPEAPEAU2@@Z","symbol_ids":["?OpenStorage@GTLibStorage@@UEAAJPEBGPEAUIStorage@@KPEAPEAGKPEAPEAU2@@Z"]}
 {"@id":"?UM210@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM210@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM489@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM489@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM769@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM769@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?Write@DYN_TYPEMEMBERS@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@DYN_TYPEMEMBERS@@QEAAJPEAVSTREAM@@@Z"]}
-{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *),&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >::reset"]}
 {"@id":"DecAddSub","symbol_ids":["DecAddSub"]}
 {"@id":"NdrProxyForwardingFunction7","symbol_ids":["NdrProxyForwardingFunction7"]}
 {"@id":"`SafeArray_RetrieveRecordSize'::`1'::fin$0","symbol_ids":["`SafeArray_RetrieveRecordSize'::`1'::fin$0"]}

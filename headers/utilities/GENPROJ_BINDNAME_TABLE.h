@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 12 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 13 member(s).
 class GENPROJ_BINDNAME_TABLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,6 +22,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z
     long Write(STREAM *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1GENPROJ_BINDNAME_TABLE@@QEAA@XZ
+    ~GENPROJ_BINDNAME_TABLE();
 protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddQgpbinddesc@GENPROJ_BINDNAME_TABLE@@IEAAXPEAUGENPROJ_BIND_DESC@@@Z

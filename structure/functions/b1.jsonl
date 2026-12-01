@@ -1,6 +1,7 @@
 {"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_alloc@std@@QEAA@AEBV01@@Z"]}
 {"@id":"?AddHdefn@DYN_BINDNAME_TABLE@@QEAAXI@Z","symbol_ids":["?AddHdefn@DYN_BINDNAME_TABLE@@QEAAXI@Z"]}
 {"@id":"?Disconnect@CPTCompProxImpl@@UEAAXXZ","symbol_ids":["?Disconnect@CPTCompProxImpl@@UEAAXXZ","?Disconnect@CPTLibProxImpl@@UEAAXXZ"]}
+{"@id":"?DisconnectObject@CStubRecordInfo@@UEAAJK@Z","symbol_ids":["?DisconnectObject@CStubRecordInfo@@UEAAJK@Z"]}
 {"@id":"?GetAllImplTypeCustData@CTypeInfo2@@UEAAJIPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllImplTypeCustData@CTypeInfo2@@UEAAJIPEAUtagCUSTDATA@@@Z"]}
 {"@id":"?GetTypeKind@CTypeInfo2@@UEAAJPEAW4tagTYPEKIND@@@Z","symbol_ids":["?GetTypeKind@CTypeInfo2@@UEAAJPEAW4tagTYPEKIND@@@Z"]}
 {"@id":"?InvokeStubPreCheck@@YAJPEAUtagDISPPARAMS@@PEAPEAGKPEAPEAUtagVARIANT@@PEAPEAUtagEXCEPINFO@@PEAPEAIIPEAIPEAU2@@Z","symbol_ids":["?InvokeStubPreCheck@@YAJPEAUtagDISPPARAMS@@PEAPEAGKPEAPEAUtagVARIANT@@PEAPEAUtagEXCEPINFO@@PEAPEAIIPEAIPEAU2@@Z"]}

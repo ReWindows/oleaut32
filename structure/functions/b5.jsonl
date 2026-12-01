@@ -13,3 +13,4 @@
 {"@id":"VarDateFromUI2","symbol_ids":["VarDateFromUI2"]}
 {"@id":"VarDecFromR8","symbol_ids":["VarDecFromR8"]}
 {"@id":"VarR4FromUI2","symbol_ids":["VarR4FromUI2"]}
+{"@id":"VarUI2FromUI4","symbol_ids":["VarUI2FromUI4"]}

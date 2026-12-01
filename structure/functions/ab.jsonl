@@ -1,4 +1,4 @@
-{"@id":"?AllocCTypeInfo2@CTypeLib2@@QEAAJPEAPEAVCTypeInfo2@@@Z","symbol_ids":["?AllocCTypeInfo2@CTypeLib2@@QEAAJPEAPEAVCTypeInfo2@@@Z","CTypeLib2::AllocCTypeInfo2"]}
+{"@id":"?AllocCTypeInfo2@CTypeLib2@@QEAAJPEAPEAVCTypeInfo2@@@Z","symbol_ids":["?AllocCTypeInfo2@CTypeLib2@@QEAAJPEAPEAVCTypeInfo2@@@Z"]}
 {"@id":"?AllocDllentrydefn@ENTRYMGR@@AEAAJPEAIIH@Z","symbol_ids":["?AllocDllentrydefn@ENTRYMGR@@AEAAJPEAIIH@Z"]}
 {"@id":"?Create@CDefnTypeComp@@SAJPEAPEAV1@PEAVDEFN_TYPEBIND@@@Z","symbol_ids":["?Create@CDefnTypeComp@@SAJPEAPEAV1@PEAVDEFN_TYPEBIND@@@Z"]}
 {"@id":"?EnsurePartsRead@GEN_DTINFO@@UEAAJXZ","symbol_ids":["?EnsurePartsRead@GEN_DTINFO@@UEAAJXZ"]}
@@ -15,4 +15,5 @@
 {"@id":"LPSAFEARRAY_UserSize64","symbol_ids":["LPSAFEARRAY_UserSize64"]}
 {"@id":"VarBstrCat","symbol_ids":["VarBstrCat"]}
 {"@id":"VarI1FromBool","symbol_ids":["VarI1FromBool","VarUI1FromBool"]}
+{"@id":"VarUI1FromUI8","symbol_ids":["VarUI1FromUI8"]}
 {"@id":"VarXor","symbol_ids":["VarXor"]}

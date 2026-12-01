@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 5 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
 class CPTLibProxImpl {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CPTLibProxImpl@@UEAAKXZ
     virtual unsigned long Release();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CPTLibProxImpl@@QEAA@XZ
+    ~CPTLibProxImpl();
 };

@@ -1,5 +1,7 @@
+{"@id":"??$?0AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAG@1@V?$tuple@$$V@1@@?$_Tree_temp_node@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@@std@@QEAA@AEAV?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAG@1@$$QEAV?$tuple@$$V@1@@Z","symbol_ids":["??$?0AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAG@1@V?$tuple@$$V@1@@?$_Tree_temp_node@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@@std@@QEAA@AEAV?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAG@1@$$QEAV?$tuple@$$V@1@@Z"]}
 {"@id":"?Commit@GTLibStorage@@UEAAJK@Z","symbol_ids":["?Commit@GTLibStorage@@UEAAJK@Z"]}
 {"@id":"?DebugServerQueryInterface@CStubWrapper@@UEAAJPEAPEAX@Z","symbol_ids":["?DebugServerQueryInterface@CStubWrapper@@UEAAJPEAPEAX@Z"]}
+{"@id":"?DefineFuncAsDllEntry@STL_TYPEINFO@@UEAAJIPEAG0@Z","symbol_ids":["?DefineFuncAsDllEntry@STL_TYPEINFO@@UEAAJIPEAG0@Z"]}
 {"@id":"?DeleteElemDescr@ElemInfoTable@@QEAAXPEAVCTypeLib2@@I@Z","symbol_ids":["?DeleteElemDescr@ElemInfoTable@@QEAAXPEAVCTypeLib2@@I@Z"]}
 {"@id":"?GetRefTypeInfo@CPTITypeInfoImpl@@UEAAJKPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetRefTypeInfo@CPTITypeInfoImpl@@UEAAJKPEAPEAUITypeInfo@@@Z"]}
 {"@id":"?GetRefTypeOfImplType@GEN_DTINFO@@UEAAJIPEAK@Z","symbol_ids":["?GetRefTypeOfImplType@GEN_DTINFO@@UEAAJIPEAK@Z"]}
@@ -15,4 +17,3 @@
 {"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
 {"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"ITypeInfo_GetNames_Proxy","symbol_ids":["ITypeInfo_GetNames_Proxy"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"]}

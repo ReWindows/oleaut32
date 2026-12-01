@@ -16,3 +16,5 @@
 {"@id":"ChinaDigit","symbol_ids":["ChinaDigit"]}
 {"@id":"IAdviseSinkEx_RemoteOnClose_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnClose_Thunk"]}
 {"@id":"InitMbString","symbol_ids":["InitMbString"]}
+{"@id":"VarUI8FromUI4","symbol_ids":["VarUI8FromUI4"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

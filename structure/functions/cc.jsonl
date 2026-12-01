@@ -1,3 +1,4 @@
+{"@id":"??$_Try_emplace@AEBQEAX$$V@?$map@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@_N@1@AEBQEAX@Z","symbol_ids":["??$_Try_emplace@AEBQEAX$$V@?$map@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@_N@1@AEBQEAX@Z"]}
 {"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","symbol_ids":["?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?ExtractValueProperty@@YAJPEAUIDispatch@@KPEAUtagVARIANT@@@Z","symbol_ids":["?ExtractValueProperty@@YAJPEAUIDispatch@@KPEAUtagVARIANT@@@Z","ExtractValueProperty"]}
 {"@id":"?FindConnectionPoint@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z","symbol_ids":["?FindConnectionPoint@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z"]}
@@ -12,6 +13,7 @@
 {"@id":"BRECORD_UserUnmarshal64","symbol_ids":["BRECORD_UserUnmarshal64"]}
 {"@id":"CStdStubBuffer_Connect","symbol_ids":["CStdStubBuffer_Connect"]}
 {"@id":"DispatchGetSysKind","symbol_ids":["DispatchGetSysKind"]}
+{"@id":"ITypeInfo_Invoke_Proxy","symbol_ids":["ITypeInfo_Invoke_Proxy"]}
 {"@id":"ITypeLib_RemoteGetLibAttr_Thunk","symbol_ids":["ITypeLib_RemoteGetLibAttr_Thunk"]}
 {"@id":"VarDecAbs","symbol_ids":["VarDecAbs"]}
 {"@id":"VarEqv","symbol_ids":["VarEqv"]}

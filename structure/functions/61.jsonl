@@ -4,6 +4,7 @@
 {"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ","symbol_ids":["?AddRef@STL_TYPEINFO@@W7EAAKXZ"]}
 {"@id":"?BindModulesWithCaches@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z","symbol_ids":["?BindModulesWithCaches@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"]}
 {"@id":"?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z","symbol_ids":["?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"]}
+{"@id":"?CreateStorage@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z","symbol_ids":["?CreateStorage@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z"]}
 {"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z","symbol_ids":["?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"]}
 {"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","wil::details::ThreadFailureCallbackHolder::GetContextAndNotifyFailure"]}
 {"@id":"?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z","symbol_ids":["?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z"]}

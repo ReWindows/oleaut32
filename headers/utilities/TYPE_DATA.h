@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 54 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 55 member(s).
 class TYPE_DATA {
 public:
     // Category: Method | Source: PDB Internal
@@ -139,6 +139,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Write@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z
     long Write(STREAM *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1TYPE_DATA@@QEAA@XZ
+    ~TYPE_DATA();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocArrayDescriptor@TYPE_DATA@@AEAAJIPEAG@Z

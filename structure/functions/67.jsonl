@@ -2,7 +2,6 @@
 {"@id":"?Div96By64@@YAKPEAKTSPLIT64@@@Z","symbol_ids":["?Div96By64@@YAKPEAKTSPLIT64@@@Z"]}
 {"@id":"?Invoke@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Invoke@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"]}
 {"@id":"?Next@CPEVEnumVARIANTImpl@@UEAAJKPEAUtagVARIANT@@PEAK@Z","symbol_ids":["?Next@CPEVEnumVARIANTImpl@@UEAAJKPEAUtagVARIANT@@PEAK@Z"]}
-{"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"]}
 {"@id":"?RewindBuffer@CStreamOnBuffer@@UEAAJXZ","symbol_ids":["?RewindBuffer@CStreamOnBuffer@@UEAAJXZ"]}
 {"@id":"?UM385@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM385@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM402@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM402@@YAJPEAVCProxUniv@@ZZ"]}
@@ -12,4 +11,3 @@
 {"@id":"?UnmarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z","symbol_ids":["?UnmarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"]}
 {"@id":"IAdviseSinkEx_OnViewChange_Proxy","symbol_ids":["IAdviseSinkEx_OnViewChange_Proxy"]}
 {"@id":"__imp_load_WindowsGetStringRawBuffer","symbol_ids":["__imp_load_WindowsGetStringRawBuffer"]}
-{"@id":"wil_details_StagingConfig_QueryFeatureState","symbol_ids":["wil_details_StagingConfig_QueryFeatureState"]}

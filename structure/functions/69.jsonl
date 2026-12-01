@@ -3,7 +3,7 @@
 {"@id":"?AddTypeEntry@GenericTypeLibOLE@@IEAAJPEADPEAG@Z","symbol_ids":["?AddTypeEntry@GenericTypeLibOLE@@IEAAJPEADPEAG@Z"]}
 {"@id":"?CreateTypeInfo@GenericTypeLibOLE@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z","symbol_ids":["?CreateTypeInfo@GenericTypeLibOLE@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z"]}
 {"@id":"?GetTypeAttr@CPTITypeInfoImpl@@UEAAJPEAPEAUtagTYPEATTR@@@Z","symbol_ids":["?GetTypeAttr@CPTITypeInfoImpl@@UEAAJPEAPEAUtagTYPEATTR@@@Z"]}
-{"@id":"?HstringOfStr@CTypeLib2@@QEAAJPEAGPEAK@Z","symbol_ids":["?HstringOfStr@CTypeLib2@@QEAAJPEAGPEAK@Z"]}
+{"@id":"?HstringOfStr@CTypeLib2@@QEAAJPEAGPEAK@Z","symbol_ids":["?HstringOfStr@CTypeLib2@@QEAAJPEAGPEAK@Z","CTypeLib2::HstringOfStr"]}
 {"@id":"?IterationNotInProgress@GEN_DTINFO@@UEAAHXZ","symbol_ids":["?IterationNotInProgress@GEN_DTINFO@@UEAAHXZ"]}
 {"@id":"?SetFuncHelpContext@CTypeInfo2@@UEAAJIK@Z","symbol_ids":["?SetFuncHelpContext@CTypeInfo2@@UEAAJIK@Z"]}
 {"@id":"?UM181@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM181@@YAJPEAVCProxUniv@@ZZ"]}

@@ -1,7 +1,7 @@
 {"@id":"?DoGetTypeInfoCount@CPTLibTypeLibImpl@@QEAAJPEAI@Z","symbol_ids":["?DoGetTypeInfoCount@CPTLibTypeLibImpl@@QEAAJPEAI@Z"]}
 {"@id":"?GetVarCustData@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetVarCustData@CStubTypeInfo@@QEAAJXZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3659425080@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3659425080@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ResetHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z","symbol_ids":["?ResetHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"]}
+{"@id":"?SetFuncDocString@STL_TYPEINFO@@UEAAJIPEAG@Z","symbol_ids":["?SetFuncDocString@STL_TYPEINFO@@UEAAJIPEAG@Z"]}
 {"@id":"?UM1005@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1005@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM172@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM172@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM211@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM211@@YAJPEAVCProxUniv@@ZZ"]}

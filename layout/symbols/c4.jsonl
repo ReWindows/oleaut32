@@ -1,17 +1,17 @@
-{"/rva":649408,"/size":0,"/vaddr":6443100352,"@id":"??_7CDispStubWrapper@@6B@"}
-{"/rva":148596,"/size":136,"/vaddr":6442599540,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3535481147@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":431264,"/size":160,"/vaddr":6442882208,"@id":"?GetField@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@@Z"}
-{"/rva":342128,"/size":208,"/vaddr":6442793072,"@id":"?GetImplTypeCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
-{"/rva":234272,"/size":232,"/vaddr":6442685216,"@id":"?GetTypeInfoOfTypeId@@YAJPEAGPEAPEAUITypeInfo@@@Z"}
-{"/rva":420768,"/size":32,"/vaddr":6442871712,"@id":"?QueryInterface@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":548272,"/size":64,"/vaddr":6442999216,"@id":"?UM1020@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":549680,"/size":64,"/vaddr":6443000624,"@id":"?UM119@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":590768,"/size":64,"/vaddr":6443041712,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":610352,"/size":64,"/vaddr":6443061296,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":121456,"/size":0,"/vaddr":6442572400,"@id":"?__global_delete@@YAXPEAX_K@Z"}
-{"/rva":9096,"/size":0,"/vaddr":6442460040,"@id":"?allocate@?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@_K@Z"}
-{"/rva":637440,"/size":64,"/vaddr":6443088384,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
-{"/rva":137536,"/size":16,"/vaddr":6442588480,"@id":"NdrProxyForwardingFunction4"}
-{"/rva":450528,"/size":48,"/vaddr":6442901472,"@id":"SafeArrayGetIID"}
-{"/rva":697208,"/size":0,"/vaddr":6443148152,"@id":"__imp_atoi"}
-{"/procedure_size":63,"/rva":115640,"/size":63,"/vaddr":6442566584,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (__cdecl*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t> >::reset"}
+{"/rva":651656,"/size":0,"/vaddr":6443102600,"@id":"??_7CDispStubWrapper@@6B@"}
+{"/rva":424000,"/size":160,"/vaddr":6442874944,"@id":"?GetField@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@@Z"}
+{"/rva":340384,"/size":208,"/vaddr":6442791328,"@id":"?GetImplTypeCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/rva":243100,"/size":256,"/vaddr":6442694044,"@id":"?GetTypeInfoOfTypeId@@YAJPEAGPEAPEAUITypeInfo@@@Z"}
+{"/rva":413504,"/size":48,"/vaddr":6442864448,"@id":"?QueryInterface@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":546512,"/size":64,"/vaddr":6442997456,"@id":"?UM1020@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":547920,"/size":64,"/vaddr":6442998864,"@id":"?UM119@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":589008,"/size":64,"/vaddr":6443039952,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":608592,"/size":64,"/vaddr":6443059536,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":104060,"/size":20,"/vaddr":6442555004,"@id":"?__global_delete@@YAXPEAX_K@Z"}
+{"/rva":6652,"/size":0,"/vaddr":6442457596,"@id":"?allocate@?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@_K@Z"}
+{"/rva":635184,"/size":64,"/vaddr":6443086128,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
+{"/rva":143888,"/size":16,"/vaddr":6442594832,"@id":"NdrProxyForwardingFunction4"}
+{"/rva":443056,"/size":48,"/vaddr":6442894000,"@id":"SafeArrayGetIID"}
+{"/rva":697232,"/size":0,"/vaddr":6443148176,"@id":"__imp_atoi"}
+{"/procedure_size":63,"/rva":98408,"/size":63,"/vaddr":6442549352,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (__cdecl*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t> >::reset"}
+{"/procedure_size":63,"/rva":11872,"/size":63,"/vaddr":6442462816,"@id":"wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >::reset"}

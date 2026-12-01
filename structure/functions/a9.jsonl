@@ -1,7 +1,9 @@
-{"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z","std::_Allocate<16,std::_Default_allocate_traits,0>"]}
+{"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"]}
 {"@id":"?BindProjLevel@GENPROJ_TYPEBIND@@QEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z","symbol_ids":["?BindProjLevel@GENPROJ_TYPEBIND@@QEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"]}
 {"@id":"?FreeTypeDefn@TYPE_DATA@@QEAAXI@Z","symbol_ids":["?FreeTypeDefn@TYPE_DATA@@QEAAXI@Z"]}
 {"@id":"?Read@BLK_MGR@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@BLK_MGR@@QEAAJPEAVSTREAM@@@Z"]}
+{"@id":"?ReadTextLine@DOCFILE_STREAM@@UEAAJPEADI@Z","symbol_ids":["?ReadTextLine@DOCFILE_STREAM@@UEAAJPEADI@Z"]}
+{"@id":"?SetSize@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@@Z","symbol_ids":["?SetSize@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@@Z"]}
 {"@id":"?UM179@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM179@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM491@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM491@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM57@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM57@@YAJPEAVCProxUniv@@ZZ"]}

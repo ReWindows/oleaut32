@@ -6,13 +6,11 @@
 {"@id":"?UM416@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM416@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM862@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM862@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z","symbol_ids":["?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"]}
-{"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z","symbol_ids":["?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z","?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@2@@Z"]}
-{"@id":"CLEANLOCALSTORAGE_UserSize","symbol_ids":["CLEANLOCALSTORAGE_UserSize"]}
+{"@id":"?_Throw_tree_length_error@std@@YAXXZ","symbol_ids":["?_Throw_tree_length_error@std@@YAXXZ"]}
+{"@id":"?__empty_global_delete@@YAXPEAX_K@Z","symbol_ids":["?__empty_global_delete@@YAXPEAX_K@Z","?__global_delete@@YAXPEAX_K@Z"]}
 {"@id":"MemFree","symbol_ids":["MemFree"]}
 {"@id":"NdrProxyForwardingFunction6","symbol_ids":["NdrProxyForwardingFunction6"]}
 {"@id":"VarR4FromStr","symbol_ids":["VarR4FromStr"]}
 {"@id":"VarSub","symbol_ids":["VarSub"]}
 {"@id":"__imp_load_OleIconToCursorExt","symbol_ids":["__imp_load_OleIconToCursorExt"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$25","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$25","`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::_Insert_hint<std::pair<void * const,int> &,std::_Tree_node<std::pair<void * const,int>,void *> *>'::`1'::catch$25"]}
-{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

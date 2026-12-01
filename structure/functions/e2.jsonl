@@ -1,12 +1,9 @@
-{"@id":"??$invoke@P6AXPEAX@ZAEAPEAX@wistd@@YAX$$QEAP6AXPEAX@ZAEAPEAX@Z","symbol_ids":["??$invoke@P6AXPEAX@ZAEAPEAX@wistd@@YAX$$QEAP6AXPEAX@ZAEAPEAX@Z"]}
 {"@id":"?Create@CNumInfo@@SAJKKPEAPEAV1@PEAPEAD@Z","symbol_ids":["?Create@CNumInfo@@SAJKKPEAPEAV1@PEAPEAD@Z","CNumInfo::Create"]}
 {"@id":"?FFileExists@@YAHPEBG@Z","symbol_ids":["?FFileExists@@YAHPEBG@Z"]}
 {"@id":"?GetBaseTypeInfo@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAPEAUITypeInfo@@PEAPEAV1@@Z","symbol_ids":["?GetBaseTypeInfo@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAPEAUITypeInfo@@PEAPEAV1@@Z","CTypeInfo2::GetBaseTypeInfo"]}
 {"@id":"?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z","symbol_ids":["?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"]}
-{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"]}
 {"@id":"?SetTypeDefnAlias@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@@Z","symbol_ids":["?SetTypeDefnAlias@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@@Z"]}
 {"@id":"?UM770@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM770@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"FindStringInMultiString","symbol_ids":["FindStringInMultiString"]}
 {"@id":"IsTaiwan","symbol_ids":["IsTaiwan"]}
 {"@id":"SkipVolumeName","symbol_ids":["SkipVolumeName"]}
-{"@id":"VarBoolFromI4","symbol_ids":["VarBoolFromI4","VarBoolFromUI4"]}
+{"@id":"VarBoolFromI4","symbol_ids":["VarBoolFromI4"]}

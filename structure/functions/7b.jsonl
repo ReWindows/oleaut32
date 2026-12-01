@@ -12,5 +12,4 @@
 {"@id":"DefaultEraYearToGregYear","symbol_ids":["DefaultEraYearToGregYear"]}
 {"@id":"DispGetParam","symbol_ids":["DispGetParam"]}
 {"@id":"IEnumVARIANT_Next_Proxy","symbol_ids":["IEnumVARIANT_Next_Proxy"]}
-{"@id":"VarI8FromUI4","symbol_ids":["VarI8FromUI4","VarUI8FromUI4"]}
-{"@id":"wil_StagingConfig_QueryFeatureState","symbol_ids":["wil_StagingConfig_QueryFeatureState"]}
+{"@id":"VarI8FromUI4","symbol_ids":["VarI8FromUI4"]}

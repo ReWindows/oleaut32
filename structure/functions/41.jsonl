@@ -1,4 +1,4 @@
-{"@id":"?ConstDataFromVariant@CTypeLib2@@QEAAJPEAUtagVARIANT@@PEATHCONST@@@Z","symbol_ids":["?ConstDataFromVariant@CTypeLib2@@QEAAJPEAUtagVARIANT@@PEATHCONST@@@Z"]}
+{"@id":"?ConstDataFromVariant@CTypeLib2@@QEAAJPEAUtagVARIANT@@PEATHCONST@@@Z","symbol_ids":["?ConstDataFromVariant@CTypeLib2@@QEAAJPEAUtagVARIANT@@PEATHCONST@@@Z","CTypeLib2::ConstDataFromVariant"]}
 {"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z","symbol_ids":["?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"]}
 {"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z","symbol_ids":["?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"]}
 {"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ","symbol_ids":["?Release@GenericTypeLibOLE@@UEAAKXZ"]}

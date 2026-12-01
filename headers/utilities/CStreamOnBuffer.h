@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 20 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 21 member(s).
 class CStreamOnBuffer {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -61,4 +61,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Write@CStreamOnBuffer@@UEAAJPEBXKPEAK@Z
     virtual long Write(void const *, unsigned long, unsigned long *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CStreamOnBuffer@@QEAA@XZ
+    ~CStreamOnBuffer();
 };

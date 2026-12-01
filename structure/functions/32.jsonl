@@ -1,3 +1,4 @@
+{"@id":"??1CPTIProxImpl@@QEAA@XZ","symbol_ids":["??1CPTIProxImpl@@QEAA@XZ"]}
 {"@id":"?GetNextDepTypeInfo@GEN_DTINFO@@UEAAJPEAPEAVDYNTYPEINFO@@@Z","symbol_ids":["?GetNextDepTypeInfo@GEN_DTINFO@@UEAAJPEAPEAVDYNTYPEINFO@@@Z"]}
 {"@id":"?QueryInterface@CPSupErrProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPSupErrProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UM123@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM123@@YAJPEAVCProxUniv@@ZZ"]}
@@ -8,4 +9,4 @@
 {"@id":"?UM77@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM77@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM818@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM818@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
-{"@id":"wil_details_RtlSubscribeWnfStateChangeNotification","symbol_ids":["wil_details_RtlSubscribeWnfStateChangeNotification"]}
+{"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z","symbol_ids":["?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z","std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned short * const,int> > >::_Extract"]}

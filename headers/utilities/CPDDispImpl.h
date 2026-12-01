@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 8 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 9 member(s).
 class CPDDispImpl {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -28,4 +28,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SysKind@CPDDispImpl@@UEAAJXZ
     virtual long SysKind();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CPDDispImpl@@QEAA@XZ
+    ~CPDDispImpl();
 };

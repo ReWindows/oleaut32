@@ -64,6 +64,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Destroy@CTypeInfo2@@QEAAXXZ
     void Destroy();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureLayedOut@CTypeInfo2@@QEAAJPEAVInfoDef@@@Z
+    long EnsureLayedOut(InfoDef *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAllCustData@CTypeInfo2@@UEAAJPEAUtagCUSTDATA@@@Z
     virtual long GetAllCustData(tagCUSTDATA *);
@@ -298,9 +301,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TypeChangeEpilog@CTypeInfo2@@QEAAJJW4tagCHANGEKIND@@@Z
     long TypeChangeEpilog(long, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TypeChangePrologName@CTypeInfo2@@QEAAJW4tagCHANGEKIND@@PEAG@Z
-    long TypeChangePrologName(int, unsigned short *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TypeDescrFromTYPEDESC@CTypeInfo2@@QEAAJPEAUtagTYPEDESC@@PEATHTYPE@@PEAG@Z
     long TypeDescrFromTYPEDESC(tagTYPEDESC *, HTYPE *, unsigned short *);

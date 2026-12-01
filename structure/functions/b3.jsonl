@@ -7,6 +7,6 @@
 {"@id":"DispUnmarshalHresult","symbol_ids":["DispUnmarshalHresult"]}
 {"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject"]}
 {"@id":"HWND_UserUnmarshal","symbol_ids":["HWND_UserUnmarshal"]}
+{"@id":"STGMEDIUM_UserUnmarshal_XFG","symbol_ids":["STGMEDIUM_UserUnmarshal_XFG"]}
 {"@id":"SafeArrayGetLBound","symbol_ids":["SafeArrayGetLBound"]}
 {"@id":"VarUI1FromDate","symbol_ids":["VarUI1FromDate"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$4","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$4"]}

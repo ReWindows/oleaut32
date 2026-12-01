@@ -1,3 +1,4 @@
+{"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","symbol_ids":["??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ","std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned short * const,int> > >,std::_Iterator_base0>::operator++"]}
 {"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z","symbol_ids":["?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"]}
 {"@id":"?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z","symbol_ids":["?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z","GetTypeLibPathFromRegistry"]}
 {"@id":"?Release@CStubTypeInfo@@UEAAKXZ","symbol_ids":["?Release@CStubTypeInfo@@UEAAKXZ"]}
@@ -5,5 +6,6 @@
 {"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM265@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM527@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM527@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z","symbol_ids":["?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z","VerifyIsExeOrTlb"]}
-{"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z","symbol_ids":["?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z","wil::mutex_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *),&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_returncode_policy>::acquire"]}
 {"@id":"IQuickActivate_QuickActivate_Proxy","symbol_ids":["IQuickActivate_QuickActivate_Proxy"]}
+{"@id":"STGMEDIUM_UserMarshal_XFG","symbol_ids":["STGMEDIUM_UserMarshal_XFG"]}
+{"@id":"VARIANT_UserUnmarshal_XFG#1","symbol_ids":["VARIANT_UserUnmarshal_XFG"]}
