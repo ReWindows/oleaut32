@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205552,"/size":92,"@id":"?Seek@GTLibStream@@UEAAJT_LARGE_INTEGER@@KPEAT_ULARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107248,"/size":80,"@id":"?SetGuid@CTypeLib2@@UEAAJAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205536,"/size":92,"@id":"?Seek@GTLibStream@@UEAAJT_LARGE_INTEGER@@KPEAT_ULARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107456,"/size":80,"@id":"?SetGuid@CTypeLib2@@UEAAJAEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498768,"/size":48,"@id":"?UM218@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535728,"/size":48,"@id":"?UM912@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552408,"/size":172,"@id":"DispMarshalInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96928,"/size":128,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352336,"/size":64,"@id":"VarDateFromI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356160,"/size":48,"@id":"VarUI4FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265064,"/size":316,"@id":"oWNetGetConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97136,"/size":128,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352320,"/size":64,"@id":"VarDateFromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356144,"/size":48,"@id":"VarUI4FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265048,"/size":316,"@id":"oWNetGetConnection"}

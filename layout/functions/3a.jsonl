@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229792,"/size":572,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452688,"/size":368,"@id":"?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121072,"/size":32,"@id":"?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234652,"/size":192,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229776,"/size":572,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452672,"/size":368,"@id":"?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121280,"/size":32,"@id":"?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234636,"/size":192,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553168,"/size":96,"@id":"?QueryInterface@CStreamOnBuffer@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210664,"/size":224,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210648,"/size":224,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":48,"@id":"?UM100@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503568,"/size":48,"@id":"?UM309@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515328,"/size":48,"@id":"?UM52@@YAJPEAVCProxUniv@@ZZ"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":539520,"/size":48,"@id":"?UM984@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540240,"/size":48,"@id":"?UM998@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472216,"/size":556,"@id":"DispatchNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355360,"/size":32,"@id":"VarR8FromUI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355344,"/size":32,"@id":"VarR8FromUI4"}

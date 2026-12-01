@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":555640,"/size":24,"@id":"??1length_error@std@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57276,"/size":189,"@id":"?CheckForBad64BitLayout@CTypeLib2@@AEAAJW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374472,"/size":16,"@id":"?Lock@HashTable@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443056,"/size":192,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374456,"/size":16,"@id":"?Lock@HashTable@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443040,"/size":192,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564832,"/size":128,"@id":"?QueryInterface@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503376,"/size":48,"@id":"?UM305@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517344,"/size":48,"@id":"?UM568@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":533280,"/size":48,"@id":"?UM867@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534144,"/size":48,"@id":"?UM883@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39284,"/size":145,"@id":"?VariantVtOfHtype@CTypeInfo2@@QEAAJTHTYPE@@PEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66756,"/size":224,"@id":"InitAppData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350896,"/size":16,"@id":"VarBstrFromI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338208,"/size":96,"@id":"VarCyCmpR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327392,"/size":1680,"@id":"VarDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66964,"/size":224,"@id":"InitAppData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350880,"/size":16,"@id":"VarBstrFromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338192,"/size":96,"@id":"VarCyCmpR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327376,"/size":1680,"@id":"VarDiv"}

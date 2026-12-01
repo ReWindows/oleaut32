@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212768,"/size":56,"@id":"??_EGENPROJ_TYPEBIND@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278272,"/size":156,"@id":"?AllocMbrVarDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270496,"/size":660,"@id":"?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212752,"/size":56,"@id":"??_EGENPROJ_TYPEBIND@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278256,"/size":156,"@id":"?AllocMbrVarDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270480,"/size":660,"@id":"?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478312,"/size":596,"@id":"?GetNames@CStubTypeInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247312,"/size":112,"@id":"?Release@CDefnTypeComp@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247296,"/size":112,"@id":"?Release@CDefnTypeComp@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563092,"/size":108,"@id":"?SuspendImpersonate@@YAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38140,"/size":597,"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494208,"/size":48,"@id":"?UM131@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":508608,"/size":48,"@id":"?UM403@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528672,"/size":48,"@id":"?UM780@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538464,"/size":48,"@id":"?UM964@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89552,"/size":64,"@id":"BSTR_UserSize64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89760,"/size":64,"@id":"BSTR_UserSize64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10444,"/size":280,"@id":"GetDateInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572416,"/size":140,"@id":"ITypeLib2_GetDocumentation2_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99264,"/size":192,"@id":"SafeArrayDestroyDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340560,"/size":16,"@id":"VarDecAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572400,"/size":140,"@id":"ITypeLib2_GetDocumentation2_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99472,"/size":192,"@id":"SafeArrayDestroyDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340544,"/size":16,"@id":"VarDecAdd"}

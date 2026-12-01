@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358128,"/size":528,"@id":"?GetInvokeArgs@CDispTypeInfo@@AEAAJPEAUtagMETHODDATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagINVOKEARGS@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431040,"/size":44,"@id":"?IsIIDSupported@CStubUniv@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358112,"/size":528,"@id":"?GetInvokeArgs@CDispTypeInfo@@AEAAJPEAUtagMETHODDATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagINVOKEARGS@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431024,"/size":44,"@id":"?IsIIDSupported@CStubUniv@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494400,"/size":48,"@id":"?UM135@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499296,"/size":48,"@id":"?UM228@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534000,"/size":48,"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559980,"/size":60,"@id":"?_Inside@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAA_NPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388192,"/size":96,"@id":"CLIPFORMAT_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388176,"/size":96,"@id":"CLIPFORMAT_UserMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566048,"/size":112,"@id":"IPersistMemory_RemoteSave_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97088,"/size":864,"@id":"SafeArrayRedim"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198448,"/size":111,"@id":"StripDirsFromEnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192288,"/size":144,"@id":"UnRegisterTypeLib"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416368,"/size":8304,"@id":"VarFormatFromTokens"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97296,"/size":864,"@id":"SafeArrayRedim"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198432,"/size":111,"@id":"StripDirsFromEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192272,"/size":144,"@id":"UnRegisterTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416352,"/size":8304,"@id":"VarFormatFromTokens"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557733,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0"}

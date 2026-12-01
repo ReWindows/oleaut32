@@ -1,10 +1,10 @@
-{"/rva":123008,"/size":0,"/vaddr":6442573952,"@id":"?GetContainingTypeLib@CDispTypeInfo@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
-{"/rva":112288,"/size":64,"/vaddr":6442563232,"@id":"?GetContainingTypeLib@CTypeInfo2@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
-{"/rva":180096,"/size":368,"/vaddr":6442631040,"@id":"?GetTypeInfo@GenericTypeLibOLE@@UEAAJIPEAPEAUITypeInfo@@@Z"}
-{"/rva":209484,"/size":48,"/vaddr":6442660428,"@id":"?HashOfHlnam@NAMMGR@@QEAAKI@Z"}
-{"/rva":210220,"/size":164,"/vaddr":6442661164,"@id":"?Init@NAMMGR@@QEAAJPEAVSHEAP_MGR@@PEAVDYN_TYPEROOT@@@Z"}
+{"/rva":123216,"/size":0,"/vaddr":6442574160,"@id":"?GetContainingTypeLib@CDispTypeInfo@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
+{"/rva":112496,"/size":64,"/vaddr":6442563440,"@id":"?GetContainingTypeLib@CTypeInfo2@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
+{"/rva":180080,"/size":368,"/vaddr":6442631024,"@id":"?GetTypeInfo@GenericTypeLibOLE@@UEAAJIPEAPEAUITypeInfo@@@Z"}
+{"/rva":209468,"/size":48,"/vaddr":6442660412,"@id":"?HashOfHlnam@NAMMGR@@QEAAKI@Z"}
+{"/rva":210204,"/size":164,"/vaddr":6442661148,"@id":"?Init@NAMMGR@@QEAAJPEAVSHEAP_MGR@@PEAVDYN_TYPEROOT@@@Z"}
 {"/rva":489520,"/size":48,"/vaddr":6442940464,"@id":"?IsIIDSupported@CStubSupportErrorInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":181008,"/size":276,"/vaddr":6442631952,"@id":"?IsName@GenericTypeLibOLE@@UEAAJPEAGKPEAH@Z"}
+{"/rva":180992,"/size":276,"/vaddr":6442631936,"@id":"?IsName@GenericTypeLibOLE@@UEAAJPEAGKPEAH@Z"}
 {"/rva":463040,"/size":16,"/vaddr":6442913984,"@id":"?QueryInterface@CPTLibProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":492576,"/size":48,"/vaddr":6442943520,"@id":"?UM1022@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501984,"/size":48,"/vaddr":6442952928,"@id":"?UM279@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,7 +15,7 @@
 {"/rva":538512,"/size":48,"/vaddr":6442989456,"@id":"?UM965@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":298,"/rva":38752,"/size":298,"/vaddr":6442489696,"@id":"CTypeInfo2::GetRefTypeInfo"}
 {"/rva":671048,"/size":0,"/vaddr":6443121992,"@id":"IID_GENCPCONTAINER"}
-{"/rva":349584,"/size":16,"/vaddr":6442800528,"@id":"VarBoolFromDate"}
+{"/rva":349568,"/size":16,"/vaddr":6442800512,"@id":"VarBoolFromDate"}
 {"/rva":578312,"/size":0,"/vaddr":6443029256,"@id":"__imp_SetThreadToken"}
 {"/rva":579016,"/size":0,"/vaddr":6443029960,"@id":"__imp_WdtpInterfacePointer_UserUnmarshal64"}
 {"/rva":579264,"/size":0,"/vaddr":6443030208,"@id":"__imp_swprintf_s"}
