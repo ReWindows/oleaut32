@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 22 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 23 member(s).
 class GENPROJ_TYPEBIND {
 public:
     // Category: Method | Source: PDB Internal
@@ -52,6 +52,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveNameFromTable@GENPROJ_TYPEBIND@@QEAAJPEAG@Z
     long RemoveNameFromTable(unsigned short *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Write@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z
+    long Write(STREAM *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1GENPROJ_TYPEBIND@@UEAA@XZ
     virtual ~GENPROJ_TYPEBIND();

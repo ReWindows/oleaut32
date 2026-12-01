@@ -1,12 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":325164,"/size":132,"@id":"??$EnsureCoalescedTimerSRUM@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVFeatureStateManager@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548104,"/size":56,"@id":"??1CPSupErrProxImpl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314804,"/size":140,"@id":"?DeleteFuncDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540688,"/size":64,"@id":"?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348788,"/size":108,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609488,"/size":64,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619216,"/size":64,"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626320,"/size":64,"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653024,"/size":112,"@id":"ITypeComp_RemoteBindType_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282592,"/size":32,"@id":"VarDecFromUI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315520,"/size":32,"@id":"VarUI8FromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316272,"/size":29,"@id":"initialize_legacy_wide_specifiers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332364,"/size":132,"@id":"??$EnsureCoalescedTimerSRUM@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVFeatureStateManager@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543360,"/size":64,"@id":"??1CPSupErrProxImpl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313332,"/size":140,"@id":"?DeleteFuncDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536000,"/size":64,"@id":"?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353408,"/size":108,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603856,"/size":64,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613584,"/size":64,"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620688,"/size":64,"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646288,"/size":112,"@id":"ITypeComp_RemoteBindType_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266832,"/size":32,"@id":"VarDecFromUI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313936,"/size":32,"@id":"VarUI8FromI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651784,"/size":330,"@id":"`anonymous namespace'::__GSGetV3FrameOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324688,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

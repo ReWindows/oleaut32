@@ -13,5 +13,5 @@
 {"@id":"VarDecFromStr","symbol_ids":["VarDecFromStr"]}
 {"@id":"VariantChangeType","symbol_ids":["VariantChangeType"]}
 {"@id":"__imp_load_CLIPFORMAT_UserMarshalExt","symbol_ids":["__imp_load_CLIPFORMAT_UserMarshalExt"]}
-{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
+{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure","`anonymous namespace'::_GsFailureOnError::_HandleError"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"]}

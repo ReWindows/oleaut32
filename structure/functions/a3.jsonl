@@ -7,4 +7,3 @@
 {"@id":"CStdStubBuffer_DebugServerQueryInterface","symbol_ids":["CStdStubBuffer_DebugServerQueryInterface"]}
 {"@id":"VarBstrFromBool","symbol_ids":["VarBstrFromBool"]}
 {"@id":"VarR4FromDisp","symbol_ids":["VarR4FromDisp"]}
-{"@id":"__std_exception_copy","symbol_ids":["__std_exception_copy","_o___std_exception_copy"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 19 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 18 member(s).
 class DOCSTR_MGR {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -41,9 +41,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BuildHuffmanTree@DOCSTR_MGR@@AEAAJPEAPEAUWORD_ENTRY@@PEAJPEAI@Z
     long BuildHuffmanTree(WORD_ENTRY * *, long *, unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CreateSubTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@0PEAPEAU2@@Z
-    long CreateSubTree(HUFFMAN_TREE_MEM *, HUFFMAN_TREE_MEM *, HUFFMAN_TREE_MEM * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetNthBit@DOCSTR_MGR@@AEAA?AW4_HCODE@@IPEAE@Z
     int GetNthBit(unsigned int, unsigned char *);

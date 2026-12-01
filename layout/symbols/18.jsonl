@@ -1,13 +1,13 @@
-{"/rva":686160,"/size":0,"/vaddr":6443137104,"@id":"??_7DYN_TYPEROOT@@6B@"}
-{"/rva":732592,"/size":0,"/vaddr":6443183536,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
-{"/rva":268528,"/size":0,"/vaddr":6442719472,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
-{"/rva":541712,"/size":352,"/vaddr":6442992656,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
-{"/rva":54912,"/size":868,"/vaddr":6442505856,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/rva":588944,"/size":64,"/vaddr":6443039888,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":592784,"/size":64,"/vaddr":6443043728,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":596176,"/size":64,"/vaddr":6443047120,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":601104,"/size":64,"/vaddr":6443052048,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":614864,"/size":64,"/vaddr":6443065808,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":737432,"/size":0,"/vaddr":6443188376,"@id":"IID_ITypeChangeEvents"}
-{"/rva":718120,"/size":0,"/vaddr":6443169064,"@id":"__imp__ultow_s"}
-{"/procedure_size":4,"/rva":660704,"/size":4,"/vaddr":6443111648,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
+{"/rva":682032,"/size":0,"/vaddr":6443132976,"@id":"??_7DYN_TYPEROOT@@6B@"}
+{"/rva":728288,"/size":0,"/vaddr":6443179232,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
+{"/rva":252496,"/size":0,"/vaddr":6442703440,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":537040,"/size":336,"/vaddr":6442987984,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
+{"/rva":54624,"/size":856,"/vaddr":6442505568,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":583312,"/size":64,"/vaddr":6443034256,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":587152,"/size":64,"/vaddr":6443038096,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":590544,"/size":64,"/vaddr":6443041488,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":595472,"/size":64,"/vaddr":6443046416,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":609232,"/size":64,"/vaddr":6443060176,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":733032,"/size":0,"/vaddr":6443183976,"@id":"IID_ITypeChangeEvents"}
+{"/rva":713944,"/size":0,"/vaddr":6443164888,"@id":"__imp__ultow_s"}
+{"/procedure_size":4,"/rva":654224,"/size":4,"/vaddr":6443105168,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}

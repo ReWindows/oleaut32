@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 18 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 17 member(s).
 class GTLibStream {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -22,9 +22,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LockRegion@GTLibStream@@UEAAJT_ULARGE_INTEGER@@0K@Z
     virtual long LockRegion(_ULARGE_INTEGER, _ULARGE_INTEGER, unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Open@GTLibStream@@SAJPEAUILockBytes@@KKPEAPEAUIStream@@@Z
-    static long Open(ILockBytes *, unsigned long, unsigned long, IStream * *);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@GTLibStream@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);

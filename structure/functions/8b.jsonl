@@ -8,5 +8,4 @@
 {"@id":"?Skip@CPEVEnumVARIANTImpl@@UEAAJK@Z","symbol_ids":["?Skip@CPEVEnumVARIANTImpl@@UEAAJK@Z"]}
 {"@id":"OACleanup","symbol_ids":["OACleanup"]}
 {"@id":"VarUI2FromR4","symbol_ids":["VarUI2FromR4"]}
-{"@id":"__std_exception_destroy","symbol_ids":["__std_exception_destroy","_o___std_exception_destroy"]}
 {"@id":"__stdio_common_vswprintf","symbol_ids":["__stdio_common_vswprintf","_o___stdio_common_vswprintf"]}
