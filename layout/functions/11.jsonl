@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12416,"/size":160,"@id":"?Bind@CTypeInfo2@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637476,"/size":184,"@id":"?ExcepinfoRead@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554456,"/size":204,"@id":"?GetContainingTypeLib@CStubTypeInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393880,"/size":120,"@id":"?Open@DOCFILE_STREAM@@SAJPEAPEAUIStorage@@0PEAVGenericTypeLibOLE@@IHPEBGW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636676,"/size":184,"@id":"?ExcepinfoRead@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553656,"/size":204,"@id":"?GetContainingTypeLib@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393864,"/size":120,"@id":"?Open@DOCFILE_STREAM@@SAJPEAPEAUIStorage@@0PEAVGenericTypeLibOLE@@IHPEBGW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250236,"/size":36,"@id":"?SecureElemDesc@@YAXPEAUtagELEMDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378816,"/size":60,"@id":"?Stat@GTLibStorage@@UEAAJPEAUtagSTATSTG@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578912,"/size":64,"@id":"?UM198@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611488,"/size":64,"@id":"?UM658@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632288,"/size":64,"@id":"?UM950@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378800,"/size":60,"@id":"?Stat@GTLibStorage@@UEAAJPEAUtagSTATSTG@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578112,"/size":64,"@id":"?UM198@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610688,"/size":64,"@id":"?UM658@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631488,"/size":64,"@id":"?UM950@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201728,"/size":32,"@id":"VarDecFix"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":399488,"/size":672,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398960,"/size":672,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":112,"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347812,"/size":276,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590368,"/size":64,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593760,"/size":64,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620256,"/size":64,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359920,"/size":112,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567976,"/size":223,"@id":"DispatchInterfaceSupportsErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347764,"/size":276,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589568,"/size":64,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592960,"/size":64,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619456,"/size":64,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359900,"/size":112,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567176,"/size":223,"@id":"DispatchInterfaceSupportsErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124468,"/size":100,"@id":"LoadTypeLib2LockBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275296,"/size":112,"@id":"OleCreatePictureIndirect"}

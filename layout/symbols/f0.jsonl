@@ -1,16 +1,16 @@
 {"/rva":263680,"/size":0,"/vaddr":6442714624,"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"}
-{"/rva":342216,"/size":68,"/vaddr":6442793160,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
-{"/rva":577632,"/size":64,"/vaddr":6443028576,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":581152,"/size":64,"/vaddr":6443032096,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":587744,"/size":64,"/vaddr":6443038688,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":605216,"/size":64,"/vaddr":6443056160,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":606304,"/size":64,"/vaddr":6443057248,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":626912,"/size":64,"/vaddr":6443077856,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":634528,"/size":64,"/vaddr":6443085472,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":342168,"/size":68,"/vaddr":6442793112,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
+{"/rva":576832,"/size":64,"/vaddr":6443027776,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580352,"/size":64,"/vaddr":6443031296,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":586944,"/size":64,"/vaddr":6443037888,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":604416,"/size":64,"/vaddr":6443055360,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":605504,"/size":64,"/vaddr":6443056448,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":626112,"/size":64,"/vaddr":6443077056,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":633728,"/size":64,"/vaddr":6443084672,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":115056,"/size":804,"/vaddr":6442566000,"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z"}
 {"/rva":270224,"/size":16,"/vaddr":6442721168,"@id":"LPSAFEARRAY_UserMarshal"}
 {"/rva":89872,"/size":344,"/vaddr":6442540816,"@id":"VarBstrFromI2"}
 {"/rva":716872,"/size":0,"/vaddr":6443167816,"@id":"__imp_OutputDebugStringW"}
-{"/rva":458924,"/size":216,"/vaddr":6442909868,"@id":"_mbsrchr"}
-{"/rva":829168,"/size":0,"/vaddr":6443280112,"@id":"g_rgchLeadByteTable"}
+{"/rva":458028,"/size":216,"/vaddr":6442908972,"@id":"_mbsrchr"}
+{"/rva":829216,"/size":0,"/vaddr":6443280160,"@id":"g_rgchLeadByteTable"}
 {"/procedure_size":95,"/rva":5776,"/size":95,"/vaddr":6442456720,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
