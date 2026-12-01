@@ -2,7 +2,7 @@
 {"/rva":680984,"/size":0,"/vaddr":6443131928,"@id":"??_C@_1BC@NACEJMKD@?$AAT?$AAy?$AAp?$AAe?$AAL?$AAi?$AAb?$AA?2@"}
 {"/rva":260656,"/size":168,"/vaddr":6442711600,"@id":"?AllocCaches@GENPROJ_BINDNAME_TABLE@@IEAAJII@Z"}
 {"/rva":263456,"/size":176,"/vaddr":6442714400,"@id":"?BindDefnStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z"}
-{"/rva":108560,"/size":0,"/vaddr":6442559504,"@id":"?Clone@CStreamOnBuffer@@UEAAJPEAPEAUIStream@@@Z"}
+{"/rva":109488,"/size":0,"/vaddr":6442560432,"@id":"?Clone@CStreamOnBuffer@@UEAAJPEAPEAUIStream@@@Z"}
 {"/rva":472528,"/size":400,"/vaddr":6442923472,"@id":"?GetFuncIndexOfMemId@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"}
 {"/rva":17896,"/size":0,"/vaddr":6442468840,"@id":"?GetSafeArrayDiscr@@YA?AW4tagSF_TYPE@@PEAUtagSAFEARRAY@@PEAK@Z"}
 {"/rva":478256,"/size":224,"/vaddr":6442929200,"@id":"?QueryInterface@CPTIUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

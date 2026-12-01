@@ -12,5 +12,5 @@
 {"/rva":565760,"/size":64,"/vaddr":6443016704,"@id":"?UM820@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":221856,"/size":88,"/vaddr":6442672800,"@id":"?Write@GTLibStream@@UEAAJPEBXKPEAK@Z"}
 {"/rva":771952,"/size":0,"/vaddr":6443222896,"@id":"?g_itlsAppData@@3KA"}
-{"/rva":124188,"/size":0,"/vaddr":6442575132,"@id":"__scrt_stub_for_acrt_uninitialize"}
+{"/rva":125116,"/size":0,"/vaddr":6442576060,"@id":"__scrt_stub_for_acrt_uninitialize"}
 {"/procedure_size":33,"/rva":595397,"/size":33,"/vaddr":6443046341,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$1"}

@@ -17,5 +17,5 @@
 {"/rva":662936,"/size":0,"/vaddr":6443113880,"@id":"__imp_CreateStubFromTypeInfo"}
 {"/rva":663368,"/size":0,"/vaddr":6443114312,"@id":"__imp_GetLocaleInfoA"}
 {"/rva":719328,"/size":0,"/vaddr":6443170272,"@id":"__xmm@0000ffff0000ffff0000ffff0000ffff"}
-{"/procedure_size":37,"/rva":126033,"/size":37,"/vaddr":6442576977,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_hint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$25"}
+{"/procedure_size":37,"/rva":126961,"/size":37,"/vaddr":6442577905,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_hint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$25"}
 {"/rva":663512,"/size":0,"/vaddr":6443114456,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}

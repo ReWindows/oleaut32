@@ -1,10 +1,10 @@
 {"/rva":642632,"/size":0,"/vaddr":6443093576,"@id":"??_7CPEVProxImpl@@6B@"}
-{"/rva":108736,"/size":32,"/vaddr":6442559680,"@id":"?AddRef@CStubUniv@@UEAAKXZ"}
+{"/rva":109664,"/size":32,"/vaddr":6442560608,"@id":"?AddRef@CStubUniv@@UEAAKXZ"}
 {"/rva":383136,"/size":128,"/vaddr":6442834080,"@id":"?Create@CDispTypeInfo@@SAJW4tagTYPEKIND@@PEAUtagINTERFACEDATA@@KPEAPEAUITypeInfo@@@Z"}
-{"/rva":108400,"/size":0,"/vaddr":6442559344,"@id":"?GetNames@STL_TYPEINFO@@UEAAJJPEAPEAGIPEAI@Z"}
+{"/rva":109328,"/size":0,"/vaddr":6442560272,"@id":"?GetNames@STL_TYPEINFO@@UEAAJJPEAPEAGIPEAI@Z"}
 {"/rva":403536,"/size":288,"/vaddr":6442854480,"@id":"?MarshalInterface@CRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
-{"/rva":108384,"/size":0,"/vaddr":6442559328,"@id":"?MoveElementTo@GTLibStorage@@UEAAJPEBGPEAUIStorage@@0K@Z"}
-{"/rva":125552,"/size":16,"/vaddr":6442576496,"@id":"?QueryInterface@STL_TYPEINFO@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":109312,"/size":0,"/vaddr":6442560256,"@id":"?MoveElementTo@GTLibStorage@@UEAAJPEBGPEAUIStorage@@0K@Z"}
+{"/rva":126480,"/size":16,"/vaddr":6442577424,"@id":"?QueryInterface@STL_TYPEINFO@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":489968,"/size":112,"/vaddr":6442940912,"@id":"?Release@CPSupErrUnkImpl@@UEAAKXZ"}
 {"/rva":325248,"/size":304,"/vaddr":6442776192,"@id":"?SetFuncCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/rva":325552,"/size":288,"/vaddr":6442776496,"@id":"?SetFuncDocString@CTypeInfo2@@UEAAJIPEAG@Z"}
@@ -13,9 +13,9 @@
 {"/rva":534848,"/size":64,"/vaddr":6442985792,"@id":"?UM386@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":554048,"/size":64,"/vaddr":6443004992,"@id":"?UM656@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":554368,"/size":64,"/vaddr":6443005312,"@id":"?UM660@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":124176,"/size":12,"/vaddr":6442575120,"@id":"ApiSetQueryApiSetPresence"}
+{"/rva":125104,"/size":12,"/vaddr":6442576048,"@id":"ApiSetQueryApiSetPresence"}
 {"/rva":688360,"/size":0,"/vaddr":6443139304,"@id":"IID_IRpcProxyBuffer"}
 {"/rva":375264,"/size":0,"/vaddr":6442826208,"@id":"VarBoolFromI8"}
 {"/rva":367776,"/size":624,"/vaddr":6442818720,"@id":"VarDecMul"}
-{"/rva":121284,"/size":12,"/vaddr":6442572228,"@id":"ceil"}
+{"/rva":122212,"/size":12,"/vaddr":6442573156,"@id":"ceil"}
 {"/procedure_size":1695,"/rva":429852,"/size":1695,"/vaddr":6442880796,"@id":"ddsep"}

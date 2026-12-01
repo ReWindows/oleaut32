@@ -6,7 +6,7 @@
 {"/rva":528832,"/size":64,"/vaddr":6442979776,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":554112,"/size":64,"/vaddr":6443005056,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":563456,"/size":64,"/vaddr":6443014400,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":123376,"/size":16,"/vaddr":6442574320,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/rva":124304,"/size":16,"/vaddr":6442575248,"@id":"CStdStubBuffer_DebugServerRelease"}
 {"/procedure_size":158,"/rva":420640,"/size":158,"/vaddr":6442871584,"@id":"DayOfMN"}
 {"/procedure_size":344,"/rva":360152,"/size":344,"/vaddr":6442811096,"@id":"GetIntegerI8"}
 {"/rva":688504,"/size":0,"/vaddr":6443139448,"@id":"IID_IOleInPlaceObject"}

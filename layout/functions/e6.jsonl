@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":528832,"/size":64,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554112,"/size":64,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563456,"/size":64,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123376,"/size":16,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124304,"/size":16,"@id":"CStdStubBuffer_DebugServerRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420640,"/size":158,"@id":"DayOfMN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360152,"/size":344,"@id":"GetIntegerI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510508,"/size":612,"@id":"NdrpRegisterInterface"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":542656,"/size":64,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573760,"/size":64,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410144,"/size":208,"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98048,"/size":84,"@id":"IsDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98976,"/size":84,"@id":"IsDBCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415200,"/size":144,"@id":"OleLoadPictureFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595385,"/size":12,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593581,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$20"}

@@ -7,6 +7,6 @@
 {"/rva":9080,"/size":0,"/vaddr":6442460024,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@@Z"}
 {"/rva":778808,"/size":0,"/vaddr":6443229752,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@ZEA"}
 {"/rva":373616,"/size":16,"/vaddr":6442824560,"@id":"LPSAFEARRAY_UserFree64"}
-{"/rva":90404,"/size":80,"/vaddr":6442541348,"@id":"MemRealloc"}
+{"/rva":91332,"/size":80,"/vaddr":6442542276,"@id":"MemRealloc"}
 {"/rva":630800,"/size":0,"/vaddr":6443081744,"@id":"_IFontDispProxyVtbl"}
 {"/rva":664808,"/size":0,"/vaddr":6443115752,"@id":"__imp_ObjectStublessClient8"}

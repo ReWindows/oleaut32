@@ -13,7 +13,7 @@
 {"/rva":564160,"/size":64,"/vaddr":6443015104,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":576064,"/size":64,"/vaddr":6443027008,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":216832,"/size":32,"/vaddr":6442667776,"@id":"OaEnablePerUserTLibRegistration"}
-{"/rva":123712,"/size":16,"/vaddr":6442574656,"@id":"ObjectStublessClient13"}
+{"/rva":124640,"/size":16,"/vaddr":6442575584,"@id":"ObjectStublessClient13"}
 {"/rva":626560,"/size":0,"/vaddr":6443077504,"@id":"_IQuickActivateStubVtbl"}
 {"/rva":664688,"/size":0,"/vaddr":6443115632,"@id":"__imp_ObjectStublessClient27"}
 {"/rva":664456,"/size":0,"/vaddr":6443115400,"@id":"__imp__configure_narrow_argv"}

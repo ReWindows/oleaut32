@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":467296,"/size":328,"@id":"?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294148,"/size":564,"@id":"?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193280,"/size":216,"@id":"?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37520,"/size":176,"@id":"?Release@CProxyWrapper@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38448,"/size":176,"@id":"?Release@CProxyWrapper@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552512,"/size":64,"@id":"?UM634@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554624,"/size":64,"@id":"?UM664@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202092,"/size":568,"@id":"GetRegGuidsFromTypeLib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415728,"/size":96,"@id":"STGMEDIUM_UserSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66736,"/size":192,"@id":"SysAllocStringByteLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67664,"/size":192,"@id":"SysAllocStringByteLen"}

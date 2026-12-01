@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":606160,"/size":160,"@id":"ITypeInfo_GetContainingTypeLib_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415552,"/size":80,"@id":"STGMEDIUM_UserFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380752,"/size":32,"@id":"VarR8FromI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121988,"/size":18,"@id":"__imp_load_IIDFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122916,"/size":18,"@id":"__imp_load_IIDFromString"}

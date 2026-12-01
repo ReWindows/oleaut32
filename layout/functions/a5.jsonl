@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311372,"/size":1412,"@id":"?UnMap64To32@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346376,"/size":47,"@id":"FixR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5632,"/size":56,"@id":"VarI4FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122715,"/size":18,"@id":"__imp_load_OleLoadPicturePathExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121218,"/size":12,"@id":"_initialize_narrow_environment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123643,"/size":18,"@id":"__imp_load_OleLoadPicturePathExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122146,"/size":12,"@id":"_initialize_narrow_environment"}

@@ -3,8 +3,8 @@
 {"/rva":708192,"/size":0,"/vaddr":6443159136,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":716768,"/size":0,"/vaddr":6443167712,"@id":"??_C@_1M@BPDHPEN@?$AAU?$AAs?$AAe?$AAr?$AA3@"}
 {"/rva":290440,"/size":464,"/vaddr":6442741384,"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"}
-{"/rva":115444,"/size":0,"/vaddr":6442566388,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
-{"/rva":105676,"/size":0,"/vaddr":6442556620,"@id":"?ISOADIGIT@@YAHKG@Z"}
+{"/rva":116372,"/size":0,"/vaddr":6442567316,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
+{"/rva":106604,"/size":0,"/vaddr":6442557548,"@id":"?ISOADIGIT@@YAHKG@Z"}
 {"/rva":343116,"/size":56,"/vaddr":6442794060,"@id":"?ReadNames@CTypeLib2@@QEAAJXZ"}
 {"/rva":457232,"/size":328,"/vaddr":6442908176,"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
 {"/rva":515648,"/size":64,"/vaddr":6442966592,"@id":"?UM113@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,8 +13,8 @@
 {"/rva":542976,"/size":64,"/vaddr":6442993920,"@id":"?UM4@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":549760,"/size":64,"/vaddr":6443000704,"@id":"?UM596@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":587388,"/size":1312,"/vaddr":6443038332,"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"}
-{"/procedure_size":80,"/rva":77528,"/size":80,"/vaddr":6442528472,"@id":"CTypeLib2::AllocCTypeInfo2"}
-{"/procedure_size":209,"/rva":98288,"/size":209,"/vaddr":6442549232,"@id":"CTypeLib2::Release"}
+{"/procedure_size":80,"/rva":78456,"/size":80,"/vaddr":6442529400,"@id":"CTypeLib2::AllocCTypeInfo2"}
+{"/procedure_size":209,"/rva":99216,"/size":209,"/vaddr":6442550160,"@id":"CTypeLib2::Release"}
 {"/rva":352576,"/size":224,"/vaddr":6442803520,"@id":"VarCat"}
 {"/rva":770512,"/size":0,"/vaddr":6443221456,"@id":"_IPersistMemoryStubVtbl"}
-{"/rva":125088,"/size":0,"/vaddr":6442576032,"@id":"__chkstk"}
+{"/rva":126016,"/size":0,"/vaddr":6442576960,"@id":"__chkstk"}

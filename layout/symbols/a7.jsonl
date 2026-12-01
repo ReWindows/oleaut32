@@ -10,7 +10,7 @@
 {"/rva":518976,"/size":64,"/vaddr":6442969920,"@id":"?UM160@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":550720,"/size":64,"/vaddr":6443001664,"@id":"?UM609@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":560128,"/size":64,"/vaddr":6443011072,"@id":"?UM741@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":73440,"/size":112,"/vaddr":6442524384,"@id":"CopyBackByrefArgs"}
+{"/rva":74368,"/size":112,"/vaddr":6442525312,"@id":"CopyBackByrefArgs"}
 {"/rva":774280,"/size":0,"/vaddr":6443225224,"@id":"HotPatchSpareGlobal14"}
 {"/rva":688392,"/size":0,"/vaddr":6443139336,"@id":"IID_IPSFactoryBuffer"}
 {"/rva":19792,"/size":20,"/vaddr":6442470736,"@id":"SafeArrayGetDim"}
@@ -19,6 +19,6 @@
 {"/rva":418560,"/size":64,"/vaddr":6442869504,"@id":"VarDecFromI2"}
 {"/rva":629760,"/size":0,"/vaddr":6443080704,"@id":"_IProvideClassInfoProxyVtbl"}
 {"/rva":631168,"/size":0,"/vaddr":6443082112,"@id":"_ISimpleFrameSiteProxyVtbl"}
-{"/rva":124188,"/size":0,"/vaddr":6442575132,"@id":"__vcrt_initialize"}
-{"/rva":121272,"/size":12,"/vaddr":6442572216,"@id":"_seh_filter_dll"}
+{"/rva":125116,"/size":0,"/vaddr":6442576060,"@id":"__vcrt_initialize"}
+{"/rva":122200,"/size":12,"/vaddr":6442573144,"@id":"_seh_filter_dll"}
 {"/rva":663240,"/size":0,"/vaddr":6443114184,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

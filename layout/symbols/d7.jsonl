@@ -1,10 +1,10 @@
 {"/rva":708248,"/size":0,"/vaddr":6443159192,"@id":"??_C@_1BC@PEPGHKEF@?$AAs?$AAt?$AAd?$AAo?$AAl?$AAe?$AA3?$AA2@"}
-{"/rva":125936,"/size":16,"/vaddr":6442576880,"@id":"?AddRef@CStubUniv@@W7EAAKXZ"}
+{"/rva":126864,"/size":16,"/vaddr":6442577808,"@id":"?AddRef@CStubUniv@@W7EAAKXZ"}
 {"/rva":778640,"/size":0,"/vaddr":6443229584,"@id":"?DateInfo_csCacheLock@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":471088,"/size":896,"/vaddr":6442922032,"@id":"?GetDocumentationX@CPTITypeInfoImpl@@EEAAJJPEAPEAG0PEAK0KK@Z"}
 {"/rva":234404,"/size":212,"/vaddr":6442685348,"@id":"?GetEncodedDocStrOfHst@DOCSTR_MGR@@QEAAJIPEAPEADPEAI@Z"}
 {"/rva":272088,"/size":100,"/vaddr":6442723032,"@id":"?GetFuncDesc@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z"}
-{"/rva":108864,"/size":32,"/vaddr":6442559808,"@id":"?GetTypeKind@DYN_TYPEMEMBERS@@UEAA?AW4tagTYPEKIND@@XZ"}
+{"/rva":109792,"/size":32,"/vaddr":6442560736,"@id":"?GetTypeKind@DYN_TYPEMEMBERS@@UEAA?AW4tagTYPEKIND@@XZ"}
 {"/rva":225376,"/size":56,"/vaddr":6442676320,"@id":"?HgnamOfHlnam@NAMMGR@@QEAAJIPEAK@Z"}
 {"/rva":193008,"/size":228,"/vaddr":6442643952,"@id":"?QHteRef@GenericTypeLibOLE@@IEAAPEAGG@Z"}
 {"/rva":520960,"/size":64,"/vaddr":6442971904,"@id":"?UM189@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,9 +14,9 @@
 {"/rva":716432,"/size":0,"/vaddr":6443167376,"@id":"?sdlTenToEighteen@@3TSPLIT64@@B"}
 {"/procedure_size":97,"/rva":373748,"/size":97,"/vaddr":6442824692,"@id":"ConvUI4FromR8"}
 {"/rva":601536,"/size":48,"/vaddr":6443052480,"@id":"ITypeInfo_RemoteGetVarDesc_Thunk"}
-{"/rva":123600,"/size":16,"/vaddr":6442574544,"@id":"ObjectStublessClient28"}
+{"/rva":124528,"/size":16,"/vaddr":6442575472,"@id":"ObjectStublessClient28"}
 {"/rva":417008,"/size":16,"/vaddr":6442867952,"@id":"SafeArrayReleaseDescriptor"}
 {"/rva":378080,"/size":16,"/vaddr":6442829024,"@id":"VarUI1FromBool"}
 {"/rva":621824,"/size":0,"/vaddr":6443072768,"@id":"_IDispatchProxyVtbl"}
-{"/rva":759636,"/size":0,"/vaddr":6443210580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":759620,"/size":0,"/vaddr":6443210564,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":663048,"/size":0,"/vaddr":6443113992,"@id":"__imp_DebugBreak"}

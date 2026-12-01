@@ -2,16 +2,16 @@
 {"/rva":688856,"/size":0,"/vaddr":6443139800,"@id":"??_C@_0BN@OLFGALEM@Buffer?5pointer?5out?5of?5bounds@"}
 {"/rva":701128,"/size":0,"/vaddr":6443152072,"@id":"??_C@_0L@NOFDMCOE@_IErrorLog@"}
 {"/rva":505132,"/size":780,"/vaddr":6442956076,"@id":"?GetDocumentation@CStubTypeLib@@QEAAJK@Z"}
-{"/rva":108560,"/size":0,"/vaddr":6442559504,"@id":"?MarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
-{"/rva":108560,"/size":0,"/vaddr":6442559504,"@id":"?Revert@CStreamOnBuffer@@UEAAJXZ"}
+{"/rva":109488,"/size":0,"/vaddr":6442560432,"@id":"?MarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/rva":109488,"/size":0,"/vaddr":6442560432,"@id":"?Revert@CStreamOnBuffer@@UEAAJXZ"}
 {"/rva":324672,"/size":576,"/vaddr":6442775616,"@id":"?SetFuncAndParamNames@CTypeInfo2@@UEAAJIPEAPEAGI@Z"}
 {"/rva":541632,"/size":64,"/vaddr":6442992576,"@id":"?UM481@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":570624,"/size":64,"/vaddr":6443021568,"@id":"?UM88@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":679,"/rva":40576,"/size":679,"/vaddr":6442491520,"@id":"GetOffsetOfResource"}
-{"/procedure_size":26,"/rva":126243,"/size":26,"/vaddr":6442577187,"@id":"LPSAFEARRAY_UserUnmarshal64$fin$0"}
-{"/procedure_size":54,"/rva":26164,"/size":54,"/vaddr":6442477108,"@id":"RefCountMap<void *>::~RefCountMap<void *>"}
+{"/procedure_size":679,"/rva":41504,"/size":679,"/vaddr":6442492448,"@id":"GetOffsetOfResource"}
+{"/procedure_size":26,"/rva":127171,"/size":26,"/vaddr":6442578115,"@id":"LPSAFEARRAY_UserUnmarshal64$fin$0"}
+{"/procedure_size":54,"/rva":27092,"/size":54,"/vaddr":6442478036,"@id":"RefCountMap<void *>::~RefCountMap<void *>"}
 {"/rva":771296,"/size":0,"/vaddr":6443222240,"@id":"_IPersistStreamInitStubVtbl"}
-{"/rva":745824,"/size":0,"/vaddr":6443196768,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_string_l1_1_0_dll"}
+{"/rva":745808,"/size":0,"/vaddr":6443196752,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_string_l1_1_0_dll"}
 {"/rva":664240,"/size":0,"/vaddr":6443115184,"@id":"__imp_iswspace"}
-{"/rva":122409,"/size":18,"/vaddr":6442573353,"@id":"__imp_load_MonikerLoadTypeLib"}
+{"/rva":123337,"/size":18,"/vaddr":6442574281,"@id":"__imp_load_MonikerLoadTypeLib"}
 {"/rva":618816,"/size":0,"/vaddr":6443069760,"@id":"_load_config_used"}

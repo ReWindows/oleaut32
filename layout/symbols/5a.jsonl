@@ -10,7 +10,7 @@
 {"/rva":577664,"/size":64,"/vaddr":6443028608,"@id":"?UM989@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":774480,"/size":0,"/vaddr":6443225424,"@id":"?m_pDateInfoCache@CDateInfo@@0PEAV1@EA"}
 {"/rva":688488,"/size":0,"/vaddr":6443139432,"@id":"IID_IPropertyBag"}
-{"/rva":75840,"/size":224,"/vaddr":6442526784,"@id":"LHashValOfNameSysA"}
+{"/rva":76768,"/size":224,"/vaddr":6442527712,"@id":"LHashValOfNameSysA"}
 {"/rva":664576,"/size":0,"/vaddr":6443115520,"@id":"__imp_GetTokenInformation"}
 {"/rva":689640,"/size":0,"/vaddr":6443140584,"@id":"__real@c124103600000000"}
 {"/rva":689336,"/size":0,"/vaddr":6443140280,"@id":"__real@c1e0000000100000"}

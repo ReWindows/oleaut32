@@ -1,10 +1,10 @@
 {"/rva":707952,"/size":0,"/vaddr":6443158896,"@id":"??_C@_1BC@HOGHCIFF@?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3?$AA?5@"}
 {"/rva":708168,"/size":0,"/vaddr":6443159112,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6@"}
-{"/rva":125776,"/size":16,"/vaddr":6442576720,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
+{"/rva":126704,"/size":16,"/vaddr":6442577648,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
 {"/rva":233036,"/size":212,"/vaddr":6442683980,"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"}
 {"/rva":461184,"/size":88,"/vaddr":6442912128,"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
 {"/rva":6416,"/size":0,"/vaddr":6442457360,"@id":"?Div96By32@@YAKPEAKK@Z"}
-{"/rva":113940,"/size":0,"/vaddr":6442564884,"@id":"?InitializeUserCalendars@@YAXXZ"}
+{"/rva":114868,"/size":0,"/vaddr":6442565812,"@id":"?InitializeUserCalendars@@YAXXZ"}
 {"/rva":308392,"/size":204,"/vaddr":6442759336,"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"}
 {"/rva":523392,"/size":64,"/vaddr":6442974336,"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":534336,"/size":64,"/vaddr":6442985280,"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,6 +14,6 @@
 {"/procedure_size":148,"/rva":373852,"/size":148,"/vaddr":6442824796,"@id":"ConvUI8FromR8"}
 {"/rva":440912,"/size":288,"/vaddr":6442891856,"@id":"VarFormatCurrency"}
 {"/rva":434720,"/size":48,"/vaddr":6442885664,"@id":"VarR4FromCy"}
-{"/procedure_size":54,"/rva":126503,"/size":54,"/vaddr":6442577447,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/procedure_size":54,"/rva":127431,"/size":54,"/vaddr":6442578375,"@id":"`dllmain_dispatch'::`1'::filt$0"}
 {"/procedure_size":37,"/rva":593229,"/size":37,"/vaddr":6443044173,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$20"}
 {"/rva":663024,"/size":0,"/vaddr":6443113968,"@id":"api-ms-win-core-datetime-l1-1-0_NULL_THUNK_DATA"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262548,"/size":304,"@id":"?BindBase@DYN_TYPEBIND@@IEAAJHIIKIW4ACCESS@@PEAVEXBIND@@PEAVGenericTypeLibOLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470960,"/size":64,"@id":"?GetDocumentation2@CPTITypeInfoImpl@@UEAAJJKPEAPEAGPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252640,"/size":128,"@id":"?QueryInterface@GEN_DTINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106188,"/size":112,"@id":"?Release@CNumInfo@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107116,"/size":112,"@id":"?Release@CNumInfo@@QEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530560,"/size":64,"@id":"?UM325@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535680,"/size":64,"@id":"?UM398@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545216,"/size":64,"@id":"?UM531@@YAJPEAVCProxUniv@@ZZ"}

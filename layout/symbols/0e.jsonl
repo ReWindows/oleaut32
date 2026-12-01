@@ -5,9 +5,9 @@
 {"/rva":542272,"/size":64,"/vaddr":6442993216,"@id":"?UM490@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":570048,"/size":64,"/vaddr":6443020992,"@id":"?UM881@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":576832,"/size":64,"/vaddr":6443027776,"@id":"?UM977@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":72352,"/size":0,"/vaddr":6442523296,"@id":"?_SafeArrayReleaseDescriptor@@YAXPEAUtagSAFEARRAY@@_NK@Z"}
+{"/rva":73280,"/size":0,"/vaddr":6442524224,"@id":"?_SafeArrayReleaseDescriptor@@YAXPEAUtagSAFEARRAY@@_NK@Z"}
 {"/rva":680736,"/size":0,"/vaddr":6443131680,"@id":"CLSID_PSAutomation"}
 {"/rva":415824,"/size":96,"/vaddr":6442866768,"@id":"STGMEDIUM_UserUnmarshal"}
 {"/rva":663224,"/size":0,"/vaddr":6443114168,"@id":"__imp_HeapAlloc"}
 {"/rva":662952,"/size":0,"/vaddr":6443113896,"@id":"__imp_IUnknown_AddRef_Proxy"}
-{"/rva":121032,"/size":18,"/vaddr":6442571976,"@id":"__scrt_is_ucrt_dll_in_use"}
+{"/rva":121960,"/size":18,"/vaddr":6442572904,"@id":"__scrt_is_ucrt_dll_in_use"}

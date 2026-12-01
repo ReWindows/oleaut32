@@ -18,13 +18,13 @@
 {"/rva":556864,"/size":64,"/vaddr":6443007808,"@id":"?UM696@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":11364,"/size":0,"/vaddr":6442462308,"@id":"?UninitLoadInfo@@YAXPEAULoadInfo@@@Z"}
 {"/rva":772600,"/size":0,"/vaddr":6443223544,"@id":"?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA"}
-{"/procedure_size":274,"/rva":113352,"/size":274,"/vaddr":6442564296,"@id":"GetDateWindow"}
+{"/procedure_size":274,"/rva":114280,"/size":274,"/vaddr":6442565224,"@id":"GetDateWindow"}
 {"/rva":414128,"/size":96,"/vaddr":6442865072,"@id":"HPALETTE_UserSize"}
 {"/rva":700840,"/size":0,"/vaddr":6443151784,"@id":"IID_IErrorInfo"}
-{"/procedure_size":131,"/rva":113940,"/size":131,"/vaddr":6442564884,"@id":"InitializeUserCalendars"}
-{"/rva":123520,"/size":16,"/vaddr":6442574464,"@id":"NdrProxyForwardingFunction8"}
+{"/procedure_size":131,"/rva":114868,"/size":131,"/vaddr":6442565812,"@id":"InitializeUserCalendars"}
+{"/rva":124448,"/size":16,"/vaddr":6442575392,"@id":"NdrProxyForwardingFunction8"}
 {"/rva":676132,"/size":0,"/vaddr":6443127076,"@id":"__guard_iat_table"}
 {"/rva":819472,"/size":0,"/vaddr":6443270416,"@id":"__imp_HPALETTE_UserFreeExt"}
 {"/rva":664376,"/size":0,"/vaddr":6443115320,"@id":"__imp___stdio_common_vsscanf"}
-{"/rva":118916,"/size":48,"/vaddr":6442569860,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/rva":119844,"/size":48,"/vaddr":6442570788,"@id":"__scrt_dllmain_crt_thread_attach"}
 {"/rva":639392,"/size":0,"/vaddr":6443090336,"@id":"_tls_used"}

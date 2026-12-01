@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":543296,"/size":64,"@id":"?UM504@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413952,"/size":80,"@id":"HPALETTE_UserFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381744,"/size":64,"@id":"VarUI2FromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122445,"/size":18,"@id":"__imp_load_StdTypesRegisterServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123373,"/size":18,"@id":"__imp_load_StdTypesRegisterServer"}

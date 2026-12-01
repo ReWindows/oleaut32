@@ -1,6 +1,6 @@
 {"/rva":256944,"/size":200,"/vaddr":6442707888,"@id":"?ConvertStringToA@@YAJPEBGPEAPEAD@Z"}
 {"/rva":456576,"/size":160,"/vaddr":6442907520,"@id":"?QueryInterface@CStubUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":40448,"/size":128,"/vaddr":6442491392,"@id":"?Release@FileLockBytesMemory@@UEAAKXZ"}
+{"/rva":41376,"/size":128,"/vaddr":6442492320,"@id":"?Release@FileLockBytesMemory@@UEAAKXZ"}
 {"/rva":537536,"/size":64,"/vaddr":6442988480,"@id":"?UM423@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":545920,"/size":64,"/vaddr":6442996864,"@id":"?UM541@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":547328,"/size":64,"/vaddr":6442998272,"@id":"?UM561@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,14 +10,14 @@
 {"/rva":778800,"/size":0,"/vaddr":6443229744,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":701808,"/size":0,"/vaddr":6443152752,"@id":"IID_IOleInPlaceSiteEx"}
 {"/rva":608624,"/size":64,"/vaddr":6443059568,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
-{"/rva":25472,"/size":220,"/vaddr":6442476416,"@id":"SafeArrayAllocDescriptorEx"}
+{"/rva":123096,"/size":0,"/vaddr":6442574040,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
+{"/rva":26400,"/size":220,"/vaddr":6442477344,"@id":"SafeArrayAllocDescriptorEx"}
 {"/rva":379504,"/size":0,"/vaddr":6442830448,"@id":"VarI8FromBool"}
 {"/rva":634640,"/size":0,"/vaddr":6443085584,"@id":"_IConnectionPointContainerStubVtbl"}
 {"/rva":630720,"/size":0,"/vaddr":6443081664,"@id":"_IFontEventsDispProxyVtbl"}
 {"/rva":630608,"/size":0,"/vaddr":6443081552,"@id":"_IOleParentUndoUnitProxyVtbl"}
 {"/rva":663376,"/size":0,"/vaddr":6443114320,"@id":"__imp_FormatMessageW"}
 {"/rva":819608,"/size":0,"/vaddr":6443270552,"@id":"__imp_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
-{"/rva":122096,"/size":18,"/vaddr":6442573040,"@id":"__imp_load_CoUnmarshalHresult"}
-{"/rva":124188,"/size":0,"/vaddr":6442575132,"@id":"__scrt_stub_for_acrt_thread_attach"}
-{"/rva":121134,"/size":0,"/vaddr":6442572078,"@id":"__stdio_common_vsscanf"}
+{"/rva":123024,"/size":18,"/vaddr":6442573968,"@id":"__imp_load_CoUnmarshalHresult"}
+{"/rva":125116,"/size":0,"/vaddr":6442576060,"@id":"__scrt_stub_for_acrt_thread_attach"}
+{"/rva":122062,"/size":0,"/vaddr":6442573006,"@id":"__stdio_common_vsscanf"}

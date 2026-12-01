@@ -1,14 +1,14 @@
 {"/rva":717080,"/size":0,"/vaddr":6443168024,"@id":"??_C@_0CC@FNOAAPPI@Unknown?5or?5invalid?5vartype?5?$CI?$CFlx@"}
 {"/rva":256564,"/size":72,"/vaddr":6442707508,"@id":"?ConvertBstrToAInPlace@@YAJPEAPEAD@Z"}
-{"/rva":114548,"/size":0,"/vaddr":6442565492,"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
+{"/rva":115476,"/size":0,"/vaddr":6442566420,"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
 {"/rva":496240,"/size":288,"/vaddr":6442947184,"@id":"?GetCustData@CStubTypeInfo@@QEAAJXZ"}
 {"/rva":341036,"/size":144,"/vaddr":6442791980,"@id":"?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z"}
 {"/rva":522688,"/size":64,"/vaddr":6442973632,"@id":"?UM213@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":532928,"/size":64,"/vaddr":6442983872,"@id":"?UM359@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":778712,"/size":0,"/vaddr":6443229656,"@id":"?g_dwProcessNlsFlags@@3KA"}
 {"/rva":589956,"/size":52,"/vaddr":6443040900,"@id":"DispUnmarshalHresult"}
-{"/rva":39424,"/size":500,"/vaddr":6442490368,"@id":"DllGetClassObject"}
-{"/procedure_size":622,"/rva":92184,"/size":622,"/vaddr":6442543128,"@id":"ElemInfoTable::Layout"}
+{"/rva":40352,"/size":500,"/vaddr":6442491296,"@id":"DllGetClassObject"}
+{"/procedure_size":622,"/rva":93112,"/size":622,"/vaddr":6442544056,"@id":"ElemInfoTable::Layout"}
 {"/procedure_size":410,"/rva":13584,"/size":410,"/vaddr":6442464528,"@id":"HEAP::AllocChunk2"}
 {"/rva":414592,"/size":96,"/vaddr":6442865536,"@id":"HWND_UserUnmarshal"}
 {"/rva":19280,"/size":64,"/vaddr":6442470224,"@id":"SafeArrayGetLBound"}
@@ -16,5 +16,5 @@
 {"/rva":620944,"/size":0,"/vaddr":6443071888,"@id":"_ICreateErrorInfoProxyVtbl"}
 {"/rva":663216,"/size":0,"/vaddr":6443114160,"@id":"__imp_GetProcessHeap"}
 {"/rva":662960,"/size":0,"/vaddr":6443113904,"@id":"__imp_NdrClientCall2"}
-{"/procedure_size":12,"/rva":126015,"/size":12,"/vaddr":6442576959,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":126943,"/size":12,"/vaddr":6442577887,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$4"}
 {"/rva":663360,"/size":0,"/vaddr":6443114304,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

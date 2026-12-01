@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":546432,"/size":64,"@id":"?UM549@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563136,"/size":64,"@id":"?UM784@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570560,"/size":64,"@id":"?UM889@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22192,"/size":128,"@id":"BSTR_UserMarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25756,"/size":164,"@id":"IPropertyBag_Read_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28864,"/size":16,"@id":"LoadTypeLib"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99496,"/size":56,"@id":"OaInitializeCriticalSectionAndSpinCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23120,"/size":128,"@id":"BSTR_UserMarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26684,"/size":164,"@id":"IPropertyBag_Read_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29792,"/size":16,"@id":"LoadTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100424,"/size":56,"@id":"OaInitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418960,"/size":32,"@id":"VarDecFromUI8"}

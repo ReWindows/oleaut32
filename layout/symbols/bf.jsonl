@@ -5,7 +5,7 @@
 {"/rva":334164,"/size":1068,"/vaddr":6442785108,"@id":"?GetDocumentation2Helper@CTypeLib2@@QEAAJKKKKPEAPEAGPEAK0@Z"}
 {"/rva":214436,"/size":64,"/vaddr":6442665380,"@id":"?GetLibIdKind@@YA?AW4LIBIDKIND@@PEAG@Z"}
 {"/rva":506980,"/size":220,"/vaddr":6442957924,"@id":"?GetTypeInfoType@CStubTypeLib@@QEAAJXZ"}
-{"/rva":90212,"/size":0,"/vaddr":6442541156,"@id":"?Increment@SafeBuffer@@QEAAXI@Z"}
+{"/rva":91140,"/size":0,"/vaddr":6442542084,"@id":"?Increment@SafeBuffer@@QEAAXI@Z"}
 {"/rva":231788,"/size":84,"/vaddr":6442682732,"@id":"?Init@GENPROJ_TYPEBIND@@QEAAJPEAVSHEAP_MGR@@@Z"}
 {"/rva":518080,"/size":64,"/vaddr":6442969024,"@id":"?UM148@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":532864,"/size":64,"/vaddr":6442983808,"@id":"?UM358@@YAJPEAVCProxUniv@@ZZ"}

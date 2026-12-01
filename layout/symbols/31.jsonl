@@ -5,7 +5,7 @@
 {"/rva":563584,"/size":64,"/vaddr":6443014528,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":578240,"/size":64,"/vaddr":6443029184,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":774336,"/size":0,"/vaddr":6443225280,"@id":"HotPatchSpareGlobal6"}
-{"/rva":99700,"/size":60,"/vaddr":6442550644,"@id":"OaDeleteCriticalSection"}
+{"/rva":100628,"/size":60,"/vaddr":6442551572,"@id":"OaDeleteCriticalSection"}
 {"/rva":609136,"/size":528,"/vaddr":6443060080,"@id":"VariantCopy"}
 {"/rva":630048,"/size":0,"/vaddr":6443080992,"@id":"_IPersistStreamInitProxyVtbl"}
 {"/rva":630144,"/size":0,"/vaddr":6443081088,"@id":"_IPictureProxyVtbl"}

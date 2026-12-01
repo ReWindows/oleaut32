@@ -2,11 +2,11 @@
 {"/rva":676144,"/size":0,"/vaddr":6443127088,"@id":"??_C@_11LOCGONAA@@"}
 {"/rva":707056,"/size":0,"/vaddr":6443158000,"@id":"??_R4type_info@@6B@"}
 {"/rva":242784,"/size":360,"/vaddr":6442693728,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
-{"/rva":108976,"/size":16,"/vaddr":6442559920,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
+{"/rva":109904,"/size":16,"/vaddr":6442560848,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
 {"/rva":560192,"/size":64,"/vaddr":6443011136,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":370864,"/size":1208,"/vaddr":6442821808,"@id":"BRECORD_UserUnmarshal"}
 {"/rva":681088,"/size":0,"/vaddr":6443132032,"@id":"IID_CTypeInfo2"}
 {"/rva":363904,"/size":64,"/vaddr":6442814848,"@id":"VarCyFix"}
 {"/rva":441200,"/size":144,"/vaddr":6442892144,"@id":"VarFormatDateTime"}
-{"/rva":745792,"/size":0,"/vaddr":6443196736,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":745776,"/size":0,"/vaddr":6443196720,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":665144,"/size":0,"/vaddr":6443116088,"@id":"__imp_RtlLookupFunctionEntry"}

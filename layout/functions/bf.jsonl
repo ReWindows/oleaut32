@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334164,"/size":1068,"@id":"?GetDocumentation2Helper@CTypeLib2@@QEAAJKKKKPEAPEAGPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214436,"/size":64,"@id":"?GetLibIdKind@@YA?AW4LIBIDKIND@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506980,"/size":220,"@id":"?GetTypeInfoType@CStubTypeLib@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90212,"/size":28,"@id":"?Increment@SafeBuffer@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91140,"/size":28,"@id":"?Increment@SafeBuffer@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231788,"/size":84,"@id":"?Init@GENPROJ_TYPEBIND@@QEAAJPEAVSHEAP_MGR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518080,"/size":64,"@id":"?UM148@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532864,"/size":64,"@id":"?UM358@@YAJPEAVCProxUniv@@ZZ"}

@@ -10,7 +10,7 @@
 {"/rva":576896,"/size":64,"/vaddr":6443027840,"@id":"?UM978@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":209796,"/size":76,"/vaddr":6442660740,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/procedure_size":285,"/rva":208868,"/size":285,"/vaddr":6442659812,"@id":"RegisterInterfaceWorker"}
-{"/rva":87040,"/size":1728,"/vaddr":6442537984,"@id":"VARIANT_UserUnmarshal64"}
+{"/rva":87968,"/size":1728,"/vaddr":6442538912,"@id":"VARIANT_UserUnmarshal64"}
 {"/rva":632960,"/size":0,"/vaddr":6443083904,"@id":"_IPicture2StubVtbl"}
-{"/rva":759276,"/size":0,"/vaddr":6443210220,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
+{"/rva":759260,"/size":0,"/vaddr":6443210204,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":664992,"/size":0,"/vaddr":6443115936,"@id":"__imp_WdtpInterfacePointer_UserUnmarshal"}

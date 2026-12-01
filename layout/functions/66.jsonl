@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":578560,"/size":32,"@id":"UnivAddRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449600,"/size":272,"@id":"VarFormatNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379552,"/size":80,"@id":"VarI8FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121831,"/size":139,"@id":"__imp_load_WindowsDeleteString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120124,"/size":16,"@id":"__scrt_get_dyn_tls_init_callback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122759,"/size":139,"@id":"__imp_load_WindowsDeleteString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121052,"/size":16,"@id":"__scrt_get_dyn_tls_init_callback"}

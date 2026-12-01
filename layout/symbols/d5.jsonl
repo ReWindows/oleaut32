@@ -10,10 +10,10 @@
 {"/rva":561024,"/size":64,"/vaddr":6443011968,"@id":"?UM754@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":572416,"/size":64,"/vaddr":6443023360,"@id":"?UM914@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":209736,"/size":44,"/vaddr":6442660680,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":27056,"/size":32,"/vaddr":6442478000,"@id":"CStdStubBuffer_Release"}
-{"/procedure_size":676,"/rva":90672,"/size":676,"/vaddr":6442541616,"@id":"CTypeInfo2::SysSpecificLayOut"}
-{"/rva":753412,"/size":0,"/vaddr":6443204356,"@id":"HWND_UserMarshal64"}
+{"/rva":27984,"/size":32,"/vaddr":6442478928,"@id":"CStdStubBuffer_Release"}
+{"/procedure_size":676,"/rva":91600,"/size":676,"/vaddr":6442542544,"@id":"CTypeInfo2::SysSpecificLayOut"}
+{"/rva":753396,"/size":0,"/vaddr":6443204340,"@id":"HWND_UserMarshal64"}
 {"/rva":16480,"/size":816,"/vaddr":6442467424,"@id":"LPSAFEARRAY_Size"}
 {"/rva":680240,"/size":0,"/vaddr":6443131184,"@id":"_GUID_419c4e35_36bc_4780_845d_a05c51d9f770"}
 {"/rva":626192,"/size":0,"/vaddr":6443077136,"@id":"_IAdviseSinkExProxyVtbl"}
-{"/rva":122427,"/size":18,"/vaddr":6442573371,"@id":"__imp_load_StdTypesGetClassObject"}
+{"/rva":123355,"/size":18,"/vaddr":6442574299,"@id":"__imp_load_StdTypesGetClassObject"}

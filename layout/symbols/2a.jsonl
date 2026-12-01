@@ -12,4 +12,4 @@
 {"/rva":381312,"/size":64,"/vaddr":6442832256,"@id":"VarUI1FromStr"}
 {"/rva":664152,"/size":0,"/vaddr":6443115096,"@id":"__imp__o__wcsicmp"}
 {"/rva":664296,"/size":0,"/vaddr":6443115240,"@id":"__imp__o_wcscat_s"}
-{"/rva":124188,"/size":12,"/vaddr":6442575132,"@id":"__vcrt_uninitialize_critical"}
+{"/rva":125116,"/size":12,"/vaddr":6442576060,"@id":"__vcrt_uninitialize_critical"}
