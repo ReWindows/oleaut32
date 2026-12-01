@@ -9,3 +9,4 @@
 {"@id":"UnivRelease","symbol_ids":["UnivRelease"]}
 {"@id":"VarDateFromBool","symbol_ids":["VarDateFromBool","VarDateFromI2","VarR8FromBool","VarR8FromI2"]}
 {"@id":"VarDateFromUdateEx","symbol_ids":["VarDateFromUdateEx"]}
+{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$13","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$13"]}

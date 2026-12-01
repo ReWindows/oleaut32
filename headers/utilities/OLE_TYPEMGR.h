@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 10 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 9 member(s).
 class OLE_TYPEMGR {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z
-    static long Create(OLE_TYPEMGR * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z
     unsigned short const * GetPathOfLoadedTypelib(ITypeLib *, int);

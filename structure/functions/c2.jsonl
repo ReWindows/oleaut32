@@ -10,7 +10,8 @@
 {"@id":"?UM715@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM715@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM752@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM752@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM878@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM878@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ","symbol_ids":["?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ","std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0"]}
+{"@id":"?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ","symbol_ids":["?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ"]}
 {"@id":"ObjectStublessClient25","symbol_ids":["ObjectStublessClient25"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}
 {"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$0"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11"]}

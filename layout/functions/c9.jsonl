@@ -1,9 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":515392,"/size":48,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520336,"/size":48,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525952,"/size":48,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528304,"/size":48,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536320,"/size":48,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536608,"/size":48,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369936,"/size":56,"@id":"GetAltMonthNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360880,"/size":16,"@id":"VarUI4FromR4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121686,"/size":133,"@id":"__imp_load_ReadStorageProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331132,"/size":136,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540896,"/size":48,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545840,"/size":48,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551456,"/size":48,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553808,"/size":48,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561824,"/size":48,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562112,"/size":48,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91504,"/size":62,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379488,"/size":64,"@id":"GetAltMonthNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370272,"/size":16,"@id":"VarUI4FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110704,"/size":139,"@id":"__imp_load_ReadStorageProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114832,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

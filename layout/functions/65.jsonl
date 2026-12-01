@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323216,"/size":132,"@id":"?DeleteFuncDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458192,"/size":48,"@id":"?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517072,"/size":48,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524368,"/size":48,"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529696,"/size":48,"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557952,"/size":96,"@id":"ITypeComp_RemoteBindType_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396448,"/size":32,"@id":"VarDecFromUI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361312,"/size":32,"@id":"VarUI8FromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116784,"/size":29,"@id":"initialize_legacy_wide_specifiers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333172,"/size":140,"@id":"?DeleteFuncDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482992,"/size":64,"@id":"?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542576,"/size":48,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549872,"/size":48,"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555200,"/size":48,"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584176,"/size":96,"@id":"ITypeComp_RemoteBindType_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406800,"/size":32,"@id":"VarDecFromUI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370656,"/size":32,"@id":"VarUI8FromI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105360,"/size":29,"@id":"initialize_legacy_wide_specifiers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448992,"/size":45,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}

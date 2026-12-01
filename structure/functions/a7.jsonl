@@ -1,4 +1,5 @@
-{"@id":"?Connect@CStubWrapper@@UEAAJPEAUIUnknown@@@Z","symbol_ids":["?Connect@CStubWrapper@@UEAAJPEAUIUnknown@@@Z","CStubWrapper::Connect"]}
+{"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateManager@details@wil@@QEAA@XZ","wil::details::FeatureStateManager::~FeatureStateManager"]}
+{"@id":"?Connect@CStubWrapper@@UEAAJPEAUIUnknown@@@Z","symbol_ids":["?Connect@CStubWrapper@@UEAAJPEAUIUnknown@@@Z"]}
 {"@id":"?DllEntryNameOfHchunk@ENTRYMGR@@QEAAJIPEADI@Z","symbol_ids":["?DllEntryNameOfHchunk@ENTRYMGR@@QEAAJIPEADI@Z"]}
 {"@id":"?GetDocumentation@CDispTypeInfo@@UEAAJJPEAPEAG0PEAK0@Z","symbol_ids":["?GetDocumentation@CDispTypeInfo@@UEAAJJPEAPEAG0PEAK0@Z"]}
 {"@id":"?GetFuncIndexOfElemInvkind@ElemInfoTable@@QEAAJIIHPEAI@Z","symbol_ids":["?GetFuncIndexOfElemInvkind@ElemInfoTable@@QEAAJIIHPEAI@Z"]}

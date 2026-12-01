@@ -2,6 +2,7 @@
 {"@id":"?MarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z","symbol_ids":["?MarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"]}
 {"@id":"?RecordFailFast@details@wil@@YAHJ@Z","symbol_ids":["?RecordFailFast@details@wil@@YAHJ@Z"]}
 {"@id":"?SetCustData@CTypeInfo2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?SetCustData@CTypeInfo2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
+{"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","symbol_ids":["?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"]}
 {"@id":"?UM147@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM147@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM263@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM263@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM479@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM479@@YAJPEAVCProxUniv@@ZZ"]}
@@ -17,5 +18,4 @@
 {"@id":"ObjectStublessClient5","symbol_ids":["ObjectStublessClient5"]}
 {"@id":"RenderDate","symbol_ids":["RenderDate"]}
 {"@id":"UnivGetTypeInfo","symbol_ids":["UnivGetTypeInfo"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52","`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52"]}
 {"@id":"oOpenFile","symbol_ids":["oOpenFile"]}

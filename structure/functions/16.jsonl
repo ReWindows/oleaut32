@@ -5,5 +5,4 @@
 {"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM839@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"__scrt_is_nonwritable_in_current_image$filt$0","symbol_ids":["__scrt_is_nonwritable_in_current_image$filt$0"]}
 {"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"]}
-{"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$16","symbol_ids":["`RefCountMap<void * __ptr64>::Increment'::`1'::catch$16"]}
 {"@id":"`TryInvokeCall'::`1'::fin$0","symbol_ids":["`TryInvokeCall'::`1'::fin$0"]}

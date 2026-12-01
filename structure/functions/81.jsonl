@@ -1,4 +1,3 @@
-{"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
 {"@id":"??1CRecordInfo@@QEAA@XZ","symbol_ids":["??1CRecordInfo@@QEAA@XZ"]}
 {"@id":"?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z","symbol_ids":["?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z"]}
 {"@id":"?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z","symbol_ids":["?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z"]}
@@ -9,6 +8,7 @@
 {"@id":"?UM920@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM920@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM959@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM959@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM961@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM961@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Extract@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z","symbol_ids":["?_Extract@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z","?_Extract@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@2@@Z"]}
 {"@id":"BaseYearOf2DigitYear","symbol_ids":["BaseYearOf2DigitYear"]}
 {"@id":"DispCallFuncAmd64","symbol_ids":["DispCallFuncAmd64"]}
 {"@id":"VarBoolFromI1","symbol_ids":["VarBoolFromI1","VarBoolFromUI1"]}

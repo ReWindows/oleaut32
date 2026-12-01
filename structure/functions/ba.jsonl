@@ -10,4 +10,3 @@
 {"@id":"SafeArrayUnlock","symbol_ids":["SafeArrayUnlock"]}
 {"@id":"VarDecRound","symbol_ids":["VarDecRound"]}
 {"@id":"_o_pow","symbol_ids":["_o_pow","pow"]}
-{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$16","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$16"]}

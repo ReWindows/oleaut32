@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 89 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 91 member(s).
 class CTypeLib2 {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -139,6 +139,12 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InfoDefOfIndex@CTypeLib2@@QEAAJIPEAK@Z
     long InfoDefOfIndex(unsigned int, unsigned long *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitGuidTable@CTypeLib2@@QEAAJXZ
+    long InitGuidTable();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InitNameTable@CTypeLib2@@QEAAJXZ
+    long InitNameTable();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitNew@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z
     long InitNew(int);

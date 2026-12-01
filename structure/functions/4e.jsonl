@@ -13,4 +13,5 @@
 {"@id":"OaBuildVersion","symbol_ids":["OaBuildVersion"]}
 {"@id":"VarDecFromI4","symbol_ids":["VarDecFromI4"]}
 {"@id":"disp_gcvt","symbol_ids":["disp_gcvt"]}
+{"@id":"memmove","symbol_ids":["memmove"]}
 {"@id":"x64toa","symbol_ids":["x64toa"]}

@@ -1,13 +1,15 @@
 {"@id":"??0?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","symbol_ids":["??0?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"]}
 {"@id":"?BstrWOfHlnam@NAMMGR@@QEBAJIPEAPEAG@Z","symbol_ids":["?BstrWOfHlnam@NAMMGR@@QEBAJIPEAPEAG@Z"]}
 {"@id":"?IsName@CStubTypeLib@@QEAAJXZ","symbol_ids":["?IsName@CStubTypeLib@@QEAAJXZ"]}
+{"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z","symbol_ids":["?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"]}
 {"@id":"?UM139@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM139@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM260@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM260@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM315@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM315@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM529@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM529@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM538@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM538@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?VerifyProperties@@YAJPEAVDYN_TYPEROOT@@PEAUPROPERTY_NODE@@@Z","symbol_ids":["?VerifyProperties@@YAJPEAVDYN_TYPEROOT@@PEAUPROPERTY_NODE@@@Z"]}
-{"@id":"?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ","symbol_ids":["?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ","std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode"]}
+{"@id":"?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ","symbol_ids":["?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ"]}
+{"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"BRECORD_UserMarshal64","symbol_ids":["BRECORD_UserMarshal64"]}
 {"@id":"DefaultEraYearToGregYear","symbol_ids":["DefaultEraYearToGregYear"]}
 {"@id":"DispGetParam","symbol_ids":["DispGetParam"]}

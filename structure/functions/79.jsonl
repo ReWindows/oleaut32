@@ -4,6 +4,7 @@
 {"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"]}
 {"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z","symbol_ids":["?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"]}
 {"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z","symbol_ids":["?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"]}
+{"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z","symbol_ids":["?SetName@CTypeInfo2@@UEAAJPEAG@Z"]}
 {"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM415@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM611@@YAJPEAVCProxUniv@@ZZ"]}
@@ -13,3 +14,4 @@
 {"@id":"RegisterPathAndAlias","symbol_ids":["RegisterPathAndAlias"]}
 {"@id":"SafeArrayGetElement","symbol_ids":["SafeArrayGetElement"]}
 {"@id":"VarBoolFromDisp","symbol_ids":["VarBoolFromDisp"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$7","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$7"]}
