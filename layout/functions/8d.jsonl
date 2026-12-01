@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":214460,"/size":320,"@id":"?BindModulesWithNammgr@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542444,"/size":216,"@id":"?ExcepinfoWrite@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313424,"/size":64,"@id":"?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437968,"/size":32,"@id":"?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214476,"/size":320,"@id":"?BindModulesWithNammgr@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542460,"/size":216,"@id":"?ExcepinfoWrite@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313440,"/size":64,"@id":"?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437984,"/size":32,"@id":"?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57632,"/size":1651,"@id":"?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507216,"/size":48,"@id":"?UM378@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510144,"/size":48,"@id":"?UM432@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511056,"/size":48,"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513312,"/size":48,"@id":"?UM492@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292176,"/size":140,"@id":"ClearCustData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388896,"/size":96,"@id":"HWND_UserMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118752,"/size":16,"@id":"ObjectStublessClient7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393936,"/size":128,"@id":"VarI2FromDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556759,"/size":12,"@id":"`RefCountMap<void * __ptr64>::Decrement'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507232,"/size":48,"@id":"?UM378@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510160,"/size":48,"@id":"?UM432@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511072,"/size":48,"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513328,"/size":48,"@id":"?UM492@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292192,"/size":140,"@id":"ClearCustData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388912,"/size":96,"@id":"HWND_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118768,"/size":16,"@id":"ObjectStublessClient7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393952,"/size":128,"@id":"VarI2FromDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556775,"/size":12,"@id":"`RefCountMap<void * __ptr64>::Decrement'::`1'::dtor$0"}
