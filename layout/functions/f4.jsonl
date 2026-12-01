@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":277648,"/size":672,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68792,"/size":72,"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314832,"/size":100,"@id":"?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231064,"/size":308,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123712,"/size":16,"@id":"?SetTypeFlags@STL_TYPEINFO@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571728,"/size":64,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575120,"/size":64,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601616,"/size":64,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187360,"/size":16,"@id":"BSTR_UserSize_XFG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548504,"/size":256,"@id":"DispatchInterfaceSupportsErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9968,"/size":112,"@id":"OleCreatePictureIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638608,"/size":16,"@id":"VARIANT_UserFree_XFG"}

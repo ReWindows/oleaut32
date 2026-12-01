@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":242032,"/size":96,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387552,"/size":100,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387720,"/size":68,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507376,"/size":96,"@id":"?GetFuncCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176816,"/size":176,"@id":"?GetFuncIndexOfMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299508,"/size":60,"@id":"?IndexNextOfHlnam@DYN_BINDNAME_TABLE@@QEBAIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123696,"/size":16,"@id":"?SetTypeDescAlias@STL_TYPEINFO@@UEAAJPEAUtagTYPEDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553168,"/size":64,"@id":"?UM1019@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564560,"/size":64,"@id":"?UM259@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265796,"/size":116,"@id":"?Write@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643968,"/size":240,"@id":"ITypeInfo_GetDocumentation_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451632,"/size":16,"@id":"VarDecFromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169048,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166369,"/size":18,"@id":"__imp_load_HWND_UserMarshalExt"}

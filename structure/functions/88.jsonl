@@ -1,0 +1,17 @@
+{"@id":"?DeleteHsz@GenericTypeLibOLE@@IEAAXI@Z","symbol_ids":["?DeleteHsz@GenericTypeLibOLE@@IEAAXI@Z"]}
+{"@id":"?FastRegSetValueEx@@YAJPEAUHKEY__@@PEBGK1K@Z","symbol_ids":["?FastRegSetValueEx@@YAJPEAUHKEY__@@PEBGK1K@Z","FastRegSetValueEx"]}
+{"@id":"?GetAllCustData@CTypeLib2@@UEAAJPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllCustData@CTypeLib2@@UEAAJPEAUtagCUSTDATA@@@Z"]}
+{"@id":"?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z","symbol_ids":["?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"]}
+{"@id":"?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z","symbol_ids":["?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z"]}
+{"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z","symbol_ids":["?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z","CTypeInfo2::GetFuncDescInternal"]}
+{"@id":"?InternalRelease@?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@IEAAKXZ","symbol_ids":["?InternalRelease@?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UITypeInfo@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UITypeLibCatalogInternal@@@WRL@Microsoft@@IEAAKXZ"]}
+{"@id":"?IsUserHiveOK@@YAJPEAH@Z","symbol_ids":["?IsUserHiveOK@@YAJPEAH@Z"]}
+{"@id":"?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z","symbol_ids":["?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z"]}
+{"@id":"?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z","symbol_ids":["?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"]}
+{"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM712@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM903@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"OleTranslateColor","symbol_ids":["OleTranslateColor"]}
+{"@id":"SysStringLen","symbol_ids":["SysStringLen"]}
+{"@id":"VariantInit","symbol_ids":["VariantInit"]}
+{"@id":"__scrt_stub_for_is_c_termination_complete","symbol_ids":["__scrt_stub_for_is_c_termination_complete","_is_c_termination_complete"]}

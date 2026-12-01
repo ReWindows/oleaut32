@@ -1,0 +1,17 @@
+{"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z","symbol_ids":["??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"]}
+{"@id":"?FreeVarDesc@@YAXPEAUtagVARDESC@@@Z","symbol_ids":["?FreeVarDesc@@YAXPEAUtagVARDESC@@@Z"]}
+{"@id":"?GenerateOverrides@DYN_TYPEMEMBERS@@IEAAJXZ","symbol_ids":["?GenerateOverrides@DYN_TYPEMEMBERS@@IEAAJXZ"]}
+{"@id":"?GetTypeAttr@STL_TYPEINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z","symbol_ids":["?GetTypeAttr@STL_TYPEINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z"]}
+{"@id":"?HgnamOfStr@NAMMGR@@QEAAJPEADPEAK@Z","symbol_ids":["?HgnamOfStr@NAMMGR@@QEAAJPEADPEAK@Z"]}
+{"@id":"?Init@BLK_MGR@@QEAAJPEAVSHEAP_MGR@@HH@Z","symbol_ids":["?Init@BLK_MGR@@QEAAJPEAVSHEAP_MGR@@HH@Z"]}
+{"@id":"?Release@CPriv@CProxUniv@@W7EAAKXZ","symbol_ids":["?Release@CPriv@CProxUniv@@W7EAAKXZ"]}
+{"@id":"?UM188@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM188@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM376@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM376@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM8@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM8@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM962@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM962@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"CreateDispTypeInfo","symbol_ids":["CreateDispTypeInfo"]}
+{"@id":"CreateRealProxy","symbol_ids":["CreateRealProxy"]}
+{"@id":"CreateTypeLib","symbol_ids":["CreateTypeLib"]}
+{"@id":"GetActiveObject","symbol_ids":["GetActiveObject"]}
+{"@id":"IsChina","symbol_ids":["IsChina"]}
+{"@id":"VarI8FromUI2","symbol_ids":["VarI8FromUI2"]}

@@ -1,0 +1,24 @@
+{"/rva":680072,"/size":0,"/vaddr":6443131016,"@id":"??_7CPEVUnkImpl@@6B@"}
+{"/rva":262096,"/size":60,"/vaddr":6442713040,"@id":"??_GGENPROJ_TYPEBIND@@UEAAPEAXI@Z"}
+{"/rva":260448,"/size":276,"/vaddr":6442711392,"@id":"?AddChunkToFreeList@BLK_MGR@@AEAAXII@Z"}
+{"/rva":87688,"/size":224,"/vaddr":6442538632,"@id":"?FExistsRegisteredTypelib@@YAHPEAUHKEY__@@PEBGPEAPEBG@Z"}
+{"/rva":224112,"/size":856,"/vaddr":6442675056,"@id":"?GetDocumentation@GenericTypeLibOLE@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/rva":122688,"/size":0,"/vaddr":6442573632,"@id":"?LockRegion@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":78684,"/size":0,"/vaddr":6442529628,"@id":"?ProxyStubCLSIDOfInterface@@YAJAEBU_GUID@@PEAU1@@Z"}
+{"/rva":311316,"/size":108,"/vaddr":6442762260,"@id":"?SetFuncDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/rva":567632,"/size":64,"/vaddr":6443018576,"@id":"?UM302@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":568336,"/size":64,"/vaddr":6443019280,"@id":"?UM312@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":582480,"/size":64,"/vaddr":6443033424,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":151848,"/size":0,"/vaddr":6442602792,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
+{"/procedure_size":56,"/rva":453548,"/size":56,"/vaddr":6442904492,"@id":"AdjustUDSTime"}
+{"/procedure_size":151,"/rva":151848,"/size":151,"/vaddr":6442602792,"@id":"CTypeInfo2::UpdateInfoDefOfName"}
+{"/rva":642160,"/size":64,"/vaddr":6443093104,"@id":"IPersistMemory_Load_Proxy"}
+{"/rva":643248,"/size":224,"/vaddr":6443094192,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
+{"/rva":644636,"/size":196,"/vaddr":6443095580,"@id":"ITypeInfo_GetTypeAttr_Stub"}
+{"/rva":188912,"/size":30084,"/vaddr":6442639856,"@id":"ITypeInfo_ReleaseVarDesc_Proxy"}
+{"/procedure_size":42,"/rva":29780,"/size":42,"/vaddr":6442480724,"@id":"SafeBuffer::Read<unsigned int>"}
+{"/rva":413424,"/size":32,"/vaddr":6442864368,"@id":"VarI1FromR4"}
+{"/rva":416064,"/size":32,"/vaddr":6442867008,"@id":"VarR8FromUI2"}
+{"/rva":781736,"/size":0,"/vaddr":6443232680,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":701848,"/size":0,"/vaddr":6443152792,"@id":"__imp_ObjectStublessClient13"}
+{"/procedure_size":208,"/rva":163248,"/size":208,"/vaddr":6442614192,"@id":"__scrt_initialize_thread_safe_statics"}

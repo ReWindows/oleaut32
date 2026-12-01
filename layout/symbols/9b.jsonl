@@ -1,0 +1,13 @@
+{"/rva":680440,"/size":0,"/vaddr":6443131384,"@id":"??_7CPTIUnkImpl@@6B@"}
+{"/rva":134904,"/size":0,"/vaddr":6442585848,"@id":"?AllocGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@KPEAK@Z"}
+{"/rva":299136,"/size":164,"/vaddr":6442750080,"@id":"?BindTypeDefnStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z"}
+{"/rva":28568,"/size":36,"/vaddr":6442479512,"@id":"?BufferCheckIsOverRun@@YA_N_KPEBE01@Z"}
+{"/rva":527136,"/size":0,"/vaddr":6442978080,"@id":"?CountRefs@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":512112,"/size":496,"/vaddr":6442963056,"@id":"?GetVarDesc@CPTITypeInfoImpl@@UEAAJIPEAPEAUtagVARDESC@@@Z"}
+{"/rva":438272,"/size":176,"/vaddr":6442889216,"@id":"?PutFieldNoCopy@CRecordInfo@@UEAAJKPEAXPEBGPEAUtagVARIANT@@@Z"}
+{"/rva":394336,"/size":504,"/vaddr":6442845280,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
+{"/rva":123760,"/size":16,"/vaddr":6442574704,"@id":"?SetVarDocString@STL_TYPEINFO@@UEAAJIPEAG@Z"}
+{"/rva":613776,"/size":64,"/vaddr":6443064720,"@id":"?UM952@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":657400,"/size":0,"/vaddr":6443108344,"@id":"_IPropertyNotifySinkProxyVtbl"}
+{"/rva":761000,"/size":0,"/vaddr":6443211944,"@id":"_tls_start"}
+{"/procedure_size":84,"/rva":427940,"/size":84,"/vaddr":6442878884,"@id":"nDays2GY"}

@@ -1,0 +1,14 @@
+{"/rva":633036,"/size":36,"/vaddr":6443083980,"@id":"??1?$_Alloc_construct_ptr@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@@@std@@QEAA@XZ"}
+{"/rva":738576,"/size":0,"/vaddr":6443189520,"@id":"??_C@_0P@MCJLOMIA@IQuickActivate@"}
+{"/rva":177988,"/size":174,"/vaddr":6442628932,"@id":"?DecFixInt@@YAKPEAUtagDEC@@0@Z"}
+{"/rva":294560,"/size":352,"/vaddr":6442745504,"@id":"?QueryInterface@CDefnTypeComp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":580624,"/size":64,"/vaddr":6443031568,"@id":"?UM486@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":234688,"/size":244,"/vaddr":6442685632,"@id":"?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z"}
+{"/rva":515932,"/size":252,"/vaddr":6442966876,"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":187488,"/size":16,"/vaddr":6442638432,"@id":"CLEANLOCALSTORAGE_UserMarshal_XFG"}
+{"/procedure_size":93,"/rva":81296,"/size":93,"/vaddr":6442532240,"@id":"CStubWrapper::Connect"}
+{"/procedure_size":100,"/rva":115360,"/size":100,"/vaddr":6442566304,"@id":"CStubWrapper::Disconnect"}
+{"/rva":658496,"/size":0,"/vaddr":6443109440,"@id":"_IOleControlProxyVtbl"}
+{"/rva":811192,"/size":0,"/vaddr":6443262136,"@id":"__hmod__ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
+{"/rva":811488,"/size":0,"/vaddr":6443262432,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
+{"/rva":169464,"/size":12,"/vaddr":6442620408,"@id":"memcpy"}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":500304,"/size":84,"@id":"?Connect@CPEVProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123120,"/size":16,"@id":"?GetEmbeddedTypeInfo@GEN_DTINFO@@UEAAJPEAGPEAPEAVTYPEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231372,"/size":376,"@id":"?ReadString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472940,"/size":176,"@id":"?RenderInt@@YA_JHHHPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157364,"/size":104,"@id":"?SetLcidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561744,"/size":64,"@id":"?UM219@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565264,"/size":64,"@id":"?UM269@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571664,"/size":64,"@id":"?UM35@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576592,"/size":64,"@id":"?UM429@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599888,"/size":64,"@id":"?UM757@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603920,"/size":64,"@id":"?UM813@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609680,"/size":64,"@id":"?UM895@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610896,"/size":64,"@id":"?UM911@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468136,"/size":227,"@id":"FirstDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383920,"/size":48,"@id":"VarCyNeg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415872,"/size":96,"@id":"VarR8FromDisp"}

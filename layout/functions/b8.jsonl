@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":185766,"/size":62,"@id":"??$Read@_K@SafeBuffer@@QEAA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337056,"/size":52,"@id":"??_EDYN_BINDNAME_TABLE@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124672,"/size":16,"@id":"?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119092,"/size":307,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259452,"/size":100,"@id":"?HlnamOfStrW@NAMMGR@@QEAAJPEBGPEAIHPEAHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434492,"/size":132,"@id":"?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494696,"/size":36,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXKPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124608,"/size":16,"@id":"?RequestTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552464,"/size":64,"@id":"?UM1009@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555280,"/size":64,"@id":"?UM127@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570512,"/size":64,"@id":"?UM343@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602704,"/size":64,"@id":"?UM797@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605456,"/size":64,"@id":"?UM835@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167584,"/size":16,"@id":"ObjectStublessClient8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181136,"/size":32,"@id":"VarR8FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166531,"/size":18,"@id":"__imp_load_STGMEDIUM_UserUnmarshalExt"}

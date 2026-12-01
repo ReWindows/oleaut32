@@ -1,0 +1,22 @@
+{"/rva":758448,"/size":0,"/vaddr":6443209392,"@id":"??_C@_0CK@BLMGADG@mincore?2com?2oleaut32?2dispatch?2r@"}
+{"/rva":756560,"/size":0,"/vaddr":6443207504,"@id":"??_C@_1CK@HFEFMJLF@?$AAA?$AAs?$AAs?$AAe?$AAr?$AAt?$AAO?$AAn?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd?$AAR@"}
+{"/rva":338876,"/size":124,"/vaddr":6442789820,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
+{"/rva":115360,"/size":0,"/vaddr":6442566304,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
+{"/rva":355728,"/size":180,"/vaddr":6442806672,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
+{"/rva":433904,"/size":480,"/vaddr":6442884848,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
+{"/rva":315332,"/size":116,"/vaddr":6442766276,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
+{"/rva":491416,"/size":192,"/vaddr":6442942360,"@id":"?ReleasePSFunctionInArgs@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/rva":552784,"/size":64,"/vaddr":6443003728,"@id":"?UM1013@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":566672,"/size":64,"/vaddr":6443017616,"@id":"?UM289@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":575568,"/size":64,"/vaddr":6443026512,"@id":"?UM414@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":602832,"/size":64,"/vaddr":6443053776,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":614736,"/size":64,"/vaddr":6443065680,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":399428,"/size":20,"/vaddr":6442850372,"@id":"BRECORD_UserFree64"}
+{"/procedure_size":83,"/rva":134156,"/size":83,"/vaddr":6442585100,"@id":"FastRegCreateKey"}
+{"/rva":251312,"/size":32,"/vaddr":6442702256,"@id":"OaEnablePerUserTLibRegistration"}
+{"/rva":167488,"/size":16,"/vaddr":6442618432,"@id":"ObjectStublessClient13"}
+{"/rva":670752,"/size":0,"/vaddr":6443121696,"@id":"_IQuickActivateStubVtbl"}
+{"/rva":701776,"/size":0,"/vaddr":6443152720,"@id":"__imp_ObjectStublessClient27"}
+{"/rva":701400,"/size":0,"/vaddr":6443152344,"@id":"__imp__configure_narrow_argv"}
+{"/rva":702232,"/size":0,"/vaddr":6443153176,"@id":"__xc_a"}
+{"/procedure_size":39,"/rva":550624,"/size":39,"/vaddr":6443001568,"@id":"wil::details::lambda_call<<lambda_840f61fd43bc63bb202adad368535ef5> >::~lambda_call<<lambda_840f61fd43bc63bb202adad368535ef5> >"}

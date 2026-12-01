@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":181656,"/size":98,"@id":"??1?$LinearCookieSegManager@$0BN@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80512,"/size":647,"@id":"?CreateStub@CPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182924,"/size":310,"@id":"?Insert64BitPtr@?$LinearCookieSegManager@$0BN@@@QEAAHAEAK_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459864,"/size":40,"@id":"?IsSameUser@@YAHPEAD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321748,"/size":348,"@id":"?LayoutVarOfHvdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAGPEAIHIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583120,"/size":64,"@id":"?UM520@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584528,"/size":64,"@id":"?UM540@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589456,"/size":64,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467872,"/size":64,"@id":"VarCyFromI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417056,"/size":64,"@id":"VarUI2FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164192,"/size":76,"@id":"_RTC_Initialize"}

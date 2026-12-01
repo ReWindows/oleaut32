@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":295004,"/size":112,"@id":"??1GENPROJ_BINDNAME_TABLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122672,"/size":16,"@id":"?Flush@FileLockBytes@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285532,"/size":212,"@id":"?IsInterfaceSupported@@YAJPEAUITypeInfo@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321204,"/size":140,"@id":"?LayoutDataMembers@DYN_TYPEMEMBERS@@IEAAJW4tagTYPEKIND@@PEAI1I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549008,"/size":80,"@id":"?Release@CStubSupportErrorInfo@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641448,"/size":88,"@id":"?SecureFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156544,"/size":176,"@id":"?SetImplTypeFlags@CTypeInfo2@@UEAAJIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636376,"/size":104,"@id":"?TypeHasChanged@GDTINFO_CP@@QEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74104,"/size":413,"@id":"?TypeLibLoaded@OLE_TYPEMGR@@QEAAJPEBGHPEAUITypeLib@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560912,"/size":64,"@id":"?UM207@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563984,"/size":64,"@id":"?UM250@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573072,"/size":64,"@id":"?UM37@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574608,"/size":64,"@id":"?UM400@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409696,"/size":104,"@id":"BstrFromVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642884,"/size":364,"@id":"ITypeComp_Bind_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640272,"/size":80,"@id":"ITypeLib_RemoteGetTypeInfoCount_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417568,"/size":32,"@id":"VarUI4FromUI1"}

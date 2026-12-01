@@ -1,0 +1,11 @@
+{"/rva":485100,"/size":44,"/vaddr":6442936044,"@id":"??_GCStreamOnBuffer@@QEAAPEAXI@Z"}
+{"/rva":124912,"/size":0,"/vaddr":6442575856,"@id":"?DebugServerQueryInterface@CStubEnumVARIANT@@UEAAJPEAPEAX@Z"}
+{"/rva":123344,"/size":16,"/vaddr":6442574288,"@id":"?LayOut@STL_TYPEINFO@@UEAAJXZ"}
+{"/rva":532688,"/size":80,"/vaddr":6442983632,"@id":"?Release@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":233648,"/size":144,"/vaddr":6442684592,"@id":"?SetLcid@GenericTypeLibOLE@@UEAAJK@Z"}
+{"/rva":560336,"/size":64,"/vaddr":6443011280,"@id":"?UM199@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":564944,"/size":64,"/vaddr":6443015888,"@id":"?UM264@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":590096,"/size":64,"/vaddr":6443041040,"@id":"?UM619@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":609744,"/size":64,"/vaddr":6443060688,"@id":"?UM896@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":136216,"/size":1820,"/vaddr":6442587160,"@id":"RegisterTypeLib_Impl"}
+{"/rva":700984,"/size":0,"/vaddr":6443151928,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}

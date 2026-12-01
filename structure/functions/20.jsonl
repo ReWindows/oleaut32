@@ -1,0 +1,14 @@
+{"@id":"#ordinal503","symbol_ids":["#ordinal503","QueryPathOfRegTypeLibInternal"]}
+{"@id":"??0?$RefCountMap@PEAX@@QEAA@XZ","symbol_ids":["??0?$RefCountMap@PEAX@@QEAA@XZ"]}
+{"@id":"?Create@CStdDisp@@SAJPEAUIUnknown@@PEAXPEAUITypeInfo@@PEAPEAU2@@Z","symbol_ids":["?Create@CStdDisp@@SAJPEAUIUnknown@@PEAXPEAUITypeInfo@@PEAPEAU2@@Z"]}
+{"@id":"?Invoke@CStubTypeComp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Invoke@CStubTypeComp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"]}
+{"@id":"?ReadFixed@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z","symbol_ids":["?ReadFixed@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"]}
+{"@id":"?UM940@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM940@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?WriteToStream@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z","symbol_ids":["?WriteToStream@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"]}
+{"@id":"ConvI4FromR8","symbol_ids":["ConvI4FromR8"]}
+{"@id":"LPSAFEARRAY_Unmarshal$fin$0","symbol_ids":["LPSAFEARRAY_Unmarshal$fin$0"]}
+{"@id":"LPSAFEARRAY_UserSize","symbol_ids":["LPSAFEARRAY_UserSize"]}
+{"@id":"SafeArrayGetRecordInfo","symbol_ids":["SafeArrayGetRecordInfo"]}
+{"@id":"VarDecFromI1","symbol_ids":["VarDecFromI1"]}
+{"@id":"VarUI1FromR8","symbol_ids":["VarUI1FromR8"]}
+{"@id":"VarUI4FromI8","symbol_ids":["VarUI4FromI8"]}

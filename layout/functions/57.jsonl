@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":109296,"/size":56,"@id":"?Decrement@?$RefCountMap@PEAX@@QEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69256,"/size":88,"@id":"?GetAppData@@YAJPEAPEAUAPP_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225208,"/size":56,"@id":"?GetGdtiOfItyp@GenericTypeLibOLE@@QEAAJIPEAPEAVGEN_DTINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133360,"/size":304,"@id":"?QueryInterface@CTypeLib2@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523192,"/size":352,"@id":"?SysKind@CPTLibTypeLibImpl@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565648,"/size":64,"@id":"?UM274@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582288,"/size":64,"@id":"?UM509@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584976,"/size":64,"@id":"?UM547@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273312,"/size":156,"@id":"?Write@DOCFILE_STREAM@@UEAAJPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12144,"/size":96,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516368,"/size":64,"@id":"ParamdescReadOrWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621740,"/size":839,"@id":"SafeArrayReadExisting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414304,"/size":48,"@id":"VarI4FromI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494640,"/size":49,"@id":"`BRECORD_ValidateBuffer'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428324,"/size":96,"@id":"nDays2HY"}

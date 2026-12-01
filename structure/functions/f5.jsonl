@@ -1,0 +1,20 @@
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
+{"@id":"??1FileLockBytesMemory@@IEAA@XZ","symbol_ids":["??1FileLockBytesMemory@@IEAA@XZ"]}
+{"@id":"?AddRef@CTypeInfo2@@UEAAKXZ","symbol_ids":["?AddRef@CTypeInfo2@@UEAAKXZ"]}
+{"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z","symbol_ids":["?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"]}
+{"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ","symbol_ids":["?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"]}
+{"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ","symbol_ids":["?GetLibStatistics@CStubTypeLib@@QEAAJXZ"]}
+{"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z","CTypeLib2::GetTypeInfoOfInfoRef"]}
+{"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z","symbol_ids":["?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"]}
+{"@id":"?Revert@GTLibStorage@@UEAAJXZ","symbol_ids":["?Revert@GTLibStorage@@UEAAJXZ"]}
+{"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM344@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM882@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"CoerceArg","symbol_ids":["CoerceArg"]}
+{"@id":"DosDateTimeToVariantTime","symbol_ids":["DosDateTimeToVariantTime"]}
+{"@id":"ObjectStublessClient17","symbol_ids":["ObjectStublessClient17"]}
+{"@id":"ObjectStublessClient6","symbol_ids":["ObjectStublessClient6"]}
+{"@id":"VarI2FromBool","symbol_ids":["VarI2FromBool"]}
+{"@id":"VarUI2FromI1","symbol_ids":["VarUI2FromI1"]}
+{"@id":"__imp_load_CoMarshalInterface","symbol_ids":["__imp_load_CoMarshalInterface"]}
+{"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''","symbol_ids":["`dynamic initializer for 'SafeArrayDataRefCounts''"]}
+{"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}

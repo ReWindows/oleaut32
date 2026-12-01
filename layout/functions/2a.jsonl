@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":386752,"/size":136,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423144,"/size":56,"@id":"?Create@COleAutomationPSFactory@@SAPEAUIPSFactoryBuffer@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455412,"/size":120,"@id":"?DuplicateString@@YAPEAGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277276,"/size":100,"@id":"?EnsureInSemiDeclaredState@DYN_TYPEROOT@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635680,"/size":60,"@id":"?GetConnectionPointContainer@GEN_CONNECTIONPOINT@@UEAAJPEAPEAUIConnectionPointContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508512,"/size":400,"@id":"?GetImplTypeFlags@CPTITypeInfoImpl@@UEAAJIPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544176,"/size":180,"@id":"?GetLibAttr@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539420,"/size":180,"@id":"?GetTypeComp@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288160,"/size":16,"@id":"?ReleaseFuncDesc@GEN_DTINFO@@UEAAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592592,"/size":64,"@id":"?UM654@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593360,"/size":64,"@id":"?UM665@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599056,"/size":64,"@id":"?UM745@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416544,"/size":64,"@id":"VarUI1FromStr"}

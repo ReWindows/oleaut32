@@ -1,0 +1,25 @@
+{"/rva":633072,"/size":48,"/vaddr":6443084016,"@id":"??1CCritSecLock@ATL@@QEAA@XZ"}
+{"/rva":808736,"/size":0,"/vaddr":6443259680,"@id":"??_R0?AVtype_info@@@8"}
+{"/rva":254000,"/size":280,"/vaddr":6442704944,"@id":"?CreateStream@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z"}
+{"/rva":272016,"/size":112,"/vaddr":6442722960,"@id":"?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z"}
+{"/rva":544992,"/size":104,"/vaddr":6442995936,"@id":"?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ"}
+{"/rva":422496,"/size":128,"/vaddr":6442873440,"@id":"?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/rva":8704,"/size":120,"/vaddr":6442459648,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/rva":316512,"/size":96,"/vaddr":6442767456,"@id":"?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z"}
+{"/rva":123632,"/size":0,"/vaddr":6442574576,"@id":"?SetMops@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/rva":559376,"/size":64,"/vaddr":6443010320,"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":578448,"/size":64,"/vaddr":6443029392,"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":601040,"/size":64,"/vaddr":6443051984,"@id":"?UM773@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":714480,"/size":0,"/vaddr":6443165424,"@id":"CLSID_PSTypeComp"}
+{"/rva":671384,"/size":0,"/vaddr":6443122328,"@id":"IPersistPropertyBag2_table"}
+{"/rva":167696,"/size":16,"/vaddr":6442618640,"@id":"ObjectStublessClient16"}
+{"/procedure_size":28,"/rva":29828,"/size":28,"/vaddr":6442480772,"@id":"SafeBuffer::Increment"}
+{"/rva":467232,"/size":32,"/vaddr":6442918176,"@id":"VarCyFromI2"}
+{"/rva":412224,"/size":32,"/vaddr":6442863168,"@id":"VarCyFromUI2"}
+{"/rva":412848,"/size":0,"/vaddr":6442863792,"@id":"VarDateFromUI1"}
+{"/rva":795292,"/size":0,"/vaddr":6443246236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":163836,"/size":16,"/vaddr":6442614780,"@id":"__crt_debugger_hook"}
+{"/rva":860224,"/size":0,"/vaddr":6443311168,"@id":"__imp_CLSIDFromString"}
+{"/rva":758704,"/size":0,"/vaddr":6443209648,"@id":"__real@41effffffff00000"}
+{"/procedure_size":134,"/rva":428032,"/size":134,"/vaddr":6442878976,"@id":"nDays2HD"}
+{"/procedure_size":39,"/rva":550624,"/size":39,"/vaddr":6443001568,"@id":"wil::details::lambda_call<<lambda_67f099d9231b3b943b48243ff4ef6d3c> >::~lambda_call<<lambda_67f099d9231b3b943b48243ff4ef6d3c> >"}

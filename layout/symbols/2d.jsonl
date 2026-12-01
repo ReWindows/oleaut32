@@ -1,0 +1,15 @@
+{"/rva":388196,"/size":40,"/vaddr":6442839140,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/rva":124880,"/size":32,"/vaddr":6442575824,"@id":"?AddRef@CPTLibUnkImpl@@UEAAKXZ"}
+{"/rva":125024,"/size":16,"/vaddr":6442575968,"@id":"?Commit@CStreamOnBuffer@@UEAAJK@Z"}
+{"/rva":502304,"/size":356,"/vaddr":6442953248,"@id":"?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":330356,"/size":552,"/vaddr":6442781300,"@id":"?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z"}
+{"/rva":229360,"/size":240,"/vaddr":6442680304,"@id":"?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":78368,"/size":60,"/vaddr":6442529312,"@id":"?Release@CProxyWrapper@@UEAAKXZ"}
+{"/rva":591184,"/size":64,"/vaddr":6443042128,"@id":"?UM634@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":593296,"/size":64,"/vaddr":6443044240,"@id":"?UM664@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":121552,"/size":16,"/vaddr":6442572496,"@id":"DllCanUnloadNow"}
+{"/rva":238860,"/size":664,"/vaddr":6442689804,"@id":"GetRegGuidsFromTypeLib"}
+{"/rva":44736,"/size":208,"/vaddr":6442495680,"@id":"SysAllocStringByteLen"}
+{"/rva":638624,"/size":16,"/vaddr":6443089568,"@id":"VARIANT_UserMarshal_XFG"}
+{"/rva":416640,"/size":32,"/vaddr":6442867584,"@id":"VarUI1FromUI4"}
+{"/rva":860416,"/size":0,"/vaddr":6443311360,"@id":"__imp_OleLoadPictureExt"}
