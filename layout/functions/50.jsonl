@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185004,"/size":120,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27376,"/size":77,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28304,"/size":77,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321984,"/size":168,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379232,"/size":432,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277196,"/size":100,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427236,"/size":184,"@id":"?ReleasePSFunctionInArgs@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481824,"/size":48,"@id":"?UM1013@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492240,"/size":48,"@id":"?UM289@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498912,"/size":48,"@id":"?UM414@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519360,"/size":48,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528288,"/size":48,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481808,"/size":48,"@id":"?UM1013@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492224,"/size":48,"@id":"?UM289@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498896,"/size":48,"@id":"?UM414@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519344,"/size":48,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528272,"/size":48,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206768,"/size":32,"@id":"OaEnablePerUserTLibRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141424,"/size":16,"@id":"ObjectStublessClient13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548154,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142352,"/size":16,"@id":"ObjectStublessClient13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548138,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"}

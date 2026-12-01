@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255024,"/size":148,"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407704,"/size":52,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250208,"/size":112,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535652,"/size":464,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535636,"/size":464,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350916,"/size":44,"@id":"?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482832,"/size":48,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491376,"/size":48,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508320,"/size":48,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522672,"/size":48,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533552,"/size":445,"@id":"SafeArrayReadData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68816,"/size":16,"@id":"SysFreeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482816,"/size":48,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491360,"/size":48,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508304,"/size":48,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522656,"/size":48,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533536,"/size":445,"@id":"SafeArrayReadData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69744,"/size":16,"@id":"SysFreeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362864,"/size":32,"@id":"VarUI4FromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135912,"/size":28,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136840,"/size":28,"@id":"__report_rangecheckfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5024,"/size":25,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}
