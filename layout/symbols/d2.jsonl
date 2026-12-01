@@ -1,14 +1,14 @@
-{"/rva":227848,"/size":340,"/vaddr":6442678792,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":506560,"/size":48,"/vaddr":6442957504,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":521488,"/size":48,"/vaddr":6442972432,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":659424,"/size":0,"/vaddr":6443110368,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
-{"/rva":129736,"/size":0,"/vaddr":6442580680,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
-{"/rva":129736,"/size":0,"/vaddr":6442580680,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
-{"/rva":130864,"/size":16,"/vaddr":6442581808,"@id":"ObjectStublessClient3"}
+{"/rva":228744,"/size":340,"/vaddr":6442679688,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/rva":507456,"/size":48,"/vaddr":6442958400,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":522384,"/size":48,"/vaddr":6442973328,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":659824,"/size":0,"/vaddr":6443110768,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
+{"/rva":132856,"/size":0,"/vaddr":6442583800,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
+{"/rva":132856,"/size":0,"/vaddr":6442583800,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
+{"/rva":133984,"/size":16,"/vaddr":6442584928,"@id":"ObjectStublessClient3"}
 {"/rva":82688,"/size":640,"/vaddr":6442533632,"@id":"SafeArrayCreate"}
 {"/rva":574432,"/size":0,"/vaddr":6443025376,"@id":"_IPersistMemoryProxyVtbl"}
-{"/rva":610904,"/size":0,"/vaddr":6443061848,"@id":"__imp__o__ultow_s"}
-{"/rva":610936,"/size":0,"/vaddr":6443061880,"@id":"__imp__o__wmakepath_s"}
-{"/rva":127344,"/size":20,"/vaddr":6442578288,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/rva":129320,"/size":0,"/vaddr":6442580264,"@id":"_o_floor"}
-{"/procedure_size":29,"/rva":545809,"/size":29,"/vaddr":6442996753,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
+{"/rva":610912,"/size":0,"/vaddr":6443061856,"@id":"__imp__o__ultow_s"}
+{"/rva":610944,"/size":0,"/vaddr":6443061888,"@id":"__imp__o__wmakepath_s"}
+{"/rva":130464,"/size":20,"/vaddr":6442581408,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/rva":132440,"/size":0,"/vaddr":6442583384,"@id":"_o_floor"}
+{"/procedure_size":29,"/rva":546705,"/size":29,"/vaddr":6442997649,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
