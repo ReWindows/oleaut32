@@ -1,15 +1,15 @@
 {"/rva":218060,"/size":340,"/vaddr":6442669004,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":503440,"/size":48,"/vaddr":6442954384,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518368,"/size":48,"/vaddr":6442969312,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503504,"/size":48,"/vaddr":6442954448,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518432,"/size":48,"/vaddr":6442969376,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":656128,"/size":0,"/vaddr":6443107072,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
-{"/rva":132632,"/size":0,"/vaddr":6442583576,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
-{"/rva":132632,"/size":0,"/vaddr":6442583576,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
-{"/rva":134544,"/size":16,"/vaddr":6442585488,"@id":"ObjectStublessClient3"}
-{"/rva":88688,"/size":608,"/vaddr":6442539632,"@id":"SafeArrayCreate"}
+{"/rva":133000,"/size":0,"/vaddr":6442583944,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
+{"/rva":133000,"/size":0,"/vaddr":6442583944,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
+{"/rva":134912,"/size":16,"/vaddr":6442585856,"@id":"ObjectStublessClient3"}
+{"/rva":89008,"/size":608,"/vaddr":6442539952,"@id":"SafeArrayCreate"}
 {"/rva":574224,"/size":0,"/vaddr":6443025168,"@id":"_IPersistMemoryProxyVtbl"}
 {"/rva":610760,"/size":0,"/vaddr":6443061704,"@id":"__imp__o__ultow_s"}
 {"/rva":610792,"/size":0,"/vaddr":6443061736,"@id":"__imp__o__wmakepath_s"}
-{"/rva":130160,"/size":28,"/vaddr":6442581104,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/rva":132336,"/size":0,"/vaddr":6442583280,"@id":"_o_floor"}
-{"/procedure_size":29,"/rva":544034,"/size":29,"/vaddr":6442994978,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
-{"/procedure_size":7,"/rva":544551,"/size":7,"/vaddr":6442995495,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$8"}
+{"/rva":130528,"/size":28,"/vaddr":6442581472,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/rva":132704,"/size":0,"/vaddr":6442583648,"@id":"_o_floor"}
+{"/procedure_size":29,"/rva":544098,"/size":29,"/vaddr":6442995042,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
+{"/procedure_size":7,"/rva":544615,"/size":7,"/vaddr":6442995559,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$8"}

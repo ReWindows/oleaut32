@@ -1,19 +1,19 @@
 {"/rva":660000,"/size":0,"/vaddr":6443110944,"@id":"??_C@_1CK@HFEFMJLF@?$AAA?$AAs?$AAs?$AAe?$AAr?$AAt?$AAO?$AAn?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd?$AAR?$AAe?$AAj?$AAe?$AAc?$AAt?$AA?$AA@"}
-{"/rva":41280,"/size":0,"/vaddr":6442492224,"@id":"?CheckForBad64BitLayout@CTypeLib2@@AEAAJW4tagSYSKIND@@@Z"}
-{"/rva":433280,"/size":176,"/vaddr":6442884224,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":548416,"/size":128,"/vaddr":6442999360,"@id":"?QueryInterface@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":490048,"/size":48,"/vaddr":6442940992,"@id":"?UM305@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":504016,"/size":48,"/vaddr":6442954960,"@id":"?UM568@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":505456,"/size":48,"/vaddr":6442956400,"@id":"?UM595@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":516352,"/size":48,"/vaddr":6442967296,"@id":"?UM79@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519424,"/size":48,"/vaddr":6442970368,"@id":"?UM857@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519952,"/size":48,"/vaddr":6442970896,"@id":"?UM867@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520816,"/size":48,"/vaddr":6442971760,"@id":"?UM883@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":61440,"/size":0,"/vaddr":6442512384,"@id":"?VariantVtOfHtype@CTypeInfo2@@QEAAJTHTYPE@@PEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
-{"/rva":33284,"/size":188,"/vaddr":6442484228,"@id":"InitAppData"}
+{"/rva":41600,"/size":0,"/vaddr":6442492544,"@id":"?CheckForBad64BitLayout@CTypeLib2@@AEAAJW4tagSYSKIND@@@Z"}
+{"/rva":433184,"/size":176,"/vaddr":6442884128,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":548512,"/size":128,"/vaddr":6442999456,"@id":"?QueryInterface@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":490112,"/size":48,"/vaddr":6442941056,"@id":"?UM305@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504080,"/size":48,"/vaddr":6442955024,"@id":"?UM568@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":505520,"/size":48,"/vaddr":6442956464,"@id":"?UM595@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516416,"/size":48,"/vaddr":6442967360,"@id":"?UM79@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":519488,"/size":48,"/vaddr":6442970432,"@id":"?UM857@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520016,"/size":48,"/vaddr":6442970960,"@id":"?UM867@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520880,"/size":48,"/vaddr":6442971824,"@id":"?UM883@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":61760,"/size":0,"/vaddr":6442512704,"@id":"?VariantVtOfHtype@CTypeInfo2@@QEAAJTHTYPE@@PEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
+{"/rva":33604,"/size":188,"/vaddr":6442484548,"@id":"InitAppData"}
 {"/rva":357632,"/size":16,"/vaddr":6442808576,"@id":"VarBstrFromI1"}
 {"/rva":346688,"/size":96,"/vaddr":6442797632,"@id":"VarCyCmpR8"}
 {"/rva":335872,"/size":1680,"/vaddr":6442786816,"@id":"VarDiv"}
 {"/rva":714544,"/size":0,"/vaddr":6443165488,"@id":"__security_cookie"}
 {"/rva":648352,"/size":0,"/vaddr":6443099296,"@id":"__xmm@0000005a0000003b0000001f00000000"}
-{"/procedure_size":7,"/rva":544677,"/size":7,"/vaddr":6442995621,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$26"}
+{"/procedure_size":7,"/rva":544741,"/size":7,"/vaddr":6442995685,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$26"}

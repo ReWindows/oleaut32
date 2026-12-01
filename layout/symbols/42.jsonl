@@ -1,20 +1,20 @@
-{"/rva":540848,"/size":540,"/vaddr":6442991792,"@id":"??$_Insert_hint@AEAU?$pair@QEAXH@std@@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@1@AEAU?$pair@QEAXH@1@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@1@@Z"}
+{"/rva":540912,"/size":540,"/vaddr":6442991856,"@id":"??$_Insert_hint@AEAU?$pair@QEAXH@std@@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@1@AEAU?$pair@QEAXH@1@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@1@@Z"}
 {"/rva":589904,"/size":0,"/vaddr":6443040848,"@id":"??_7CPTCompTypeCompImpl@@6B@"}
 {"/rva":655764,"/size":0,"/vaddr":6443106708,"@id":"??_C@_13HOIJIPNN@?$AA?5?$AA?$AA@"}
-{"/rva":446912,"/size":0,"/vaddr":6442897856,"@id":"?AddRef@CPTCompTypeCompImpl@@UEAAKXZ"}
+{"/rva":453488,"/size":0,"/vaddr":6442904432,"@id":"?AddRef@CPTCompTypeCompImpl@@UEAAKXZ"}
 {"/rva":260036,"/size":308,"/vaddr":6442710980,"@id":"?BindBase@DYN_TYPEBIND@@IEAAJHIIKIW4ACCESS@@PEAVEXBIND@@PEAVGenericTypeLibOLE@@@Z"}
-{"/rva":135184,"/size":0,"/vaddr":6442586128,"@id":"?BindDefnProjLevelStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
-{"/rva":136016,"/size":0,"/vaddr":6442586960,"@id":"?CopyTo@GTLibStream@@UEAAJPEAUIStream@@T_ULARGE_INTEGER@@PEAT3@2@Z"}
-{"/rva":129760,"/size":0,"/vaddr":6442580704,"@id":"?DebugServerRelease@CStubUniv@@UEAAXPEAX@Z"}
-{"/rva":437600,"/size":64,"/vaddr":6442888544,"@id":"?GetDocumentation2@CPTITypeInfoImpl@@UEAAJJKPEAPEAGPEAK0@Z"}
+{"/rva":135552,"/size":0,"/vaddr":6442586496,"@id":"?BindDefnProjLevelStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
+{"/rva":136400,"/size":0,"/vaddr":6442587344,"@id":"?CopyTo@GTLibStream@@UEAAJPEAUIStream@@T_ULARGE_INTEGER@@PEAT3@2@Z"}
+{"/rva":130128,"/size":0,"/vaddr":6442581072,"@id":"?DebugServerRelease@CStubUniv@@UEAAXPEAX@Z"}
+{"/rva":437616,"/size":64,"/vaddr":6442888560,"@id":"?GetDocumentation2@CPTITypeInfoImpl@@UEAAJJKPEAPEAGPEAK0@Z"}
 {"/rva":247872,"/size":128,"/vaddr":6442698816,"@id":"?QueryInterface@GEN_DTINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":15980,"/size":100,"/vaddr":6442466924,"@id":"?Release@CNumInfo@@QEAAKXZ"}
-{"/rva":137152,"/size":0,"/vaddr":6442588096,"@id":"?SetTypeIdldesc@GEN_DTINFO@@UEAAJPEAUtagIDLDESC@@@Z"}
-{"/rva":491104,"/size":48,"/vaddr":6442942048,"@id":"?UM325@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":494944,"/size":48,"/vaddr":6442945888,"@id":"?UM398@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":502096,"/size":48,"/vaddr":6442953040,"@id":"?UM531@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":513040,"/size":48,"/vaddr":6442963984,"@id":"?UM737@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":137552,"/size":0,"/vaddr":6442588496,"@id":"?SetTypeIdldesc@GEN_DTINFO@@UEAAJPEAUtagIDLDESC@@@Z"}
+{"/rva":491168,"/size":48,"/vaddr":6442942112,"@id":"?UM325@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":495008,"/size":48,"/vaddr":6442945952,"@id":"?UM398@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":502160,"/size":48,"/vaddr":6442953104,"@id":"?UM531@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":513104,"/size":48,"/vaddr":6442964048,"@id":"?UM737@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":362544,"/size":32,"/vaddr":6442813488,"@id":"VarUI4FromI1"}
 {"/rva":713472,"/size":0,"/vaddr":6443164416,"@id":"_IViewObjectExStubVtbl"}
-{"/rva":701504,"/size":0,"/vaddr":6443152448,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
-{"/procedure_size":7,"/rva":545014,"/size":7,"/vaddr":6442995958,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$23"}
+{"/rva":701424,"/size":0,"/vaddr":6443152368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
+{"/procedure_size":7,"/rva":545078,"/size":7,"/vaddr":6442996022,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$23"}
