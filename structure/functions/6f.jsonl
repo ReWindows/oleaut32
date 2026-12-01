@@ -2,7 +2,7 @@
 {"@id":"?AddRef@CPDUnkImpl@@UEAAKXZ","symbol_ids":["?AddRef@CPDUnkImpl@@UEAAKXZ"]}
 {"@id":"?AddRef@CTypeInfo2@@WBA@EAAKXZ","symbol_ids":["?AddRef@CTypeInfo2@@WBA@EAAKXZ"]}
 {"@id":"?AllocChunk2@BLK_MGR@@AEAAJPEAIII@Z","symbol_ids":["?AllocChunk2@BLK_MGR@@AEAAJPEAIII@Z"]}
-{"@id":"?GetNumInfo@@YAJKKPEAPEAUtagNUMINFO@@@Z","symbol_ids":["?GetNumInfo@@YAJKKPEAPEAUtagNUMINFO@@@Z","GetNumInfo"]}
+{"@id":"?GetNumInfo@@YAJKKPEAPEAUtagNUMINFO@@@Z","symbol_ids":["?GetNumInfo@@YAJKKPEAPEAUtagNUMINFO@@@Z"]}
 {"@id":"?QueryInterface@CDispTypeInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CDispTypeInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetFuncHelpStringContext@CTypeInfo2@@UEAAJIK@Z","symbol_ids":["?SetFuncHelpStringContext@CTypeInfo2@@UEAAJIK@Z"]}
 {"@id":"?Trim@HEAP@@AEAAJXZ","symbol_ids":["?Trim@HEAP@@AEAAJXZ"]}

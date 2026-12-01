@@ -1,1 +1,1 @@
-{"@id":"CProxyWrapper","confidence":"certain","evidence_symbol":"CPSFactory::CreateProxy","identity":"vftable","kind":"allocation-size-evidence","name":"CProxyWrapper","size":96,"source":"pe-allocation-vftable-dataflow"}
+{"@id":"CProxyWrapper","confidence":"certain","evidence_symbol":"?CreateProxy@CPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CProxyWrapper","size":96,"source":"pe-allocation-vftable-dataflow"}

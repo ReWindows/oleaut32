@@ -9,7 +9,6 @@
 {"@id":"?WriteBytes@CTypeLib2@@QEAAJPEAXK@Z","symbol_ids":["?WriteBytes@CTypeLib2@@QEAAJPEAXK@Z"]}
 {"@id":"IPersistMemory_RemoteLoad_Thunk","symbol_ids":["IPersistMemory_RemoteLoad_Thunk"]}
 {"@id":"ITypeInfo_LocalAddressOfMember_Thunk","symbol_ids":["ITypeInfo_LocalAddressOfMember_Thunk","ITypeInfo_LocalGetIDsOfNames_Thunk","ITypeInfo_LocalInvoke_Thunk","ITypeInfo_LocalReleaseFuncDesc_Thunk","ITypeInfo_LocalReleaseTypeAttr_Thunk","ITypeInfo_LocalReleaseVarDesc_Thunk","ITypeLib_LocalReleaseTLibAttr_Thunk"]}
-{"@id":"IsImperialEra","symbol_ids":["IsImperialEra"]}
 {"@id":"SafeArrayPtrOfIndex","symbol_ids":["SafeArrayPtrOfIndex"]}
 {"@id":"VarR4FromDate","symbol_ids":["VarR4FromDate"]}
 {"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}

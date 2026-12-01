@@ -281,10 +281,22 @@ pub struct MBR_VAR_DEFN { _opaque: [u8; 0] }
 pub struct Map64To32 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IPackagedComProxyStubCatalogInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_ITypeInfo { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_ITypeLib { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_ITypeLibCatalogInternal { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_ComPtrRef_class_Microsoft__WRL__ComPtr_struct_ITypeInfo { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_ComPtrRef_class_Microsoft__WRL__ComPtr_struct_ITypeLib { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Wrappers_HString { _opaque: [u8; 0] }

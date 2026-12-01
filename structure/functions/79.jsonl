@@ -1,4 +1,4 @@
-{"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z","symbol_ids":["?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z","CTypeLib2::Create"]}
+{"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z","symbol_ids":["?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z"]}
 {"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z","symbol_ids":["?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"]}
 {"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z","symbol_ids":["?FreeProcessHeap@details@wil@@YAXPEAX@Z"]}
 {"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"]}
@@ -10,6 +10,5 @@
 {"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM670@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM792@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM792@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"DispAlloc","symbol_ids":["DispAlloc"]}
-{"@id":"RegisterPathAndAlias","symbol_ids":["RegisterPathAndAlias"]}
 {"@id":"SafeArrayGetElement","symbol_ids":["SafeArrayGetElement"]}
 {"@id":"VarBoolFromDisp","symbol_ids":["VarBoolFromDisp"]}

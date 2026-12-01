@@ -1,5 +1,5 @@
 {"@id":"?GetImplTypeFlags@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetImplTypeFlags@CStubTypeInfo@@QEAAJXZ"]}
-{"@id":"?GetOffsetOfResource@@YAJHPEADHPEAU_IMAGE_DOS_HEADER@@PEAJ2@Z","symbol_ids":["?GetOffsetOfResource@@YAJHPEADHPEAU_IMAGE_DOS_HEADER@@PEAJ2@Z","GetOffsetOfResource"]}
+{"@id":"?GetOffsetOfResource@@YAJHPEADHPEAU_IMAGE_DOS_HEADER@@PEAJ2@Z","symbol_ids":["?GetOffsetOfResource@@YAJHPEADHPEAU_IMAGE_DOS_HEADER@@PEAJ2@Z"]}
 {"@id":"?Increment@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAJPEAUtagSAFEARRAY@@@Z","symbol_ids":["?Increment@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAJPEAUtagSAFEARRAY@@@Z"]}
 {"@id":"?Read@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"]}
 {"@id":"?ReleaseTable@DYN_BINDNAME_TABLE@@QEAAXXZ","symbol_ids":["?ReleaseTable@DYN_BINDNAME_TABLE@@QEAAXXZ"]}

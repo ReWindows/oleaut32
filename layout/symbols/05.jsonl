@@ -1,8 +1,8 @@
-{"/rva":286648,"/size":204,"/vaddr":6442737592,"@id":"?GetSizeAlignmentOfHtdefnNonUdt@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
-{"/rva":486224,"/size":48,"/vaddr":6442937168,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":510272,"/size":48,"/vaddr":6442961216,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":130748,"/size":268,"/vaddr":6442581692,"@id":"DllMain"}
+{"/rva":287400,"/size":204,"/vaddr":6442738344,"@id":"?GetSizeAlignmentOfHtdefnNonUdt@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
+{"/rva":487008,"/size":48,"/vaddr":6442937952,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511056,"/size":48,"/vaddr":6442962000,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":131612,"/size":268,"/vaddr":6442582556,"@id":"DllMain"}
 {"/rva":6528,"/size":160,"/vaddr":6442457472,"@id":"VarBstrFromI4"}
-{"/rva":606080,"/size":0,"/vaddr":6443057024,"@id":"__imp_IsDBCSLeadByte"}
-{"/rva":606688,"/size":0,"/vaddr":6443057632,"@id":"__imp_Wow64SetThreadDefaultGuestMachine"}
-{"/rva":661752,"/size":0,"/vaddr":6443112696,"@id":"__real@41f0000000000000"}
+{"/rva":610176,"/size":0,"/vaddr":6443061120,"@id":"__imp_IsDBCSLeadByte"}
+{"/rva":610784,"/size":0,"/vaddr":6443061728,"@id":"__imp_Wow64SetThreadDefaultGuestMachine"}
+{"/rva":665880,"/size":0,"/vaddr":6443116824,"@id":"__real@41f0000000000000"}

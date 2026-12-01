@@ -81,6 +81,7 @@
 #include "utilities/CUnivStubWrapper.h"
 #include "utilities/FUNC_DEFN.h"
 #include "utilities/GDTINFO_CP.h"
+#include "utilities/HString.h"
 #include "utilities/CProxDisp.h"
 #include "utilities/CVtableSizeCache.h"
 #include "utilities/HashTable.h"
@@ -106,4 +107,3 @@
 #include "utilities/TYPE_DEFN.h"
 #include "utilities/VAR_DEFN.h"
 #include "utilities/CCriticalSection.h"
-#include "utilities/HString.h"

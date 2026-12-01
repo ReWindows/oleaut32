@@ -21,4 +21,3 @@
 {"@id":"VarNumFromParseNum","symbol_ids":["VarNumFromParseNum"]}
 {"@id":"VarWeekdayName","symbol_ids":["VarWeekdayName"]}
 {"@id":"__imp_load_RegisterActiveObjectExt","symbol_ids":["__imp_load_RegisterActiveObjectExt"]}
-{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$55","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$55"]}
