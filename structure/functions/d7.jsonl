@@ -15,3 +15,4 @@
 {"@id":"ITypeInfo_RemoteGetVarDesc_Thunk","symbol_ids":["ITypeInfo_RemoteGetVarDesc_Thunk"]}
 {"@id":"ObjectStublessClient28","symbol_ids":["ObjectStublessClient28"]}
 {"@id":"SafeArrayReleaseDescriptor","symbol_ids":["SafeArrayReleaseDescriptor"]}
+{"@id":"wil_StagingConfig_LogStagedFeatureUsage","symbol_ids":["wil_StagingConfig_LogStagedFeatureUsage"]}
