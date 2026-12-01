@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586464,"/size":228,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492432,"/size":736,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364552,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264228,"/size":416,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278048,"/size":288,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251088,"/size":164,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109088,"/size":76,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554784,"/size":48,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47632,"/size":480,"@id":"SafeArrayPutElement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137272,"/size":40,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586960,"/size":228,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492928,"/size":736,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364824,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264452,"/size":416,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278272,"/size":288,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251312,"/size":164,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109040,"/size":76,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555280,"/size":48,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47584,"/size":480,"@id":"SafeArrayPutElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137496,"/size":40,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
