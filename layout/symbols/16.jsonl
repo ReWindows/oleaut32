@@ -1,13 +1,13 @@
-{"/rva":127760,"/size":16,"/vaddr":6442578704,"@id":"?QueryInterface@CRecordInfo@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":491792,"/size":48,"/vaddr":6442942736,"@id":"?UM112@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500912,"/size":48,"/vaddr":6442951856,"@id":"?UM285@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":502400,"/size":48,"/vaddr":6442953344,"@id":"?UM313@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530384,"/size":48,"/vaddr":6442981328,"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":127776,"/size":16,"/vaddr":6442578720,"@id":"?QueryInterface@CRecordInfo@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":491824,"/size":48,"/vaddr":6442942768,"@id":"?UM112@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500944,"/size":48,"/vaddr":6442951888,"@id":"?UM285@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":502432,"/size":48,"/vaddr":6442953376,"@id":"?UM313@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530416,"/size":48,"/vaddr":6442981360,"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":674280,"/size":0,"/vaddr":6443125224,"@id":"IID_IRpcChannelBuffer"}
-{"/rva":126120,"/size":0,"/vaddr":6442577064,"@id":"__acrt_thread_detach"}
+{"/rva":126136,"/size":0,"/vaddr":6442577080,"@id":"__acrt_thread_detach"}
 {"/rva":782392,"/size":0,"/vaddr":6443233336,"@id":"__imp_GetActiveObjectExt"}
 {"/rva":617864,"/size":0,"/vaddr":6443068808,"@id":"__imp_RpcRaiseException"}
 {"/rva":782576,"/size":0,"/vaddr":6443233520,"@id":"__imp_STGMEDIUM_UserSizeExt"}
-{"/procedure_size":24,"/rva":128463,"/size":24,"/vaddr":6442579407,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
-{"/procedure_size":29,"/rva":554217,"/size":29,"/vaddr":6443005161,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"}
-{"/procedure_size":26,"/rva":436544,"/size":26,"/vaddr":6442887488,"@id":"`TryInvokeCall'::`1'::fin$0"}
+{"/procedure_size":24,"/rva":128479,"/size":24,"/vaddr":6442579423,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/procedure_size":29,"/rva":554249,"/size":29,"/vaddr":6443005193,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"}
+{"/procedure_size":26,"/rva":436560,"/size":26,"/vaddr":6442887504,"@id":"`TryInvokeCall'::`1'::fin$0"}
