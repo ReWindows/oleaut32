@@ -1,18 +1,18 @@
-{"/rva":124616,"/size":56,"/vaddr":6442575560,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":684448,"/size":0,"/vaddr":6443135392,"@id":"??_C@_0BG@HONLDILG@_IPerPropertyBrowsing?$AA@"}
-{"/rva":693392,"/size":0,"/vaddr":6443144336,"@id":"??_R2type_info@@8"}
-{"/rva":209044,"/size":48,"/vaddr":6442659988,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
-{"/rva":113200,"/size":0,"/vaddr":6442564144,"@id":"?LockServer@CStubRecordInfoCF@@UEAAJH@Z"}
-{"/rva":532704,"/size":48,"/vaddr":6442983648,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":560688,"/size":48,"/vaddr":6443011632,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":561504,"/size":48,"/vaddr":6443012448,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":762036,"/size":0,"/vaddr":6443212980,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
-{"/rva":362004,"/size":468,"/vaddr":6442812948,"@id":"BRECORD_UserSize"}
-{"/rva":131392,"/size":16,"/vaddr":6442582336,"@id":"ObjectStublessClient15"}
-{"/rva":367184,"/size":0,"/vaddr":6442818128,"@id":"VarBoolFromI2"}
-{"/rva":381408,"/size":160,"/vaddr":6442832352,"@id":"VariantTimeToDosDateTime"}
-{"/rva":647888,"/size":0,"/vaddr":6443098832,"@id":"__imp_InitOnceComplete"}
-{"/rva":649376,"/size":0,"/vaddr":6443100320,"@id":"__scrt_stdio_legacy_msvcrt_compatibility"}
-{"/procedure_size":40,"/rva":579835,"/size":40,"/vaddr":6443030779,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
-{"/procedure_size":40,"/rva":579835,"/size":40,"/vaddr":6443030779,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
-{"/rva":766984,"/size":0,"/vaddr":6443217928,"@id":"g_pWNetGetConnection"}
+{"/rva":124792,"/size":56,"/vaddr":6442575736,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/rva":688592,"/size":0,"/vaddr":6443139536,"@id":"??_C@_0BG@HONLDILG@_IPerPropertyBrowsing?$AA@"}
+{"/rva":697536,"/size":0,"/vaddr":6443148480,"@id":"??_R2type_info@@8"}
+{"/rva":209876,"/size":48,"/vaddr":6442660820,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
+{"/rva":113376,"/size":0,"/vaddr":6442564320,"@id":"?LockServer@CStubRecordInfoCF@@UEAAJH@Z"}
+{"/rva":533536,"/size":48,"/vaddr":6442984480,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":561520,"/size":48,"/vaddr":6443012464,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":562336,"/size":48,"/vaddr":6443013280,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":766132,"/size":0,"/vaddr":6443217076,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":362836,"/size":468,"/vaddr":6442813780,"@id":"BRECORD_UserSize"}
+{"/rva":131568,"/size":16,"/vaddr":6442582512,"@id":"ObjectStublessClient15"}
+{"/rva":368016,"/size":0,"/vaddr":6442818960,"@id":"VarBoolFromI2"}
+{"/rva":382240,"/size":160,"/vaddr":6442833184,"@id":"VariantTimeToDosDateTime"}
+{"/rva":652032,"/size":0,"/vaddr":6443102976,"@id":"__imp_InitOnceComplete"}
+{"/rva":653520,"/size":0,"/vaddr":6443104464,"@id":"__scrt_stdio_legacy_msvcrt_compatibility"}
+{"/procedure_size":40,"/rva":580667,"/size":40,"/vaddr":6443031611,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/procedure_size":40,"/rva":580667,"/size":40,"/vaddr":6443031611,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/rva":771080,"/size":0,"/vaddr":6443222024,"@id":"g_pWNetGetConnection"}
