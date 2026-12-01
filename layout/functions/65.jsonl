@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":345988,"/size":132,"@id":"??$EnsureCoalescedTimerSRUM@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVFeatureStateManager@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539348,"/size":60,"@id":"??1CPSupErrProxImpl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539364,"/size":60,"@id":"??1CPSupErrProxImpl@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317524,"/size":140,"@id":"?DeleteFuncDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532032,"/size":64,"@id":"?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600256,"/size":64,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609984,"/size":64,"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617088,"/size":64,"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642400,"/size":96,"@id":"ITypeComp_RemoteBindType_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532048,"/size":64,"@id":"?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600272,"/size":64,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610000,"/size":64,"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617104,"/size":64,"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642416,"/size":96,"@id":"ITypeComp_RemoteBindType_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288176,"/size":32,"@id":"VarDecFromUI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318128,"/size":32,"@id":"VarUI8FromI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318960,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

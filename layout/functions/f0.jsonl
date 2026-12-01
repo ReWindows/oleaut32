@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":249556,"/size":76,"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335632,"/size":68,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568448,"/size":64,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571968,"/size":64,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578560,"/size":64,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596032,"/size":64,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597120,"/size":64,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617728,"/size":64,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625344,"/size":64,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568464,"/size":64,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571984,"/size":64,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578576,"/size":64,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596048,"/size":64,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597136,"/size":64,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617744,"/size":64,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625360,"/size":64,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98848,"/size":808,"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275520,"/size":16,"@id":"LPSAFEARRAY_UserMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55024,"/size":352,"@id":"VarBstrFromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452744,"/size":232,"@id":"_mbsrchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452760,"/size":232,"@id":"_mbsrchr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5888,"/size":89,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
