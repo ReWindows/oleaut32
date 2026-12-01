@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":120880,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496208,"/size":48,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504032,"/size":48,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505760,"/size":48,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513152,"/size":48,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112788,"/size":247,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120512,"/size":32,"@id":"DispCheckICall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99680,"/size":44,"@id":"TlbIndexOfParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124020,"/size":84,"@id":"__DllMainCRTStartup$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558229,"/size":27,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120112,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495360,"/size":48,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503184,"/size":48,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504912,"/size":48,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512304,"/size":48,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112020,"/size":247,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119744,"/size":32,"@id":"DispCheckICall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98912,"/size":44,"@id":"TlbIndexOfParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123236,"/size":84,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557381,"/size":27,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
