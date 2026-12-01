@@ -1,21 +1,21 @@
-{"/rva":392628,"/size":176,"/vaddr":6442843572,"@id":"??1DYN_TYPEROOT@@IEAA@XZ"}
-{"/rva":681056,"/size":0,"/vaddr":6443132000,"@id":"??_7GenericTypeLibOLE@@6BICreateTypeLib@@@"}
-{"/rva":68048,"/size":148,"/vaddr":6442518992,"@id":"?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z"}
-{"/rva":537184,"/size":80,"/vaddr":6442988128,"@id":"?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
-{"/rva":397968,"/size":464,"/vaddr":6442848912,"@id":"?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
-{"/rva":452832,"/size":2484,"/vaddr":6442903776,"@id":"?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
-{"/rva":407120,"/size":256,"/vaddr":6442858064,"@id":"?Read@DYN_TYPEROOT@@MEAAJXZ"}
-{"/rva":373120,"/size":0,"/vaddr":6442824064,"@id":"?SetElementTimes@GTLibStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z"}
-{"/rva":338016,"/size":40,"/vaddr":6442788960,"@id":"?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z"}
-{"/rva":601600,"/size":64,"/vaddr":6443052544,"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":603456,"/size":64,"/vaddr":6443054400,"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":610432,"/size":64,"/vaddr":6443061376,"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":650336,"/size":64,"/vaddr":6443101280,"@id":"IPersistMemory_Save_Proxy"}
-{"/rva":248020,"/size":140,"/vaddr":6442698964,"@id":"LoadRegTypeLibIsolated"}
-{"/rva":194128,"/size":160,"/vaddr":6442645072,"@id":"VarDecCmp"}
-{"/rva":480240,"/size":32,"/vaddr":6442931184,"@id":"VarR8FromI4"}
-{"/rva":714304,"/size":0,"/vaddr":6443165248,"@id":"__imp__o__cexit"}
-{"/rva":317596,"/size":56,"/vaddr":6442768540,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/rva":820080,"/size":0,"/vaddr":6443271024,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
-{"/procedure_size":59,"/rva":654272,"/size":59,"/vaddr":6443105216,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":27,"/rva":654352,"/size":27,"/vaddr":6443105296,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":394532,"/size":176,"/vaddr":6442845476,"@id":"??1DYN_TYPEROOT@@IEAA@XZ"}
+{"/rva":681152,"/size":0,"/vaddr":6443132096,"@id":"??_7GenericTypeLibOLE@@6BICreateTypeLib@@@"}
+{"/rva":102416,"/size":148,"/vaddr":6442553360,"@id":"?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z"}
+{"/rva":539328,"/size":80,"/vaddr":6442990272,"@id":"?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
+{"/rva":399872,"/size":464,"/vaddr":6442850816,"@id":"?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
+{"/rva":454736,"/size":2484,"/vaddr":6442905680,"@id":"?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/rva":409024,"/size":256,"/vaddr":6442859968,"@id":"?Read@DYN_TYPEROOT@@MEAAJXZ"}
+{"/rva":375024,"/size":0,"/vaddr":6442825968,"@id":"?SetElementTimes@GTLibStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z"}
+{"/rva":353904,"/size":40,"/vaddr":6442804848,"@id":"?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z"}
+{"/rva":603744,"/size":64,"/vaddr":6443054688,"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":605600,"/size":64,"/vaddr":6443056544,"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":612576,"/size":64,"/vaddr":6443063520,"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":652480,"/size":64,"/vaddr":6443103424,"@id":"IPersistMemory_Save_Proxy"}
+{"/rva":247268,"/size":140,"/vaddr":6442698212,"@id":"LoadRegTypeLibIsolated"}
+{"/rva":186512,"/size":160,"/vaddr":6442637456,"@id":"VarDecCmp"}
+{"/rva":482384,"/size":32,"/vaddr":6442933328,"@id":"VarR8FromI4"}
+{"/rva":714272,"/size":0,"/vaddr":6443165216,"@id":"__imp__o__cexit"}
+{"/rva":317692,"/size":56,"/vaddr":6442768636,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/rva":824248,"/size":0,"/vaddr":6443275192,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/procedure_size":59,"/rva":656416,"/size":59,"/vaddr":6443107360,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":27,"/rva":656496,"/size":27,"/vaddr":6443107440,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

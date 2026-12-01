@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":343120,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?7???$EnsureCoalescedTimer@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@AEA_NPEAVFeatureStateManager@23@@Z@SA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507568,"/size":432,"@id":"?CanWeRemoteIt@@YAJPEAUITypeInfo@@PEAPEAU1@PEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462560,"/size":128,"@id":"?GetVarIndexOfMemId@CTypeInfo2@@UEAAJJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520336,"/size":32,"@id":"?Release@CPDDispImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512400,"/size":16,"@id":"?Release@CStubUniv@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567488,"/size":64,"@id":"?UM1003@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569344,"/size":64,"@id":"?UM108@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576384,"/size":64,"@id":"?UM208@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584576,"/size":64,"@id":"?UM324@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602624,"/size":64,"@id":"?UM579@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613952,"/size":64,"@id":"?UM738@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278720,"/size":176,"@id":"VarDecFromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56048,"/size":48,"@id":"VariantChangeType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323029,"/size":18,"@id":"__imp_load_CLIPFORMAT_UserMarshalExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318304,"/size":220,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324672,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?7???$EnsureCoalescedTimer@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@AEA_NPEAVFeatureStateManager@23@@Z@SA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509712,"/size":432,"@id":"?CanWeRemoteIt@@YAJPEAUITypeInfo@@PEAPEAU1@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464704,"/size":128,"@id":"?GetVarIndexOfMemId@CTypeInfo2@@UEAAJJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522480,"/size":32,"@id":"?Release@CPDDispImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514544,"/size":16,"@id":"?Release@CStubUniv@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569632,"/size":64,"@id":"?UM1003@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571488,"/size":64,"@id":"?UM108@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578528,"/size":64,"@id":"?UM208@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586720,"/size":64,"@id":"?UM324@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604768,"/size":64,"@id":"?UM579@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616096,"/size":64,"@id":"?UM738@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277360,"/size":176,"@id":"VarDecFromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90416,"/size":48,"@id":"VariantChangeType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323125,"/size":18,"@id":"__imp_load_CLIPFORMAT_UserMarshalExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318400,"/size":220,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5888,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
