@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544108,"/size":116,"@id":"??A?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAAEAHAEBQEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138048,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484080,"/size":48,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":48,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493632,"/size":48,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501024,"/size":48,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116724,"/size":247,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137776,"/size":32,"@id":"DispCheckICall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98072,"/size":56,"@id":"TlbIndexOfParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132000,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545515,"/size":27,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546662,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134604,"/size":84,"@id":"sscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544092,"/size":116,"@id":"??A?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAAEAHAEBQEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138240,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484064,"/size":48,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491888,"/size":48,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493616,"/size":48,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501008,"/size":48,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116916,"/size":247,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137968,"/size":32,"@id":"DispCheckICall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98264,"/size":56,"@id":"TlbIndexOfParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132192,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545499,"/size":27,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546646,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134796,"/size":84,"@id":"sscanf_s"}

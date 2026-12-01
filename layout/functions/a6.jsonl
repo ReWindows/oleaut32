@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":306528,"/size":276,"@id":"?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306512,"/size":276,"@id":"?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33860,"/size":156,"@id":"?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59728,"/size":138,"@id":"?Destroy@CTypeInfo2@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239816,"/size":392,"@id":"?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312256,"/size":336,"@id":"?GetFuncCustDataInternal@CTypeInfo2@@QEAAJIKIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243072,"/size":816,"@id":"?GetTypeAttr@GEN_DTINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112288,"/size":351,"@id":"?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365556,"/size":60,"@id":"?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138400,"/size":16,"@id":"?Release@STL_TYPEINFO@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254944,"/size":96,"@id":"?SetModified@STL_TYPEINFO@@QEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485664,"/size":48,"@id":"?UM183@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493008,"/size":48,"@id":"?UM322@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499920,"/size":48,"@id":"?UM452@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502752,"/size":48,"@id":"?UM505@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510432,"/size":48,"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519504,"/size":48,"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331312,"/size":488,"@id":"VarRound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129940,"/size":16,"@id":"__local_stdio_printf_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545819,"/size":27,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239800,"/size":392,"@id":"?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312240,"/size":336,"@id":"?GetFuncCustDataInternal@CTypeInfo2@@QEAAJIKIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243056,"/size":816,"@id":"?GetTypeAttr@GEN_DTINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112480,"/size":351,"@id":"?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365540,"/size":60,"@id":"?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138592,"/size":16,"@id":"?Release@STL_TYPEINFO@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254928,"/size":96,"@id":"?SetModified@STL_TYPEINFO@@QEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485648,"/size":48,"@id":"?UM183@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492992,"/size":48,"@id":"?UM322@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499904,"/size":48,"@id":"?UM452@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502736,"/size":48,"@id":"?UM505@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510416,"/size":48,"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519488,"/size":48,"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331296,"/size":488,"@id":"VarRound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130132,"/size":16,"@id":"__local_stdio_printf_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545803,"/size":27,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0"}
