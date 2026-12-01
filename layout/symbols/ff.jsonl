@@ -1,0 +1,14 @@
+{"/rva":475552,"/size":0,"/vaddr":6442926496,"@id":"?CountRefs@CStubTypeInfo@@UEAAKXZ"}
+{"/rva":331788,"/size":64,"/vaddr":6442782732,"@id":"?DeleteVarDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
+{"/rva":209152,"/size":96,"/vaddr":6442660096,"@id":"?Read@GTLibStream@@UEAAJPEAXKPEAK@Z"}
+{"/rva":471952,"/size":112,"/vaddr":6442922896,"@id":"?Release@CPTLibUnkImpl@@UEAAKXZ"}
+{"/rva":225052,"/size":192,"/vaddr":6442675996,"@id":"?TraverseHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@PEAEI@Z"}
+{"/rva":539280,"/size":48,"/vaddr":6442990224,"@id":"?UM858@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":542736,"/size":48,"/vaddr":6442993680,"@id":"?UM922@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":355716,"/size":228,"/vaddr":6442806660,"@id":"BRECORD_UserFree"}
+{"/procedure_size":150,"/rva":20828,"/size":150,"/vaddr":6442471772,"@id":"BstrFromRgbData"}
+{"/rva":13552,"/size":32,"/vaddr":6442464496,"@id":"DispGetIDsOfNames"}
+{"/rva":115164,"/size":0,"/vaddr":6442566108,"@id":"IsGetActiveObjectExtPresent"}
+{"/rva":350432,"/size":112,"/vaddr":6442801376,"@id":"VarDecCmpR8"}
+{"/rva":686992,"/size":0,"/vaddr":6443137936,"@id":"__real@c1e0000000000000"}
+{"/rva":631832,"/size":0,"/vaddr":6443082776,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}

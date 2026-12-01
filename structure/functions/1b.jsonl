@@ -1,0 +1,12 @@
+{"@id":"?CacheFuncDescs@CProxUniv@@QEAAJPEAUITypeInfo@@@Z","symbol_ids":["?CacheFuncDescs@CProxUniv@@QEAAJPEAUITypeInfo@@@Z"]}
+{"@id":"?DeleteImplType@CTypeInfo2@@UEAAJI@Z","symbol_ids":["?DeleteImplType@CTypeInfo2@@UEAAJI@Z"]}
+{"@id":"?GetTimeStamp@@YAXPEAG@Z","symbol_ids":["?GetTimeStamp@@YAXPEAG@Z"]}
+{"@id":"?GetVtableSize@CVtableSizeCache@@SAJAEBU_GUID@@PEAK@Z","symbol_ids":["?GetVtableSize@CVtableSizeCache@@SAJAEBU_GUID@@PEAK@Z"]}
+{"@id":"?IsIIDSupported@CStubEnumVARIANT@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z","symbol_ids":["?IsIIDSupported@CStubEnumVARIANT@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"]}
+{"@id":"?SetName@GenericTypeLibOLE@@UEAAJPEAG@Z","symbol_ids":["?SetName@GenericTypeLibOLE@@UEAAJPEAG@Z"]}
+{"@id":"?UM14@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM14@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?WriteTypeId@GenericTypeLibOLE@@QEAAJPEAVSTREAM@@PEAUITypeInfo@@@Z","symbol_ids":["?WriteTypeId@GenericTypeLibOLE@@QEAAJPEAVSTREAM@@PEAUITypeInfo@@@Z"]}
+{"@id":"ITypeInfo_GetContainingTypeLib_Proxy","symbol_ids":["ITypeInfo_GetContainingTypeLib_Proxy"]}
+{"@id":"STGMEDIUM_UserFree","symbol_ids":["STGMEDIUM_UserFree"]}
+{"@id":"VarR8FromI8","symbol_ids":["VarR8FromI8"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buynode<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::catch$10","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buynode<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::catch$10"]}

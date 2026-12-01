@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":329664,"/size":136,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525408,"/size":48,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530352,"/size":48,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535968,"/size":48,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538320,"/size":48,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546336,"/size":48,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546624,"/size":48,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377472,"/size":64,"@id":"GetAltMonthNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368272,"/size":16,"@id":"VarUI4FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115248,"/size":139,"@id":"__imp_load_ReadStorageProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118704,"/size":12,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}

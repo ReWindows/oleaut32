@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":69456,"/size":260,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518640,"/size":48,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443864,"/size":372,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373440,"/size":16,"@id":"CreateStdDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576196,"/size":156,"@id":"ITypeLib_GetLibAttr_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117072,"/size":16,"@id":"IUnknown_Release_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364736,"/size":64,"@id":"VarI1FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14224,"/size":64,"@id":"VarR4FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368064,"/size":80,"@id":"VarUI4FromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112344,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}

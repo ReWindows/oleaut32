@@ -1,0 +1,21 @@
+{"/rva":560620,"/size":0,"/vaddr":6443011564,"@id":"??$_Insert_hint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@1@AEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
+{"/rva":670912,"/size":0,"/vaddr":6443121856,"@id":"??_C@_0BM@KNAMCPGI@IOleInPlaceObjectWindowless@"}
+{"/rva":99056,"/size":0,"/vaddr":6442550000,"@id":"?AddRef@CStubTypeInfo@@UEAAKXZ"}
+{"/rva":494128,"/size":88,"/vaddr":6442945072,"@id":"?Connect@CStubTypeComp@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":466068,"/size":140,"/vaddr":6442917012,"@id":"?Create@CProxTypeLib@@SAPEAUIUnknown@@PEAU2@H@Z"}
+{"/rva":381884,"/size":468,"/vaddr":6442832828,"@id":"?DispUDT@@YAHPEAUITypeInfo@@@Z"}
+{"/rva":258788,"/size":192,"/vaddr":6442709732,"@id":"?GetDynTypeBindOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAVDYN_TYPEBIND@@PEAI@Z"}
+{"/rva":209344,"/size":64,"/vaddr":6442660288,"@id":"?Release@GTLibStream@@UEAAKXZ"}
+{"/rva":242688,"/size":96,"/vaddr":6442693632,"@id":"?SetVersion@GEN_DTINFO@@UEAAJGG@Z"}
+{"/rva":510192,"/size":48,"/vaddr":6442961136,"@id":"?UM311@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":519936,"/size":48,"/vaddr":6442970880,"@id":"?UM495@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":537600,"/size":48,"/vaddr":6442988544,"@id":"?UM826@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":541680,"/size":48,"/vaddr":6442992624,"@id":"?UM902@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":544896,"/size":48,"/vaddr":6442995840,"@id":"?UM963@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":745864,"/size":0,"/vaddr":6443196808,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
+{"/rva":648248,"/size":0,"/vaddr":6443099192,"@id":"CLSID_COMCatalog"}
+{"/rva":647400,"/size":0,"/vaddr":6443098344,"@id":"IID_ISupportErrorInfo"}
+{"/rva":569168,"/size":128,"/vaddr":6443020112,"@id":"ITypeInfo_RemoteGetDllEntry_Thunk"}
+{"/rva":366656,"/size":32,"/vaddr":6442817600,"@id":"VarR4FromI8"}
+{"/procedure_size":40,"/rva":561194,"/size":40,"/vaddr":6443012138,"@id":"`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::_Insert_hint<std::pair<void * const,int> &,std::_Tree_node<std::pair<void * const,int>,void *> *>'::`1'::catch$43"}
+{"/rva":630392,"/size":0,"/vaddr":6443081336,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

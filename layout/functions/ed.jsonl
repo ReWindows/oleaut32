@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":438048,"/size":96,"@id":"?Connect@CPriv@CProxUniv@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248396,"/size":96,"@id":"?Init@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSHEAP_MGR@@PEAVNAMMGR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502032,"/size":48,"@id":"?UM157@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502416,"/size":48,"@id":"?UM164@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508320,"/size":48,"@id":"?UM276@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516288,"/size":48,"@id":"?UM426@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517968,"/size":48,"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568048,"/size":48,"@id":"IAdviseSinkEx_RemoteOnSave_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87952,"/size":140,"@id":"VarR8FromDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562766,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":59352,"/size":111,"@id":"??1CStubWrapper@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379712,"/size":64,"@id":"?AddRef@CRecordInfo@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438992,"/size":76,"@id":"?Disconnect@CStubUniv@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8348,"/size":51,"@id":"?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391344,"/size":64,"@id":"?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280352,"/size":104,"@id":"?SizeofConstVal@TYPE_DATA@@QEAAIPEAVVAR_DEFN@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27400,"/size":168,"@id":"?TypeLibUnloaded@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517728,"/size":48,"@id":"?UM453@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525504,"/size":48,"@id":"?UM59@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541920,"/size":48,"@id":"?UM907@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264256,"/size":328,"@id":"?UpdateDocStrings@TYPE_DATA@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397648,"/size":1952,"@id":"GetRecordInfoFromTypeInfo"}

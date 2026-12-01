@@ -1,0 +1,9 @@
+{"@id":"?AddRef@CStdDisp@@UEAAKXZ","symbol_ids":["?AddRef@CStdDisp@@UEAAKXZ"]}
+{"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z","CProxyWrapper::Connect"]}
+{"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetDllEntry@CStubTypeInfo@@QEAAJXZ"]}
+{"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z","symbol_ids":["?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"]}
+{"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ","symbol_ids":["?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"]}
+{"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM787@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z","symbol_ids":["?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"]}
+{"@id":"SysReAllocStringLen","symbol_ids":["SysReAllocStringLen"]}
+{"@id":"VarUI8FromR8","symbol_ids":["VarUI8FromR8"]}

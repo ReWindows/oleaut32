@@ -1,0 +1,13 @@
+{"/rva":378908,"/size":168,"/vaddr":6442829852,"@id":"??0CRecordInfo@@QEAA@XZ"}
+{"/rva":228432,"/size":576,"/vaddr":6442679376,"@id":"?AddRefTypeInfo@GEN_DTINFO@@UEAAJPEAUITypeInfo@@PEAK@Z"}
+{"/rva":547256,"/size":472,"/vaddr":6442998200,"@id":"?BstrRead@@YAJPEAUIStream@@PEAPEAGW4tagSYSKIND@@@Z"}
+{"/rva":476144,"/size":48,"/vaddr":6442927088,"@id":"?IsIIDSupported@CStubDisp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":506160,"/size":48,"/vaddr":6442957104,"@id":"?UM235@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526416,"/size":48,"/vaddr":6442977360,"@id":"?UM616@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531408,"/size":48,"/vaddr":6442982352,"@id":"?UM70@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":680782,"/size":0,"/vaddr":6443131726,"@id":"?bFirstSerByte@DYN_TYPEROOT@@1EB"}
+{"/rva":647384,"/size":0,"/vaddr":6443098328,"@id":"CLSID_RecordInfo"}
+{"/rva":670648,"/size":0,"/vaddr":6443121592,"@id":"IID_IOleUndoUnit"}
+{"/rva":335200,"/size":672,"/vaddr":6442786144,"@id":"VarNeg"}
+{"/rva":727204,"/size":0,"/vaddr":6443178148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
+{"/rva":739156,"/size":0,"/vaddr":6443190100,"@id":"__isa_enabled"}

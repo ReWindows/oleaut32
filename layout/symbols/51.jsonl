@@ -1,0 +1,17 @@
+{"/rva":99472,"/size":16,"/vaddr":6442550416,"@id":"?GetAlignment@DYN_TYPEBIND@@UEAAGXZ"}
+{"/rva":235104,"/size":640,"/vaddr":6442686048,"@id":"?GetRefTypeInfo@GEN_DTINFO@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":293580,"/size":544,"/vaddr":6442744524,"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ"}
+{"/rva":298336,"/size":68,"/vaddr":6442749280,"@id":"?Realloc@HEAP@@QEAAJK@Z"}
+{"/rva":99008,"/size":0,"/vaddr":6442549952,"@id":"?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z"}
+{"/rva":506208,"/size":48,"/vaddr":6442957152,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529680,"/size":48,"/vaddr":6442980624,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":187968,"/size":1548,"/vaddr":6442638912,"@id":"?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
+{"/rva":647744,"/size":0,"/vaddr":6443098688,"@id":"CLSID_PSDispatch"}
+{"/rva":107440,"/size":36,"/vaddr":6442558384,"@id":"SafeArraySetIID"}
+{"/rva":350688,"/size":48,"/vaddr":6442801632,"@id":"VarCyAdd"}
+{"/rva":591136,"/size":0,"/vaddr":6443042080,"@id":"_ITypeLibStubVtbl"}
+{"/rva":632512,"/size":0,"/vaddr":6443083456,"@id":"__guard_check_icall_fptr"}
+{"/rva":631568,"/size":0,"/vaddr":6443082512,"@id":"__imp_fmod"}
+{"/rva":115909,"/size":18,"/vaddr":6442566853,"@id":"__imp_load_STGMEDIUM_UserSizeExt"}
+{"/rva":114654,"/size":0,"/vaddr":6442565598,"@id":"_cexit"}
+{"/rva":630776,"/size":0,"/vaddr":6443081720,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

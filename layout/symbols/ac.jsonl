@@ -1,0 +1,16 @@
+{"/rva":680784,"/size":0,"/vaddr":6443131728,"@id":"??_C@_1CA@CEHAACHN@?$AAM?$AAS?$AA?9?$AAD?$AAY?$AAN?$AA_?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD@"}
+{"/rva":330188,"/size":356,"/vaddr":6442781132,"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z"}
+{"/rva":475728,"/size":76,"/vaddr":6442926672,"@id":"?Disconnect@CStubTypeLib@@UEAAXXZ"}
+{"/rva":307760,"/size":96,"/vaddr":6442758704,"@id":"?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
+{"/rva":384496,"/size":80,"/vaddr":6442835440,"@id":"?GetName@CRecordInfo@@UEAAJPEAPEAG@Z"}
+{"/rva":34096,"/size":0,"/vaddr":6442485040,"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/rva":263644,"/size":104,"/vaddr":6442714588,"@id":"?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z"}
+{"/rva":500928,"/size":48,"/vaddr":6442951872,"@id":"?UM136@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501168,"/size":48,"/vaddr":6442952112,"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":670752,"/size":0,"/vaddr":6443121696,"@id":"IID_IPicture2"}
+{"/rva":547088,"/size":112,"/vaddr":6442998032,"@id":"UnivInvoke"}
+{"/rva":368352,"/size":144,"/vaddr":6442819296,"@id":"VarUI4FromStr"}
+{"/rva":601088,"/size":0,"/vaddr":6443052032,"@id":"_IPropertyPageSiteStubVtbl"}
+{"/rva":737312,"/size":0,"/vaddr":6443188256,"@id":"_ITypeInfo2ProxyVtbl"}
+{"/rva":630104,"/size":0,"/vaddr":6443081048,"@id":"__imp_CreateProxyFromTypeInfo"}
+{"/rva":631104,"/size":0,"/vaddr":6443082048,"@id":"__imp_RegQueryInfoKeyA"}

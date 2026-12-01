@@ -1,0 +1,17 @@
+{"/rva":29456,"/size":0,"/vaddr":6442480400,"@id":"??0SafeBuffer@@QEAA@PEAKPEAE@Z"}
+{"/rva":669400,"/size":0,"/vaddr":6443120344,"@id":"??_C@_0BF@LCBEKDOG@IPersistPropertyBag2@"}
+{"/rva":680396,"/size":0,"/vaddr":6443131340,"@id":"??_C@_15PCEAIKAA@?$AA?4?$AA?2@"}
+{"/rva":58436,"/size":0,"/vaddr":6442509380,"@id":"?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z"}
+{"/rva":566496,"/size":32,"/vaddr":6443017440,"@id":"?EnumConnections@GEN_CONNECTIONPOINT@@UEAAJPEAPEAUIEnumConnections@@@Z"}
+{"/rva":118400,"/size":16,"/vaddr":6442569344,"@id":"?Release@CTypeInfo2@@W7EAAKXZ"}
+{"/rva":504336,"/size":48,"/vaddr":6442955280,"@id":"?UM200@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":510144,"/size":48,"/vaddr":6442961088,"@id":"?UM310@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":523584,"/size":48,"/vaddr":6442974528,"@id":"?UM563@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":524496,"/size":48,"/vaddr":6442975440,"@id":"?UM580@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":742920,"/size":0,"/vaddr":6443193864,"@id":"?g_OletmgrCriticalSection@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":115164,"/size":0,"/vaddr":6442566108,"@id":"IsOleIconToCursorExtPresent"}
+{"/rva":465904,"/size":48,"/vaddr":6442916848,"@id":"TypedescReadOrWrite"}
+{"/rva":114820,"/size":12,"/vaddr":6442565764,"@id":"__C_specific_handler"}
+{"/rva":589904,"/size":0,"/vaddr":6443040848,"@id":"__IPerPropertyBrowsingStubVtbl"}
+{"/rva":686816,"/size":0,"/vaddr":6443137760,"@id":"__real@00000000"}
+{"/rva":112144,"/size":64,"/vaddr":6442563088,"@id":"__scrt_acquire_startup_lock"}

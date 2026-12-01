@@ -1,0 +1,16 @@
+{"@id":"?Disconnect@CPDProxImpl@@UEAAXXZ","symbol_ids":["?Disconnect@CPDProxImpl@@UEAAXXZ"]}
+{"@id":"?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z","symbol_ids":["?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"]}
+{"@id":"?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","CStubWrapper::QueryInterface"]}
+{"@id":"?UM212@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM212@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM257@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM257@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM416@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM416@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM862@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM862@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z","symbol_ids":["?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"]}
+{"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z","symbol_ids":["?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z","?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@2@@Z"]}
+{"@id":"CLEANLOCALSTORAGE_UserSize","symbol_ids":["CLEANLOCALSTORAGE_UserSize"]}
+{"@id":"MemFree","symbol_ids":["MemFree"]}
+{"@id":"NdrProxyForwardingFunction6","symbol_ids":["NdrProxyForwardingFunction6"]}
+{"@id":"VarR4FromStr","symbol_ids":["VarR4FromStr"]}
+{"@id":"VarSub","symbol_ids":["VarSub"]}
+{"@id":"__imp_load_OleIconToCursorExt","symbol_ids":["__imp_load_OleIconToCursorExt"]}
+{"@id":"_onexit","symbol_ids":["_onexit"]}

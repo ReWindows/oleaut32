@@ -1,0 +1,15 @@
+{"/rva":656536,"/size":0,"/vaddr":6443107480,"@id":"??_C@_0BN@OLFGALEM@Buffer?5pointer?5out?5of?5bounds@"}
+{"/rva":669448,"/size":0,"/vaddr":6443120392,"@id":"??_C@_0L@NOFDMCOE@_IErrorLog@"}
+{"/rva":490256,"/size":772,"/vaddr":6442941200,"@id":"?GetDocumentation@CStubTypeLib@@QEAAJK@Z"}
+{"/rva":99264,"/size":0,"/vaddr":6442550208,"@id":"?MarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/rva":99264,"/size":0,"/vaddr":6442550208,"@id":"?Revert@CStreamOnBuffer@@UEAAJXZ"}
+{"/rva":311840,"/size":576,"/vaddr":6442762784,"@id":"?SetFuncAndParamNames@CTypeInfo2@@UEAAJIPEAPEAGI@Z"}
+{"/rva":519216,"/size":48,"/vaddr":6442970160,"@id":"?UM481@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":540960,"/size":48,"/vaddr":6442991904,"@id":"?UM88@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":622,"/rva":77752,"/size":622,"/vaddr":6442528696,"@id":"GetOffsetOfResource"}
+{"/procedure_size":26,"/rva":118991,"/size":26,"/vaddr":6442569935,"@id":"LPSAFEARRAY_UserUnmarshal64$fin$0"}
+{"/procedure_size":53,"/rva":97564,"/size":53,"/vaddr":6442548508,"@id":"RefCountMap<void *>::~RefCountMap<void *>"}
+{"/rva":738528,"/size":0,"/vaddr":6443189472,"@id":"_IPersistStreamInitStubVtbl"}
+{"/rva":631576,"/size":0,"/vaddr":6443082520,"@id":"__imp_iswspace"}
+{"/rva":115405,"/size":18,"/vaddr":6442566349,"@id":"__imp_load_MonikerLoadTypeLib"}
+{"/rva":586064,"/size":0,"/vaddr":6443037008,"@id":"_load_config_used"}

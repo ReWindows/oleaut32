@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":98784,"/size":16,"@id":"?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310336,"/size":192,"@id":"?GetVarCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411636,"/size":88,"@id":"?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251916,"/size":324,"@id":"?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493024,"/size":76,"@id":"?Release@CStubTypeLib@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262812,"/size":428,"@id":"?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529728,"/size":48,"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544128,"/size":48,"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563176,"/size":97,"@id":"?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113068,"/size":52,"@id":"__scrt_uninitialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111580,"/size":113,"@id":"capture_previous_context"}

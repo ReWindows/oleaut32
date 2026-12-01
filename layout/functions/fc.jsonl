@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":484916,"/size":196,"@id":"?GetImplTypeFlags@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77752,"/size":622,"@id":"?GetOffsetOfResource@@YAJHPEADHPEAU_IMAGE_DOS_HEADER@@PEAJ2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562448,"/size":277,"@id":"?Increment@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAJPEAUtagSAFEARRAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248492,"/size":220,"@id":"?Read@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288076,"/size":56,"@id":"?ReleaseTable@DYN_BINDNAME_TABLE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536832,"/size":48,"@id":"?UM811@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14624,"/size":656,"@id":"VARIANT_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419936,"/size":272,"@id":"VarCyFromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365632,"/size":16,"@id":"VarI4FromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344288,"/size":192,"@id":"VarR8Pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368496,"/size":32,"@id":"VarUI8FromCy"}

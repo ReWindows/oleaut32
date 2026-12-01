@@ -1,0 +1,13 @@
+{"/rva":97564,"/size":0,"/vaddr":6442548508,"@id":"??1?$RefCountMap@PEAX@@QEAA@XZ"}
+{"/rva":381136,"/size":88,"/vaddr":6442832080,"@id":"?CanPack@?$LinearCookieSegManager@$0BN@@@AEAAHAEAK0@Z"}
+{"/rva":475728,"/size":0,"/vaddr":6442926672,"@id":"?Disconnect@CStubTypeInfo@@UEAAXXZ"}
+{"/rva":453048,"/size":56,"/vaddr":6442903992,"@id":"?DoReleaseDanglingParamDesc@@YAXPEAUtagPARAMDESC@@@Z"}
+{"/rva":260844,"/size":300,"/vaddr":6442711788,"@id":"?GetTypeInfoOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAUITypeInfo@@PEAI@Z"}
+{"/rva":118544,"/size":16,"/vaddr":6442569488,"@id":"?Release@CRecordInfo@@WBA@EAAKXZ"}
+{"/rva":493100,"/size":152,"/vaddr":6442944044,"@id":"?SysKind@CStubTypeLib@@QEAAJXZ"}
+{"/rva":519360,"/size":48,"/vaddr":6442970304,"@id":"?UM484@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531744,"/size":48,"/vaddr":6442982688,"@id":"?UM716@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":326272,"/size":180,"/vaddr":6442777216,"@id":"?UpdateNameBindingInfo@CTypeLib2@@QEAAXKPEAUNameEntry@@@Z"}
+{"/rva":670008,"/size":0,"/vaddr":6443120952,"@id":"IID_IPropertyPage2"}
+{"/rva":288816,"/size":228,"/vaddr":6442739760,"@id":"_mbschr"}
+{"/procedure_size":216,"/rva":97924,"/size":216,"/vaddr":6442548868,"@id":"wil::details::GetModuleInformation"}

@@ -1,0 +1,9 @@
+{"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z","symbol_ids":["?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"]}
+{"@id":"?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z","symbol_ids":["?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z","GetTypeLibPathFromRegistry"]}
+{"@id":"?Release@CStubTypeInfo@@UEAAKXZ","symbol_ids":["?Release@CStubTypeInfo@@UEAAKXZ"]}
+{"@id":"?UM234@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM234@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM265@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM527@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM527@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z","symbol_ids":["?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z","VerifyIsExeOrTlb"]}
+{"@id":"IQuickActivate_QuickActivate_Proxy","symbol_ids":["IQuickActivate_QuickActivate_Proxy"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$43","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$43","`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::_Insert_hint<std::pair<void * const,int> &,std::_Tree_node<std::pair<void * const,int>,void *> *>'::`1'::catch$43"]}

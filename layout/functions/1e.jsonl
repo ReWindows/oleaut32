@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":446880,"/size":64,"@id":"?Disconnect@CPDProxImpl@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453256,"/size":148,"@id":"?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97200,"/size":82,"@id":"?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504960,"/size":48,"@id":"?UM212@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507312,"/size":48,"@id":"?UM257@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515760,"/size":48,"@id":"?UM416@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539520,"/size":48,"@id":"?UM862@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243232,"/size":272,"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563512,"/size":712,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99712,"/size":16,"@id":"CLEANLOCALSTORAGE_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70956,"/size":124,"@id":"MemFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116656,"/size":16,"@id":"NdrProxyForwardingFunction6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13360,"/size":140,"@id":"VarR4FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344480,"/size":2316,"@id":"VarSub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115819,"/size":18,"@id":"__imp_load_OleIconToCursorExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113120,"/size":88,"@id":"_onexit"}

@@ -1,0 +1,11 @@
+{"/rva":437172,"/size":76,"/vaddr":6442888116,"@id":"??_GCStreamOnBuffer@@QEAAPEAXI@Z"}
+{"/rva":100048,"/size":0,"/vaddr":6442550992,"@id":"?DebugServerQueryInterface@CStubEnumVARIANT@@UEAAJPEAPEAX@Z"}
+{"/rva":99104,"/size":0,"/vaddr":6442550048,"@id":"?LayOut@STL_TYPEINFO@@UEAAJXZ"}
+{"/rva":480720,"/size":80,"/vaddr":6442931664,"@id":"?Release@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":186736,"/size":144,"/vaddr":6442637680,"@id":"?SetLcid@GenericTypeLibOLE@@UEAAJK@Z"}
+{"/rva":504240,"/size":48,"/vaddr":6442955184,"@id":"?UM199@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507696,"/size":48,"/vaddr":6442958640,"@id":"?UM264@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526560,"/size":48,"/vaddr":6442977504,"@id":"?UM619@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":541296,"/size":48,"/vaddr":6442992240,"@id":"?UM896@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":200404,"/size":2052,"/vaddr":6442651348,"@id":"RegisterTypeLib_Impl"}
+{"/procedure_size":149,"/rva":104444,"/size":149,"/vaddr":6442555388,"@id":"SafeGetLocaleInfo"}

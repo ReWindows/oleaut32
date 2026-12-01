@@ -1,0 +1,10 @@
+{"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","symbol_ids":["??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","RefCountMap<tagSAFEARRAY *>::~RefCountMap<tagSAFEARRAY *>"]}
+{"@id":"?InitProcessData@@YAJXZ","symbol_ids":["?InitProcessData@@YAJXZ","InitProcessData"]}
+{"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"]}
+{"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ","symbol_ids":["?Release@CStdDispUnkImpl@@UEAAKXZ"]}
+{"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM149@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM21@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM927@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"ObjectStublessClient29","symbol_ids":["ObjectStublessClient29"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buyheadnode'::`1'::catch$11","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buyheadnode'::`1'::catch$11"]}

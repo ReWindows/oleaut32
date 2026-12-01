@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":560128,"/size":78,"@id":"??$_Buynode@AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAUtagSAFEARRAY@@@2@V?$tuple@$$V@2@@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAUtagSAFEARRAY@@@1@$$QEAV?$tuple@$$V@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319916,"/size":500,"@id":"?FindAllNamesSlowly@CTypeLib2@@QEAAJPEAGKKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476192,"/size":96,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372160,"/size":48,"@id":"?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443164,"/size":96,"@id":"?ReleasePSFunctionOutArgs@@YAJPEAUIStream@@HW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352216,"/size":532,"@id":"?ScaleResult@@YAHPEAKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187276,"/size":312,"@id":"?TypeInfoFromCompressedTypeId@GenericTypeLibOLE@@QEAAJPEAGPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506256,"/size":48,"@id":"?UM237@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518400,"/size":48,"@id":"?UM466@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521424,"/size":48,"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533232,"/size":48,"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27900,"/size":60,"@id":"ErrStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569104,"/size":64,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16688,"/size":1056,"@id":"LPSAFEARRAY_Marshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334080,"/size":128,"@id":"VarCyRound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116243,"/size":29,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}

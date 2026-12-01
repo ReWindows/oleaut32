@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":438268,"/size":440,"@id":"?Create@CProxUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278508,"/size":388,"@id":"?FreeFuncDefn@TYPE_DATA@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436908,"/size":40,"@id":"?IsValidDate@@YAJN@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311328,"/size":208,"@id":"?SetAlignment@CTypeInfo2@@UEAAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506496,"/size":48,"@id":"?UM241@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525984,"/size":48,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536304,"/size":48,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46080,"/size":720,"@id":"DispCallFunc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336880,"/size":156,"@id":"GetValuePropOfDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210068,"/size":60,"@id":"MemZalloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367776,"/size":32,"@id":"VarUI2FromI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115621,"/size":18,"@id":"__imp_load_OleCreateFontIndirectExt"}

@@ -1,0 +1,15 @@
+{"@id":"?GetFuncDefnForDoc@TYPE_DATA@@QEAAII@Z","symbol_ids":["?GetFuncDefnForDoc@TYPE_DATA@@QEAAII@Z"]}
+{"@id":"?GetImplTypeCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?GetImplTypeCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
+{"@id":"?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z"]}
+{"@id":"?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ","symbol_ids":["?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ"]}
+{"@id":"?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z","symbol_ids":["?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z"]}
+{"@id":"?StrOfHlnam@NAMMGR@@QEBAJIPEADI@Z","symbol_ids":["?StrOfHlnam@NAMMGR@@QEBAJIPEADI@Z"]}
+{"@id":"?UM120@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM120@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM251@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM251@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM468@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM468@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM49@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM49@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM869@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM869@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"RegisterTypeLib","symbol_ids":["RegisterTypeLib"]}
+{"@id":"UInt64x64To128","symbol_ids":["UInt64x64To128"]}
+{"@id":"UnRegisterTypeLib_Impl","symbol_ids":["UnRegisterTypeLib_Impl"]}
+{"@id":"VarI4FromDate","symbol_ids":["VarI4FromDate"]}

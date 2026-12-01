@@ -1,0 +1,23 @@
+{"/rva":29360,"/size":0,"/vaddr":6442480304,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
+{"/rva":585392,"/size":0,"/vaddr":6443036336,"@id":"??_7CStubUniv@@6BIReleaseMarshalBuffers@@@"}
+{"/rva":495152,"/size":176,"/vaddr":6442946096,"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/rva":98148,"/size":0,"/vaddr":6442549092,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":499536,"/size":48,"/vaddr":6442950480,"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":506352,"/size":48,"/vaddr":6442957296,"@id":"?UM239@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":510480,"/size":48,"/vaddr":6442961424,"@id":"?UM317@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511728,"/size":48,"/vaddr":6442962672,"@id":"?UM340@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516768,"/size":48,"/vaddr":6442967712,"@id":"?UM435@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518160,"/size":48,"/vaddr":6442969104,"@id":"?UM461@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":564340,"/size":84,"/vaddr":6443015284,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"}
+{"/rva":674916,"/size":0,"/vaddr":6443125860,"@id":"?rcbTYPEDESC@CTypeLib2@@2QBEB"}
+{"/rva":647488,"/size":0,"/vaddr":6443098432,"@id":"IID_ICreateTypeInfo"}
+{"/rva":348368,"/size":240,"/vaddr":6442799312,"@id":"VarImp"}
+{"/rva":363744,"/size":0,"/vaddr":6442814688,"@id":"VarR8FromBool"}
+{"/rva":367664,"/size":80,"/vaddr":6442818608,"@id":"VarUI2FromDisp"}
+{"/rva":727004,"/size":0,"/vaddr":6443177948,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-winrt-string-l1-1-0"}
+{"/rva":591360,"/size":0,"/vaddr":6443042304,"@id":"__IPropertyBagStubVtbl"}
+{"/rva":631280,"/size":0,"/vaddr":6443082224,"@id":"__imp_GetSystemDirectoryW"}
+{"/rva":631328,"/size":0,"/vaddr":6443082272,"@id":"__imp_Wow64DisableWow64FsRedirection"}
+{"/rva":115837,"/size":18,"/vaddr":6442566781,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}
+{"/rva":686976,"/size":0,"/vaddr":6443137920,"@id":"__real@c060100000000000"}
+{"/procedure_size":27,"/rva":562778,"/size":27,"/vaddr":6443013722,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$12"}

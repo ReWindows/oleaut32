@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":219568,"/size":140,"@id":"?BindTypeDefnStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99248,"/size":16,"@id":"?GetTypeInfo@GENPROJ_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476288,"/size":76,"@id":"?Release@CStubDisp@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118416,"/size":16,"@id":"?Release@CTypeInfo2@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510720,"/size":48,"@id":"?UM321@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538512,"/size":48,"@id":"?UM843@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360224,"/size":16,"@id":"LPSAFEARRAY_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364320,"/size":64,"@id":"VarDateFromUI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365776,"/size":32,"@id":"VarI4FromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94400,"/size":144,"@id":"VarR8FromStr"}
