@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130688,"/size":16,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233420,"/size":212,"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461760,"/size":88,"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126704,"/size":16,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233036,"/size":212,"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461184,"/size":88,"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6416,"/size":82,"@id":"?Div96By32@@YAKPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118852,"/size":131,"@id":"?InitializeUserCalendars@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308776,"/size":204,"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523968,"/size":64,"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534912,"/size":64,"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544704,"/size":64,"@id":"?UM516@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511056,"/size":28,"@id":"CStdStubBuffer2_Release"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374428,"/size":148,"@id":"ConvUI8FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441488,"/size":288,"@id":"VarFormatCurrency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435296,"/size":48,"@id":"VarR4FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131412,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593805,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114868,"/size":131,"@id":"?InitializeUserCalendars@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308392,"/size":204,"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523392,"/size":64,"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534336,"/size":64,"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544128,"/size":64,"@id":"?UM516@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510480,"/size":28,"@id":"CStdStubBuffer2_Release"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373852,"/size":148,"@id":"ConvUI8FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440912,"/size":288,"@id":"VarFormatCurrency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434720,"/size":48,"@id":"VarR4FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127431,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593229,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$20"}
