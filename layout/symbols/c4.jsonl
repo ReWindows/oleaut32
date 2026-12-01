@@ -7,9 +7,9 @@
 {"/rva":497040,"/size":48,"/vaddr":6442947984,"@id":"?UM119@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":527856,"/size":48,"/vaddr":6442978800,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":542544,"/size":48,"/vaddr":6442993488,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":101712,"/size":0,"/vaddr":6442552656,"@id":"?__global_delete@@YAXPEAX_K@Z"}
+{"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"?__global_delete@@YAXPEAX_K@Z"}
 {"/rva":7908,"/size":0,"/vaddr":6442458852,"@id":"?allocate@?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@_K@Z"}
 {"/rva":568416,"/size":48,"/vaddr":6443019360,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
-{"/rva":119424,"/size":16,"/vaddr":6442570368,"@id":"NdrProxyForwardingFunction4"}
+{"/rva":120384,"/size":16,"/vaddr":6442571328,"@id":"NdrProxyForwardingFunction4"}
 {"/rva":399824,"/size":48,"/vaddr":6442850768,"@id":"SafeArrayGetIID"}
 {"/rva":627448,"/size":0,"/vaddr":6443078392,"@id":"__imp_atoi"}

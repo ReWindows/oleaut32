@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":532752,"/size":48,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534672,"/size":48,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188516,"/size":284,"@id":"LoadTypeLib1LockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119728,"/size":16,"@id":"NdrOleFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122113,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120688,"/size":16,"@id":"NdrOleFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123073,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20"}

@@ -8,4 +8,4 @@
 {"/rva":519696,"/size":48,"/vaddr":6442970640,"@id":"?UM546@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":626280,"/size":0,"/vaddr":6443077224,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":626208,"/size":0,"/vaddr":6443077152,"@id":"__imp_StringFromGUID2"}
-{"/procedure_size":131,"/rva":113092,"/size":131,"/vaddr":6442564036,"@id":"dllmain_crt_process_detach"}
+{"/procedure_size":131,"/rva":114052,"/size":131,"/vaddr":6442564996,"@id":"dllmain_crt_process_detach"}

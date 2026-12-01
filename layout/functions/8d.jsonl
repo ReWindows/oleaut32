@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516816,"/size":48,"@id":"?UM492@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289168,"/size":144,"@id":"ClearCustData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397536,"/size":96,"@id":"HWND_UserMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119344,"/size":16,"@id":"ObjectStublessClient7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120304,"/size":16,"@id":"ObjectStublessClient7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402064,"/size":128,"@id":"VarI2FromDec"}

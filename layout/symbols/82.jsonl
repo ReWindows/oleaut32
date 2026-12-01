@@ -1,6 +1,6 @@
 {"/rva":247292,"/size":548,"/vaddr":6442698236,"@id":"?BindIdDefn@DYN_TYPEBIND@@QEAAJHKIW4ACCESS@@PEAVEXBIND@@@Z"}
 {"/rva":217584,"/size":472,"/vaddr":6442668528,"@id":"?BuildHuffmanTree@DOCSTR_MGR@@AEAAJPEAPEAUWORD_ENTRY@@PEAJPEAI@Z"}
-{"/rva":101712,"/size":0,"/vaddr":6442552656,"@id":"?DebugServerRelease@CStubTypeLib@@UEAAXPEAX@Z"}
+{"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"?DebugServerRelease@CStubTypeLib@@UEAAXPEAX@Z"}
 {"/rva":205568,"/size":208,"/vaddr":6442656512,"@id":"?OpenStream@GTLibStorage@@UEAAJPEBGPEAXKKPEAPEAUIStream@@@Z"}
 {"/rva":80492,"/size":0,"/vaddr":6442531436,"@id":"?OpenTypeLibKey@@YAJPEBGGGHPEAUTLIBKEY@@PEAG2@Z"}
 {"/rva":503904,"/size":48,"/vaddr":6442954848,"@id":"?UM249@@YAJPEAVCProxUniv@@ZZ"}
@@ -16,6 +16,6 @@
 {"/rva":566448,"/size":48,"/vaddr":6443017392,"@id":"ITypeInfo_RemoteGetFuncDesc_Thunk"}
 {"/rva":397968,"/size":80,"/vaddr":6442848912,"@id":"OleIconToCursor"}
 {"/rva":362624,"/size":0,"/vaddr":6442813568,"@id":"VarI4FromUI2"}
-{"/rva":119836,"/size":0,"/vaddr":6442570780,"@id":"__acrt_thread_attach"}
+{"/rva":120796,"/size":0,"/vaddr":6442571740,"@id":"__acrt_thread_attach"}
 {"/rva":628024,"/size":0,"/vaddr":6443078968,"@id":"__imp_CStdStubBuffer_IsIIDSupported"}
 {"/rva":582920,"/size":0,"/vaddr":6443033864,"@id":"_dcomoc_ProxyVtblList"}

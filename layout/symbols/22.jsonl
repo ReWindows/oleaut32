@@ -12,7 +12,7 @@
 {"/rva":741792,"/size":0,"/vaddr":6443192736,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":663248,"/size":0,"/vaddr":6443114192,"@id":"IID_IOleInPlaceSiteEx"}
 {"/rva":573376,"/size":64,"/vaddr":6443024320,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
-{"/rva":117836,"/size":0,"/vaddr":6442568780,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
+{"/rva":118796,"/size":0,"/vaddr":6442569740,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
 {"/rva":15888,"/size":224,"/vaddr":6442466832,"@id":"SafeArrayAllocDescriptorEx"}
 {"/rva":362704,"/size":0,"/vaddr":6442813648,"@id":"VarI8FromBool"}
 {"/rva":597776,"/size":0,"/vaddr":6443048720,"@id":"_IConnectionPointContainerStubVtbl"}
@@ -20,5 +20,5 @@
 {"/rva":593744,"/size":0,"/vaddr":6443044688,"@id":"_IOleParentUndoUnitProxyVtbl"}
 {"/rva":626600,"/size":0,"/vaddr":6443077544,"@id":"__imp_FormatMessageW"}
 {"/rva":782624,"/size":0,"/vaddr":6443233568,"@id":"__imp_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
-{"/rva":119836,"/size":0,"/vaddr":6442570780,"@id":"__scrt_stub_for_acrt_thread_attach"}
-{"/rva":117290,"/size":0,"/vaddr":6442568234,"@id":"__stdio_common_vsscanf"}
+{"/rva":120796,"/size":0,"/vaddr":6442571740,"@id":"__scrt_stub_for_acrt_thread_attach"}
+{"/rva":118250,"/size":0,"/vaddr":6442569194,"@id":"__stdio_common_vsscanf"}

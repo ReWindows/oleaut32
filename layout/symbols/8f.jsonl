@@ -1,13 +1,13 @@
 {"/rva":581648,"/size":0,"/vaddr":6443032592,"@id":"??_7CStubTypeLib@@6B@"}
 {"/rva":383512,"/size":176,"/vaddr":6442834456,"@id":"?Lookup@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"}
-{"/rva":100640,"/size":0,"/vaddr":6442551584,"@id":"?ReleaseVarDesc@CTypeInfo2@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/rva":101600,"/size":0,"/vaddr":6442552544,"@id":"?ReleaseVarDesc@CTypeInfo2@@UEAAXPEAUtagVARDESC@@@Z"}
 {"/rva":497568,"/size":48,"/vaddr":6442948512,"@id":"?UM129@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":508368,"/size":48,"/vaddr":6442959312,"@id":"?UM333@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":513408,"/size":48,"/vaddr":6442964352,"@id":"?UM428@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":542592,"/size":48,"/vaddr":6442993536,"@id":"?UM976@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":117836,"/size":0,"/vaddr":6442568780,"@id":"IsReadStoragePropertiesPresent"}
-{"/rva":117836,"/size":0,"/vaddr":6442568780,"@id":"IsRevokeActiveObjectExtPresent"}
-{"/rva":119488,"/size":16,"/vaddr":6442570432,"@id":"NdrProxyForwardingFunction10"}
+{"/rva":118796,"/size":0,"/vaddr":6442569740,"@id":"IsReadStoragePropertiesPresent"}
+{"/rva":118796,"/size":0,"/vaddr":6442569740,"@id":"IsRevokeActiveObjectExtPresent"}
+{"/rva":120448,"/size":16,"/vaddr":6442571392,"@id":"NdrProxyForwardingFunction10"}
 {"/rva":373248,"/size":96,"/vaddr":6442824192,"@id":"RegisterActiveObject"}
 {"/rva":401312,"/size":48,"/vaddr":6442852256,"@id":"VarDecFromCy"}
 {"/rva":597888,"/size":0,"/vaddr":6443048832,"@id":"_IProvideClassInfoStubVtbl"}

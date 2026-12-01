@@ -10,4 +10,4 @@
 {"/rva":374592,"/size":64,"/vaddr":6442825536,"@id":"GetAltMonthNames"}
 {"/rva":663008,"/size":0,"/vaddr":6443113952,"@id":"IID_IFontDisp"}
 {"/rva":365376,"/size":16,"/vaddr":6442816320,"@id":"VarUI4FromR4"}
-{"/rva":117920,"/size":139,"/vaddr":6442568864,"@id":"__imp_load_ReadStorageProperties"}
+{"/rva":118880,"/size":139,"/vaddr":6442569824,"@id":"__imp_load_ReadStorageProperties"}

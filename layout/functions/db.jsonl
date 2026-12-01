@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172124,"/size":132,"@id":"?CreateHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274740,"/size":92,"@id":"?DefnSize@TYPE_DEFN@@QEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219348,"/size":124,"@id":"?GetNthBit@DOCSTR_MGR@@AEAA?AW4_HCODE@@IPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101616,"/size":16,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102576,"/size":16,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447104,"/size":64,"@id":"?Release@CPDUnkImpl@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222064,"/size":96,"@id":"?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474748,"/size":128,"@id":"?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}

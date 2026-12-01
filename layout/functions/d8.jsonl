@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212852,"/size":140,"@id":"??1GENPROJ_TYPEBIND@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175448,"/size":204,"@id":"?GetDstrMgr@GenericTypeLibOLE@@QEAAJPEAPEAVDOCSTR_MGR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222484,"/size":348,"@id":"?Open@DOCFILE_STREAM@@SAJPEAPEAUIStorage@@0HPEAGW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121552,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122512,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276584,"/size":152,"@id":"?ReleaseDllentrydefn@TYPE_DATA@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499344,"/size":48,"@id":"?UM162@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513840,"/size":48,"@id":"?UM436@@YAJPEAVCProxUniv@@ZZ"}

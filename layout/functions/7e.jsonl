@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510672,"/size":48,"@id":"?UM377@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517920,"/size":48,"@id":"?UM512@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519696,"/size":48,"@id":"?UM546@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113092,"/size":131,"@id":"dllmain_crt_process_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114052,"/size":131,"@id":"dllmain_crt_process_detach"}

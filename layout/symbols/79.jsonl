@@ -7,13 +7,13 @@
 {"/rva":200224,"/size":196,"/vaddr":6442651168,"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"}
 {"/rva":267016,"/size":428,"/vaddr":6442717960,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
 {"/rva":310976,"/size":288,"/vaddr":6442761920,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
-{"/rva":101792,"/size":0,"/vaddr":6442552736,"@id":"?SetSize@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@@Z"}
+{"/rva":102752,"/size":0,"/vaddr":6442553696,"@id":"?SetSize@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@@Z"}
 {"/rva":512736,"/size":48,"/vaddr":6442963680,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":523200,"/size":48,"/vaddr":6442974144,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":526320,"/size":48,"/vaddr":6442977264,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":532800,"/size":48,"/vaddr":6442983744,"@id":"?UM792@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":676264,"/size":0,"/vaddr":6443127208,"@id":"?g_rgcb32BitAlignment@@3QBDB"}
-{"/procedure_size":38,"/rva":97952,"/size":38,"/vaddr":6442548896,"@id":"CStubRecordInfoCF::QueryInterface"}
+{"/procedure_size":38,"/rva":98912,"/size":38,"/vaddr":6442549856,"@id":"CStubRecordInfoCF::QueryInterface"}
 {"/rva":358040,"/size":100,"/vaddr":6442808984,"@id":"DispAlloc"}
 {"/rva":651368,"/size":0,"/vaddr":6443102312,"@id":"IID_IStream"}
 {"/procedure_size":464,"/rva":94216,"/size":464,"/vaddr":6442545160,"@id":"InitProcessData"}
@@ -22,4 +22,4 @@
 {"/rva":358672,"/size":80,"/vaddr":6442809616,"@id":"VarBoolFromDisp"}
 {"/rva":782336,"/size":0,"/vaddr":6443233280,"@id":"__imp_ReadStorageProperties"}
 {"/rva":628200,"/size":0,"/vaddr":6443079144,"@id":"__imp_WdtpInterfacePointer_UserSize64"}
-{"/procedure_size":37,"/rva":122070,"/size":37,"/vaddr":6442573014,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$7"}
+{"/procedure_size":37,"/rva":123030,"/size":37,"/vaddr":6442573974,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$7"}

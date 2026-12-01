@@ -5,7 +5,7 @@
 {"/rva":221840,"/size":160,"/vaddr":6442672784,"@id":"?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z"}
 {"/rva":248048,"/size":44,"/vaddr":6442698992,"@id":"?GetTypeInfo@DYN_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z"}
 {"/rva":471008,"/size":16,"/vaddr":6442921952,"@id":"?QueryInterface@CPTCompProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":101824,"/size":32,"/vaddr":6442552768,"@id":"?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z"}
+{"/rva":102784,"/size":32,"/vaddr":6442553728,"@id":"?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z"}
 {"/rva":500832,"/size":48,"/vaddr":6442951776,"@id":"?UM190@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":500928,"/size":48,"/vaddr":6442951872,"@id":"?UM192@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501648,"/size":48,"/vaddr":6442952592,"@id":"?UM206@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,10 +15,10 @@
 {"/rva":48560,"/size":240,"/vaddr":6442499504,"@id":"SysAllocString"}
 {"/rva":358944,"/size":960,"/vaddr":6442809888,"@id":"VarBstrFromCy"}
 {"/rva":598336,"/size":0,"/vaddr":6443049280,"@id":"_IOleParentUndoUnitStubVtbl"}
-{"/rva":723292,"/size":0,"/vaddr":6443174236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":723276,"/size":0,"/vaddr":6443174220,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":627856,"/size":0,"/vaddr":6443078800,"@id":"__imp_ObjectStublessClient12"}
 {"/rva":627648,"/size":0,"/vaddr":6443078592,"@id":"__imp__errno"}
 {"/rva":627320,"/size":0,"/vaddr":6443078264,"@id":"__imp__o__itoa_s"}
-{"/rva":115232,"/size":80,"/vaddr":6442566176,"@id":"__scrt_initialize_crt"}
+{"/rva":116192,"/size":80,"/vaddr":6442567136,"@id":"__scrt_initialize_crt"}
 {"/procedure_size":25,"/rva":4992,"/size":25,"/vaddr":6442455936,"@id":"`dynamic initializer for 'BstrRefCounts''"}
-{"/rva":710072,"/size":0,"/vaddr":6443161016,"@id":"ext-ms-win-ole32-oleautomation-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":710056,"/size":0,"/vaddr":6443161000,"@id":"ext-ms-win-ole32-oleautomation-l1-1-0_NULL_THUNK_DATA_DLN"}

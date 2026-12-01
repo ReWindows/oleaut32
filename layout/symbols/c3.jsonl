@@ -16,4 +16,4 @@
 {"/rva":48352,"/size":208,"/vaddr":6442499296,"@id":"SysAllocStringLen"}
 {"/rva":628296,"/size":0,"/vaddr":6443079240,"@id":"__imp_CStdStubBuffer_DebugServerQueryInterface"}
 {"/rva":626496,"/size":0,"/vaddr":6443077440,"@id":"__imp__lread"}
-{"/rva":117362,"/size":0,"/vaddr":6442568306,"@id":"_execute_onexit_table"}
+{"/rva":118322,"/size":0,"/vaddr":6442569266,"@id":"_execute_onexit_table"}

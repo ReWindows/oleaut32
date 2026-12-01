@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540816,"/size":48,"@id":"?UM942@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212692,"/size":160,"@id":"?Write@BLK_MGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48352,"/size":208,"@id":"SysAllocStringLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117362,"/size":12,"@id":"_execute_onexit_table"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118322,"/size":12,"@id":"_execute_onexit_table"}

@@ -1,10 +1,10 @@
 {"/rva":662520,"/size":0,"/vaddr":6443113464,"@id":"??_C@_0BF@LCBEKDOG@IPersistPropertyBag2?$AA@"}
 {"/rva":224128,"/size":64,"/vaddr":6442675072,"@id":"??_GSTL_TYPEINFO@@MEAAPEAXI@Z"}
-{"/rva":101792,"/size":0,"/vaddr":6442552736,"@id":"?DestroyElement@GTLibStorage@@UEAAJPEBG@Z"}
+{"/rva":102752,"/size":0,"/vaddr":6442553696,"@id":"?DestroyElement@GTLibStorage@@UEAAJPEBG@Z"}
 {"/rva":255524,"/size":224,"/vaddr":6442706468,"@id":"?GetFuncDefnForDoc@TYPE_DATA@@QEAAII@Z"}
 {"/rva":455184,"/size":96,"/vaddr":6442906128,"@id":"?GetImplTypeCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/rva":466560,"/size":320,"/vaddr":6442917504,"@id":"?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z"}
-{"/rva":101808,"/size":0,"/vaddr":6442552752,"@id":"?GetVarDesc@STL_TYPEINFO@@UEAAJIPEAPEAUtagVARDESC@@@Z"}
+{"/rva":102768,"/size":0,"/vaddr":6442553712,"@id":"?GetVarDesc@STL_TYPEINFO@@UEAAJIPEAPEAUtagVARDESC@@@Z"}
 {"/rva":473104,"/size":0,"/vaddr":6442924048,"@id":"?QueryInterface@CStubTypeInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":448912,"/size":208,"/vaddr":6442899856,"@id":"?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ"}
 {"/rva":410472,"/size":312,"/vaddr":6442861416,"@id":"?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z"}
@@ -14,10 +14,10 @@
 {"/rva":515520,"/size":48,"/vaddr":6442966464,"@id":"?UM468@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":517200,"/size":48,"/vaddr":6442968144,"@id":"?UM49@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":536880,"/size":48,"/vaddr":6442987824,"@id":"?UM869@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":35,"/rva":111208,"/size":35,"/vaddr":6442562152,"@id":"CTypeInfo2::TypeChangeEpilog"}
+{"/procedure_size":35,"/rva":112168,"/size":35,"/vaddr":6442563112,"@id":"CTypeInfo2::TypeChangeEpilog"}
 {"/rva":196880,"/size":176,"/vaddr":6442647824,"@id":"RegisterTypeLib"}
 {"/rva":433556,"/size":132,"/vaddr":6442884500,"@id":"UInt64x64To128"}
 {"/rva":189112,"/size":1420,"/vaddr":6442640056,"@id":"UnRegisterTypeLib_Impl"}
 {"/rva":362368,"/size":16,"/vaddr":6442813312,"@id":"VarI4FromDate"}
-{"/rva":118752,"/size":0,"/vaddr":6442569696,"@id":"__tailMerge_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
-{"/rva":711128,"/size":0,"/vaddr":6443162072,"@id":"ext-ms-win-ole32-oleautomation-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":119712,"/size":0,"/vaddr":6442570656,"@id":"__tailMerge_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
+{"/rva":711112,"/size":0,"/vaddr":6443162056,"@id":"ext-ms-win-ole32-oleautomation-l1-1-0_NULL_THUNK_DATA_DLB"}

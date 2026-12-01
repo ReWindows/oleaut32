@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":573376,"/size":64,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15888,"/size":224,"@id":"SafeArrayAllocDescriptorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362704,"/size":16,"@id":"VarI8FromBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117290,"/size":12,"@id":"__stdio_common_vsscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118250,"/size":12,"@id":"__stdio_common_vsscanf"}

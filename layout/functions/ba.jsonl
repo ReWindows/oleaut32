@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":499872,"/size":48,"@id":"?UM172@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501936,"/size":48,"@id":"?UM211@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515280,"/size":48,"@id":"?UM463@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99952,"/size":48,"@id":"SafeArrayLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100912,"/size":48,"@id":"SafeArrayLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20896,"/size":48,"@id":"SafeArrayUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6032,"/size":256,"@id":"VarDecRound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117480,"/size":12,"@id":"_o_pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118440,"/size":12,"@id":"_o_pow"}

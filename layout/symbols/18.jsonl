@@ -1,5 +1,5 @@
 {"/rva":604104,"/size":0,"/vaddr":6443055048,"@id":"??_7DYN_TYPEROOT@@6B@"}
-{"/rva":101760,"/size":0,"/vaddr":6442552704,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":102720,"/size":0,"/vaddr":6442553664,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
 {"/rva":465536,"/size":336,"/vaddr":6442916480,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
 {"/rva":83712,"/size":0,"/vaddr":6442534656,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
 {"/rva":508704,"/size":48,"/vaddr":6442959648,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}

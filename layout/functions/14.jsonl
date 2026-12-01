@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519840,"/size":48,"@id":"?UM549@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532368,"/size":48,"@id":"?UM784@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537936,"/size":48,"@id":"?UM889@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97776,"/size":128,"@id":"BSTR_UserMarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101088,"/size":16,"@id":"LoadTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98736,"/size":128,"@id":"BSTR_UserMarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102048,"/size":16,"@id":"LoadTypeLib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94772,"/size":48,"@id":"OaInitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401904,"/size":32,"@id":"VarDecFromUI8"}

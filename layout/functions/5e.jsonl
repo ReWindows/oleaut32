@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59392,"/size":214,"@id":"?GetLibAttr@CTypeLib2@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459024,"/size":372,"@id":"?GetVarIndexOfMemId@CPTITypeInfoImpl@@UEAAJJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177832,"/size":48,"@id":"?InterlockedRestoreRefCnt@@YAHPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102112,"/size":32,"@id":"?SetAlignment@GEN_DTINFO@@UEAAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103072,"/size":32,"@id":"?SetAlignment@GEN_DTINFO@@UEAAJG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507600,"/size":48,"@id":"?UM319@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520128,"/size":48,"@id":"?UM554@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522672,"/size":48,"@id":"?UM601@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":566784,"/size":64,"@id":"ITypeLib2_RemoteGetLibStatistics_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572896,"/size":256,"@id":"ITypeLib_GetDocumentation_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28880,"/size":1888,"@id":"VarParseNumFromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116728,"/size":448,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117688,"/size":448,"@id":"__isa_available_init"}

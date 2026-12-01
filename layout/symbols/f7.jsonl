@@ -10,5 +10,5 @@
 {"/rva":643280,"/size":0,"/vaddr":6443094224,"@id":"CLSID_RecordInfo"}
 {"/rva":663768,"/size":0,"/vaddr":6443114712,"@id":"IID_IOleUndoUnit"}
 {"/rva":331984,"/size":688,"/vaddr":6442782928,"@id":"VarNeg"}
-{"/rva":723092,"/size":0,"/vaddr":6443174036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
+{"/rva":723076,"/size":0,"/vaddr":6443174020,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
 {"/rva":735060,"/size":0,"/vaddr":6443186004,"@id":"__isa_enabled"}

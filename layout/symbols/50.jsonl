@@ -1,6 +1,6 @@
 {"/rva":558600,"/size":0,"/vaddr":6443009544,"@id":"??$_Insert_nohint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
 {"/rva":286004,"/size":120,"/vaddr":6442736948,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
-{"/rva":96864,"/size":0,"/vaddr":6442547808,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
+{"/rva":97824,"/size":0,"/vaddr":6442548768,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
 {"/rva":317584,"/size":176,"/vaddr":6442768528,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
 {"/rva":382368,"/size":448,"/vaddr":6442833312,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
 {"/rva":263444,"/size":112,"/vaddr":6442714388,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
@@ -11,7 +11,7 @@
 {"/rva":533136,"/size":48,"/vaddr":6442984080,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":542064,"/size":48,"/vaddr":6442993008,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":201904,"/size":32,"/vaddr":6442652848,"@id":"OaEnablePerUserTLibRegistration"}
-{"/rva":119376,"/size":16,"/vaddr":6442570320,"@id":"ObjectStublessClient13"}
+{"/rva":120336,"/size":16,"/vaddr":6442571280,"@id":"ObjectStublessClient13"}
 {"/rva":589696,"/size":0,"/vaddr":6443040640,"@id":"_IQuickActivateStubVtbl"}
 {"/rva":627912,"/size":0,"/vaddr":6443078856,"@id":"__imp_ObjectStublessClient27"}
 {"/rva":627688,"/size":0,"/vaddr":6443078632,"@id":"__imp__configure_narrow_argv"}

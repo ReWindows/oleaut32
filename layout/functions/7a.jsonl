@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":389184,"/size":184,"@id":"?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513264,"/size":48,"@id":"?UM425@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517584,"/size":48,"@id":"?UM506@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100416,"/size":12,"@id":"BSTR_UserFree64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101376,"/size":12,"@id":"BSTR_UserFree64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492932,"/size":828,"@id":"OcxDllRegisterServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20944,"/size":56,"@id":"SafeArrayAccessData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361344,"/size":16,"@id":"VarI1FromDate"}

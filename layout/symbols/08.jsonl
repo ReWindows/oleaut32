@@ -14,4 +14,4 @@
 {"/rva":398560,"/size":64,"/vaddr":6442849504,"@id":"OleSavePictureFile"}
 {"/rva":414384,"/size":2256,"/vaddr":6442865328,"@id":"VarDateFromStr"}
 {"/rva":596544,"/size":0,"/vaddr":6443047488,"@id":"_IPerPropertyBrowsingStubVtbl"}
-{"/rva":117588,"/size":104,"/vaddr":6442568532,"@id":"_vsnwprintf"}
+{"/rva":118548,"/size":104,"/vaddr":6442569492,"@id":"_vsnwprintf"}

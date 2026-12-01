@@ -11,6 +11,6 @@
 {"/procedure_size":842,"/rva":69296,"/size":842,"/vaddr":6442520240,"@id":"ElemInfoTable::Read"}
 {"/procedure_size":46,"/rva":24432,"/size":46,"/vaddr":6442475376,"@id":"ISOADIGIT"}
 {"/rva":24484,"/size":76,"/vaddr":6442475428,"@id":"IsThai"}
-{"/rva":722912,"/size":0,"/vaddr":6443173856,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":722896,"/size":0,"/vaddr":6443173840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":782640,"/size":0,"/vaddr":6443233584,"@id":"__imp_SxsOleAut32RedirectTypeLibrary"}
 {"/rva":627560,"/size":0,"/vaddr":6443078504,"@id":"__imp__o_wcsncpy_s"}

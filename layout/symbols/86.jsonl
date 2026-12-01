@@ -1,5 +1,5 @@
 {"/rva":581808,"/size":0,"/vaddr":6443032752,"@id":"??_7CStubSupportErrorInfo@@6B@"}
-{"/rva":114420,"/size":12,"/vaddr":6442565364,"@id":"??_V@YAXPEAX@Z"}
+{"/rva":115380,"/size":12,"/vaddr":6442566324,"@id":"??_V@YAXPEAX@Z"}
 {"/rva":274456,"/size":160,"/vaddr":6442725400,"@id":"?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
 {"/rva":222252,"/size":132,"/vaddr":6442673196,"@id":"?FlushBuffer@DOCFILE_STREAM@@IEAAJXZ"}
 {"/rva":489168,"/size":400,"/vaddr":6442940112,"@id":"?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}

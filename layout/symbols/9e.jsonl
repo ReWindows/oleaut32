@@ -7,6 +7,6 @@
 {"/rva":59184,"/size":144,"/vaddr":6442510128,"@id":"SafeArrayAllocDescriptor"}
 {"/rva":364288,"/size":48,"/vaddr":6442815232,"@id":"VarUI1FromCy"}
 {"/rva":364464,"/size":0,"/vaddr":6442815408,"@id":"VarUI1FromI2"}
-{"/rva":118527,"/size":18,"/vaddr":6442569471,"@id":"__imp_load_HWND_UserUnmarshalExt"}
-{"/procedure_size":109,"/rva":114184,"/size":109,"/vaddr":6442565128,"@id":"capture_current_context"}
+{"/rva":119487,"/size":18,"/vaddr":6442570431,"@id":"__imp_load_HWND_UserUnmarshalExt"}
+{"/procedure_size":109,"/rva":115144,"/size":109,"/vaddr":6442566088,"@id":"capture_current_context"}
 {"/rva":741744,"/size":0,"/vaddr":6443192688,"@id":"g_pfnThrowPlatformException"}

@@ -20,5 +20,5 @@
 {"/rva":626536,"/size":0,"/vaddr":6443077480,"@id":"__imp_GetModuleHandleW"}
 {"/rva":627008,"/size":0,"/vaddr":6443077952,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":627600,"/size":0,"/vaddr":6443078544,"@id":"__imp_strchr"}
-{"/rva":115964,"/size":180,"/vaddr":6442566908,"@id":"__security_init_cookie"}
+{"/rva":116924,"/size":180,"/vaddr":6442567868,"@id":"__security_init_cookie"}
 {"/rva":627032,"/size":0,"/vaddr":6443077976,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

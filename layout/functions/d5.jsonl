@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":530784,"/size":48,"@id":"?UM754@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539328,"/size":48,"@id":"?UM914@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195228,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100832,"/size":32,"@id":"CStdStubBuffer_Release"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101792,"/size":32,"@id":"CStdStubBuffer_Release"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17376,"/size":784,"@id":"LPSAFEARRAY_Size"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118095,"/size":18,"@id":"__imp_load_StdTypesGetClassObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119055,"/size":18,"@id":"__imp_load_StdTypesGetClassObject"}

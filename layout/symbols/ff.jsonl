@@ -9,7 +9,7 @@
 {"/rva":352580,"/size":228,"/vaddr":6442803524,"@id":"BRECORD_UserFree"}
 {"/procedure_size":150,"/rva":83352,"/size":150,"/vaddr":6442534296,"@id":"BstrFromRgbData"}
 {"/rva":14528,"/size":32,"/vaddr":6442465472,"@id":"DispGetIDsOfNames"}
-{"/rva":117836,"/size":0,"/vaddr":6442568780,"@id":"IsGetActiveObjectExtPresent"}
+{"/rva":118796,"/size":0,"/vaddr":6442569740,"@id":"IsGetActiveObjectExtPresent"}
 {"/rva":347248,"/size":112,"/vaddr":6442798192,"@id":"VarDecCmpR8"}
 {"/rva":682848,"/size":0,"/vaddr":6443133792,"@id":"__real@c1e0000000000000"}
 {"/rva":627744,"/size":0,"/vaddr":6443078688,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}

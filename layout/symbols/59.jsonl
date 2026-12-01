@@ -4,7 +4,7 @@
 {"/rva":563748,"/size":108,"/vaddr":6443014692,"@id":"?Init@GEN_CONNECTIONPOINT@@QEAAJPEAVGEN_CPCONTAINER@@AEBU_GUID@@@Z"}
 {"/rva":325944,"/size":132,"/vaddr":6442776888,"@id":"?InitGuidTable@CTypeLib2@@QEAAJXZ"}
 {"/rva":562164,"/size":184,"/vaddr":6443013108,"@id":"?IsUserHiveOK@@YAJPEAXPEAH@Z"}
-{"/rva":106912,"/size":0,"/vaddr":6442557856,"@id":"?SafeGetLocaleInfoPooled@@YAJPEAUtagDATEINFO@@KPEAPEAGPEAH@Z"}
+{"/rva":107872,"/size":0,"/vaddr":6442558816,"@id":"?SafeGetLocaleInfoPooled@@YAJPEAUtagDATEINFO@@KPEAPEAGPEAH@Z"}
 {"/rva":502080,"/size":48,"/vaddr":6442953024,"@id":"?UM214@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":513360,"/size":48,"/vaddr":6442964304,"@id":"?UM427@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":518016,"/size":48,"/vaddr":6442968960,"@id":"?UM514@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,10 +15,10 @@
 {"/rva":362816,"/size":16,"/vaddr":6442813760,"@id":"VarI8FromI1"}
 {"/rva":586816,"/size":0,"/vaddr":6443037760,"@id":"_IEnumVARIANTStubVtbl"}
 {"/rva":598784,"/size":0,"/vaddr":6443049728,"@id":"_IOleUndoManagerStubVtbl"}
-{"/rva":709576,"/size":0,"/vaddr":6443160520,"@id":"_TI2?AVbad_alloc@std@@"}
-{"/rva":723132,"/size":0,"/vaddr":6443174076,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":709560,"/size":0,"/vaddr":6443160504,"@id":"_TI2?AVbad_alloc@std@@"}
+{"/rva":723116,"/size":0,"/vaddr":6443174060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":626120,"/size":0,"/vaddr":6443077064,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":626936,"/size":0,"/vaddr":6443077880,"@id":"__imp_RegEnumValueW"}
-{"/rva":115312,"/size":224,"/vaddr":6442566256,"@id":"__scrt_initialize_onexit_tables"}
-{"/rva":117420,"/size":12,"/vaddr":6442568364,"@id":"_register_onexit_function"}
+{"/rva":116272,"/size":224,"/vaddr":6442567216,"@id":"__scrt_initialize_onexit_tables"}
+{"/rva":118380,"/size":12,"/vaddr":6442569324,"@id":"_register_onexit_function"}
 {"/procedure_size":28,"/rva":7908,"/size":28,"/vaddr":6442458852,"@id":"throwingAllocator<std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> >::allocate"}

@@ -9,11 +9,11 @@
 {"/rva":519840,"/size":48,"/vaddr":6442970784,"@id":"?UM549@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":532368,"/size":48,"/vaddr":6442983312,"@id":"?UM784@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":537936,"/size":48,"/vaddr":6442988880,"@id":"?UM889@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":97776,"/size":128,"/vaddr":6442548720,"@id":"BSTR_UserMarshal64"}
+{"/rva":98736,"/size":128,"/vaddr":6442549680,"@id":"BSTR_UserMarshal64"}
 {"/procedure_size":317,"/rva":62116,"/size":317,"/vaddr":6442513060,"@id":"CreateFileLockBytesOnHFILE"}
 {"/rva":663568,"/size":0,"/vaddr":6443114512,"@id":"IID_IClassFactory2"}
 {"/rva":663480,"/size":0,"/vaddr":6443114424,"@id":"IID_ISpecifyPropertyPages"}
-{"/rva":101088,"/size":16,"/vaddr":6442552032,"@id":"LoadTypeLib"}
+{"/rva":102048,"/size":16,"/vaddr":6442552992,"@id":"LoadTypeLib"}
 {"/rva":94772,"/size":48,"/vaddr":6442545716,"@id":"OaInitializeCriticalSectionAndSpinCount"}
 {"/rva":401904,"/size":32,"/vaddr":6442852848,"@id":"VarDecFromUI8"}
 {"/rva":598672,"/size":0,"/vaddr":6443049616,"@id":"_ISimpleFrameSiteStubVtbl"}

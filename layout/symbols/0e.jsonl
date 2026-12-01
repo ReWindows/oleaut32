@@ -12,4 +12,4 @@
 {"/rva":398880,"/size":96,"/vaddr":6442849824,"@id":"STGMEDIUM_UserUnmarshal"}
 {"/rva":626464,"/size":0,"/vaddr":6443077408,"@id":"__imp_HeapAlloc"}
 {"/rva":626080,"/size":0,"/vaddr":6443077024,"@id":"__imp_IUnknown_AddRef_Proxy"}
-{"/rva":117176,"/size":18,"/vaddr":6442568120,"@id":"__scrt_is_ucrt_dll_in_use"}
+{"/rva":118136,"/size":18,"/vaddr":6442569080,"@id":"__scrt_is_ucrt_dll_in_use"}

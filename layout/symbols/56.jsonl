@@ -1,5 +1,5 @@
 {"/rva":581888,"/size":0,"/vaddr":6443032832,"@id":"??_7exception@std@@6B@"}
-{"/rva":101920,"/size":16,"/vaddr":6442552864,"@id":"?AddRef@GENPROJ_TYPEBIND@@UEAAXXZ"}
+{"/rva":102880,"/size":16,"/vaddr":6442553824,"@id":"?AddRef@GENPROJ_TYPEBIND@@UEAAXXZ"}
 {"/rva":212032,"/size":36,"/vaddr":6442662976,"@id":"?FreeChunk@BLK_MGR@@QEAAXII@Z"}
 {"/rva":248004,"/size":44,"/vaddr":6442698948,"@id":"?GetImplTypeFlags@VAR_DEFN@@QEBAGXZ"}
 {"/rva":307136,"/size":72,"/vaddr":6442758080,"@id":"?Invalidate@CTypeInfo2@@UEAAJXZ"}
@@ -14,6 +14,6 @@
 {"/rva":196124,"/size":184,"/vaddr":6442647068,"@id":"LoadRegTypeLibOfSzGuidLookup_WithSyskind"}
 {"/rva":399952,"/size":16,"/vaddr":6442850896,"@id":"SafeArrayReleaseData"}
 {"/rva":364912,"/size":0,"/vaddr":6442815856,"@id":"VarUI2FromI4"}
-{"/rva":722992,"/size":0,"/vaddr":6443173936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":722976,"/size":0,"/vaddr":6443173920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":682776,"/size":0,"/vaddr":6443133720,"@id":"__real@4341c37937e08000"}
-{"/rva":121280,"/size":16,"/vaddr":6442572224,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":122240,"/size":16,"/vaddr":6442573184,"@id":"_guard_dispatch_icall_nop"}

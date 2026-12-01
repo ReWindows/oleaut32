@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":517632,"/size":48,"@id":"?UM507@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245832,"/size":248,"@id":"?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414052,"/size":332,"@id":"GetImperialEra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119408,"/size":16,"@id":"NdrProxyForwardingFunction13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122512,"/size":5,"@id":"`dynamic atexit destructor for 'BstrRefCounts''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117218,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120368,"/size":16,"@id":"NdrProxyForwardingFunction13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123472,"/size":5,"@id":"`dynamic atexit destructor for 'BstrRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118178,"/size":12,"@id":"memset"}

@@ -4,8 +4,8 @@
 {"/rva":172124,"/size":132,"/vaddr":6442623068,"@id":"?CreateHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"}
 {"/rva":274740,"/size":92,"/vaddr":6442725684,"@id":"?DefnSize@TYPE_DEFN@@QEAAIXZ"}
 {"/rva":219348,"/size":124,"/vaddr":6442670292,"@id":"?GetNthBit@DOCSTR_MGR@@AEAA?AW4_HCODE@@IPEAE@Z"}
-{"/rva":101616,"/size":16,"/vaddr":6442552560,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
-{"/rva":101792,"/size":0,"/vaddr":6442552736,"@id":"?LockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":102576,"/size":16,"/vaddr":6442553520,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
+{"/rva":102752,"/size":0,"/vaddr":6442553696,"@id":"?LockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
 {"/rva":447104,"/size":64,"/vaddr":6442898048,"@id":"?Release@CPDUnkImpl@@UEAAKXZ"}
 {"/rva":222064,"/size":96,"/vaddr":6442673008,"@id":"?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z"}
 {"/rva":474748,"/size":128,"/vaddr":6442925692,"@id":"?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
@@ -22,4 +22,4 @@
 {"/rva":363264,"/size":16,"/vaddr":6442814208,"@id":"VarUI8FromUI2"}
 {"/rva":782552,"/size":0,"/vaddr":6443233496,"@id":"__imp_CLIPFORMAT_UserSizeExt"}
 {"/rva":626048,"/size":0,"/vaddr":6443076992,"@id":"__imp_NdrGetDcomProtocolVersion"}
-{"/rva":119836,"/size":0,"/vaddr":6442570780,"@id":"__vcrt_uninitialize"}
+{"/rva":120796,"/size":0,"/vaddr":6442571740,"@id":"__vcrt_uninitialize"}

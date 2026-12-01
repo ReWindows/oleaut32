@@ -6,7 +6,7 @@
 {"/rva":220124,"/size":624,"/vaddr":6442671068,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
 {"/rva":532512,"/size":48,"/vaddr":6442983456,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":296368,"/size":80,"/vaddr":6442747312,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
-{"/rva":117836,"/size":0,"/vaddr":6442568780,"@id":"IsSTGMEDIUM_UserFreeExtPresent"}
+{"/rva":118796,"/size":0,"/vaddr":6442569740,"@id":"IsSTGMEDIUM_UserFreeExtPresent"}
 {"/rva":50912,"/size":336,"/vaddr":6442501856,"@id":"SysReAllocStringLen"}
 {"/rva":365840,"/size":64,"/vaddr":6442816784,"@id":"VarUI8FromR8"}
 {"/rva":586704,"/size":0,"/vaddr":6443037648,"@id":"_ITypeLib2StubVtbl"}

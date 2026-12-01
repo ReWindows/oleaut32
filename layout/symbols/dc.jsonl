@@ -1,5 +1,5 @@
 {"/rva":672584,"/size":0,"/vaddr":6443123528,"@id":"??_C@_1DE@PJILEKKC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAO?$AAL?$AAE?$AAA?$AAU?$AAT?$AA?$AA@"}
-{"/rva":102608,"/size":0,"/vaddr":6442553552,"@id":"?AddRef@CPSupErrProxImpl@@UEAAKXZ"}
+{"/rva":103568,"/size":0,"/vaddr":6442554512,"@id":"?AddRef@CPSupErrProxImpl@@UEAAKXZ"}
 {"/rva":230096,"/size":448,"/vaddr":6442681040,"@id":"?GetImpMgr@DYN_TYPEROOT@@QEAAJPEAPEAVIMPMGR@@@Z"}
 {"/rva":382048,"/size":208,"/vaddr":6442832992,"@id":"?GrowByChunk@?$LinearCookieSegManager@$0BN@@@AEAAHXZ"}
 {"/rva":182016,"/size":28,"/vaddr":6442632960,"@id":"?ReleaseTLibAttr@GenericTypeLibOLE@@UEAAXPEAUtagTLIBATTR@@@Z"}
@@ -11,4 +11,4 @@
 {"/rva":741752,"/size":0,"/vaddr":6443192696,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/procedure_size":507,"/rva":546376,"/size":507,"/vaddr":6442997320,"@id":"SafeArrayRead"}
 {"/rva":627672,"/size":0,"/vaddr":6443078616,"@id":"__imp__o___std_exception_copy"}
-{"/rva":120999,"/size":12,"/vaddr":6442571943,"@id":"wcscmp"}
+{"/rva":121959,"/size":12,"/vaddr":6442572903,"@id":"wcscmp"}

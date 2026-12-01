@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121632,"/size":16,"@id":"?AddRef@CRecordInfo@@WBI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101584,"/size":32,"@id":"?AddRef@GenericTypeLibOLE@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122592,"/size":16,"@id":"?AddRef@CRecordInfo@@WBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102544,"/size":32,"@id":"?AddRef@GenericTypeLibOLE@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93488,"/size":49,"@id":"?Get@?$RefCountMap@PEAX@@QEAAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267444,"/size":384,"@id":"?GetSizeAlignmentOfHtdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222832,"/size":112,"@id":"?Open@DOCFILE_STREAM@@SAJPEAPEAUIStorage@@0PEAVGenericTypeLibOLE@@IHPEAGW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203088,"/size":60,"@id":"OaBuildVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14976,"/size":48,"@id":"VarDecFromI4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17092,"/size":108,"@id":"disp_gcvt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121047,"/size":25,"@id":"memmove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100428,"/size":212,"@id":"x64toa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122007,"/size":25,"@id":"memmove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101388,"/size":212,"@id":"x64toa"}

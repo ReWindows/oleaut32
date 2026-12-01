@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":239616,"/size":272,"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357024,"/size":64,"@id":"CLEANLOCALSTORAGE_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74172,"/size":68,"@id":"MemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119328,"/size":16,"@id":"NdrProxyForwardingFunction6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120288,"/size":16,"@id":"NdrProxyForwardingFunction6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363648,"/size":144,"@id":"VarR4FromStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341296,"/size":2316,"@id":"VarSub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118491,"/size":18,"@id":"__imp_load_OleIconToCursorExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115792,"/size":88,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119451,"/size":18,"@id":"__imp_load_OleIconToCursorExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116752,"/size":88,"@id":"_onexit"}

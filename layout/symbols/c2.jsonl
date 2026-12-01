@@ -1,4 +1,4 @@
-{"/rva":97556,"/size":60,"/vaddr":6442548500,"@id":"??0?$RefCountMap@PEAG@@QEAA@XZ"}
+{"/rva":98516,"/size":60,"/vaddr":6442549460,"@id":"??0?$RefCountMap@PEAG@@QEAA@XZ"}
 {"/rva":88504,"/size":44,"/vaddr":6442539448,"@id":"??_GCTypeLib2@@QEAAPEAXI@Z"}
 {"/rva":472640,"/size":0,"/vaddr":6442923584,"@id":"?Disconnect@CStubDisp@@UEAAXXZ"}
 {"/rva":212068,"/size":164,"/vaddr":6442663012,"@id":"?HfreechunkOfCbSize@BLK_MGR@@AEAAII@Z"}
@@ -14,11 +14,11 @@
 {"/rva":737388,"/size":0,"/vaddr":6443188332,"@id":"?g_bPerUserNlsCache@@3KA"}
 {"/procedure_size":162,"/rva":69120,"/size":162,"/vaddr":6442520064,"@id":"CTypeLib2::GetSizeOfTypeDescrAdditionalBytes"}
 {"/procedure_size":94,"/rva":90032,"/size":94,"/vaddr":6442540976,"@id":"FileLockBytesMemory::ReadAt"}
-{"/rva":119696,"/size":16,"/vaddr":6442570640,"@id":"ObjectStublessClient25"}
+{"/rva":120656,"/size":16,"/vaddr":6442571600,"@id":"ObjectStublessClient25"}
 {"/rva":362704,"/size":16,"/vaddr":6442813648,"@id":"VarUI8FromBool"}
 {"/rva":628328,"/size":0,"/vaddr":6443079272,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":628000,"/size":0,"/vaddr":6443078944,"@id":"__imp_NdrProxyForwardingFunction13"}
-{"/rva":113672,"/size":104,"/vaddr":6442564616,"@id":"__raise_securityfailure"}
+{"/rva":114632,"/size":104,"/vaddr":6442565576,"@id":"__raise_securityfailure"}
 {"/rva":682696,"/size":0,"/vaddr":6443133640,"@id":"__real@406ff00000000000"}
 {"/procedure_size":12,"/rva":560081,"/size":12,"/vaddr":6443011025,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$0"}
-{"/procedure_size":37,"/rva":121981,"/size":37,"/vaddr":6442572925,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11"}
+{"/procedure_size":37,"/rva":122941,"/size":37,"/vaddr":6442573885,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11"}

@@ -20,9 +20,9 @@
 {"/rva":554752,"/size":152,"/vaddr":6443005696,"@id":"?Win16ScodeFromWin32Scode@@YAJJ@Z"}
 {"/procedure_size":472,"/rva":25504,"/size":472,"/vaddr":6442476448,"@id":"CTypeInfo2::GetTypeAttr"}
 {"/rva":565184,"/size":48,"/vaddr":6443016128,"@id":"IAdviseSinkEx_RemoteOnViewStatusChange_Thunk"}
-{"/rva":119248,"/size":16,"/vaddr":6442570192,"@id":"ObjectStublessClient18"}
+{"/rva":120208,"/size":16,"/vaddr":6442571152,"@id":"ObjectStublessClient18"}
 {"/rva":362704,"/size":0,"/vaddr":6442813648,"@id":"VarI8FromI2"}
 {"/rva":30768,"/size":924,"/vaddr":6442481712,"@id":"VarNumFromParseNum"}
 {"/rva":433312,"/size":244,"/vaddr":6442884256,"@id":"VarWeekdayName"}
 {"/rva":627440,"/size":0,"/vaddr":6443078384,"@id":"__imp__o__wtol"}
-{"/rva":118131,"/size":18,"/vaddr":6442569075,"@id":"__imp_load_RegisterActiveObjectExt"}
+{"/rva":119091,"/size":18,"/vaddr":6442570035,"@id":"__imp_load_RegisterActiveObjectExt"}

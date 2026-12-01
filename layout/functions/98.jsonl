@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":221840,"/size":160,"@id":"?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248048,"/size":44,"@id":"?GetTypeInfo@DYN_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471008,"/size":16,"@id":"?QueryInterface@CPTCompProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101824,"/size":32,"@id":"?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102784,"/size":32,"@id":"?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500832,"/size":48,"@id":"?UM190@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500928,"/size":48,"@id":"?UM192@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501648,"/size":48,"@id":"?UM206@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":528672,"/size":48,"@id":"?UM714@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48560,"/size":240,"@id":"SysAllocString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358944,"/size":960,"@id":"VarBstrFromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115232,"/size":80,"@id":"__scrt_initialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116192,"/size":80,"@id":"__scrt_initialize_crt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4992,"/size":25,"@id":"`dynamic initializer for 'BstrRefCounts''"}

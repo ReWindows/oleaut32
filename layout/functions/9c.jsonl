@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540768,"/size":48,"@id":"?UM941@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398240,"/size":64,"@id":"OleLoadPictureFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347536,"/size":32,"@id":"VarCyCmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115696,"/size":44,"@id":"__scrt_release_startup_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116656,"/size":44,"@id":"__scrt_release_startup_lock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":288,"@id":"_dcomoa_IID_Lookup"}

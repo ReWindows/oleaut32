@@ -11,4 +11,4 @@
 {"/rva":651680,"/size":0,"/vaddr":6443102624,"@id":"IID_ITypeMarshal"}
 {"/rva":584520,"/size":0,"/vaddr":6443035464,"@id":"_ITypeCompProxyVtbl"}
 {"/rva":782576,"/size":0,"/vaddr":6443233520,"@id":"__imp_HWND_UserFreeExt"}
-{"/rva":118563,"/size":18,"/vaddr":6442569507,"@id":"__imp_load_HWND_UserFreeExt"}
+{"/rva":119523,"/size":18,"/vaddr":6442570467,"@id":"__imp_load_HWND_UserFreeExt"}

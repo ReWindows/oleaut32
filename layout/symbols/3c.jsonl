@@ -13,7 +13,7 @@
 {"/rva":541296,"/size":48,"/vaddr":6442992240,"@id":"?UM951@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":654384,"/size":0,"/vaddr":6443105328,"@id":"?ulPower10@@3QB_KB"}
 {"/procedure_size":214,"/rva":59392,"/size":214,"/vaddr":6442510336,"@id":"CTypeLib2::GetLibAttr"}
-{"/rva":716749,"/size":0,"/vaddr":6443167693,"@id":"HWND_UserSize#1"}
+{"/rva":716733,"/size":0,"/vaddr":6443167677,"@id":"HWND_UserSize#1"}
 {"/procedure_size":13,"/rva":7092,"/size":13,"/vaddr":6442458036,"@id":"InitOnceHolder::~InitOnceHolder"}
 {"/rva":362240,"/size":0,"/vaddr":6442813184,"@id":"VarI2FromUI1"}
-{"/rva":100864,"/size":16,"/vaddr":6442551808,"@id":"_get_startup_argv_mode"}
+{"/rva":101824,"/size":16,"/vaddr":6442552768,"@id":"_get_startup_argv_mode"}

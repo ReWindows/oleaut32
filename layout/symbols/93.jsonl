@@ -1,8 +1,8 @@
 {"/rva":14636,"/size":100,"/vaddr":6442465580,"@id":"??_G?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAPEAXI@Z"}
-{"/rva":101808,"/size":0,"/vaddr":6442552752,"@id":"?AllDepReady@GEN_DTINFO@@UEAAJXZ"}
+{"/rva":102768,"/size":0,"/vaddr":6442553712,"@id":"?AllDepReady@GEN_DTINFO@@UEAAJXZ"}
 {"/rva":266992,"/size":24,"/vaddr":6442717936,"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"}
 {"/rva":52036,"/size":0,"/vaddr":6442502980,"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z"}
-{"/rva":101632,"/size":32,"/vaddr":6442552576,"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"}
+{"/rva":102592,"/size":32,"/vaddr":6442553536,"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"}
 {"/rva":322336,"/size":128,"/vaddr":6442773280,"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z"}
 {"/rva":549908,"/size":320,"/vaddr":6443000852,"@id":"?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
 {"/rva":497328,"/size":48,"/vaddr":6442948272,"@id":"?UM124@@YAJPEAVCProxUniv@@ZZ"}

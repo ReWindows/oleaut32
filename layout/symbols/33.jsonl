@@ -3,12 +3,12 @@
 {"/rva":456736,"/size":368,"/vaddr":6442907680,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
 {"/rva":442904,"/size":40,"/vaddr":6442893848,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
 {"/rva":288008,"/size":56,"/vaddr":6442738952,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
-{"/rva":121488,"/size":16,"/vaddr":6442572432,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
+{"/rva":122448,"/size":16,"/vaddr":6442573392,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
 {"/rva":182144,"/size":480,"/vaddr":6442633088,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
 {"/rva":540624,"/size":48,"/vaddr":6442991568,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":737440,"/size":0,"/vaddr":6443188384,"@id":"?pCache@CVtableSizeCache@@0PEAUVtableSize@1@EA"}
-{"/rva":102800,"/size":0,"/vaddr":6442553744,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
+{"/rva":103760,"/size":0,"/vaddr":6442554704,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
 {"/rva":347728,"/size":112,"/vaddr":6442798672,"@id":"VarCyInt"}
 {"/rva":402816,"/size":128,"/vaddr":6442853760,"@id":"VarUI8FromDec"}
-{"/rva":99712,"/size":60,"/vaddr":6442550656,"@id":"__delayLoadHelper2"}
+{"/rva":100672,"/size":60,"/vaddr":6442551616,"@id":"__delayLoadHelper2"}
 {"/rva":682816,"/size":0,"/vaddr":6443133760,"@id":"__real@bed845c8a0ce5129"}

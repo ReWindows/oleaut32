@@ -4,7 +4,7 @@
 {"/rva":447936,"/size":64,"/vaddr":6442898880,"@id":"?Disconnect@CPTIProxImpl@@UEAAXXZ"}
 {"/rva":79468,"/size":152,"/vaddr":6442530412,"@id":"?FlushMemCache@APP_DATA@@QEAAXXZ"}
 {"/rva":86600,"/size":0,"/vaddr":6442537544,"@id":"?GetIDsOfNamesHnameBase@CTypeInfo2@@QEAAJPEAVInfoDef@@KPEAPEAGIPEAJ@Z"}
-{"/rva":121312,"/size":16,"/vaddr":6442572256,"@id":"?QueryInterface@GenericTypeLibOLE@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":122272,"/size":16,"/vaddr":6442573216,"@id":"?QueryInterface@GenericTypeLibOLE@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":498480,"/size":48,"/vaddr":6442949424,"@id":"?UM146@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":516432,"/size":48,"/vaddr":6442967376,"@id":"?UM485@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":526368,"/size":48,"/vaddr":6442977312,"@id":"?UM671@@YAJPEAVCProxUniv@@ZZ"}
@@ -18,7 +18,7 @@
 {"/rva":432208,"/size":240,"/vaddr":6442883152,"@id":"VarFormatPercent"}
 {"/rva":362384,"/size":80,"/vaddr":6442813328,"@id":"VarI4FromDisp"}
 {"/rva":365904,"/size":124,"/vaddr":6442816848,"@id":"VectorFromBstr"}
-{"/rva":723072,"/size":0,"/vaddr":6443174016,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":723056,"/size":0,"/vaddr":6443174000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":782416,"/size":0,"/vaddr":6443233360,"@id":"__imp_STGMEDIUM_UserFreeExt"}
-{"/rva":118167,"/size":18,"/vaddr":6442569111,"@id":"__imp_load_GetActiveObjectExt"}
+{"/rva":119127,"/size":18,"/vaddr":6442570071,"@id":"__imp_load_GetActiveObjectExt"}
 {"/rva":654576,"/size":0,"/vaddr":6443105520,"@id":"__real@4146924080000000"}

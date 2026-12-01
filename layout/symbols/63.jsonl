@@ -17,5 +17,5 @@
 {"/procedure_size":148,"/rva":88272,"/size":148,"/vaddr":6442539216,"@id":"CTypeLib2::Release"}
 {"/rva":336400,"/size":224,"/vaddr":6442787344,"@id":"VarCat"}
 {"/rva":733648,"/size":0,"/vaddr":6443184592,"@id":"_IPersistMemoryStubVtbl"}
-{"/rva":120912,"/size":0,"/vaddr":6442571856,"@id":"__chkstk"}
+{"/rva":121872,"/size":0,"/vaddr":6442572816,"@id":"__chkstk"}
 {"/procedure_size":12,"/rva":560122,"/size":12,"/vaddr":6443011066,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2"}

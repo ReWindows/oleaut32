@@ -1,5 +1,5 @@
 {"/rva":652560,"/size":0,"/vaddr":6443103504,"@id":"??_C@_0DE@JMNBGILD@Input?5value?$CIs?$CJ?5too?5large?3?5suspec@"}
-{"/rva":102768,"/size":32,"/vaddr":6442553712,"@id":"?AddRef@CStreamOnBuffer@@UEAAKXZ"}
+{"/rva":103728,"/size":32,"/vaddr":6442554672,"@id":"?AddRef@CStreamOnBuffer@@UEAAKXZ"}
 {"/rva":486628,"/size":260,"/vaddr":6442937572,"@id":"?GetAllCustData@CStubTypeLib@@QEAAJXZ"}
 {"/rva":454336,"/size":448,"/vaddr":6442905280,"@id":"?GetFuncDesc@CPTITypeInfoImpl@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
 {"/rva":255848,"/size":736,"/vaddr":6442706792,"@id":"?GetFuncDescOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z"}
@@ -17,6 +17,6 @@
 {"/rva":93616,"/size":48,"/vaddr":6442544560,"@id":"SafeArrayUnaccessData"}
 {"/rva":360576,"/size":0,"/vaddr":6442811520,"@id":"VarDateFromI2"}
 {"/rva":596768,"/size":0,"/vaddr":6443047712,"@id":"_IPointerInactiveStubVtbl"}
-{"/rva":723272,"/size":0,"/vaddr":6443174216,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
+{"/rva":723256,"/size":0,"/vaddr":6443174200,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":626728,"/size":0,"/vaddr":6443077672,"@id":"__imp_GetEnvironmentVariableA"}
 {"/rva":626760,"/size":0,"/vaddr":6443077704,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}
