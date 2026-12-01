@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":346152,"/size":172,"@id":"??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247836,"/size":84,"@id":"??$_Find_lower_bound@PEAUtagSAFEARRAY@@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@std@@@1@AEBQEAUtagSAFEARRAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385400,"/size":524,"@id":"?GetHstOfHelpString@DOCSTR_MGR@@QEAAJPEBDPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511232,"/size":80,"@id":"?GetIDsOfNames@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296128,"/size":28,"@id":"?GetMops@CPTITypeInfoImpl@@UEAAJJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133248,"/size":192,"@id":"?GetNames@CTypeInfo2@@UEAAJJPEAPEAGIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335332,"/size":48,"@id":"?IsValidNameCache@GenericTypeLibOLE@@QEBAHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302736,"/size":36,"@id":"?Release@CDispWrapper@CDispStubWrapper@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570512,"/size":64,"@id":"?UM216@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577680,"/size":64,"@id":"?UM318@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582544,"/size":64,"@id":"?UM387@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611024,"/size":64,"@id":"?UM788@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369808,"/size":48,"@id":"GetVarConversionLocaleSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473552,"/size":16,"@id":"VarI4FromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324889,"/size":18,"@id":"__imp_load_CLIPFORMAT_UserUnmarshalExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325033,"/size":18,"@id":"__imp_load_OleCreatePropertyFrameIndirectExt"}

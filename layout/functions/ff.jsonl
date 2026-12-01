@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":317296,"/size":80,"@id":"?DeleteVarDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373472,"/size":96,"@id":"?Read@GTLibStream@@UEAAJPEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535968,"/size":80,"@id":"?Release@CPTLibUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388104,"/size":196,"@id":"?TraverseHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@PEAEI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616016,"/size":64,"@id":"?UM858@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620624,"/size":64,"@id":"?UM922@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175420,"/size":260,"@id":"BRECORD_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257184,"/size":28,"@id":"DispGetIDsOfNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493072,"/size":16,"@id":"HACCEL_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468448,"/size":128,"@id":"VarDecCmpR8"}

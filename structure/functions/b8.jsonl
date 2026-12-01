@@ -1,0 +1,16 @@
+{"@id":"??$Read@_K@SafeBuffer@@QEAA_KXZ","symbol_ids":["??$Read@_K@SafeBuffer@@QEAA_KXZ"]}
+{"@id":"??_EDYN_BINDNAME_TABLE@@UEAAPEAXI@Z","symbol_ids":["??_EDYN_BINDNAME_TABLE@@UEAAPEAXI@Z","??_GDYN_BINDNAME_TABLE@@UEAAPEAXI@Z"]}
+{"@id":"?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z","symbol_ids":["?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z","?DebugServerRelease@CStubEnumVARIANT@@UEAAXPEAX@Z","?DebugServerRelease@CStubSupportErrorInfo@@UEAAXPEAX@Z","?DebugServerRelease@CStubTypeComp@@UEAAXPEAX@Z","?DebugServerRelease@CStubTypeInfo@@UEAAXPEAX@Z","?DebugServerRelease@CStubTypeLib@@UEAAXPEAX@Z","?DebugServerRelease@CStubUniv@@UEAAXPEAX@Z","?PrepareForDestruction@GEN_DTINFO@@UEAAXXZ","?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ","?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z","?ReleaseTypeAttr@STL_TYPEINFO@@UEAAXPEAUtagTYPEATTR@@@Z","?ReleaseVarDesc@CDispTypeInfo@@UEAAXPEAUtagVARDESC@@@Z","?ReleaseVarDesc@STL_TYPEINFO@@UEAAXPEAUtagVARDESC@@@Z","?__empty_global_delete@@YAXPEAX_K@Z","?__global_delete@@YAXPEAX_K@Z","?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ","CLEANLOCALSTORAGE_UserFree"]}
+{"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
+{"@id":"?HlnamOfStrW@NAMMGR@@QEAAJPEBGPEAIHPEAHHH@Z","symbol_ids":["?HlnamOfStrW@NAMMGR@@QEAAJPEBGPEAIHPEAHHH@Z"]}
+{"@id":"?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z","symbol_ids":["?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z"]}
+{"@id":"?RaiseShieldException@SafeBuffer@@QEAAXKPEBDZZ","symbol_ids":["?RaiseShieldException@SafeBuffer@@QEAAXKPEBDZZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisableTypeLibMonikerFallbackForPp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisableTypeLibMonikerFallbackForPp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?UM1009@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1009@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM127@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM127@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM343@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM343@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM797@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM797@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM835@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM835@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"ObjectStublessClient8","symbol_ids":["ObjectStublessClient8"]}
+{"@id":"VarR8FromR4","symbol_ids":["VarR8FromR4"]}
+{"@id":"__imp_load_STGMEDIUM_UserUnmarshalExt","symbol_ids":["__imp_load_STGMEDIUM_UserUnmarshalExt"]}

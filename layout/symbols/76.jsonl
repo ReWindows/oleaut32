@@ -1,0 +1,13 @@
+{"/rva":192604,"/size":420,"/vaddr":6442643548,"@id":"?BindHnameBase@CTypeInfo2@@QEAAJPEAVInfoDef@@HPEAGKKGHPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/rva":76164,"/size":156,"/vaddr":6442527108,"@id":"?Mul@SafeBuffer@@QEAAIII@Z"}
+{"/rva":506052,"/size":236,"/vaddr":6442956996,"@id":"?PSInit@CStubUniv@@QEAAJXZ"}
+{"/rva":356756,"/size":92,"/vaddr":6442807700,"@id":"?RecordFeatureUsageUnderLock@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/rva":596752,"/size":64,"/vaddr":6443047696,"@id":"?UM587@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":616848,"/size":64,"/vaddr":6443067792,"@id":"?UM86@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":620240,"/size":64,"/vaddr":6443071184,"@id":"?UM917@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":624016,"/size":64,"/vaddr":6443074960,"@id":"?UM970@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":249344,"/size":0,"/vaddr":6442700288,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
+{"/rva":706448,"/size":0,"/vaddr":6443157392,"@id":"__imp_NdrProxyForwardingFunction6"}
+{"/rva":706576,"/size":0,"/vaddr":6443157520,"@id":"__imp_ObjectStublessClient16"}
+{"/rva":705616,"/size":0,"/vaddr":6443156560,"@id":"__imp__initialize_onexit_table"}
+{"/rva":705640,"/size":0,"/vaddr":6443156584,"@id":"__imp__o__itow_s"}

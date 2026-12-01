@@ -1,0 +1,16 @@
+{"/rva":675608,"/size":0,"/vaddr":6443126552,"@id":"??_7DYN_BINDNAME_TABLE@@6B@"}
+{"/rva":257264,"/size":0,"/vaddr":6442708208,"@id":"?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ"}
+{"/rva":456560,"/size":208,"/vaddr":6442907504,"@id":"?GetVarCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/rva":35148,"/size":96,"/vaddr":6442486092,"@id":"?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z"}
+{"/rva":355548,"/size":180,"/vaddr":6442806492,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/rva":416044,"/size":292,"/vaddr":6442866988,"@id":"?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":416748,"/size":24,"/vaddr":6442867692,"@id":"?ReadUShort@STREAM@@QEAAJPEAG@Z"}
+{"/rva":556704,"/size":80,"/vaddr":6443007648,"@id":"?Release@CStubTypeLib@@UEAAKXZ"}
+{"/rva":426956,"/size":392,"/vaddr":6442877900,"@id":"?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z"}
+{"/rva":377968,"/size":36,"/vaddr":6442828912,"@id":"?SysAllocStringA@@YAPEADPEBD@Z"}
+{"/rva":603280,"/size":64,"/vaddr":6443054224,"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":622480,"/size":64,"/vaddr":6443073424,"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":763096,"/size":0,"/vaddr":6443214040,"@id":"_TraceLoggingMetadata"}
+{"/rva":320496,"/size":48,"/vaddr":6442771440,"@id":"__scrt_uninitialize_crt"}
+{"/rva":323530,"/size":12,"/vaddr":6442774474,"@id":"_o__configure_narrow_argv"}
+{"/procedure_size":131,"/rva":321244,"/size":131,"/vaddr":6442772188,"@id":"capture_previous_context"}

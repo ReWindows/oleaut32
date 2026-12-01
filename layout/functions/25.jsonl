@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":364016,"/size":52,"@id":"#ordinal504"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275472,"/size":128,"@id":"?GetTypeInfo@CTypeLib2@@UEAAJIPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602576,"/size":64,"@id":"?UM669@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603088,"/size":64,"@id":"?UM676@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621840,"/size":64,"@id":"?UM93@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303936,"/size":176,"@id":"CLEANLOCALSTORAGE_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492944,"/size":96,"@id":"CLIPFORMAT_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169024,"/size":160,"@id":"CreateTypeLib2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637716,"/size":136,"@id":"DispUnmarshalInterface"}

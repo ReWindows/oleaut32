@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":435708,"/size":236,"@id":"?GetSizeAlignmentOfHtdefnNonUdt@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355476,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568656,"/size":64,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600720,"/size":64,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361036,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361164,"/size":308,"@id":"?VerifyTrust@@YAJPEAULoadInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510240,"/size":356,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224080,"/size":336,"@id":"VarBstrFromI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366316,"/size":140,"@id":"wil_details_NtUpdateWnfStateData"}

@@ -1,0 +1,18 @@
+{"/rva":247836,"/size":84,"/vaddr":6442698780,"@id":"??$_Find_lower_bound@PEAX@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@1@AEBQEAX@Z"}
+{"/rva":515248,"/size":32,"/vaddr":6442966192,"@id":"?AddRef@CPTIProxImpl@@UEAAKXZ"}
+{"/rva":452944,"/size":16,"/vaddr":6442903888,"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ"}
+{"/rva":112080,"/size":112,"/vaddr":6442563024,"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"}
+{"/rva":371312,"/size":0,"/vaddr":6442822256,"@id":"?GetMops@STL_TYPEINFO@@UEAAJJPEAPEAG@Z"}
+{"/rva":458160,"/size":224,"/vaddr":6442909104,"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":571728,"/size":64,"/vaddr":6443022672,"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":582288,"/size":64,"/vaddr":6443033232,"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":601872,"/size":64,"/vaddr":6443052816,"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":623312,"/size":64,"/vaddr":6443074256,"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":812192,"/size":0,"/vaddr":6443263136,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":723568,"/size":0,"/vaddr":6443174512,"@id":"IID_IProvideClassInfo"}
+{"/rva":326416,"/size":16,"/vaddr":6442777360,"@id":"IUnknown_AddRef_Proxy"}
+{"/rva":326496,"/size":16,"/vaddr":6442777440,"@id":"NdrStubForwardingFunction"}
+{"/rva":495168,"/size":76,"/vaddr":6442946112,"@id":"VarDecFromDisp"}
+{"/rva":797208,"/size":0,"/vaddr":6443248152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":705592,"/size":0,"/vaddr":6443156536,"@id":"__imp__gcvt"}
+{"/procedure_size":12,"/rva":646754,"/size":12,"/vaddr":6443097698,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<void * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<void * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$1"}

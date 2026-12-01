@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":109324,"/size":180,"@id":"?Lookup@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101360,"/size":60,"@id":"?ReleaseVarDesc@CTypeInfo2@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564368,"/size":64,"@id":"?UM129@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578768,"/size":64,"@id":"?UM333@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585488,"/size":64,"@id":"?UM428@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624400,"/size":64,"@id":"?UM976@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326192,"/size":16,"@id":"NdrProxyForwardingFunction10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293104,"/size":100,"@id":"RegisterActiveObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317376,"/size":44,"@id":"VarDecFromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5292,"/size":44,"@id":"_tlgKeywordOn"}

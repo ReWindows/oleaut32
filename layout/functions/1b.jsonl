@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":206708,"/size":44,"@id":"??0GEN_CPCONTAINER@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501712,"/size":384,"@id":"?CacheFuncDescs@CProxUniv@@QEAAJPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455376,"/size":240,"@id":"?DeleteImplType@CTypeInfo2@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368244,"/size":76,"@id":"?GetTimeStamp@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504692,"/size":444,"@id":"?GetVtableSize@CVtableSizeCache@@SAJAEBU_GUID@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544528,"/size":64,"@id":"?IsIIDSupported@CStubEnumVARIANT@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340384,"/size":168,"@id":"?SetName@GenericTypeLibOLE@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565840,"/size":64,"@id":"?UM14@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342988,"/size":164,"@id":"?WriteTypeId@GenericTypeLibOLE@@QEAAJPEAVSTREAM@@PEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363532,"/size":484,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276448,"/size":160,"@id":"ITypeInfo_GetContainingTypeLib_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494528,"/size":80,"@id":"STGMEDIUM_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474336,"/size":32,"@id":"VarR8FromI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324358,"/size":18,"@id":"__imp_load_IIDFromString"}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":273172,"/size":64,"@id":"??$Read@_K@SafeBuffer@@QEAA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450960,"/size":52,"@id":"??_EDYN_BINDNAME_TABLE@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311680,"/size":12,"@id":"?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288164,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377216,"/size":104,"@id":"?HlnamOfStrW@NAMMGR@@QEAAJPEBGPEAIHPEAHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484196,"/size":156,"@id":"?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510596,"/size":36,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXKPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358592,"/size":128,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_DisableTypeLibMonikerFallbackForPp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561424,"/size":64,"@id":"?UM1009@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564240,"/size":64,"@id":"?UM127@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579472,"/size":64,"@id":"?UM343@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611664,"/size":64,"@id":"?UM797@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614416,"/size":64,"@id":"?UM835@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326176,"/size":16,"@id":"ObjectStublessClient8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223248,"/size":32,"@id":"VarR8FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325123,"/size":18,"@id":"__imp_load_STGMEDIUM_UserUnmarshalExt"}

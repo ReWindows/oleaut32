@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":639224,"/size":452,"@id":"?GetPrimaryInterface@@YAJPEAUITypeInfo@@PEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223160,"/size":88,"@id":"?InterlockedDecRefCnt@@YAHPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112416,"/size":52,"@id":"?Make32BitCookieFrom64BitPtr@Map64To32@@QEAAK_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562000,"/size":64,"@id":"?UM1017@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562768,"/size":64,"@id":"?UM106@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578448,"/size":64,"@id":"?UM329@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580304,"/size":64,"@id":"?UM355@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611728,"/size":64,"@id":"?UM798@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622160,"/size":64,"@id":"?UM944@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237072,"/size":112,"@id":"IDispatch_RemoteInvoke_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369888,"/size":176,"@id":"SetVarConversionLocaleSetting"}

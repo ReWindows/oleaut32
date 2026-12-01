@@ -1,0 +1,26 @@
+{"/rva":745016,"/size":0,"/vaddr":6443195960,"@id":"??_C@_0BE@ENMDPOOG@DLLGetDocumentation@"}
+{"/rva":544720,"/size":100,"/vaddr":6442995664,"@id":"?Connect@CStubTypeInfo@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":349200,"/size":20,"/vaddr":6442800144,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/rva":349408,"/size":200,"/vaddr":6442800352,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/rva":518336,"/size":96,"/vaddr":6442969280,"@id":"?GetAllParamCustData@CPTITypeInfoImpl@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
+{"/rva":202732,"/size":1020,"/vaddr":6442653676,"@id":"?GetDocumentation2Helper@CTypeLib2@@QEAAJKKKKPEAPEAGPEAK0@Z"}
+{"/rva":367400,"/size":64,"/vaddr":6442818344,"@id":"?GetLibIdKind@@YA?AW4LIBIDKIND@@PEAG@Z"}
+{"/rva":555676,"/size":196,"/vaddr":6443006620,"@id":"?GetTypeInfoType@CStubTypeLib@@QEAAJXZ"}
+{"/rva":222676,"/size":60,"/vaddr":6442673620,"@id":"?Increment@SafeBuffer@@QEAAXI@Z"}
+{"/rva":382688,"/size":160,"/vaddr":6442833632,"@id":"?Init@GENPROJ_TYPEBIND@@QEAAJPEAVSHEAP_MGR@@@Z"}
+{"/rva":565712,"/size":64,"/vaddr":6443016656,"@id":"?UM148@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580496,"/size":64,"/vaddr":6443031440,"@id":"?UM358@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":615696,"/size":64,"/vaddr":6443066640,"@id":"?UM853@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":624784,"/size":64,"/vaddr":6443075728,"@id":"?UM981@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":626000,"/size":64,"/vaddr":6443076944,"@id":"?UM999@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":438008,"/size":468,"/vaddr":6442888952,"@id":"?UpdateBinderOptimization@DYN_TYPEMEMBERS@@IEAAJIIH@Z"}
+{"/procedure_size":63,"/rva":495432,"/size":63,"/vaddr":6442946376,"@id":"ChinaDigit"}
+{"/rva":641280,"/size":48,"/vaddr":6443092224,"@id":"IAdviseSinkEx_RemoteOnClose_Thunk"}
+{"/rva":224708,"/size":108,"/vaddr":6442675652,"@id":"InitMbString"}
+{"/rva":473856,"/size":16,"/vaddr":6442924800,"@id":"VarUI8FromUI4"}
+{"/rva":662448,"/size":0,"/vaddr":6443113392,"@id":"_IAdviseSinkExStubVtbl"}
+{"/rva":856296,"/size":0,"/vaddr":6443307240,"@id":"__imp_HWND_UserMarshalExt"}
+{"/rva":706200,"/size":0,"/vaddr":6443157144,"@id":"__imp_SetErrorInfo"}
+{"/rva":707008,"/size":0,"/vaddr":6443157952,"@id":"__xl_z"}
+{"/rva":752704,"/size":0,"/vaddr":6443203648,"@id":"g_szNull"}
+{"/procedure_size":12,"/rva":647520,"/size":12,"/vaddr":6443098464,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

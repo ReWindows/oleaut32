@@ -1,0 +1,13 @@
+{"/rva":639676,"/size":20,"/vaddr":6443090620,"@id":"??$?0$$V@?$_Compressed_pair@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@$00@std@@QEAA@U_Zero_then_variadic_args_t@1@@Z"}
+{"/rva":745344,"/size":0,"/vaddr":6443196288,"@id":"??_C@_1O@IKDLIGKH@?$AA?$CF?$AA?$CF?$AA?4?$AA?$CF?$AAd?$AAf@"}
+{"/rva":375772,"/size":60,"/vaddr":6442826716,"@id":"?BstrOfHlnam@NAMMGR@@QEBAJIPEAPEAD@Z"}
+{"/rva":349296,"/size":40,"/vaddr":6442800240,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
+{"/rva":302772,"/size":332,"/vaddr":6442753716,"@id":"?FindTypeLib@@YAJPEBGPEAULoadInfo@@H@Z"}
+{"/rva":476016,"/size":32,"/vaddr":6442926960,"@id":"?ReleaseTypeAttr@CDispTypeInfo@@UEAAXPEAUtagTYPEATTR@@@Z"}
+{"/rva":584272,"/size":64,"/vaddr":6443035216,"@id":"?UM410@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":812200,"/size":0,"/vaddr":6443263144,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":736856,"/size":0,"/vaddr":6443187800,"@id":"IID_IMarshal"}
+{"/rva":294880,"/size":16,"/vaddr":6442745824,"@id":"VarUI1FromR4"}
+{"/rva":705408,"/size":0,"/vaddr":6443156352,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/procedure_size":320,"/rva":479944,"/size":320,"/vaddr":6442930888,"@id":"nDays2GM"}
+{"/rva":366896,"/size":68,"/vaddr":6442817840,"@id":"wil_details_RtlUnregisterFeatureConfigurationChangeNotification"}

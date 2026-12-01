@@ -1,0 +1,15 @@
+{"/rva":724400,"/size":0,"/vaddr":6443175344,"@id":"??_C@_0O@BHCFKGCI@IPropertyPage@"}
+{"/rva":517252,"/size":124,"/vaddr":6442968196,"@id":"?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z"}
+{"/rva":490064,"/size":1104,"/vaddr":6442941008,"@id":"?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
+{"/rva":566672,"/size":64,"/vaddr":6443017616,"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":578512,"/size":64,"/vaddr":6443029456,"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":599568,"/size":64,"/vaddr":6443050512,"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":613712,"/size":64,"/vaddr":6443064656,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":478928,"/size":16,"/vaddr":6442929872,"@id":"DllUnregisterServer"}
+{"/rva":729728,"/size":0,"/vaddr":6443180672,"@id":"IID_IProvideMultipleClassInfo"}
+{"/rva":42316,"/size":328,"/vaddr":6442493260,"@id":"IsCharType"}
+{"/rva":325904,"/size":16,"/vaddr":6442776848,"@id":"ObjectStublessClient22"}
+{"/rva":660432,"/size":0,"/vaddr":6443111376,"@id":"_ITypeInfoStubVtbl"}
+{"/rva":645772,"/size":164,"/vaddr":6443096716,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":321408,"/size":16,"/vaddr":6442772352,"@id":"_guard_check_icall_nop"}
+{"/rva":452088,"/size":160,"/vaddr":6442903032,"@id":"_mbscmp"}

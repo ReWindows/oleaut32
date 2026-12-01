@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":510692,"/size":48,"@id":"??1CPDDispImpl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423424,"/size":228,"@id":"?GetFuncDefnForDoc@TYPE_DATA@@QEAAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522352,"/size":96,"@id":"?GetImplTypeCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533648,"/size":352,"@id":"?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354468,"/size":352,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516656,"/size":224,"@id":"?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310580,"/size":312,"@id":"?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563792,"/size":64,"@id":"?UM120@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573008,"/size":64,"@id":"?UM251@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588304,"/size":64,"@id":"?UM468@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590544,"/size":64,"@id":"?UM49@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616784,"/size":64,"@id":"?UM869@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289872,"/size":184,"@id":"RegisterTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501224,"/size":132,"@id":"UInt64x64To128"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285648,"/size":1684,"@id":"UnRegisterTypeLib_Impl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473568,"/size":16,"@id":"VarI4FromDate"}

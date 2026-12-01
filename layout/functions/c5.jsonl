@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":132988,"/size":188,"@id":"?LookupRefdTypeLib@OLE_TYPEMGR@@QEAAPEAUITypeLib@@PEAUREFLIBATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228288,"/size":64,"@id":"?Release@CStubWrapper@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301664,"/size":80,"@id":"?SetName@CTypeLib2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594576,"/size":64,"@id":"?UM556@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606608,"/size":64,"@id":"?UM725@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170632,"/size":868,"@id":"?Write@ElemInfoTable32Bit@@QEAAJPEAVCTypeLib2@@PEAVElemInfoTable@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303172,"/size":476,"@id":"BRECORD_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325712,"/size":16,"@id":"CStdStubBuffer_CountRefs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325856,"/size":16,"@id":"ObjectStublessClient14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326224,"/size":16,"@id":"ObjectStublessClient26"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224688,"/size":20,"@id":"SafeArrayGetElemsize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317824,"/size":48,"@id":"VarI1FromI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261760,"/size":160,"@id":"VarI2FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301408,"/size":188,"@id":"VarI4FromDec"}

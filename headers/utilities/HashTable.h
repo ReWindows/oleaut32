@@ -1,0 +1,13 @@
+#pragma once
+#include "../windissect_forwards.h"
+
+// Reconstructed from oleaut32.dll by Windissect. 2 member(s).
+class HashTable {
+public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Lookup@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z
+    CRecordInfo * Lookup(_GUID const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z
+    CRecordInfo * Remove(_GUID const &);
+};
