@@ -1,19 +1,19 @@
-{"/rva":635928,"/size":0,"/vaddr":6443086872,"@id":"??_C@_0O@BHINHMIC@OACACHEPARAMS?$AA@"}
-{"/rva":447152,"/size":80,"/vaddr":6442898096,"@id":"?GetFuncCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/rva":301760,"/size":192,"/vaddr":6442752704,"@id":"?GetFuncIndexOfMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"}
-{"/rva":245780,"/size":44,"/vaddr":6442696724,"@id":"?IndexNextOfHlnam@DYN_BINDNAME_TABLE@@QEBAIII@Z"}
+{"/rva":640024,"/size":0,"/vaddr":6443090968,"@id":"??_C@_0O@BHINHMIC@OACACHEPARAMS?$AA@"}
+{"/rva":448544,"/size":80,"/vaddr":6442899488,"@id":"?GetFuncCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":302800,"/size":192,"/vaddr":6442753744,"@id":"?GetFuncIndexOfMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"}
+{"/rva":246820,"/size":44,"/vaddr":6442697764,"@id":"?IndexNextOfHlnam@DYN_BINDNAME_TABLE@@QEBAIII@Z"}
 {"/rva":91680,"/size":0,"/vaddr":6442542624,"@id":"?SetTypeDescAlias@STL_TYPEINFO@@UEAAJPEAUtagTYPEDESC@@@Z"}
-{"/rva":487744,"/size":48,"/vaddr":6442938688,"@id":"?UM1019@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":496288,"/size":48,"/vaddr":6442947232,"@id":"?UM259@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":214996,"/size":96,"/vaddr":6442665940,"@id":"?Write@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":552004,"/size":0,"/vaddr":6443002948,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@PEAU32@@Z"}
+{"/rva":489072,"/size":48,"/vaddr":6442940016,"@id":"?UM1019@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497616,"/size":48,"/vaddr":6442948560,"@id":"?UM259@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":216036,"/size":96,"/vaddr":6442666980,"@id":"?Write@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":553332,"/size":0,"/vaddr":6443004276,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@PEAU32@@Z"}
 {"/procedure_size":317,"/rva":65416,"/size":317,"/vaddr":6442516360,"@id":"CTypeLib2::GetTypeInfoOfInfoDef"}
-{"/rva":654512,"/size":0,"/vaddr":6443105456,"@id":"IID_IEnumConnectionPoints"}
-{"/rva":562320,"/size":224,"/vaddr":6443013264,"@id":"ITypeInfo_GetDocumentation_Proxy"}
-{"/rva":395216,"/size":16,"/vaddr":6442846160,"@id":"VarDecFromDate"}
-{"/rva":106504,"/size":32,"/vaddr":6442557448,"@id":"__GSHandlerCheck"}
-{"/rva":619024,"/size":0,"/vaddr":6443069968,"@id":"__imp_WindowsGetStringRawBuffer"}
-{"/rva":619432,"/size":0,"/vaddr":6443070376,"@id":"__imp__o___stdio_common_vswprintf_s"}
-{"/rva":104831,"/size":12,"/vaddr":6442555775,"@id":"__imp_load_HWND_UserMarshalExt"}
-{"/rva":106232,"/size":0,"/vaddr":6442557176,"@id":"__scrt_stub_for_acrt_uninitialize_critical"}
-{"/procedure_size":32,"/rva":550449,"/size":32,"/vaddr":6443001393,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52"}
+{"/rva":659040,"/size":0,"/vaddr":6443109984,"@id":"IID_IEnumConnectionPoints"}
+{"/rva":563648,"/size":224,"/vaddr":6443014592,"@id":"ITypeInfo_GetDocumentation_Proxy"}
+{"/rva":396256,"/size":16,"/vaddr":6442847200,"@id":"VarDecFromDate"}
+{"/rva":108884,"/size":32,"/vaddr":6442559828,"@id":"__GSHandlerCheck"}
+{"/rva":623112,"/size":0,"/vaddr":6443074056,"@id":"__imp_WindowsGetStringRawBuffer"}
+{"/rva":623528,"/size":0,"/vaddr":6443074472,"@id":"__imp__o___stdio_common_vswprintf_s"}
+{"/rva":106927,"/size":12,"/vaddr":6442557871,"@id":"__imp_load_HWND_UserMarshalExt"}
+{"/rva":108328,"/size":0,"/vaddr":6442559272,"@id":"__scrt_stub_for_acrt_uninitialize_critical"}
+{"/procedure_size":32,"/rva":551777,"/size":32,"/vaddr":6443002721,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52"}
