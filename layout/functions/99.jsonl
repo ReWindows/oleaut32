@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":364944,"/size":48,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455024,"/size":112,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236384,"/size":48,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184312,"/size":124,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503296,"/size":48,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521440,"/size":48,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108192,"/size":16,"@id":"NdrProxyForwardingFunction12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104052,"/size":52,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110313,"/size":35,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$127"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363200,"/size":48,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453008,"/size":112,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234672,"/size":48,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182568,"/size":124,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501392,"/size":48,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519536,"/size":48,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113344,"/size":16,"@id":"NdrProxyForwardingFunction12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109204,"/size":52,"@id":"__scrt_dllmain_after_initialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115513,"/size":35,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$127"}
