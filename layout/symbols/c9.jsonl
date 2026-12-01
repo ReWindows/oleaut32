@@ -1,18 +1,18 @@
 {"/rva":672664,"/size":0,"/vaddr":6443123608,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
 {"/rva":724072,"/size":0,"/vaddr":6443175016,"@id":"??_C@_0BE@GBHPJPDJ@IPersistPropertyBag@"}
-{"/rva":206892,"/size":140,"/vaddr":6442657836,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
-{"/rva":293024,"/size":172,"/vaddr":6442743968,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":597920,"/size":64,"/vaddr":6443048864,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":604512,"/size":64,"/vaddr":6443055456,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":612000,"/size":64,"/vaddr":6443062944,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":615136,"/size":64,"/vaddr":6443066080,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":625824,"/size":64,"/vaddr":6443076768,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":626208,"/size":64,"/vaddr":6443077152,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":206860,"/size":140,"/vaddr":6442657804,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
+{"/rva":292992,"/size":172,"/vaddr":6442743936,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/rva":597952,"/size":64,"/vaddr":6443048896,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":604544,"/size":64,"/vaddr":6443055488,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":612032,"/size":64,"/vaddr":6443062976,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":615168,"/size":64,"/vaddr":6443066112,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":625856,"/size":64,"/vaddr":6443076800,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":626240,"/size":64,"/vaddr":6443077184,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":736824,"/size":0,"/vaddr":6443187768,"@id":"CLSID_GlobalOptions"}
-{"/rva":294752,"/size":64,"/vaddr":6442745696,"@id":"GetAltMonthNames"}
+{"/rva":294720,"/size":64,"/vaddr":6442745664,"@id":"GetAltMonthNames"}
 {"/rva":729328,"/size":0,"/vaddr":6443180272,"@id":"IID_IFontDisp"}
-{"/rva":295312,"/size":16,"/vaddr":6442746256,"@id":"VarUI4FromR4"}
-{"/rva":325145,"/size":18,"/vaddr":6442776089,"@id":"__imp_load_ReadStorageProperties"}
-{"/procedure_size":30,"/rva":647582,"/size":30,"/vaddr":6443098526,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$4"}
-{"/procedure_size":12,"/rva":647172,"/size":12,"/vaddr":6443098116,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
+{"/rva":295280,"/size":16,"/vaddr":6442746224,"@id":"VarUI4FromR4"}
+{"/rva":325113,"/size":18,"/vaddr":6442776057,"@id":"__imp_load_ReadStorageProperties"}
+{"/procedure_size":30,"/rva":647614,"/size":30,"/vaddr":6443098558,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$4"}
+{"/procedure_size":12,"/rva":647204,"/size":12,"/vaddr":6443098148,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":6192,"/size":12,"/vaddr":6442457136,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

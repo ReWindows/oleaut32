@@ -3,7 +3,7 @@
 What `oleaut32` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-149 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+150 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -192,3 +192,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `3394356443-BDEBBCD4E162447C0F2174B9C5630D6A-1` | Windows 10.0.26100.0 | 3 |
 | `2428608975-0429112FC28E0EEBD215032C383CA29C-1` | Windows 10.0.26100.1150 | 3 |
 | `1145561526-7F53A38ABEE13E82C3DBF8BA5C331A85-1` | Windows 10.0.26100.1882 | 3 |
+| `2228754422-F2FF0853ED397F74718137C9FDE2FCE6-1` | Windows 10.0.26100.3037 | 3 |
