@@ -2,6 +2,7 @@
 {"@id":"?DeleteVarDesc@CTypeInfo2@@UEAAJI@Z","symbol_ids":["?DeleteVarDesc@CTypeInfo2@@UEAAJI@Z"]}
 {"@id":"?DoReleaseTypeAttr@@YAXPEAUtagTYPEATTR@@@Z","symbol_ids":["?DoReleaseTypeAttr@@YAXPEAUtagTYPEATTR@@@Z"]}
 {"@id":"?GetContainingTypeLib@STL_TYPEINFO@@UEAAJPEAPEAUITypeLib@@PEAI@Z","symbol_ids":["?GetContainingTypeLib@STL_TYPEINFO@@UEAAJPEAPEAUITypeLib@@PEAI@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3197793593@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3197793593@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?IsIIDSupported@CStubTypeComp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z","symbol_ids":["?IsIIDSupported@CStubTypeComp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"]}
 {"@id":"?ReleaseProcessData@@YAXXZ","symbol_ids":["?ReleaseProcessData@@YAXXZ","ReleaseProcessData"]}
 {"@id":"?SysKind@CPTCompTypeCompImpl@@QEAAJXZ","symbol_ids":["?SysKind@CPTCompTypeCompImpl@@QEAAJXZ"]}
