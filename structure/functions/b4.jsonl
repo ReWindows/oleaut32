@@ -8,7 +8,6 @@
 {"@id":"?Release@CTypeLib2@@UEAAKXZ","symbol_ids":["?Release@CTypeLib2@@UEAAKXZ","CTypeLib2::Release"]}
 {"@id":"?RemoveInternalRefs@IMPMGR@@QEAAXXZ","symbol_ids":["?RemoveInternalRefs@IMPMGR@@QEAAXXZ"]}
 {"@id":"?SafeArray_ValidateBuffer@@YAXPEAKPEAEPEBUtagSAFEARRAY@@H@Z","symbol_ids":["?SafeArray_ValidateBuffer@@YAXPEAKPEAEPEBUtagSAFEARRAY@@H@Z","SafeArray_ValidateBuffer"]}
-{"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z","symbol_ids":["?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z","wil::details_abi::SemaphoreValue::TryGetPointer"]}
 {"@id":"?UM152@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM152@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM186@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM186@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM478@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM478@@YAJPEAVCProxUniv@@ZZ"]}

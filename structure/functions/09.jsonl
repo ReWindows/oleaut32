@@ -1,11 +1,9 @@
 {"@id":"?BindTypeDefnStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z","symbol_ids":["?BindTypeDefnStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z"]}
-{"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z","symbol_ids":["?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"]}
 {"@id":"?GetTypeInfo@GENPROJ_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z","symbol_ids":["?GetTypeInfo@GENPROJ_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z"]}
 {"@id":"?Release@CStubDisp@@UEAAKXZ","symbol_ids":["?Release@CStubDisp@@UEAAKXZ"]}
 {"@id":"?Release@CTypeInfo2@@WBA@EAAKXZ","symbol_ids":["?Release@CTypeInfo2@@WBA@EAAKXZ"]}
 {"@id":"?UM321@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM321@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM843@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM843@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"]}
 {"@id":"LPSAFEARRAY_UserUnmarshal","symbol_ids":["LPSAFEARRAY_UserUnmarshal"]}
 {"@id":"VarDateFromUI4","symbol_ids":["VarDateFromUI4"]}
 {"@id":"VarI4FromUI8","symbol_ids":["VarI4FromUI8"]}

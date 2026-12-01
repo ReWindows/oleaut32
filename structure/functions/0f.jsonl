@@ -9,7 +9,6 @@
 {"@id":"?UM386@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM386@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM656@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM656@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM660@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM660@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
 {"@id":"VarBoolFromI8","symbol_ids":["VarBoolFromI8","VarBoolFromUI8"]}
 {"@id":"VarDecMul","symbol_ids":["VarDecMul"]}
