@@ -1,20 +1,20 @@
-{"/rva":198304,"/size":0,"/vaddr":6442649248,"@id":"#ordinal501"}
+{"/rva":198288,"/size":0,"/vaddr":6442649232,"@id":"#ordinal501"}
 {"/rva":128048,"/size":16,"/vaddr":6442578992,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
-{"/rva":501680,"/size":48,"/vaddr":6442952624,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":509504,"/size":48,"/vaddr":6442960448,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511232,"/size":48,"/vaddr":6442962176,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518624,"/size":48,"/vaddr":6442969568,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501664,"/size":48,"/vaddr":6442952608,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":509488,"/size":48,"/vaddr":6442960432,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511216,"/size":48,"/vaddr":6442962160,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518608,"/size":48,"/vaddr":6442969552,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":116784,"/size":0,"/vaddr":6442567728,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
 {"/rva":127792,"/size":32,"/vaddr":6442578736,"@id":"DispCheckICall"}
-{"/rva":568208,"/size":0,"/vaddr":6443019152,"@id":"IEnumConnections_RemoteNext_Thunk"}
-{"/rva":463872,"/size":16,"/vaddr":6442914816,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
+{"/rva":568192,"/size":0,"/vaddr":6443019136,"@id":"IEnumConnections_RemoteNext_Thunk"}
+{"/rva":463856,"/size":16,"/vaddr":6442914800,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
 {"/rva":109728,"/size":24,"/vaddr":6442560672,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
 {"/rva":35616,"/size":44,"/vaddr":6442486560,"@id":"TlbIndexOfParam"}
 {"/rva":590576,"/size":0,"/vaddr":6443041520,"@id":"_IErrorInfoStubVtbl"}
 {"/procedure_size":73,"/rva":46048,"/size":73,"/vaddr":6442496992,"@id":"_SafeArrayFreeData"}
 {"/rva":632400,"/size":0,"/vaddr":6443083344,"@id":"__imp_CStdStubBuffer_Invoke"}
 {"/rva":121988,"/size":104,"/vaddr":6442572932,"@id":"__scrt_dllmain_exception_filter"}
-{"/procedure_size":29,"/rva":562577,"/size":29,"/vaddr":6443013521,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"}
+{"/procedure_size":29,"/rva":562561,"/size":29,"/vaddr":6443013505,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"}
 {"/rva":124640,"/size":96,"/vaddr":6442575584,"@id":"sscanf_s"}
 {"/rva":630760,"/size":0,"/vaddr":6443081704,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}
 {"/rva":632424,"/size":0,"/vaddr":6443083368,"@id":"combase_NULL_THUNK_DATA"}
