@@ -6,7 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":506192,"/size":48,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516512,"/size":48,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48704,"/size":752,"@id":"DispCallFunc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332800,"/size":161,"@id":"GetValuePropOfDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20440,"/size":52,"@id":"GetWrapperPSFactory_Imp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218628,"/size":60,"@id":"MemZalloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362208,"/size":32,"@id":"VarUI2FromI2"}

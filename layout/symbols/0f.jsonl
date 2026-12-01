@@ -17,6 +17,4 @@
 {"/rva":621160,"/size":0,"/vaddr":6443072104,"@id":"IID_IRpcProxyBuffer"}
 {"/rva":356512,"/size":0,"/vaddr":6442807456,"@id":"VarBoolFromI8"}
 {"/rva":116144,"/size":656,"/vaddr":6442567088,"@id":"VarDecMul"}
-{"/procedure_size":7,"/rva":544707,"/size":7,"/vaddr":6442995651,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$16"}
 {"/rva":132324,"/size":12,"/vaddr":6442583268,"@id":"ceil"}
-{"/procedure_size":1629,"/rva":408520,"/size":1629,"/vaddr":6442859464,"@id":"ddsep"}

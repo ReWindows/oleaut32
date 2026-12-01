@@ -12,5 +12,3 @@
 {"/rva":609944,"/size":0,"/vaddr":6443060888,"@id":"__imp_HeapAlloc"}
 {"/rva":609584,"/size":0,"/vaddr":6443060528,"@id":"__imp_IUnknown_AddRef_Proxy"}
 {"/rva":132128,"/size":18,"/vaddr":6442583072,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/procedure_size":7,"/rva":545240,"/size":7,"/vaddr":6442996184,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$41"}
-{"/procedure_size":7,"/rva":544988,"/size":7,"/vaddr":6442995932,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$5"}

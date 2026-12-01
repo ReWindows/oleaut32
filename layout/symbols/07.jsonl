@@ -9,7 +9,6 @@
 {"/rva":509696,"/size":48,"/vaddr":6442960640,"@id":"?UM674@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":453196,"/size":244,"/vaddr":6442904140,"@id":"?WriteLibAttr@@YAJPEAUIStream@@PEAUtagTLIBATTR@@@Z"}
 {"/rva":633712,"/size":0,"/vaddr":6443084656,"@id":"?dblPower10@@3QBNB"}
-{"/procedure_size":985,"/rva":54800,"/size":985,"/vaddr":6442505744,"@id":"CTypeInfo2::GetFuncDescInternal"}
 {"/rva":105800,"/size":104,"/vaddr":6442556744,"@id":"GetPathEnd"}
 {"/rva":643136,"/size":0,"/vaddr":6443094080,"@id":"IID_IOleParentUndoUnit"}
 {"/rva":133924,"/size":0,"/vaddr":6442584868,"@id":"IsSxsOleAut32MapConfiguredClsidToReferenceClsidPresent"}
@@ -17,5 +16,3 @@
 {"/rva":574480,"/size":0,"/vaddr":6443025424,"@id":"_IOleInPlaceObjectWindowlessProxyVtbl"}
 {"/rva":133328,"/size":32,"/vaddr":6442584272,"@id":"__imp_load_OleLoadPictureExt"}
 {"/rva":133872,"/size":32,"/vaddr":6442584816,"@id":"__imp_load_OleLoadPictureFileExt"}
-{"/procedure_size":7,"/rva":540382,"/size":7,"/vaddr":6442991326,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$15"}
-{"/procedure_size":7,"/rva":544974,"/size":7,"/vaddr":6442995918,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$3"}

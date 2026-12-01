@@ -5,10 +5,9 @@
 {"/rva":111840,"/size":64,"/vaddr":6442562784,"@id":"?SetName@CTypeLib2@@UEAAJPEAG@Z"}
 {"/rva":503408,"/size":48,"/vaddr":6442954352,"@id":"?UM556@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":512432,"/size":48,"/vaddr":6442963376,"@id":"?UM725@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":328508,"/size":836,"/vaddr":6442779452,"@id":"?Write@ElemInfoTable32Bit@@QEAAJPEAVCTypeLib2@@PEAVElemInfoTable@@@Z"}
+{"/rva":328508,"/size":900,"/vaddr":6442779452,"@id":"?Write@ElemInfoTable32Bit@@QEAAJPEAVCTypeLib2@@PEAVElemInfoTable@@@Z"}
 {"/rva":351112,"/size":452,"/vaddr":6442802056,"@id":"BRECORD_UserMarshal"}
 {"/rva":134336,"/size":16,"/vaddr":6442585280,"@id":"CStdStubBuffer_CountRefs"}
-{"/procedure_size":291,"/rva":79564,"/size":291,"/vaddr":6442530508,"@id":"GetNumInfo"}
 {"/rva":134480,"/size":16,"/vaddr":6442585424,"@id":"ObjectStublessClient14"}
 {"/rva":134848,"/size":16,"/vaddr":6442585792,"@id":"ObjectStublessClient26"}
 {"/rva":98224,"/size":32,"/vaddr":6442549168,"@id":"SafeArrayGetElemsize"}

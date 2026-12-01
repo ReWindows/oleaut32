@@ -15,6 +15,5 @@
 {"/rva":610368,"/size":0,"/vaddr":6443061312,"@id":"__imp_RegSetValueExA"}
 {"/rva":664656,"/size":0,"/vaddr":6443115600,"@id":"__rtc_izz"}
 {"/rva":714528,"/size":0,"/vaddr":6443165472,"@id":"__security_cookie_complement"}
-{"/procedure_size":7,"/rva":545079,"/size":7,"/vaddr":6442996023,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}
 {"/rva":609104,"/size":0,"/vaddr":6443060048,"@id":"g_rgfdescTypeattr"}
 {"/rva":608736,"/size":0,"/vaddr":6443059680,"@id":"g_rgfdescVardesc"}

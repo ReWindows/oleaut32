@@ -9,7 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512480,"/size":48,"@id":"?UM726@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512816,"/size":48,"@id":"?UM732@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516704,"/size":48,"@id":"?UM805@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342664,"/size":317,"@id":"GetInteger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550768,"/size":48,"@id":"ITypeInfo_RemoteGetFuncDesc_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394320,"/size":80,"@id":"OleIconToCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360144,"/size":32,"@id":"VarI4FromUI2"}

@@ -14,6 +14,3 @@
 {"/rva":611488,"/size":0,"/vaddr":6443062432,"@id":"__imp_NdrProxyForwardingFunction3"}
 {"/rva":611440,"/size":0,"/vaddr":6443062384,"@id":"__imp_ObjectStublessClient10"}
 {"/rva":611560,"/size":0,"/vaddr":6443062504,"@id":"__imp_WdtpInterfacePointer_UserMarshal64"}
-{"/procedure_size":7,"/rva":545768,"/size":7,"/vaddr":6442996712,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::erase'::`1'::dtor$16"}
-{"/procedure_size":7,"/rva":545030,"/size":7,"/vaddr":6442995974,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$11"}
-{"/procedure_size":7,"/rva":545044,"/size":7,"/vaddr":6442995988,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$13"}

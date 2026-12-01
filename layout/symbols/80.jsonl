@@ -8,13 +8,10 @@
 {"/rva":516944,"/size":48,"/vaddr":6442967888,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":519680,"/size":48,"/vaddr":6442970624,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":519872,"/size":48,"/vaddr":6442970816,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":280,"/rva":219228,"/size":280,"/vaddr":6442670172,"@id":"IsDispatchType"}
 {"/rva":132632,"/size":0,"/vaddr":6442583576,"@id":"IsHPALETTE_UserFreeExtPresent"}
-{"/procedure_size":801,"/rva":405740,"/size":801,"/vaddr":6442856684,"@id":"MonthNumOfMonthName"}
 {"/rva":360880,"/size":32,"/vaddr":6442811824,"@id":"VarR4FromI2"}
 {"/rva":360800,"/size":16,"/vaddr":6442811744,"@id":"VarUI8FromUI1"}
 {"/rva":762104,"/size":0,"/vaddr":6443213048,"@id":"__imp_HPALETTE_UserMarshalExt"}
 {"/rva":610736,"/size":0,"/vaddr":6443061680,"@id":"__imp__seh_filter_dll"}
 {"/rva":132752,"/size":128,"/vaddr":6442583696,"@id":"__tailMerge_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
 {"/rva":662768,"/size":0,"/vaddr":6443113712,"@id":"__xmm@00000015000000120000000f0000000d"}
-{"/procedure_size":5,"/rva":137728,"/size":5,"/vaddr":6442588672,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}

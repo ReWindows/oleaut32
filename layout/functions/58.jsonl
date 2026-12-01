@@ -10,5 +10,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":538080,"/size":36,"@id":"DispMarshalHresult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394400,"/size":48,"@id":"OleLoadPicture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412656,"/size":32,"@id":"VarCyFromI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541833,"/size":32,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540284,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$1"}

@@ -9,6 +9,4 @@
 {"/rva":497024,"/size":48,"/vaddr":6442947968,"@id":"?UM436@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501440,"/size":48,"/vaddr":6442952384,"@id":"?UM519@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":512000,"/size":48,"/vaddr":6442962944,"@id":"?UM717@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":413312,"/size":96,"/vaddr":6442864256,"@id":"VarI8FromCy"}
-{"/procedure_size":7,"/rva":545044,"/size":7,"/vaddr":6442995988,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$13"}
-{"/procedure_size":7,"/rva":545016,"/size":7,"/vaddr":6442995960,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$9"}
+{"/rva":413312,"/size":420,"/vaddr":6442864256,"@id":"VarI8FromCy"}

@@ -19,4 +19,3 @@
 {"/rva":610472,"/size":0,"/vaddr":6443061416,"@id":"__imp_RegOpenKeyExA"}
 {"/rva":610672,"/size":0,"/vaddr":6443061616,"@id":"__imp__initialize_narrow_environment"}
 {"/rva":662668,"/size":0,"/vaddr":6443113612,"@id":"__real@5f800000"}
-{"/procedure_size":7,"/rva":544616,"/size":7,"/vaddr":6442995560,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$3"}

@@ -9,8 +9,4 @@
 {"/rva":492992,"/size":48,"/vaddr":6442943936,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":495536,"/size":48,"/vaddr":6442946480,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515408,"/size":48,"/vaddr":6442966352,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":236,"/rva":475392,"/size":236,"/vaddr":6442926336,"@id":"DispatchInterfaceSupportsErrorInfo"}
 {"/rva":8608,"/size":96,"/vaddr":6442459552,"@id":"OleCreatePictureIndirect"}
-{"/procedure_size":7,"/rva":544784,"/size":7,"/vaddr":6442995728,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$27"}
-{"/procedure_size":7,"/rva":544995,"/size":7,"/vaddr":6442995939,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$6"}
-{"/procedure_size":7,"/rva":540417,"/size":7,"/vaddr":6442991361,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$20"}

@@ -18,7 +18,6 @@
 {"/rva":517424,"/size":48,"/vaddr":6442968368,"@id":"?UM819@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":517712,"/size":48,"/vaddr":6442968656,"@id":"?UM824@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":537776,"/size":152,"/vaddr":6442988720,"@id":"?Win16ScodeFromWin32Scode@@YAJJ@Z"}
-{"/procedure_size":446,"/rva":55936,"/size":446,"/vaddr":6442506880,"@id":"CTypeInfo2::GetTypeAttr"}
 {"/rva":549536,"/size":48,"/vaddr":6443000480,"@id":"IAdviseSinkEx_RemoteOnViewStatusChange_Thunk"}
 {"/rva":134576,"/size":16,"/vaddr":6442585520,"@id":"ObjectStublessClient18"}
 {"/rva":360352,"/size":0,"/vaddr":6442811296,"@id":"VarI8FromI2"}

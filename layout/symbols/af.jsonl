@@ -1,4 +1,4 @@
-{"/rva":82828,"/size":0,"/vaddr":6442533772,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
+{"/rva":82828,"/size":48,"/vaddr":6442533772,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
 {"/rva":564696,"/size":0,"/vaddr":6443015640,"@id":"??_7CStubUniv@@6BIReleaseMarshalBuffers@@@"}
 {"/rva":475648,"/size":176,"/vaddr":6442926592,"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/rva":479744,"/size":48,"/vaddr":6442930688,"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ"}

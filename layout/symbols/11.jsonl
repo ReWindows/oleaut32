@@ -15,4 +15,3 @@
 {"/rva":610488,"/size":0,"/vaddr":6443061432,"@id":"__imp_CompareStringW"}
 {"/rva":762048,"/size":0,"/vaddr":6443212992,"@id":"__imp_OleTranslateColorExt"}
 {"/rva":132266,"/size":22,"/vaddr":6442583210,"@id":"_o__initialize_onexit_table"}
-{"/procedure_size":7,"/rva":545240,"/size":7,"/vaddr":6442996184,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$41"}

@@ -12,7 +12,3 @@
 {"/rva":621224,"/size":0,"/vaddr":6443072168,"@id":"CLSID_PSTypeInfo"}
 {"/rva":567200,"/size":0,"/vaddr":6443018144,"@id":"_IPersistPropertyBag2ProxyVtbl"}
 {"/rva":570224,"/size":0,"/vaddr":6443021168,"@id":"_ITypeCompStubVtbl"}
-{"/procedure_size":7,"/rva":544784,"/size":7,"/vaddr":6442995728,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$27"}
-{"/procedure_size":7,"/rva":545219,"/size":7,"/vaddr":6442996163,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$38"}
-{"/procedure_size":7,"/rva":545002,"/size":7,"/vaddr":6442995946,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$7"}
-{"/procedure_size":7,"/rva":540305,"/size":7,"/vaddr":6442991249,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$4"}

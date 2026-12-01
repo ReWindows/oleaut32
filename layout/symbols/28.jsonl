@@ -10,11 +10,6 @@
 {"/rva":506960,"/size":48,"/vaddr":6442957904,"@id":"?UM622@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":509312,"/size":48,"/vaddr":6442960256,"@id":"?UM667@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":512528,"/size":48,"/vaddr":6442963472,"@id":"?UM727@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":544,"/rva":59312,"/size":544,"/vaddr":6442510256,"@id":"CTypeInfo2::GetIDsOfNamesHname"}
 {"/rva":81312,"/size":64,"/vaddr":6442532256,"@id":"ErrSysAllocString"}
-{"/procedure_size":73,"/rva":371648,"/size":73,"/vaddr":6442822592,"@id":"GY2nDays"}
 {"/rva":549472,"/size":64,"/vaddr":6443000416,"@id":"IAdviseSinkEx_RemoteOnViewChange_Thunk"}
-{"/procedure_size":29,"/rva":95872,"/size":29,"/vaddr":6442546816,"@id":"IsDBCS#1"}
 {"/rva":135008,"/size":16,"/vaddr":6442585952,"@id":"ObjectStublessClient24"}
-{"/procedure_size":7,"/rva":545065,"/size":7,"/vaddr":6442996009,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$16"}
-{"/procedure_size":7,"/rva":544749,"/size":7,"/vaddr":6442995693,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$22"}

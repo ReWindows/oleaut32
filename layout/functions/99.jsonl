@@ -7,4 +7,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":511232,"/size":48,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134928,"/size":16,"@id":"NdrProxyForwardingFunction12"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129836,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544981,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4"}

@@ -21,7 +21,6 @@
 {"/rva":136320,"/size":0,"/vaddr":6442587264,"@id":"ITypeInfo_AddressOfMember_Proxy"}
 {"/rva":19608,"/size":576,"/vaddr":6442470552,"@id":"LoadRegTypeLibOfSzGuid_WithSyskind"}
 {"/rva":134720,"/size":16,"/vaddr":6442585664,"@id":"ObjectStublessClient19"}
-{"/procedure_size":277,"/rva":72416,"/size":277,"/vaddr":6442523360,"@id":"SafeArrayElementSizeFeatures"}
 {"/rva":762144,"/size":0,"/vaddr":6443213088,"@id":"__imp_SxsOleAut32MapIIDToProxyStubCLSID"}
 {"/rva":662688,"/size":0,"/vaddr":6443113632,"@id":"__real@c0e0001000000000"}
 {"/rva":132170,"/size":0,"/vaddr":6442583114,"@id":"__std_type_info_destroy_list"}

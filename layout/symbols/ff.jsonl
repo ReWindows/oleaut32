@@ -7,8 +7,6 @@
 {"/rva":519488,"/size":48,"/vaddr":6442970432,"@id":"?UM858@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":522944,"/size":48,"/vaddr":6442973888,"@id":"?UM922@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":350884,"/size":228,"/vaddr":6442801828,"@id":"BRECORD_UserFree"}
-{"/procedure_size":150,"/rva":98460,"/size":150,"/vaddr":6442549404,"@id":"BstrFromRgbData"}
-{"/procedure_size":739,"/rva":112316,"/size":739,"/vaddr":6442563260,"@id":"CTypeLib2::InitNew"}
 {"/rva":99104,"/size":32,"/vaddr":6442550048,"@id":"DispGetIDsOfNames"}
 {"/rva":132632,"/size":0,"/vaddr":6442583576,"@id":"IsGetActiveObjectExtPresent"}
 {"/rva":346304,"/size":112,"/vaddr":6442797248,"@id":"VarDecCmpR8"}

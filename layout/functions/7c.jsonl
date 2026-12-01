@@ -10,4 +10,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":412960,"/size":80,"@id":"VarI2FromCy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360800,"/size":16,"@id":"VarI8FromUI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128944,"/size":40,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544163,"/size":27,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$0"}

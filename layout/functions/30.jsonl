@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":82876,"/size":41,"@id":"??$Read@I@SafeBuffer@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82876,"/size":48,"@id":"??$Read@I@SafeBuffer@@QEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255760,"/size":80,"@id":"??_ECDefnTypeComp@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454704,"/size":84,"@id":"?Connect@CPTCompProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207968,"/size":692,"@id":"?ConvertPathToUNC@@YAJPEBGPEAPEAG@Z"}
@@ -12,4 +12,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":393984,"/size":80,"@id":"HWND_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552816,"/size":32,"@id":"IAdviseSinkEx_OnSave_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84336,"/size":64,"@id":"SysReAllocString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544686,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$13"}

@@ -13,12 +13,9 @@
 {"/rva":503840,"/size":48,"/vaddr":6442954784,"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":505232,"/size":48,"/vaddr":6442956176,"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":510464,"/size":48,"/vaddr":6442961408,"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":160,"/rva":25424,"/size":160,"/vaddr":6442476368,"@id":"CProxyWrapper::QueryInterface"}
 {"/rva":554080,"/size":64,"/vaddr":6443005024,"@id":"IPersistMemory_Save_Proxy"}
 {"/rva":18932,"/size":128,"/vaddr":6442469876,"@id":"LoadRegTypeLibIsolated"}
 {"/rva":5024,"/size":152,"/vaddr":6442455968,"@id":"VarDecCmp"}
 {"/rva":361440,"/size":32,"/vaddr":6442812384,"@id":"VarR8FromI4"}
 {"/rva":611096,"/size":0,"/vaddr":6443062040,"@id":"__imp__o__cexit"}
 {"/rva":130104,"/size":56,"/vaddr":6442581048,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/procedure_size":7,"/rva":544967,"/size":7,"/vaddr":6442995911,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$2"}
-{"/procedure_size":7,"/rva":545079,"/size":7,"/vaddr":6442996023,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}

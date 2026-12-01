@@ -18,5 +18,3 @@
 {"/rva":131180,"/size":16,"/vaddr":6442582124,"@id":"__crt_debugger_hook"}
 {"/rva":609688,"/size":0,"/vaddr":6443060632,"@id":"__imp_CLSIDFromString"}
 {"/rva":662600,"/size":0,"/vaddr":6443113544,"@id":"__real@41effffffff00000"}
-{"/procedure_size":7,"/rva":544602,"/size":7,"/vaddr":6442995546,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1"}
-{"/procedure_size":133,"/rva":372780,"/size":133,"/vaddr":6442823724,"@id":"nDays2HD"}

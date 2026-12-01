@@ -11,5 +11,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71808,"/size":432,"@id":"SafeArrayCreateVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396272,"/size":92,"@id":"SafeArrayDestroyData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398928,"/size":128,"@id":"VarUI1FromDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545100,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540312,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$5"}

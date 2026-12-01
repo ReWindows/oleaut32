@@ -6,10 +6,6 @@
 {"/rva":283844,"/size":28,"/vaddr":6442734788,"@id":"?PnodeOfHlnam@PROPERTY_NODE@@QEAAPEAU1@I@Z"}
 {"/rva":517904,"/size":48,"/vaddr":6442968848,"@id":"?UM828@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":277852,"/size":292,"/vaddr":6442728796,"@id":"?Write@IMPMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/procedure_size":1128,"/rva":43664,"/size":1128,"/vaddr":6442494608,"@id":"CTypeLib2::~CTypeLib2"}
-{"/procedure_size":865,"/rva":46560,"/size":865,"/vaddr":6442497504,"@id":"ElemInfoTable::Read"}
-{"/procedure_size":46,"/rva":15448,"/size":46,"/vaddr":6442466392,"@id":"ISOADIGIT"}
 {"/rva":15384,"/size":64,"/vaddr":6442466328,"@id":"IsThai"}
 {"/rva":762160,"/size":0,"/vaddr":6443213104,"@id":"__imp_SxsOleAut32RedirectTypeLibrary"}
 {"/rva":610944,"/size":0,"/vaddr":6443061888,"@id":"__imp__o_wcsncpy_s"}
-{"/procedure_size":7,"/rva":545198,"/size":7,"/vaddr":6442996142,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"}

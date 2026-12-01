@@ -6,7 +6,6 @@
 {"/rva":517760,"/size":48,"/vaddr":6442968704,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":292128,"/size":160,"/vaddr":6442743072,"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":370208,"/size":16,"/vaddr":6442821152,"@id":"DllUnregisterServer"}
-{"/procedure_size":305,"/rva":33984,"/size":305,"/vaddr":6442484928,"@id":"HEAP::FixInfoDef"}
 {"/rva":643912,"/size":0,"/vaddr":6443094856,"@id":"IID_IProvideMultipleClassInfo"}
 {"/rva":9032,"/size":144,"/vaddr":6442459976,"@id":"IsCharType"}
 {"/rva":134528,"/size":16,"/vaddr":6442585472,"@id":"ObjectStublessClient22"}

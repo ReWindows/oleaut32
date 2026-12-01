@@ -9,10 +9,7 @@
 {"/rva":506816,"/size":48,"/vaddr":6442957760,"@id":"?UM61@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":514544,"/size":48,"/vaddr":6442965488,"@id":"?UM765@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":424644,"/size":472,"/vaddr":6442875588,"@id":"?VarVtOfTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
-{"/procedure_size":441,"/rva":80120,"/size":441,"/vaddr":6442531064,"@id":"EditStrFromReal"}
 {"/rva":553760,"/size":96,"/vaddr":6443004704,"@id":"IEnumConnectionPoints_Next_Proxy"}
 {"/rva":394912,"/size":64,"/vaddr":6442845856,"@id":"OleSavePictureFile"}
 {"/rva":410416,"/size":2208,"/vaddr":6442861360,"@id":"VarDateFromStr"}
 {"/rva":579840,"/size":0,"/vaddr":6443030784,"@id":"_IPerPropertyBrowsingStubVtbl"}
-{"/procedure_size":7,"/rva":540382,"/size":7,"/vaddr":6442991326,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$15"}
-{"/procedure_size":7,"/rva":540389,"/size":7,"/vaddr":6442991333,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$16"}

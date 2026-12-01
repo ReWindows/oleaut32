@@ -17,4 +17,3 @@
 {"/rva":569328,"/size":0,"/vaddr":6443020272,"@id":"_ISupportErrorInfoStubVtbl"}
 {"/rva":610184,"/size":0,"/vaddr":6443061128,"@id":"__imp_UnmapViewOfFile"}
 {"/rva":611064,"/size":0,"/vaddr":6443062008,"@id":"__imp__o___std_type_info_destroy_list"}
-{"/procedure_size":12,"/rva":543847,"/size":12,"/vaddr":6442994791,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$2"}

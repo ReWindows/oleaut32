@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373328,"/size":160,"@id":"??1CRecordInfo@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113348,"/size":250,"@id":"?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113348,"/size":256,"@id":"?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376560,"/size":688,"@id":"?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46496,"/size":64,"@id":"?IndexOfName@ElemInfoTable@@QEAAIKI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39552,"/size":64,"@id":"?ReleaseTLibAttr@CTypeLib2@@UEAAXPEAUtagTLIBATTR@@@Z"}
@@ -14,7 +14,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":359408,"/size":48,"@id":"VarI1FromStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413216,"/size":32,"@id":"VarR8FromCy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132146,"/size":12,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544665,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544728,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$19"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544644,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540424,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$21"}

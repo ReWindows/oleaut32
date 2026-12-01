@@ -1,4 +1,4 @@
-{"/rva":82924,"/size":0,"/vaddr":6442533868,"@id":"??$Read@_K@SafeBuffer@@QEAA_KXZ"}
+{"/rva":82924,"/size":48,"/vaddr":6442533868,"@id":"??$Read@_K@SafeBuffer@@QEAA_KXZ"}
 {"/rva":297808,"/size":0,"/vaddr":6442748752,"@id":"??_EDYN_BINDNAME_TABLE@@UEAAPEAXI@Z"}
 {"/rva":129760,"/size":0,"/vaddr":6442580704,"@id":"?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z"}
 {"/rva":222380,"/size":96,"/vaddr":6442673324,"@id":"?HlnamOfStrW@NAMMGR@@QEAAJPEBGPEAIHPEAHHH@Z"}
@@ -16,5 +16,3 @@
 {"/rva":581296,"/size":0,"/vaddr":6443032240,"@id":"_IPictureStubVtbl"}
 {"/rva":611304,"/size":0,"/vaddr":6443062248,"@id":"__imp_ObjectStublessClient20"}
 {"/rva":133520,"/size":32,"/vaddr":6442584464,"@id":"__imp_load_STGMEDIUM_UserUnmarshalExt"}
-{"/procedure_size":7,"/rva":545128,"/size":7,"/vaddr":6442996072,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$25"}
-{"/procedure_size":7,"/rva":545212,"/size":7,"/vaddr":6442996156,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$37"}

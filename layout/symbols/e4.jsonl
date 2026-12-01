@@ -11,7 +11,5 @@
 {"/rva":249264,"/size":64,"/vaddr":6442700208,"@id":"?SetHelpContext@GEN_DTINFO@@UEAAJK@Z"}
 {"/rva":445392,"/size":592,"/vaddr":6442896336,"@id":"?TypedescRead@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
 {"/rva":481184,"/size":48,"/vaddr":6442932128,"@id":"?UM137@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":464,"/rva":400784,"/size":464,"/vaddr":6442851728,"@id":"DayOfNNN"}
 {"/rva":611360,"/size":0,"/vaddr":6443062304,"@id":"__imp_ObjectStublessClient19"}
-{"/procedure_size":275,"/rva":128120,"/size":275,"/vaddr":6442579064,"@id":"dllmain_crt_process_attach"}
 {"/rva":609816,"/size":0,"/vaddr":6443060760,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

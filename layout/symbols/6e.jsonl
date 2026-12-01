@@ -19,4 +19,3 @@
 {"/rva":356512,"/size":32,"/vaddr":6442807456,"@id":"VarBoolFromUI8"}
 {"/rva":133584,"/size":32,"/vaddr":6442584528,"@id":"__imp_load_OleCreatePictureIndirectExt"}
 {"/rva":662544,"/size":0,"/vaddr":6443113488,"@id":"__real@405fe00000000000"}
-{"/procedure_size":7,"/rva":545149,"/size":7,"/vaddr":6442996093,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$28"}

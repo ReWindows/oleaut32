@@ -1,9 +1,9 @@
 {"/rva":540500,"/size":0,"/vaddr":6442991444,"@id":"??$_Insert_at@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@AEAU?$pair@QEAUtagSAFEARRAY@@H@1@1@Z"}
 {"/rva":278300,"/size":272,"/vaddr":6442729244,"@id":"??0DYN_TYPEMEMBERS@@QEAA@XZ"}
-{"/rva":43664,"/size":0,"/vaddr":6442494608,"@id":"??1CTypeLib2@@QEAA@XZ"}
+{"/rva":43664,"/size":1136,"/vaddr":6442494608,"@id":"??1CTypeLib2@@QEAA@XZ"}
 {"/rva":93728,"/size":128,"/vaddr":6442544672,"@id":"??3@YAXPEAX@Z"}
 {"/rva":652200,"/size":0,"/vaddr":6443103144,"@id":"??_C@_1CC@HAPJLFNK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAc?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?$AA@"}
-{"/rva":107280,"/size":0,"/vaddr":6442558224,"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z"}
+{"/rva":107280,"/size":944,"/vaddr":6442558224,"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z"}
 {"/rva":235840,"/size":432,"/vaddr":6442686784,"@id":"?AddImplType@GEN_DTINFO@@UEAAJIK@Z"}
 {"/rva":374016,"/size":1340,"/vaddr":6442824960,"@id":"?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"}
 {"/rva":218716,"/size":60,"/vaddr":6442669660,"@id":"?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z"}
@@ -24,6 +24,5 @@
 {"/rva":610040,"/size":0,"/vaddr":6443060984,"@id":"__imp_GetProcAddress"}
 {"/rva":610528,"/size":0,"/vaddr":6443061472,"@id":"__imp_InitOnceBeginInitialize"}
 {"/rva":611088,"/size":0,"/vaddr":6443062032,"@id":"__imp__o__configure_narrow_argv"}
-{"/rva":4688,"/size":224,"/vaddr":6442455632,"@id":"_dcomoc_IID_Lookup"}
-{"/procedure_size":7,"/rva":545233,"/size":7,"/vaddr":6442996177,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$40"}
+{"/rva":4688,"/size":336,"/vaddr":6442455632,"@id":"_dcomoc_IID_Lookup"}
 {"/rva":132396,"/size":88,"/vaddr":6442583340,"@id":"swprintf_s"}

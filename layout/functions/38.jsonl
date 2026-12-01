@@ -10,6 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":520016,"/size":48,"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389872,"/size":484,"@id":"?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535076,"/size":628,"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210660,"/size":174,"@id":"RegisterInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413040,"/size":128,"@id":"VarI4FromCy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134016,"/size":32,"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary"}

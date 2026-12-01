@@ -5,5 +5,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":249264,"/size":64,"@id":"?SetHelpContext@GEN_DTINFO@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445392,"/size":592,"@id":"?TypedescRead@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481184,"/size":48,"@id":"?UM137@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400784,"/size":464,"@id":"DayOfNNN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128120,"/size":275,"@id":"dllmain_crt_process_attach"}

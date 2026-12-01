@@ -5,7 +5,6 @@
 {"/rva":478160,"/size":48,"/vaddr":6442929104,"@id":"?UM1001@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":497216,"/size":48,"/vaddr":6442948160,"@id":"?UM43@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":510608,"/size":48,"/vaddr":6442961552,"@id":"?UM691@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":98,"/rva":115384,"/size":98,"/vaddr":6442566328,"@id":"ElemInfoTable::ProcessElemMatch"}
 {"/rva":104596,"/size":56,"/vaddr":6442555540,"@id":"IsKorea"}
 {"/rva":132632,"/size":0,"/vaddr":6442583576,"@id":"IsOleLoadPictureFileExtPresent"}
 {"/rva":134432,"/size":16,"/vaddr":6442585376,"@id":"ObjectStublessClient4"}
@@ -18,6 +17,3 @@
 {"/rva":610760,"/size":0,"/vaddr":6443061704,"@id":"__imp__ui64tow_s"}
 {"/rva":662592,"/size":0,"/vaddr":6443113536,"@id":"__real@41dfffffffc00000"}
 {"/rva":135164,"/size":0,"/vaddr":6442586108,"@id":"__scrt_stub_for_acrt_initialize"}
-{"/procedure_size":7,"/rva":544679,"/size":7,"/vaddr":6442995623,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$12"}
-{"/procedure_size":7,"/rva":545205,"/size":7,"/vaddr":6442996149,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$36"}
-{"/procedure_size":7,"/rva":540368,"/size":7,"/vaddr":6442991312,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$13"}

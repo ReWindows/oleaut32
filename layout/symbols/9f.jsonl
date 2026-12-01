@@ -5,7 +5,7 @@
 {"/rva":486320,"/size":48,"/vaddr":6442937264,"@id":"?UM234@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":487952,"/size":48,"/vaddr":6442938896,"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501872,"/size":48,"/vaddr":6442952816,"@id":"?UM527@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":29920,"/size":0,"/vaddr":6442480864,"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z"}
+{"/rva":29920,"/size":180,"/vaddr":6442480864,"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z"}
 {"/rva":554144,"/size":208,"/vaddr":6443005088,"@id":"IQuickActivate_QuickActivate_Proxy"}
 {"/rva":688480,"/size":0,"/vaddr":6443139424,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
 {"/rva":762072,"/size":0,"/vaddr":6443213016,"@id":"__imp_HWND_UserUnmarshalExt"}
@@ -13,4 +13,3 @@
 {"/rva":611048,"/size":0,"/vaddr":6443061992,"@id":"__imp__crt_atexit"}
 {"/rva":633632,"/size":0,"/vaddr":6443084576,"@id":"__real@3fe0000000000000"}
 {"/rva":573312,"/size":0,"/vaddr":6443024256,"@id":"_dcomoff_BaseIIDList"}
-{"/procedure_size":7,"/rva":540347,"/size":7,"/vaddr":6442991291,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$10"}

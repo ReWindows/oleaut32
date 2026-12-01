@@ -14,10 +14,9 @@
 {"/rva":220112,"/size":140,"/vaddr":6442671056,"@id":"?WriteAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEBXKPEAK@Z"}
 {"/rva":278144,"/size":156,"/vaddr":6442729088,"@id":"?WriteLayoutEntries@IMPMGR@@QEAAJPEAVSTREAM@@H@Z"}
 {"/rva":545784,"/size":0,"/vaddr":6442996728,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@@Z"}
-{"/rva":9000,"/size":0,"/vaddr":6442459944,"@id":"?fnDblPower10@@YANH@Z"}
+{"/rva":9000,"/size":32,"/vaddr":6442459944,"@id":"?fnDblPower10@@YANH@Z"}
 {"/rva":626016,"/size":0,"/vaddr":6443076960,"@id":"IID_CTypeLib2"}
 {"/rva":621096,"/size":0,"/vaddr":6443072040,"@id":"IID_IUnknown"}
-{"/procedure_size":603,"/rva":532000,"/size":603,"/vaddr":6442982944,"@id":"SafeArrayWrite"}
 {"/rva":358080,"/size":32,"/vaddr":6442809024,"@id":"VarCyFromI1"}
 {"/rva":569552,"/size":0,"/vaddr":6443020496,"@id":"_ICreateErrorInfoStubVtbl"}
 {"/rva":611192,"/size":0,"/vaddr":6443062136,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

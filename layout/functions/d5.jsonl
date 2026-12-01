@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":505424,"/size":48,"@id":"?UM594@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513968,"/size":48,"@id":"?UM754@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522512,"/size":48,"@id":"?UM914@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82972,"/size":17,"@id":"?_Confirm@SafeBuffer@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82972,"/size":24,"@id":"?_Confirm@SafeBuffer@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99648,"/size":32,"@id":"CStdStubBuffer_Release"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90400,"/size":304,"@id":"LPSAFEARRAY_Size"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132944,"/size":32,"@id":"__imp_load_StdTypesGetClassObject"}

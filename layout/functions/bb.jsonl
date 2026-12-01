@@ -11,5 +11,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358288,"/size":32,"@id":"VarCyFromUI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358832,"/size":32,"@id":"VarDateFromUI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131180,"/size":16,"@id":"__crt_debugger_hook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544602,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372780,"/size":133,"@id":"nDays2HD"}

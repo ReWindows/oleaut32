@@ -7,8 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488336,"/size":48,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505280,"/size":48,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519632,"/size":48,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530512,"/size":445,"@id":"SafeArrayReadData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70992,"/size":16,"@id":"SysFreeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362592,"/size":32,"@id":"VarUI4FromI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129304,"/size":28,"@id":"__report_rangecheckfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4976,"/size":25,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}

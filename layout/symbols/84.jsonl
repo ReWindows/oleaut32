@@ -20,6 +20,5 @@
 {"/rva":610688,"/size":0,"/vaddr":6443061632,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
 {"/rva":662712,"/size":0,"/vaddr":6443113656,"@id":"__real@c3d0000000000000"}
 {"/rva":716664,"/size":0,"/vaddr":6443167608,"@id":"__scrt_native_startup_lock"}
-{"/procedure_size":7,"/rva":545191,"/size":7,"/vaddr":6442996135,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$34"}
 {"/rva":566448,"/size":0,"/vaddr":6443017392,"@id":"dcomoc_ProxyFileInfo"}
 {"/rva":610336,"/size":0,"/vaddr":6443061280,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

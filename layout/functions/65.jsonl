@@ -7,4 +7,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132620,"/size":12,"@id":"IsProcessorFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398176,"/size":32,"@id":"VarDecFromUI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362976,"/size":32,"@id":"VarUI8FromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127904,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

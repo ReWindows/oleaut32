@@ -8,7 +8,6 @@
 {"/rva":508208,"/size":48,"/vaddr":6442959152,"@id":"?UM646@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":518240,"/size":48,"/vaddr":6442969184,"@id":"?UM834@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":521792,"/size":48,"/vaddr":6442972736,"@id":"?UM900@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":691,"/rva":53104,"/size":691,"/vaddr":6442504048,"@id":"CTypeInfo2::GetDocumentation"}
 {"/rva":643264,"/size":0,"/vaddr":6443094208,"@id":"IID_IPicture"}
 {"/rva":358448,"/size":96,"/vaddr":6442809392,"@id":"VarDateFromDisp"}
 {"/rva":359488,"/size":32,"/vaddr":6442810432,"@id":"VarI1FromUI2"}
@@ -17,5 +16,3 @@
 {"/rva":12496,"/size":832,"/vaddr":6442463440,"@id":"VarUdateFromDate"}
 {"/rva":611640,"/size":0,"/vaddr":6443062584,"@id":"__imp_CStdStubBuffer_AddRef"}
 {"/rva":133040,"/size":32,"/vaddr":6442583984,"@id":"__imp_load_RevokeActiveObjectExt"}
-{"/procedure_size":7,"/rva":545156,"/size":7,"/vaddr":6442996100,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$29"}
-{"/procedure_size":32,"/rva":540459,"/size":32,"/vaddr":6442991403,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$0"}

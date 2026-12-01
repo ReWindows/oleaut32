@@ -8,7 +8,3 @@
 {"/rva":761912,"/size":0,"/vaddr":6443212856,"@id":"__imp_GetActiveObjectExt"}
 {"/rva":609528,"/size":0,"/vaddr":6443060472,"@id":"__imp_RpcRaiseException"}
 {"/rva":762096,"/size":0,"/vaddr":6443213040,"@id":"__imp_STGMEDIUM_UserSizeExt"}
-{"/procedure_size":24,"/rva":137676,"/size":24,"/vaddr":6442588620,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
-{"/procedure_size":29,"/rva":543818,"/size":29,"/vaddr":6442994762,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"}
-{"/procedure_size":26,"/rva":424548,"/size":26,"/vaddr":6442875492,"@id":"`TryInvokeCall'::`1'::fin$0"}
-{"/procedure_size":7,"/rva":540277,"/size":7,"/vaddr":6442991221,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$0"}

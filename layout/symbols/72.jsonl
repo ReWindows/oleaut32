@@ -7,11 +7,8 @@
 {"/rva":386256,"/size":1648,"/vaddr":6442837200,"@id":"?TakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
 {"/rva":513920,"/size":48,"/vaddr":6442964864,"@id":"?UM753@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525680,"/size":48,"/vaddr":6442976624,"@id":"?UM974@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":229,"/rva":108720,"/size":229,"/vaddr":6442559664,"@id":"CTypeInfo2::AddRefTypeInfo"}
 {"/rva":610496,"/size":0,"/vaddr":6443061440,"@id":"__imp_GetStringTypeExW"}
 {"/rva":762040,"/size":0,"/vaddr":6443212984,"@id":"__imp_OleCreatePictureIndirectExt"}
 {"/rva":610848,"/size":0,"/vaddr":6443061792,"@id":"__imp_floor"}
 {"/rva":610952,"/size":0,"/vaddr":6443061896,"@id":"__imp_wcstoul"}
 {"/rva":135164,"/size":0,"/vaddr":6442586108,"@id":"__vcrt_thread_attach"}
-{"/procedure_size":23,"/rva":137553,"/size":23,"/vaddr":6442588497,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
-{"/procedure_size":7,"/rva":545079,"/size":7,"/vaddr":6442996023,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}

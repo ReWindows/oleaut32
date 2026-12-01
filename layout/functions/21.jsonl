@@ -6,5 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134320,"/size":16,"@id":"CStdStubBuffer_AddRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549360,"/size":64,"@id":"IAdviseSinkEx_RemoteOnRename_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82484,"/size":92,"@id":"ReleaseInvokeArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127984,"/size":29,"@id":"initialize_msvcrt_compatibility"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399312,"/size":48,"@id":"wmemset"}

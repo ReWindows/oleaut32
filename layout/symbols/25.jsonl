@@ -5,7 +5,6 @@
 {"/rva":523856,"/size":48,"/vaddr":6442974800,"@id":"?UM93@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":355008,"/size":176,"/vaddr":6442805952,"@id":"CLEANLOCALSTORAGE_UserMarshal"}
 {"/rva":393360,"/size":96,"/vaddr":6442844304,"@id":"CLIPFORMAT_UserUnmarshal"}
-{"/procedure_size":281,"/rva":54512,"/size":281,"/vaddr":6442505456,"@id":"CTypeInfo2::GetVarDesc"}
 {"/rva":114640,"/size":0,"/vaddr":6442565584,"@id":"CreateTypeLib2"}
 {"/rva":538324,"/size":132,"/vaddr":6442989268,"@id":"DispUnmarshalInterface"}
 {"/rva":132632,"/size":0,"/vaddr":6442583576,"@id":"IsCLIPFORMAT_UserSizeExtPresent"}
@@ -14,4 +13,3 @@
 {"/rva":610912,"/size":0,"/vaddr":6443061856,"@id":"__imp_strcpy_s"}
 {"/rva":714560,"/size":0,"/vaddr":6443165504,"@id":"__isa_available"}
 {"/rva":648400,"/size":0,"/vaddr":6443099344,"@id":"__xmm@00000145000001270000010a000000ec"}
-{"/procedure_size":7,"/rva":545233,"/size":7,"/vaddr":6442996177,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$40"}

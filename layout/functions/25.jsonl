@@ -6,4 +6,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":393360,"/size":96,"@id":"CLIPFORMAT_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114640,"/size":144,"@id":"CreateTypeLib2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538324,"/size":132,"@id":"DispUnmarshalInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545233,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$40"}

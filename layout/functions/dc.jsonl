@@ -5,5 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":495584,"/size":48,"@id":"?UM409@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514640,"/size":48,"@id":"?UM767@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520208,"/size":48,"@id":"?UM871@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529560,"/size":507,"@id":"SafeArrayRead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135592,"/size":12,"@id":"wcscmp"}

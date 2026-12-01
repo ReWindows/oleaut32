@@ -1,8 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477920,"/size":64,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108960,"/size":98,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108960,"/size":112,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486848,"/size":48,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515888,"/size":48,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526880,"/size":48,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22188,"/size":52,"@id":"OaDeleteCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22188,"/size":420,"@id":"OaDeleteCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559248,"/size":656,"@id":"VariantCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545184,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$33"}

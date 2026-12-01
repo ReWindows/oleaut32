@@ -12,4 +12,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48528,"/size":48,"@id":"VariantChangeType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133552,"/size":32,"@id":"__imp_load_CLIPFORMAT_UserMarshalExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129088,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540361,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$12"}

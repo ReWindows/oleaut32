@@ -7,5 +7,4 @@
 {"@id":"?UM855@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM855@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"IEnumConnectionPoints_RemoteNext_Thunk","symbol_ids":["IEnumConnectionPoints_RemoteNext_Thunk","IEnumConnections_RemoteNext_Thunk","IEnumOleUndoUnits_RemoteNext_Thunk"]}
 {"@id":"VarI1FromCy","symbol_ids":["VarI1FromCy"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$0","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$0","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$0","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$0"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

@@ -19,4 +19,3 @@
 {"/rva":576960,"/size":0,"/vaddr":6443027904,"@id":"_IEnumOleUndoUnitsProxyVtbl"}
 {"/rva":114784,"/size":144,"/vaddr":6442565728,"@id":"_IPropertyBag_RemoteRead_Thunk"}
 {"/rva":632544,"/size":0,"/vaddr":6443083488,"@id":"__sz_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
-{"/procedure_size":7,"/rva":545065,"/size":7,"/vaddr":6442996009,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$16"}

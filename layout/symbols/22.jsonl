@@ -20,4 +20,3 @@
 {"/rva":762136,"/size":0,"/vaddr":6443213080,"@id":"__imp_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
 {"/rva":135164,"/size":0,"/vaddr":6442586108,"@id":"__scrt_stub_for_acrt_thread_attach"}
 {"/rva":132182,"/size":0,"/vaddr":6442583126,"@id":"__stdio_common_vsscanf"}
-{"/procedure_size":7,"/rva":545037,"/size":7,"/vaddr":6442995981,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$12"}

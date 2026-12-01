@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":137328,"/size":12,"@id":"??0CAtlException@ATL@@QEAA@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":416,"@id":"?AllocChunk2@HEAP@@AEAAJPEAKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":432,"@id":"?AllocChunk2@HEAP@@AEAAJPEAKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225560,"/size":488,"@id":"?BindItyp@GENPROJ_TYPEBIND@@IEAAJIHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227712,"/size":192,"@id":"?BindTypeDefnProjLevelStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376016,"/size":76,"@id":"?CreateInstance@CStubRecordInfoCF@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435408,"/size":80,"@id":"?GetAllFuncCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55792,"/size":136,"@id":"?GetFuncDesc@CTypeInfo2@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55792,"/size":144,"@id":"?GetFuncDesc@CTypeInfo2@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244764,"/size":340,"@id":"?GetTypeInfoOfImplType@@YAJPEAVGEN_DTINFO@@IPEAPEAUITypeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40352,"/size":176,"@id":"?Release@CTypeLib2@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277452,"/size":108,"@id":"?RemoveInternalRefs@IMPMGR@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86224,"/size":956,"@id":"?SafeArray_ValidateBuffer@@YAXPEAKPEAEPEBUtagSAFEARRAY@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86224,"/size":976,"@id":"?SafeArray_ValidateBuffer@@YAXPEAKPEAEPEBUtagSAFEARRAY@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482000,"/size":48,"@id":"?UM152@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483776,"/size":48,"@id":"?UM186@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499232,"/size":48,"@id":"?UM478@@YAJPEAVCProxUniv@@ZZ"}

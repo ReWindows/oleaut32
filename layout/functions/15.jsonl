@@ -9,5 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512240,"/size":48,"@id":"?UM721@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517952,"/size":48,"@id":"?UM829@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524144,"/size":48,"@id":"?UM945@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137521,"/size":26,"@id":"LPSAFEARRAY_UserMarshal64$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79872,"/size":248,"@id":"VarBstrFromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79872,"/size":704,"@id":"VarBstrFromR8"}

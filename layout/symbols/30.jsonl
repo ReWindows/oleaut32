@@ -1,4 +1,4 @@
-{"/rva":82876,"/size":0,"/vaddr":6442533820,"@id":"??$Read@I@SafeBuffer@@QEAAIXZ"}
+{"/rva":82876,"/size":48,"/vaddr":6442533820,"@id":"??$Read@I@SafeBuffer@@QEAAIXZ"}
 {"/rva":255760,"/size":0,"/vaddr":6442706704,"@id":"??_ECDefnTypeComp@@UEAAPEAXI@Z"}
 {"/rva":454704,"/size":84,"/vaddr":6442905648,"@id":"?Connect@CPTCompProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
 {"/rva":207968,"/size":692,"/vaddr":6442658912,"@id":"?ConvertPathToUNC@@YAJPEBGPEAPEAG@Z"}
@@ -15,7 +15,3 @@
 {"/rva":611384,"/size":0,"/vaddr":6443062328,"@id":"__imp_NdrProxyForwardingFunction5"}
 {"/rva":611512,"/size":0,"/vaddr":6443062456,"@id":"__imp_ObjectStublessClient25"}
 {"/rva":610784,"/size":0,"/vaddr":6443061728,"@id":"__imp__wcsicmp"}
-{"/procedure_size":7,"/rva":544686,"/size":7,"/vaddr":6442995630,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$13"}
-{"/procedure_size":7,"/rva":540403,"/size":7,"/vaddr":6442991347,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$18"}
-{"/procedure_size":7,"/rva":540431,"/size":7,"/vaddr":6442991375,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$22"}
-{"/procedure_size":7,"/rva":544770,"/size":7,"/vaddr":6442995714,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$25"}

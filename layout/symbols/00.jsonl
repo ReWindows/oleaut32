@@ -8,11 +8,8 @@
 {"/rva":520976,"/size":48,"/vaddr":6442971920,"@id":"?UM886@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525632,"/size":48,"/vaddr":6442976576,"@id":"?UM973@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":537928,"/size":152,"/vaddr":6442988872,"@id":"?Win32ScodeFromWin16Scode@@YAJJ@Z"}
-{"/procedure_size":3033,"/rva":34496,"/size":3033,"/vaddr":6442485440,"@id":"HEAP::Map32To64"}
 {"/rva":92624,"/size":496,"/vaddr":6442543568,"@id":"LPSAFEARRAY_UserMarshal64"}
 {"/rva":398240,"/size":32,"/vaddr":6442849184,"@id":"VarDecFromUI4"}
 {"/rva":610152,"/size":0,"/vaddr":6443061096,"@id":"__imp_NlsGetCacheUpdateCount"}
 {"/rva":611264,"/size":0,"/vaddr":6443062208,"@id":"__imp_ObjectStublessClient22"}
 {"/rva":610320,"/size":0,"/vaddr":6443061264,"@id":"__imp_OpenThreadToken"}
-{"/procedure_size":7,"/rva":540319,"/size":7,"/vaddr":6442991263,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$6"}
-{"/procedure_size":7,"/rva":544995,"/size":7,"/vaddr":6442995939,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$6"}

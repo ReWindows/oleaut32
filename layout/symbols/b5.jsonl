@@ -2,7 +2,7 @@
 {"/rva":320208,"/size":256,"/vaddr":6442771152,"@id":"?BindType@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
 {"/rva":279632,"/size":244,"/vaddr":6442730576,"@id":"?BuildBindNameTable@DYN_TYPEMEMBERS@@QEAAJXZ"}
 {"/rva":185200,"/size":496,"/vaddr":6442636144,"@id":"?FieldClear@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK@Z"}
-{"/rva":19060,"/size":0,"/vaddr":6442470004,"@id":"?OpenTypeLibKey@@YAJPEBGGGHPEAUTLIBKEY@@@Z"}
+{"/rva":19060,"/size":548,"/vaddr":6442470004,"@id":"?OpenTypeLibKey@@YAJPEBGGGHPEAUTLIBKEY@@@Z"}
 {"/rva":455120,"/size":16,"/vaddr":6442906064,"@id":"?Release@CPTCompProxImpl@@UEAAKXZ"}
 {"/rva":502064,"/size":48,"/vaddr":6442953008,"@id":"?UM530@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":502160,"/size":48,"/vaddr":6442953104,"@id":"?UM532@@YAJPEAVCProxUniv@@ZZ"}

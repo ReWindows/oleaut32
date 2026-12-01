@@ -15,4 +15,3 @@
 {"/rva":620792,"/size":0,"/vaddr":6443071736,"@id":"IID_ISupportErrorInfo"}
 {"/rva":550528,"/size":112,"/vaddr":6443001472,"@id":"ITypeInfo_RemoteGetDllEntry_Thunk"}
 {"/rva":361088,"/size":32,"/vaddr":6442812032,"@id":"VarR4FromI8"}
-{"/procedure_size":7,"/rva":544637,"/size":7,"/vaddr":6442995581,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$6"}

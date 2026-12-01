@@ -13,4 +13,3 @@
 {"/rva":609736,"/size":0,"/vaddr":6443060680,"@id":"__imp_CoMarshalHresult"}
 {"/rva":761904,"/size":0,"/vaddr":6443212848,"@id":"__imp_RevokeActiveObjectExt"}
 {"/rva":610872,"/size":0,"/vaddr":6443061816,"@id":"__imp_memset"}
-{"/procedure_size":7,"/rva":545093,"/size":7,"/vaddr":6442996037,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$20"}

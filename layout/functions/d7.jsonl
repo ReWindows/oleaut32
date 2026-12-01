@@ -8,8 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":511088,"/size":48,"@id":"?UM6@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518048,"/size":48,"@id":"?UM830@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521840,"/size":48,"@id":"?UM901@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355392,"/size":85,"@id":"ConvUI4FromR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550928,"/size":48,"@id":"ITypeInfo_RemoteGetVarDesc_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134592,"/size":16,"@id":"ObjectStublessClient28"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396144,"/size":16,"@id":"SafeArrayReleaseDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540396,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$17"}

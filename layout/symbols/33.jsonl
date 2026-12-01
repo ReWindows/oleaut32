@@ -12,5 +12,3 @@
 {"/rva":399184,"/size":128,"/vaddr":6442850128,"@id":"VarUI8FromDec"}
 {"/rva":99136,"/size":64,"/vaddr":6442550080,"@id":"__delayLoadHelper2"}
 {"/rva":634672,"/size":0,"/vaddr":6443085616,"@id":"__real@bed845c8a0ce5129"}
-{"/procedure_size":7,"/rva":540326,"/size":7,"/vaddr":6442991270,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$7"}
-{"/procedure_size":7,"/rva":544700,"/size":7,"/vaddr":6442995644,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$15"}

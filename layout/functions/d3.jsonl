@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365088,"/size":240,"@id":"?GetNames@CDispTypeInfo@@UEAAJJPEAPEAGIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253232,"/size":60,"@id":"?IsSimpleType@@YAHW4TYPEDESCKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452672,"/size":16,"@id":"?Release@CPTLibProxImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427632,"/size":296,"@id":"?SafeArray_RetrieveRecordSize@@YAIPEAKAEAVSafeBuffer@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427632,"/size":344,"@id":"?SafeArray_RetrieveRecordSize@@YAIPEAKAEAVSafeBuffer@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478688,"/size":48,"@id":"?UM1011@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485648,"/size":48,"@id":"?UM221@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486656,"/size":48,"@id":"?UM240@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,4 +13,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526352,"/size":48,"@id":"?UM987@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356416,"/size":32,"@id":"VarBoolFromR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135232,"/size":100,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372920,"/size":142,"@id":"nDays2HM"}

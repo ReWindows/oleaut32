@@ -1,7 +1,7 @@
 {"/rva":540500,"/size":0,"/vaddr":6442991444,"@id":"??$_Insert_at@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@AEAU?$pair@QEAGH@1@1@Z"}
 {"/rva":21680,"/size":0,"/vaddr":6442472624,"@id":"??_ECUnivStubWrapper@@UEAAPEAXI@Z"}
 {"/rva":135184,"/size":0,"/vaddr":6442586128,"@id":"?AddImplType@STL_TYPEINFO@@UEAAJIK@Z"}
-{"/rva":108720,"/size":0,"/vaddr":6442559664,"@id":"?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z"}
+{"/rva":108720,"/size":240,"/vaddr":6442559664,"@id":"?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z"}
 {"/rva":326672,"/size":120,"/vaddr":6442777616,"@id":"?AddVarDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
 {"/rva":129760,"/size":0,"/vaddr":6442580704,"@id":"?DebugServerRelease@CStubEnumVARIANT@@UEAAXPEAX@Z"}
 {"/rva":464324,"/size":336,"/vaddr":6442915268,"@id":"?GetFuncCustData@CStubTypeInfo@@QEAAJXZ"}
@@ -26,8 +26,5 @@
 {"/rva":701884,"/size":0,"/vaddr":6443152828,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":609656,"/size":0,"/vaddr":6443060600,"@id":"__imp_CoCreateInstance"}
 {"/rva":610008,"/size":0,"/vaddr":6443060952,"@id":"__imp__llseek"}
-{"/procedure_size":5,"/rva":137712,"/size":5,"/vaddr":6442588656,"@id":"`dynamic atexit destructor for 'BstrRefCounts''"}
-{"/procedure_size":7,"/rva":544770,"/size":7,"/vaddr":6442995714,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$25"}
-{"/procedure_size":7,"/rva":544658,"/size":7,"/vaddr":6442995602,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$9"}
 {"/rva":132360,"/size":12,"/vaddr":6442583304,"@id":"memset"}
 {"/rva":608656,"/size":0,"/vaddr":6443059600,"@id":"rgwszOACLSID"}

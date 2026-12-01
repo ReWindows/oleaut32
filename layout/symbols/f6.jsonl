@@ -10,5 +10,3 @@
 {"/rva":610752,"/size":0,"/vaddr":6443061696,"@id":"__imp__CxxThrowException"}
 {"/rva":610872,"/size":0,"/vaddr":6443061816,"@id":"__imp__o_memset"}
 {"/rva":132242,"/size":12,"/vaddr":6442583186,"@id":"_o__execute_onexit_table"}
-{"/procedure_size":35,"/rva":541404,"/size":35,"/vaddr":6442992348,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
-{"/procedure_size":7,"/rva":545016,"/size":7,"/vaddr":6442995960,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$9"}

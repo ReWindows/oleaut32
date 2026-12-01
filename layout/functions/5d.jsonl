@@ -13,5 +13,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89296,"/size":988,"@id":"LPSAFEARRAY_Marshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330016,"/size":128,"@id":"VarCyRound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134240,"/size":32,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545072,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545177,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$32"}

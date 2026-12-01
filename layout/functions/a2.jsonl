@@ -8,6 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488384,"/size":48,"@id":"?UM273@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488912,"/size":48,"@id":"?UM283@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502400,"/size":48,"@id":"?UM537@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103932,"/size":456,"@id":"RenderTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396672,"/size":48,"@id":"VarBoolFromDec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350496,"/size":64,"@id":"VarDecInt"}

@@ -8,10 +8,6 @@
 {"/rva":134320,"/size":16,"/vaddr":6442585264,"@id":"CStdStubBuffer_AddRef"}
 {"/rva":549360,"/size":64,"/vaddr":6443000304,"@id":"IAdviseSinkEx_RemoteOnRename_Thunk"}
 {"/rva":82484,"/size":92,"/vaddr":6442533428,"@id":"ReleaseInvokeArgs"}
-{"/procedure_size":167,"/rva":102480,"/size":167,"/vaddr":6442553424,"@id":"SafeGetLocaleInfoPooled"}
 {"/rva":609928,"/size":0,"/vaddr":6443060872,"@id":"__imp_CloseHandle"}
 {"/rva":611496,"/size":0,"/vaddr":6443062440,"@id":"__imp_NdrProxyForwardingFunction7"}
-{"/procedure_size":7,"/rva":544791,"/size":7,"/vaddr":6442995735,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$28"}
-{"/procedure_size":7,"/rva":545107,"/size":7,"/vaddr":6442996051,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$22"}
-{"/procedure_size":29,"/rva":127984,"/size":29,"/vaddr":6442578928,"@id":"initialize_msvcrt_compatibility"}
 {"/rva":399312,"/size":48,"/vaddr":6442850256,"@id":"wmemset"}

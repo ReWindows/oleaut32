@@ -7,5 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":99200,"/size":80,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358544,"/size":64,"@id":"VarDateFromI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362416,"/size":48,"@id":"VarUI4FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544988,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274996,"/size":316,"@id":"oWNetGetConnection"}

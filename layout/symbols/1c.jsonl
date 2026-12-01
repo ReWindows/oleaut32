@@ -9,5 +9,4 @@
 {"/rva":134992,"/size":16,"/vaddr":6442585936,"@id":"NdrProxyForwardingFunction7"}
 {"/rva":702024,"/size":0,"/vaddr":6443152968,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
 {"/rva":135504,"/size":88,"/vaddr":6442586448,"@id":"_alloca_probe"}
-{"/procedure_size":39,"/rva":427928,"/size":39,"/vaddr":6442878872,"@id":"`SafeArray_RetrieveRecordSize'::`1'::fin$0"}
 {"/rva":608864,"/size":0,"/vaddr":6443059808,"@id":"g_rgfdescFuncdesc"}

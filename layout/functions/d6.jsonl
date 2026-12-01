@@ -7,5 +7,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75120,"/size":1324,"@id":"BSTR_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104652,"/size":60,"@id":"IsJapan"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133168,"/size":32,"@id":"__imp_load_HPALETTE_UserSizeExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544693,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544791,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$28"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":82828,"/size":42,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82828,"/size":48,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475648,"/size":176,"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479744,"/size":48,"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486560,"/size":48,"@id":"?UM239@@YAJPEAVCProxUniv@@ZZ"}

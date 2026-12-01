@@ -5,4 +5,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386256,"/size":1648,"@id":"?TakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513920,"/size":48,"@id":"?UM753@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525680,"/size":48,"@id":"?UM974@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137553,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}

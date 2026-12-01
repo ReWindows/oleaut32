@@ -1,7 +1,7 @@
 {"/rva":564688,"/size":0,"/vaddr":6443015632,"@id":"??_7DYN_BINDNAME_TABLE@@6B@"}
 {"/rva":99456,"/size":0,"/vaddr":6442550400,"@id":"?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ"}
 {"/rva":314000,"/size":176,"/vaddr":6442764944,"@id":"?GetVarCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
-{"/rva":404628,"/size":96,"/vaddr":6442855572,"@id":"?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z"}
+{"/rva":404628,"/size":920,"/vaddr":6442855572,"@id":"?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z"}
 {"/rva":262124,"/size":324,"/vaddr":6442713068,"@id":"?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":473456,"/size":76,"/vaddr":6442924400,"@id":"?Release@CStubTypeLib@@UEAAKXZ"}
 {"/rva":272944,"/size":384,"/vaddr":6442723888,"@id":"?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z"}
@@ -10,4 +10,3 @@
 {"/rva":544444,"/size":0,"/vaddr":6442995388,"@id":"?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ"}
 {"/rva":130684,"/size":52,"/vaddr":6442581628,"@id":"__scrt_uninitialize_crt"}
 {"/rva":132218,"/size":12,"/vaddr":6442583162,"@id":"_o__configure_narrow_argv"}
-{"/procedure_size":113,"/rva":129612,"/size":113,"/vaddr":6442580556,"@id":"capture_previous_context"}

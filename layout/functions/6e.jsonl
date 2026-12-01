@@ -10,4 +10,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":510800,"/size":48,"@id":"?UM695@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522752,"/size":48,"@id":"?UM919@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133584,"/size":32,"@id":"__imp_load_OleCreatePictureIndirectExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545149,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$28"}

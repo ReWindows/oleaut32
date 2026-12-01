@@ -1,6 +1,6 @@
 {"/rva":307524,"/size":784,"/vaddr":6442758468,"@id":"?AddressOfModuleFunc@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAUtagFuncDescr@@PEAPEAX@Z"}
 {"/rva":547872,"/size":0,"/vaddr":6442998816,"@id":"?EnumConnectionPoints@GEN_CPCONTAINER@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z"}
-{"/rva":7460,"/size":0,"/vaddr":6442458404,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/rva":7460,"/size":124,"/vaddr":6442458404,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
 {"/rva":80600,"/size":168,"/vaddr":6442531544,"@id":"?ReleaseAppData@@YAXXZ"}
 {"/rva":135184,"/size":0,"/vaddr":6442586128,"@id":"?SetFuncHelpContext@STL_TYPEINFO@@UEAAJIK@Z"}
 {"/rva":478112,"/size":48,"/vaddr":6442929056,"@id":"?UM1000@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,7 +13,6 @@
 {"/rva":545372,"/size":0,"/vaddr":6442996316,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z"}
 {"/rva":717880,"/size":0,"/vaddr":6443168824,"@id":"?cPopulationLimit@CVtableSizeCache@@0KA"}
 {"/rva":134384,"/size":16,"/vaddr":6442585328,"@id":"CStdStubBuffer_Disconnect"}
-{"/procedure_size":850,"/rva":110200,"/size":850,"/vaddr":6442561144,"@id":"CTypeLib2::CreateInfoRef"}
 {"/rva":398304,"/size":128,"/vaddr":6442849248,"@id":"VarI1FromDec"}
 {"/rva":577664,"/size":0,"/vaddr":6443028608,"@id":"_IOleUndoManagerProxyVtbl"}
 {"/rva":575184,"/size":0,"/vaddr":6443026128,"@id":"_IPointerInactiveProxyVtbl"}
@@ -25,6 +24,4 @@
 {"/rva":648336,"/size":0,"/vaddr":6443099280,"@id":"__xmm@000000590000003b0000001e00000000"}
 {"/rva":29872,"/size":48,"/vaddr":6442480816,"@id":"_mbslen"}
 {"/rva":132300,"/size":0,"/vaddr":6442583244,"@id":"_o__register_onexit_function"}
-{"/procedure_size":7,"/rva":544974,"/size":7,"/vaddr":6442995918,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$3"}
-{"/procedure_size":1601,"/rva":406912,"/size":1601,"/vaddr":6442857856,"@id":"ddlex"}
 {"/rva":762168,"/size":0,"/vaddr":6443213112,"@id":"ext-ms-win-sxs-oleautomation-l1-1-0_NULL_THUNK_DATA_DLA"}

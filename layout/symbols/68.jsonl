@@ -9,7 +9,6 @@
 {"/rva":506192,"/size":48,"/vaddr":6442957136,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":516512,"/size":48,"/vaddr":6442967456,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":48704,"/size":752,"/vaddr":6442499648,"@id":"DispCallFunc"}
-{"/procedure_size":161,"/rva":332800,"/size":161,"/vaddr":6442783744,"@id":"GetValuePropOfDispatch"}
 {"/rva":20440,"/size":52,"/vaddr":6442471384,"@id":"GetWrapperPSFactory_Imp"}
 {"/rva":218628,"/size":60,"/vaddr":6442669572,"@id":"MemZalloc"}
 {"/rva":362208,"/size":32,"/vaddr":6442813152,"@id":"VarUI2FromI2"}
@@ -17,6 +16,3 @@
 {"/rva":611520,"/size":0,"/vaddr":6443062464,"@id":"__imp_DcomChannelSetHResult"}
 {"/rva":133296,"/size":32,"/vaddr":6442584240,"@id":"__imp_load_OleCreateFontIndirectExt"}
 {"/rva":662560,"/size":0,"/vaddr":6443113504,"@id":"__real@40c3880000000000"}
-{"/procedure_size":7,"/rva":544721,"/size":7,"/vaddr":6442995665,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$18"}
-{"/procedure_size":7,"/rva":540305,"/size":7,"/vaddr":6442991249,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$4"}
-{"/procedure_size":7,"/rva":544623,"/size":7,"/vaddr":6442995567,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$4"}

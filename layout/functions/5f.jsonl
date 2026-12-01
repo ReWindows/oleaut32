@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":307524,"/size":784,"@id":"?AddressOfModuleFunc@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAUtagFuncDescr@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547872,"/size":32,"@id":"?EnumConnectionPoints@GEN_CPCONTAINER@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7460,"/size":105,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7460,"/size":124,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80600,"/size":168,"@id":"?ReleaseAppData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478112,"/size":48,"@id":"?UM1000@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481424,"/size":48,"@id":"?UM141@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,5 +14,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130476,"/size":164,"@id":"__scrt_is_nonwritable_in_current_image"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29872,"/size":48,"@id":"_mbslen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132300,"/size":12,"@id":"_o__register_onexit_function"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544974,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406912,"/size":1601,"@id":"ddlex"}

@@ -11,4 +11,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":359872,"/size":32,"@id":"VarI2FromUI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360832,"/size":48,"@id":"VarI8FromUI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557664,"/size":1280,"@id":"VariantClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545768,"/size":7,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::erase'::`1'::dtor$16"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":528864,"/size":208,"@id":"?ExcepinfoWrite@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321936,"/size":64,"@id":"?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428544,"/size":32,"@id":"?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41632,"/size":1967,"@id":"?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41632,"/size":1976,"@id":"?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493904,"/size":48,"@id":"?UM378@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496832,"/size":48,"@id":"?UM432@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497744,"/size":48,"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,4 +11,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":393888,"/size":96,"@id":"HWND_UserMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134672,"/size":16,"@id":"ObjectStublessClient7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398432,"/size":128,"@id":"VarI2FromDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545058,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15"}

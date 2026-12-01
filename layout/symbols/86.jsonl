@@ -3,7 +3,7 @@
 {"/rva":288156,"/size":168,"/vaddr":6442739100,"@id":"?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
 {"/rva":233760,"/size":128,"/vaddr":6442684704,"@id":"?FlushBuffer@DOCFILE_STREAM@@IEAAJXZ"}
 {"/rva":472704,"/size":400,"/vaddr":6442923648,"@id":"?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/rva":544196,"/size":37,"/vaddr":6442995140,"@id":"?Lock@CCritSecLock@ATL@@QEAAXXZ"}
+{"/rva":544196,"/size":76,"/vaddr":6442995140,"@id":"?Lock@CCritSecLock@ATL@@QEAAXXZ"}
 {"/rva":539120,"/size":128,"/vaddr":6442990064,"@id":"?ResetBuffer@CStreamOnBuffer@@UEAAJXZ"}
 {"/rva":539248,"/size":144,"/vaddr":6442990192,"@id":"?ResizeBuffer@CStreamOnBuffer@@UEAAJK@Z"}
 {"/rva":250080,"/size":144,"/vaddr":6442701024,"@id":"?SetVarDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
@@ -22,6 +22,4 @@
 {"/rva":609576,"/size":0,"/vaddr":6443060520,"@id":"__imp_NdrOleFree"}
 {"/rva":611576,"/size":0,"/vaddr":6443062520,"@id":"__imp_WdtpInterfacePointer_UserMarshal"}
 {"/rva":610800,"/size":0,"/vaddr":6443061744,"@id":"__imp__wmakepath_s"}
-{"/procedure_size":7,"/rva":544595,"/size":7,"/vaddr":6442995539,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$0"}
-{"/procedure_size":7,"/rva":545142,"/size":7,"/vaddr":6442996086,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$27"}
 {"/rva":609648,"/size":0,"/vaddr":6443060592,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

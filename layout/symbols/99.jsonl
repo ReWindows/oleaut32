@@ -14,4 +14,3 @@
 {"/rva":713024,"/size":0,"/vaddr":6443163968,"@id":"_IPersistPropertyBag2StubVtbl"}
 {"/rva":609856,"/size":0,"/vaddr":6443060800,"@id":"__imp_SetErrorMode"}
 {"/rva":129836,"/size":60,"/vaddr":6442580780,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/procedure_size":7,"/rva":544981,"/size":7,"/vaddr":6442995925,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4"}

@@ -12,7 +12,6 @@
 {"/rva":545536,"/size":0,"/vaddr":6442996480,"@id":"?_Freenode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
 {"/rva":137376,"/size":0,"/vaddr":6442588320,"@id":"ITypeInfo_LocalInvoke_Thunk"}
 {"/rva":90704,"/size":16,"/vaddr":6442541648,"@id":"LPSAFEARRAY_UserUnmarshal"}
-{"/procedure_size":56,"/rva":99500,"/size":56,"/vaddr":6442550444,"@id":"RequiredDcomProtocolVersion"}
 {"/rva":358928,"/size":64,"/vaddr":6442809872,"@id":"VarDateFromUI4"}
 {"/rva":360208,"/size":32,"/vaddr":6442811152,"@id":"VarI4FromUI8"}
 {"/rva":9792,"/size":144,"/vaddr":6442460736,"@id":"VarR8FromStr"}
