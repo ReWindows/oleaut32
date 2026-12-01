@@ -1,7 +1,7 @@
-{"/rva":173180,"/size":516,"/vaddr":6442624124,"@id":"??1GenericTypeLibOLE@@MEAA@XZ"}
-{"/rva":120704,"/size":0,"/vaddr":6442571648,"@id":"?AddFuncDesc@STL_TYPEINFO@@UEAAJIPEAUtagFUNCDESC@@@Z"}
-{"/rva":269408,"/size":828,"/vaddr":6442720352,"@id":"?AllocHmembers@DYN_TYPEMEMBERS@@IEAAJXZ"}
-{"/rva":378944,"/size":304,"/vaddr":6442829888,"@id":"?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z"}
+{"/rva":173196,"/size":516,"/vaddr":6442624140,"@id":"??1GenericTypeLibOLE@@MEAA@XZ"}
+{"/rva":120496,"/size":0,"/vaddr":6442571440,"@id":"?AddFuncDesc@STL_TYPEINFO@@UEAAJIPEAUtagFUNCDESC@@@Z"}
+{"/rva":269424,"/size":828,"/vaddr":6442720368,"@id":"?AllocHmembers@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/rva":378960,"/size":304,"/vaddr":6442829904,"@id":"?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z"}
 {"/rva":469964,"/size":304,"/vaddr":6442920908,"@id":"?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
 {"/rva":496608,"/size":48,"/vaddr":6442947552,"@id":"?UM177@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":518112,"/size":48,"/vaddr":6442969056,"@id":"?UM582@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,12 +10,12 @@
 {"/rva":535104,"/size":48,"/vaddr":6442986048,"@id":"?UM900@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":635,"/rva":31024,"/size":635,"/vaddr":6442481968,"@id":"CTypeInfo2::GetDocumentation"}
 {"/rva":631312,"/size":0,"/vaddr":6443082256,"@id":"IID_IPicture"}
-{"/rva":352224,"/size":96,"/vaddr":6442803168,"@id":"VarDateFromDisp"}
-{"/rva":353248,"/size":32,"/vaddr":6442804192,"@id":"VarI1FromUI2"}
-{"/rva":353344,"/size":16,"/vaddr":6442804288,"@id":"VarI2FromDate"}
-{"/rva":355040,"/size":16,"/vaddr":6442805984,"@id":"VarR8FromDate"}
+{"/rva":352240,"/size":96,"/vaddr":6442803184,"@id":"VarDateFromDisp"}
+{"/rva":353264,"/size":32,"/vaddr":6442804208,"@id":"VarI1FromUI2"}
+{"/rva":353360,"/size":16,"/vaddr":6442804304,"@id":"VarI2FromDate"}
+{"/rva":355056,"/size":16,"/vaddr":6442806000,"@id":"VarR8FromDate"}
 {"/rva":24784,"/size":848,"/vaddr":6442475728,"@id":"VarUdateFromDate"}
-{"/procedure_size":84,"/rva":123528,"/size":84,"/vaddr":6442574472,"@id":"__DllMainCRTStartup$filt$1"}
+{"/procedure_size":84,"/rva":123320,"/size":84,"/vaddr":6442574264,"@id":"__DllMainCRTStartup$filt$1"}
 {"/rva":579192,"/size":0,"/vaddr":6443030136,"@id":"__imp_CStdStubBuffer_AddRef"}
-{"/rva":117520,"/size":32,"/vaddr":6442568464,"@id":"__imp_load_RevokeActiveObjectExt"}
+{"/rva":117312,"/size":32,"/vaddr":6442568256,"@id":"__imp_load_RevokeActiveObjectExt"}
 {"/procedure_size":12,"/rva":556579,"/size":12,"/vaddr":6443007523,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Decrement'::`1'::dtor$0"}

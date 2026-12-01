@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":446080,"/size":76,"@id":"?GetCustData@CPTITypeInfoImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446096,"/size":76,"@id":"?GetCustData@CPTITypeInfoImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35200,"/size":2190,"@id":"?GetInvokeArgs@CTypeInfo2@@QEAAJPEAUtagFuncDescr@@PEAVInfoDef@@GPEAUtagDISPPARAMS@@PEAPEAUtagVARIANT@@PEAXPEAPEAUINVOKEARGS@@PEAIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236184,"/size":428,"@id":"?MakeDual@GEN_DTINFO@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105148,"/size":175,"@id":"?TypeDescrFromTYPEDESC@CTypeInfo2@@QEAAJPEAUtagTYPEDESC@@PEATHTYPE@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236200,"/size":428,"@id":"?MakeDual@GEN_DTINFO@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104940,"/size":175,"@id":"?TypeDescrFromTYPEDESC@CTypeInfo2@@QEAAJPEAUtagTYPEDESC@@PEATHTYPE@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510768,"/size":48,"@id":"?UM444@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517056,"/size":48,"@id":"?UM562@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518160,"/size":48,"@id":"?UM583@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":532416,"/size":48,"@id":"?UM850@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534240,"/size":48,"@id":"?UM885@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538032,"/size":48,"@id":"?UM956@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385028,"/size":492,"@id":"?VtTdescToVar@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89632,"/size":128,"@id":"BSTR_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385044,"/size":492,"@id":"?VtTdescToVar@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89424,"/size":128,"@id":"BSTR_UserMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472864,"/size":157,"@id":"DispatchSkip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92208,"/size":784,"@id":"LPSAFEARRAY_UserUnmarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353968,"/size":32,"@id":"VarI4FromUI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92000,"/size":784,"@id":"LPSAFEARRAY_UserUnmarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353984,"/size":32,"@id":"VarI4FromUI4"}

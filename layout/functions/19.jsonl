@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":247408,"/size":192,"@id":"?AddNameToTable@GENPROJ_BINDNAME_TABLE@@QEAAJIIHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247424,"/size":192,"@id":"?AddNameToTable@GENPROJ_BINDNAME_TABLE@@QEAAJIIHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54548,"/size":52,"@id":"?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284612,"/size":1788,"@id":"?GetInvokeArgs@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagVARIANT@@PEAXPEAPEAUINVOKEARGS@@PEAIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284628,"/size":1788,"@id":"?GetInvokeArgs@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagVARIANT@@PEAXPEAPEAUINVOKEARGS@@PEAIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55728,"/size":160,"@id":"?HnameOfStrWIfExists@CTypeLib2@@QEAAJPEAGKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267064,"/size":144,"@id":"?Init@IMPMGR@@QEAAJPEAVSHEAP_MGR@@PEAVBLK_DESC@@1PEAVDYN_TYPEROOT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378720,"/size":80,"@id":"?QueryInterface@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307552,"/size":112,"@id":"?SetHelpContext@CTypeInfo2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267080,"/size":144,"@id":"?Init@IMPMGR@@QEAAJPEAVSHEAP_MGR@@PEAVBLK_DESC@@1PEAVDYN_TYPEROOT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378736,"/size":80,"@id":"?QueryInterface@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307568,"/size":112,"@id":"?SetHelpContext@CTypeInfo2@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495408,"/size":48,"@id":"?UM154@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497472,"/size":48,"@id":"?UM193@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500784,"/size":48,"@id":"?UM256@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522576,"/size":48,"@id":"?UM666@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524016,"/size":48,"@id":"?UM693@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524160,"/size":48,"@id":"?UM696@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67772,"/size":56,"@id":"?UninitLoadInfo@@YAXPEAULoadInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388624,"/size":80,"@id":"HPALETTE_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67564,"/size":56,"@id":"?UninitLoadInfo@@YAXPEAULoadInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388640,"/size":80,"@id":"HPALETTE_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571052,"/size":180,"@id":"ITypeInfo_GetDllEntry_Stub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119024,"/size":16,"@id":"NdrProxyForwardingFunction8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118816,"/size":16,"@id":"NdrProxyForwardingFunction8"}
