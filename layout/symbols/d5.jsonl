@@ -1,6 +1,6 @@
-{"/rva":476760,"/size":580,"/vaddr":6442927704,"@id":"?Bind@CStubTypeComp@@QEAAJXZ"}
-{"/rva":247280,"/size":288,"/vaddr":6442698224,"@id":"?CreateInstance@GEN_DTINFO@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":289716,"/size":124,"/vaddr":6442740660,"@id":"?Read@DYN_TYPEMEMBERS@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":476892,"/size":580,"/vaddr":6442927836,"@id":"?Bind@CStubTypeComp@@QEAAJXZ"}
+{"/rva":247264,"/size":288,"/vaddr":6442698208,"@id":"?CreateInstance@GEN_DTINFO@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":289700,"/size":124,"/vaddr":6442740644,"@id":"?Read@DYN_TYPEMEMBERS@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":484096,"/size":48,"/vaddr":6442935040,"@id":"?UM133@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":492160,"/size":48,"/vaddr":6442943104,"@id":"?UM286@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":495856,"/size":48,"/vaddr":6442946800,"@id":"?UM356@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,11 +9,11 @@
 {"/rva":508528,"/size":48,"/vaddr":6442959472,"@id":"?UM594@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":517072,"/size":48,"/vaddr":6442968016,"@id":"?UM754@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525616,"/size":48,"/vaddr":6442976560,"@id":"?UM914@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":96688,"/size":32,"/vaddr":6442547632,"@id":"CStdStubBuffer_Release"}
-{"/procedure_size":600,"/rva":47096,"/size":600,"/vaddr":6442498040,"@id":"CTypeInfo2::SysSpecificLayOut"}
-{"/procedure_size":272,"/rva":26912,"/size":272,"/vaddr":6442477856,"@id":"HEAP::ReadHeap"}
+{"/rva":96624,"/size":32,"/vaddr":6442547568,"@id":"CStdStubBuffer_Release"}
+{"/procedure_size":600,"/rva":44952,"/size":600,"/vaddr":6442495896,"@id":"CTypeInfo2::SysSpecificLayOut"}
+{"/procedure_size":272,"/rva":24800,"/size":272,"/vaddr":6442475744,"@id":"HEAP::ReadHeap"}
 {"/rva":700804,"/size":0,"/vaddr":6443151748,"@id":"HWND_UserMarshal64"}
-{"/rva":85392,"/size":224,"/vaddr":6442536336,"@id":"LPSAFEARRAY_Size"}
-{"/rva":627880,"/size":0,"/vaddr":6443078824,"@id":"_GUID_419c4e35_36bc_4780_845d_a05c51d9f770"}
+{"/rva":87120,"/size":224,"/vaddr":6442538064,"@id":"LPSAFEARRAY_Size"}
+{"/rva":627784,"/size":0,"/vaddr":6443078728,"@id":"_GUID_419c4e35_36bc_4780_845d_a05c51d9f770"}
 {"/rva":572832,"/size":0,"/vaddr":6443023776,"@id":"_IAdviseSinkExProxyVtbl"}
-{"/rva":130035,"/size":12,"/vaddr":6442580979,"@id":"__imp_load_StdTypesGetClassObject"}
+{"/rva":129971,"/size":12,"/vaddr":6442580915,"@id":"__imp_load_StdTypesGetClassObject"}

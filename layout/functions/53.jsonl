@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89776,"/size":13,"@id":"??1InitOnceHolder@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11264,"/size":13,"@id":"??1InitOnceHolder@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548476,"/size":68,"@id":"?Create@GDTINFO_CP@@SAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233552,"/size":40,"@id":"?Free@BLK_MGR@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465696,"/size":668,"@id":"?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109696,"/size":32,"@id":"?SetDocString@CTypeLib2@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258608,"/size":128,"@id":"?SetImplTypeFlags@GEN_DTINFO@@UEAAJIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233536,"/size":40,"@id":"?Free@BLK_MGR@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465600,"/size":668,"@id":"?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109632,"/size":32,"@id":"?SetDocString@CTypeLib2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258592,"/size":128,"@id":"?SetImplTypeFlags@GEN_DTINFO@@UEAAJIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492880,"/size":48,"@id":"?UM29@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517792,"/size":48,"@id":"?UM768@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524416,"/size":48,"@id":"?UM892@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525136,"/size":48,"@id":"?UM905@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130848,"/size":16,"@id":"NdrProxyForwardingFunction14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355296,"/size":48,"@id":"VarDecNeg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130619,"/size":12,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130784,"/size":16,"@id":"NdrProxyForwardingFunction14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355280,"/size":48,"@id":"VarDecNeg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130555,"/size":12,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544393,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54"}

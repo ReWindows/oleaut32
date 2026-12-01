@@ -1,8 +1,8 @@
-{"/rva":73140,"/size":172,"/vaddr":6442524084,"@id":"?FIsLCID@@YAHPEBG@Z"}
-{"/rva":98096,"/size":0,"/vaddr":6442549040,"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
-{"/rva":228524,"/size":124,"/vaddr":6442679468,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
-{"/rva":460208,"/size":0,"/vaddr":6442911152,"@id":"?QueryInterface@CStubSupportErrorInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":257856,"/size":80,"/vaddr":6442708800,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
+{"/rva":70996,"/size":172,"/vaddr":6442521940,"@id":"?FIsLCID@@YAHPEBG@Z"}
+{"/rva":98032,"/size":0,"/vaddr":6442548976,"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/rva":228508,"/size":124,"/vaddr":6442679452,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
+{"/rva":472368,"/size":0,"/vaddr":6442923312,"@id":"?QueryInterface@CStubSupportErrorInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":257840,"/size":80,"/vaddr":6442708784,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
 {"/rva":486592,"/size":48,"/vaddr":6442937536,"@id":"?UM180@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":486784,"/size":48,"/vaddr":6442937728,"@id":"?UM184@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":487312,"/size":48,"/vaddr":6442938256,"@id":"?UM194@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,7 +13,7 @@
 {"/rva":530128,"/size":48,"/vaddr":6442981072,"@id":"?UM99@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":725392,"/size":0,"/vaddr":6443176336,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
 {"/rva":556116,"/size":156,"/vaddr":6443007060,"@id":"ITypeInfo_GetFuncDesc_Stub"}
-{"/rva":363280,"/size":64,"/vaddr":6442814224,"@id":"VarDateFromUI8"}
+{"/rva":363264,"/size":64,"/vaddr":6442814208,"@id":"VarDateFromUI8"}
 {"/rva":576344,"/size":0,"/vaddr":6443027288,"@id":"_IConnectionPointContainerProxyVtbl"}
-{"/rva":665928,"/size":0,"/vaddr":6443116872,"@id":"__real@47efffffe0000004"}
-{"/procedure_size":5,"/rva":134032,"/size":5,"/vaddr":6442584976,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}
+{"/rva":665920,"/size":0,"/vaddr":6443116864,"@id":"__real@47efffffe0000004"}
+{"/procedure_size":5,"/rva":133968,"/size":5,"/vaddr":6442584912,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

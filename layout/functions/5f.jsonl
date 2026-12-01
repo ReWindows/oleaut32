@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312972,"/size":752,"@id":"?AddressOfModuleFunc@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAUtagFuncDescr@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312956,"/size":752,"@id":"?AddressOfModuleFunc@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAUtagFuncDescr@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548544,"/size":32,"@id":"?EnumConnectionPoints@GEN_CPCONTAINER@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6416,"/size":105,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66320,"/size":176,"@id":"?ReleaseAppData@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6432,"/size":105,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64176,"/size":176,"@id":"?ReleaseAppData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481216,"/size":48,"@id":"?UM1000@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484528,"/size":48,"@id":"?UM141@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487888,"/size":48,"@id":"?UM205@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492496,"/size":48,"@id":"?UM292@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495280,"/size":48,"@id":"?UM345@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516928,"/size":48,"@id":"?UM751@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130768,"/size":16,"@id":"CStdStubBuffer_Disconnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401936,"/size":128,"@id":"VarI1FromDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127728,"/size":156,"@id":"__scrt_is_nonwritable_in_current_image"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69932,"/size":40,"@id":"_mbslen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129366,"/size":6,"@id":"_o__register_onexit_function"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410376,"/size":1604,"@id":"ddlex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130704,"/size":16,"@id":"CStdStubBuffer_Disconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401920,"/size":128,"@id":"VarI1FromDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127664,"/size":156,"@id":"__scrt_is_nonwritable_in_current_image"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67788,"/size":40,"@id":"_mbslen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129302,"/size":6,"@id":"_o__register_onexit_function"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410360,"/size":1604,"@id":"ddlex"}

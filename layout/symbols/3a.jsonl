@@ -1,9 +1,9 @@
-{"/rva":250368,"/size":476,"/vaddr":6442701312,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
-{"/rva":445520,"/size":336,"/vaddr":6442896464,"@id":"?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z"}
-{"/rva":98464,"/size":32,"/vaddr":6442549408,"@id":"?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
-{"/rva":254920,"/size":184,"/vaddr":6442705864,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/rva":250352,"/size":476,"/vaddr":6442701296,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/rva":445568,"/size":336,"/vaddr":6442896512,"@id":"?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z"}
+{"/rva":98400,"/size":32,"/vaddr":6442549344,"@id":"?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
+{"/rva":254904,"/size":184,"/vaddr":6442705848,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
 {"/rva":541712,"/size":80,"/vaddr":6442992656,"@id":"?QueryInterface@CStreamOnBuffer@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":232560,"/size":220,"/vaddr":6442683504,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
+{"/rva":232544,"/size":220,"/vaddr":6442683488,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
 {"/rva":481696,"/size":48,"/vaddr":6442932640,"@id":"?UM100@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":493360,"/size":48,"/vaddr":6442944304,"@id":"?UM309@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":505120,"/size":48,"/vaddr":6442956064,"@id":"?UM52@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,5 +15,5 @@
 {"/rva":526192,"/size":48,"/vaddr":6442977136,"@id":"?UM925@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":529312,"/size":48,"/vaddr":6442980256,"@id":"?UM984@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530032,"/size":48,"/vaddr":6442980976,"@id":"?UM998@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":509,"/rva":463648,"/size":509,"/vaddr":6442914592,"@id":"DispatchNext"}
-{"/rva":366096,"/size":32,"/vaddr":6442817040,"@id":"VarR8FromUI4"}
+{"/procedure_size":509,"/rva":463552,"/size":509,"/vaddr":6442914496,"@id":"DispatchNext"}
+{"/rva":366080,"/size":32,"/vaddr":6442817024,"@id":"VarR8FromUI4"}

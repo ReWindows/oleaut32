@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":542576,"/size":444,"@id":"?GetPrimaryInterface@@YAJPEAUITypeInfo@@PEAPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384464,"/size":48,"@id":"?Make32BitCookieFrom64BitPtr@Map64To32@@QEAAK_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207372,"/size":116,"@id":"?SetDirectory@GenericTypeLibOLE@@IEAAJPEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384448,"/size":48,"@id":"?Make32BitCookieFrom64BitPtr@Map64To32@@QEAAK_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207356,"/size":116,"@id":"?SetDirectory@GenericTypeLibOLE@@IEAAJPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482080,"/size":48,"@id":"?UM1017@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482656,"/size":48,"@id":"?UM106@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494416,"/size":48,"@id":"?UM329@@YAJPEAVCProxUniv@@ZZ"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519376,"/size":48,"@id":"?UM798@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527200,"/size":48,"@id":"?UM944@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550480,"/size":112,"@id":"IDispatch_RemoteInvoke_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223680,"/size":144,"@id":"SetVarConversionLocaleSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223664,"/size":144,"@id":"SetVarConversionLocaleSetting"}
