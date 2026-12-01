@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":445600,"/size":80,"@id":"?GetAllVarCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291928,"/size":232,"@id":"?SetItemCustomData@CTypeLib2@@QEAAJAEBU_GUID@@PEAUtagVARIANT@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445616,"/size":80,"@id":"?GetAllVarCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291944,"/size":232,"@id":"?SetItemCustomData@CTypeLib2@@QEAAJAEBU_GUID@@PEAUtagVARIANT@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496128,"/size":48,"@id":"?UM168@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500352,"/size":48,"@id":"?UM248@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505632,"/size":48,"@id":"?UM348@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528384,"/size":48,"@id":"?UM775@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528912,"/size":48,"@id":"?UM785@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433548,"/size":64,"@id":"?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365000,"/size":151,"@id":"GDMY2nDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433564,"/size":64,"@id":"?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365016,"/size":151,"@id":"GDMY2nDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569168,"/size":80,"@id":"IEnumOleUndoUnits_Next_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570672,"/size":80,"@id":"ITypeInfo_CreateInstance_Proxy"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":98996,"/size":124,"@id":"?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410628,"/size":412,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371840,"/size":256,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98788,"/size":124,"@id":"?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410644,"/size":412,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371856,"/size":256,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54124,"/size":102,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49632,"/size":3570,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71288,"/size":327,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71080,"/size":327,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496176,"/size":48,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512784,"/size":48,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537888,"/size":48,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572720,"/size":80,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354240,"/size":352,"@id":"VarI8FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572736,"/size":80,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354256,"/size":352,"@id":"VarI8FromStr"}

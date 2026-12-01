@@ -1,7 +1,7 @@
 {"/rva":649656,"/size":0,"/vaddr":6443100600,"@id":"??_7CPSupErrSupImpl@@6B@"}
 {"/rva":672160,"/size":0,"/vaddr":6443123104,"@id":"??_C@_1EO@DCNDNDL@?$AA?$HL?$AA0?$AA0?$AA0?$AA2?$AA0?$AA4?$AA1?$AA1?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA?9?$AAC?$AA0?$AA0?$AA0?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0?$AA0@"}
-{"/rva":254560,"/size":884,"/vaddr":6442705504,"@id":"?AddVarDesc@TYPE_DATA@@QEAAJIPEAUtagVARDESC@@PEAI@Z"}
-{"/rva":256076,"/size":1252,"/vaddr":6442707020,"@id":"?AllocTypeDefnOfTypeDesc@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@IPEAGHPEAH@Z"}
+{"/rva":254576,"/size":884,"/vaddr":6442705520,"@id":"?AddVarDesc@TYPE_DATA@@QEAAJIPEAUtagVARDESC@@PEAI@Z"}
+{"/rva":256092,"/size":1252,"/vaddr":6442707036,"@id":"?AllocTypeDefnOfTypeDesc@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@IPEAGHPEAH@Z"}
 {"/rva":461088,"/size":288,"/vaddr":6442912032,"@id":"?GetTypeComp@CPTLibTypeLibImpl@@UEAAJPEAPEAUITypeComp@@@Z"}
 {"/rva":61676,"/size":44,"/vaddr":6442512620,"@id":"?LookupVarDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
 {"/rva":497664,"/size":48,"/vaddr":6442948608,"@id":"?UM197@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,10 +9,10 @@
 {"/rva":523152,"/size":48,"/vaddr":6442974096,"@id":"?UM677@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":524688,"/size":48,"/vaddr":6442975632,"@id":"?UM705@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":531312,"/size":48,"/vaddr":6442982256,"@id":"?UM82@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":282140,"/size":28,"/vaddr":6442733084,"@id":"CbSizeArrayDesc"}
-{"/rva":710774,"/size":0,"/vaddr":6443161718,"@id":"HWND_UserUnmarshal#1"}
+{"/rva":282156,"/size":28,"/vaddr":6442733100,"@id":"CbSizeArrayDesc"}
+{"/rva":710822,"/size":0,"/vaddr":6443161766,"@id":"HWND_UserUnmarshal#1"}
 {"/rva":46128,"/size":464,"/vaddr":6442497072,"@id":"SafeArrayCreateVector"}
-{"/rva":391728,"/size":0,"/vaddr":6442842672,"@id":"SafeArrayDestroyData"}
-{"/rva":394560,"/size":128,"/vaddr":6442845504,"@id":"VarUI1FromDec"}
+{"/rva":391744,"/size":0,"/vaddr":6442842688,"@id":"SafeArrayDestroyData"}
+{"/rva":394576,"/size":128,"/vaddr":6442845520,"@id":"VarUI1FromDec"}
 {"/rva":629696,"/size":0,"/vaddr":6443080640,"@id":"_IPersistPropertyBagProxyVtbl"}
 {"/rva":607744,"/size":0,"/vaddr":6443058688,"@id":"_dcomoff_ProxyVtblList"}

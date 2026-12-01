@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224320,"/size":192,"@id":"?AddFuncDesc@GEN_DTINFO@@UEAAJIPEAUtagFUNCDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302848,"/size":64,"@id":"?GetAllFuncCustData@CTypeInfo2@@UEAAJIPEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360704,"/size":80,"@id":"?GetIDsOfNames@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210368,"/size":168,"@id":"?IsName@NAMMGR@@QEAAJPEADKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431952,"/size":208,"@id":"?QueryInterface@CPriv@CProxUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102432,"/size":80,"@id":"?SetTypeInfoName@CTypeInfo2@@QEAAXPEAVInfoDef@@KPEAUNameEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224336,"/size":192,"@id":"?AddFuncDesc@GEN_DTINFO@@UEAAJIPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302864,"/size":64,"@id":"?GetAllFuncCustData@CTypeInfo2@@UEAAJIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360720,"/size":80,"@id":"?GetIDsOfNames@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210384,"/size":168,"@id":"?IsName@NAMMGR@@QEAAJPEADKPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431968,"/size":208,"@id":"?QueryInterface@CPriv@CProxUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102224,"/size":80,"@id":"?SetTypeInfoName@CTypeInfo2@@QEAAXPEAVInfoDef@@KPEAUNameEntry@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492624,"/size":48,"@id":"?UM1023@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497616,"/size":48,"@id":"?UM196@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500736,"/size":48,"@id":"?UM255@@YAJPEAVCProxUniv@@ZZ"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":531024,"/size":48,"@id":"?UM824@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552068,"/size":152,"@id":"?Win16ScodeFromWin32Scode@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566560,"/size":80,"@id":"IAdviseSinkEx_RemoteOnViewStatusChange_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118976,"/size":16,"@id":"ObjectStublessClient18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118768,"/size":16,"@id":"ObjectStublessClient18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25632,"/size":964,"@id":"VarNumFromParseNum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426016,"/size":248,"@id":"VarWeekdayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117488,"/size":32,"@id":"__imp_load_RegisterActiveObjectExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426032,"/size":248,"@id":"VarWeekdayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117280,"/size":32,"@id":"__imp_load_RegisterActiveObjectExt"}

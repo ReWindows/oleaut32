@@ -1,12 +1,12 @@
 {"/rva":555444,"/size":40,"/vaddr":6443006388,"@id":"??0out_of_range@std@@QEAA@AEBV01@@Z"}
 {"/rva":671512,"/size":0,"/vaddr":6443122456,"@id":"??_C@_0BD@BAJKMOJG@WNetGetConnectionW?$AA@"}
-{"/rva":120496,"/size":0,"/vaddr":6442571440,"@id":"?AddRef@CStubTypeInfo@@UEAAKXZ"}
-{"/rva":488208,"/size":116,"/vaddr":6442939152,"@id":"?Connect@CStubTypeComp@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":120288,"/size":0,"/vaddr":6442571232,"@id":"?AddRef@CStubTypeInfo@@UEAAKXZ"}
+{"/rva":488032,"/size":116,"/vaddr":6442938976,"@id":"?Connect@CStubTypeComp@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":457748,"/size":132,"/vaddr":6442908692,"@id":"?Create@CProxTypeLib@@SAPEAUIUnknown@@PEAU2@H@Z"}
-{"/rva":369676,"/size":612,"/vaddr":6442820620,"@id":"?DispUDT@@YAHPEAUITypeInfo@@@Z"}
-{"/rva":258896,"/size":224,"/vaddr":6442709840,"@id":"?GetDynTypeBindOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAVDYN_TYPEBIND@@PEAI@Z"}
-{"/rva":205472,"/size":64,"/vaddr":6442656416,"@id":"?Release@GTLibStream@@UEAAKXZ"}
-{"/rva":239808,"/size":96,"/vaddr":6442690752,"@id":"?SetVersion@GEN_DTINFO@@UEAAJGG@Z"}
+{"/rva":369692,"/size":612,"/vaddr":6442820636,"@id":"?DispUDT@@YAHPEAUITypeInfo@@@Z"}
+{"/rva":258912,"/size":224,"/vaddr":6442709856,"@id":"?GetDynTypeBindOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAVDYN_TYPEBIND@@PEAI@Z"}
+{"/rva":205488,"/size":64,"/vaddr":6442656432,"@id":"?Release@GTLibStream@@UEAAKXZ"}
+{"/rva":239824,"/size":96,"/vaddr":6442690768,"@id":"?SetVersion@GEN_DTINFO@@UEAAJGG@Z"}
 {"/rva":503712,"/size":48,"/vaddr":6442954656,"@id":"?UM311@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":513456,"/size":48,"/vaddr":6442964400,"@id":"?UM495@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":531120,"/size":48,"/vaddr":6442982064,"@id":"?UM826@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,4 +14,4 @@
 {"/rva":538416,"/size":48,"/vaddr":6442989360,"@id":"?UM963@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":591560,"/size":0,"/vaddr":6443042504,"@id":"IID_ISupportErrorInfo"}
 {"/rva":567344,"/size":80,"/vaddr":6443018288,"@id":"ITypeInfo_RemoteGetDllEntry_Thunk"}
-{"/rva":354864,"/size":32,"/vaddr":6442805808,"@id":"VarR4FromI8"}
+{"/rva":354880,"/size":32,"/vaddr":6442805824,"@id":"VarR4FromI8"}

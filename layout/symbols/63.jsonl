@@ -1,10 +1,10 @@
-{"/rva":395024,"/size":236,"/vaddr":6442845968,"@id":"??1CDateInfo@@QEAA@XZ"}
+{"/rva":395040,"/size":236,"/vaddr":6442845984,"@id":"??1CDateInfo@@QEAA@XZ"}
 {"/rva":649632,"/size":0,"/vaddr":6443100576,"@id":"??_7CPTCompUnkImpl@@6B@"}
-{"/rva":278540,"/size":452,"/vaddr":6442729484,"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"}
-{"/rva":291336,"/size":592,"/vaddr":6442742280,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
+{"/rva":278556,"/size":452,"/vaddr":6442729500,"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"}
+{"/rva":291352,"/size":592,"/vaddr":6442742296,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
 {"/rva":18480,"/size":0,"/vaddr":6442469424,"@id":"?ISOADIGIT@@YAHKG@Z"}
 {"/rva":56916,"/size":56,"/vaddr":6442507860,"@id":"?ReadNames@CTypeLib2@@QEAAJXZ"}
-{"/rva":432816,"/size":352,"/vaddr":6442883760,"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
+{"/rva":432832,"/size":352,"/vaddr":6442883776,"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
 {"/rva":493248,"/size":48,"/vaddr":6442944192,"@id":"?UM113@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":497568,"/size":48,"/vaddr":6442948512,"@id":"?UM195@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":508800,"/size":48,"/vaddr":6442959744,"@id":"?UM407@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,7 +12,7 @@
 {"/rva":518832,"/size":48,"/vaddr":6442969776,"@id":"?UM596@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":549828,"/size":1424,"/vaddr":6443000772,"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"}
 {"/rva":559224,"/size":0,"/vaddr":6443010168,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@2@@Z"}
-{"/rva":327056,"/size":208,"/vaddr":6442778000,"@id":"VarCat"}
+{"/rva":327072,"/size":208,"/vaddr":6442778016,"@id":"VarCat"}
 {"/rva":725472,"/size":0,"/vaddr":6443176416,"@id":"_IPersistMemoryStubVtbl"}
-{"/rva":120192,"/size":0,"/vaddr":6442571136,"@id":"__chkstk"}
+{"/rva":119984,"/size":0,"/vaddr":6442570928,"@id":"__chkstk"}
 {"/procedure_size":12,"/rva":558145,"/size":12,"/vaddr":6443009089,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2"}
