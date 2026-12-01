@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99508,"/size":96,"@id":"??1FileLockBytesMemory@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194896,"/size":112,"@id":"?AddRef@CTypeInfo2@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293776,"/size":48,"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220672,"/size":48,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562236,"/size":172,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130376,"/size":1724,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375152,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586864,"/size":64,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625072,"/size":64,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153504,"/size":1504,"@id":"CoerceArg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289952,"/size":288,"@id":"DosDateTimeToVariantTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326784,"/size":16,"@id":"ObjectStublessClient17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326704,"/size":16,"@id":"ObjectStublessClient6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480688,"/size":16,"@id":"VarI2FromBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318208,"/size":32,"@id":"VarUI2FromI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325028,"/size":18,"@id":"__imp_load_CoMarshalInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5504,"/size":59,"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319768,"/size":304,"@id":"dllmain_dispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88908,"/size":100,"@id":"??1FileLockBytesMemory@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156144,"/size":68,"@id":"?AddRef@CTypeInfo2@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298736,"/size":48,"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221916,"/size":52,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561156,"/size":172,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127680,"/size":1776,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374476,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585984,"/size":64,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624192,"/size":64,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98528,"/size":1520,"@id":"CoerceArg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295216,"/size":256,"@id":"DosDateTimeToVariantTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324128,"/size":16,"@id":"ObjectStublessClient17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324048,"/size":16,"@id":"ObjectStublessClient6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479312,"/size":16,"@id":"VarI2FromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315344,"/size":32,"@id":"VarUI2FromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322372,"/size":18,"@id":"__imp_load_CoMarshalInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5536,"/size":62,"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316828,"/size":295,"@id":"dllmain_dispatch"}

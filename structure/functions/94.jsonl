@@ -13,3 +13,4 @@
 {"@id":"ITypeLib2_RemoteGetDocumentation2_Thunk","symbol_ids":["ITypeLib2_RemoteGetDocumentation2_Thunk"]}
 {"@id":"VarBstrCmp","symbol_ids":["VarBstrCmp"]}
 {"@id":"VarI4FromStr","symbol_ids":["VarI4FromStr"]}
+{"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"]}

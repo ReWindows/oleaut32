@@ -1,13 +1,14 @@
-{"/rva":648172,"/size":20,"/vaddr":6443099116,"@id":"??$?0$$V@?$_Compressed_pair@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@$00@std@@QEAA@U_Zero_then_variadic_args_t@1@@Z"}
-{"/rva":757552,"/size":0,"/vaddr":6443208496,"@id":"??_C@_1O@IKDLIGKH@?$AA?$CF?$AA?$CF?$AA?4?$AA?$CF?$AAd?$AAf@"}
-{"/rva":378812,"/size":60,"/vaddr":6442829756,"@id":"?BstrOfHlnam@NAMMGR@@QEBAJIPEAPEAD@Z"}
-{"/rva":333552,"/size":40,"/vaddr":6442784496,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
-{"/rva":294420,"/size":320,"/vaddr":6442745364,"@id":"?FindTypeLib@@YAJPEBGPEAULoadInfo@@H@Z"}
-{"/rva":483328,"/size":32,"/vaddr":6442934272,"@id":"?ReleaseTypeAttr@CDispTypeInfo@@UEAAXPEAUtagTYPEATTR@@@Z"}
-{"/rva":591600,"/size":64,"/vaddr":6443042544,"@id":"?UM410@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":828744,"/size":0,"/vaddr":6443279688,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
-{"/rva":749096,"/size":0,"/vaddr":6443200040,"@id":"IID_IMarshal"}
-{"/rva":286096,"/size":16,"/vaddr":6442737040,"@id":"VarUI1FromR4"}
-{"/rva":717576,"/size":0,"/vaddr":6443168520,"@id":"__imp_ReleaseSRWLockExclusive"}
-{"/procedure_size":320,"/rva":487256,"/size":320,"/vaddr":6442938200,"@id":"nDays2GM"}
-{"/rva":366552,"/size":68,"/vaddr":6442817496,"@id":"wil_details_RtlUnregisterFeatureConfigurationChangeNotification"}
+{"/rva":681328,"/size":0,"/vaddr":6443132272,"@id":"??_7?$__func@V<lambda_1>@?3??RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@34@@Z@$$A6A_NPEAX131I@Z@__function@wistd@@6B@"}
+{"/rva":756424,"/size":0,"/vaddr":6443207368,"@id":"??_C@_1O@IKDLIGKH@?$AA?$CF?$AA?$CF?$AA?4?$AA?$CF?$AAd?$AAf@"}
+{"/rva":378204,"/size":60,"/vaddr":6442829148,"@id":"?BstrOfHlnam@NAMMGR@@QEBAJIPEAPEAD@Z"}
+{"/rva":348288,"/size":40,"/vaddr":6442799232,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
+{"/rva":299228,"/size":324,"/vaddr":6442750172,"@id":"?FindTypeLib@@YAJPEBGPEAULoadInfo@@H@Z"}
+{"/rva":481968,"/size":32,"/vaddr":6442932912,"@id":"?ReleaseTypeAttr@CDispTypeInfo@@UEAAXPEAUtagTYPEATTR@@@Z"}
+{"/rva":590720,"/size":64,"/vaddr":6443041664,"@id":"?UM410@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":820392,"/size":0,"/vaddr":6443271336,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":745080,"/size":0,"/vaddr":6443196024,"@id":"IID_IMarshal"}
+{"/rva":290960,"/size":16,"/vaddr":6442741904,"@id":"VarUI1FromR4"}
+{"/rva":713704,"/size":0,"/vaddr":6443164648,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/procedure_size":218,"/rva":485732,"/size":218,"/vaddr":6442936676,"@id":"nDays2GM"}
+{"/procedure_size":15,"/rva":566896,"/size":15,"/vaddr":6443017840,"@id":"wil::scope_exit<`CStubWrapper::Invoke'::`30'::<lambda_2> >"}
+{"/rva":369056,"/size":68,"/vaddr":6442820000,"@id":"wil_details_RtlUnregisterFeatureConfigurationChangeNotification"}

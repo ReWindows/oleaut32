@@ -6,6 +6,6 @@
 {"@id":"?UM426@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM426@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM458@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"IAdviseSinkEx_RemoteOnSave_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnSave_Thunk"]}
-{"@id":"StringValidateDestA","symbol_ids":["StringValidateDestA","StringValidateDestW"]}
 {"@id":"VarR8FromDec","symbol_ids":["VarR8FromDec"]}
 {"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2","`RefCountMap<unsigned short *>::Increment'::`1'::dtor$2","`RefCountMap<void *>::Increment'::`1'::dtor$2"]}
+{"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >::~lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >","symbol_ids":["wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >::~lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >"]}

@@ -1,3 +1,4 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?4??EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ@SA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1>@?4??EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ@SA@PEAX@Z"]}
 {"@id":"??0CDispTypeInfo@@QEAA@XZ","symbol_ids":["??0CDispTypeInfo@@QEAA@XZ"]}
 {"@id":"??0CPSFactory@@QEAA@XZ","symbol_ids":["??0CPSFactory@@QEAA@XZ"]}
 {"@id":"?Create@CStubTypeLib@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z","symbol_ids":["?Create@CStubTypeLib@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"]}
@@ -12,7 +13,6 @@
 {"@id":"?UM755@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM755@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"CStdStubBuffer_IsIIDSupported","symbol_ids":["CStdStubBuffer_IsIIDSupported"]}
 {"@id":"IAdviseSinkEx_OnRename_Proxy","symbol_ids":["IAdviseSinkEx_OnRename_Proxy"]}
-{"@id":"IsHYLeap","symbol_ids":["IsHYLeap"]}
 {"@id":"VARIANT_UserSize64","symbol_ids":["VARIANT_UserSize64"]}
 {"@id":"VarDateFromI4","symbol_ids":["VarDateFromI4"]}
 {"@id":"_initterm_e","symbol_ids":["_initterm_e"]}

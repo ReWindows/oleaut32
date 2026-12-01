@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 112 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 111 member(s).
 class CTypeInfo2 {
 public:
     // Category: Method | Source: PDB Internal
@@ -151,9 +151,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z
     virtual long GetParamCustData(unsigned int, unsigned int, _GUID const &, tagVARIANT *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetRefCount@CTypeInfo2@@QEAAJXZ
-    long GetRefCount();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z
     virtual long GetRefTypeInfo(unsigned long, ITypeInfo * *);

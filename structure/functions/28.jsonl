@@ -11,3 +11,4 @@
 {"@id":"ErrSysAllocString","symbol_ids":["ErrSysAllocString"]}
 {"@id":"IAdviseSinkEx_RemoteOnViewChange_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnViewChange_Thunk"]}
 {"@id":"ObjectStublessClient24","symbol_ids":["ObjectStublessClient24"]}
+{"@id":"wil::details::<lambda_1>::operator()","symbol_ids":["wil::details::<lambda_1>::operator()"]}

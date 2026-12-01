@@ -1,3 +1,4 @@
+{"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
 {"@id":"?AddressOfMember@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z","symbol_ids":["?AddressOfMember@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"]}
 {"@id":"?CreateHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z","symbol_ids":["?CreateHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"]}
 {"@id":"?DefnSize@TYPE_DEFN@@QEAAIXZ","symbol_ids":["?DefnSize@TYPE_DEFN@@QEAAIXZ"]}
@@ -16,4 +17,3 @@
 {"@id":"?UM856@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM856@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM859@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM859@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"SafeArrayGetVartype","symbol_ids":["SafeArrayGetVartype"]}
-{"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''","symbol_ids":["`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''"]}

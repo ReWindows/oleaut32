@@ -1,14 +1,12 @@
-{"/rva":327424,"/size":12,"/vaddr":6442778368,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
-{"/rva":686048,"/size":0,"/vaddr":6443136992,"@id":"??_7DYN_TYPEROOT@@6B@"}
-{"/rva":731928,"/size":0,"/vaddr":6443182872,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
-{"/rva":264400,"/size":0,"/vaddr":6442715344,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
-{"/rva":539888,"/size":352,"/vaddr":6442990832,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
-{"/rva":132960,"/size":840,"/vaddr":6442583904,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/rva":586544,"/size":64,"/vaddr":6443037488,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":590384,"/size":64,"/vaddr":6443041328,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":593776,"/size":64,"/vaddr":6443044720,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":598704,"/size":64,"/vaddr":6443049648,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":612464,"/size":64,"/vaddr":6443063408,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":731960,"/size":0,"/vaddr":6443182904,"@id":"IID_ITypeChangeEvents"}
-{"/rva":718000,"/size":0,"/vaddr":6443168944,"@id":"__imp__ultow_s"}
-{"/procedure_size":4,"/rva":657968,"/size":4,"/vaddr":6443108912,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
+{"/rva":682048,"/size":0,"/vaddr":6443132992,"@id":"??_7DYN_TYPEROOT@@6B@"}
+{"/rva":730608,"/size":0,"/vaddr":6443181552,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
+{"/rva":270432,"/size":0,"/vaddr":6442721376,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":538432,"/size":352,"/vaddr":6442989376,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
+{"/rva":125680,"/size":912,"/vaddr":6442576624,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":585664,"/size":64,"/vaddr":6443036608,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":589504,"/size":64,"/vaddr":6443040448,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":592896,"/size":64,"/vaddr":6443043840,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":597824,"/size":64,"/vaddr":6443048768,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":611584,"/size":64,"/vaddr":6443062528,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":733224,"/size":0,"/vaddr":6443184168,"@id":"IID_ITypeChangeEvents"}
+{"/rva":713992,"/size":0,"/vaddr":6443164936,"@id":"__imp__ultow_s"}

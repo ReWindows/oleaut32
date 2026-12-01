@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 71 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 72 member(s).
 class GenericTypeLibOLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,6 +22,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z
     virtual long FindName(unsigned short *, unsigned long, ITypeInfo * *, long *, unsigned short *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAuxHelpFile@GenericTypeLibOLE@@QEAAPEBGXZ
+    unsigned short const * GetAuxHelpFile();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z
     long GetBinddescOfSzName(char *, GENPROJ_BIND_DESC *);
@@ -162,11 +165,11 @@ protected:
     // Symbol: ??0GenericTypeLibOLE@@IEAA@XZ
     GenericTypeLibOLE();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?IhteHash@GenericTypeLibOLE@@IEAAIPEBG@Z
+    unsigned int IhteHash(unsigned short const *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?MakeLocalTypeId@GenericTypeLibOLE@@IEAAJPEAI@Z
     long MakeLocalTypeId(unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?QHteRef@GenericTypeLibOLE@@IEAAPEAGG@Z
-    unsigned short * QHteRef(unsigned short);
     // Category: Method | Source: PDB Internal
     // Symbol: ?QszLibIdOrFile@GenericTypeLibOLE@@IEAAPEAGXZ
     unsigned short * QszLibIdOrFile();

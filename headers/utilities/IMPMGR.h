@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 12 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 13 member(s).
 class IMPMGR {
 public:
     // Category: Method | Source: PDB Internal
@@ -38,6 +38,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HimptypeAlloc@IMPMGR@@AEAAJPEAG@Z
     long HimptypeAlloc(unsigned short *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReleasePtinfo@IMPMGR@@AEAAXI@Z
+    void ReleasePtinfo(unsigned int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetPtinfo@IMPMGR@@AEAAJIPEAUITypeInfo@@H@Z
     long SetPtinfo(unsigned int, ITypeInfo *, int);

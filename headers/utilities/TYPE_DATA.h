@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 46 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 47 member(s).
 class TYPE_DATA {
 public:
     // Category: Method | Source: PDB Internal
@@ -134,6 +134,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocMbrVarDefn@TYPE_DATA@@AEAAJPEAGI@Z
     long AllocMbrVarDefn(unsigned short *, unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AllocTypeDefn@TYPE_DATA@@AEAAJIQEAW4TYPEDESCKIND@@PEAG@Z
+    long AllocTypeDefn(unsigned int, int * const, unsigned short *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z
     long AllocVirtualFuncDefn(unsigned short *, unsigned int);

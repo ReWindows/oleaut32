@@ -1,4 +1,4 @@
-{"@id":"??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z","symbol_ids":["??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z"]}
+{"@id":"??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z","symbol_ids":["??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z","`CDispStubWrapper::Invoke'::`30'::<lambda_2>::<lambda_2>","`CDispStubWrapper::Invoke'::`8'::<lambda_1>::<lambda_1>","`CStubWrapper::Invoke'::`30'::<lambda_2>::<lambda_2>","`CStubWrapper::Invoke'::`8'::<lambda_1>::<lambda_1>","`CUnivStubWrapper::Invoke'::`30'::<lambda_2>::<lambda_2>","`CUnivStubWrapper::Invoke'::`33'::<lambda_3>::<lambda_3>","`CUnivStubWrapper::Invoke'::`8'::<lambda_1>::<lambda_1>"]}
 {"@id":"??1TYPE_DATA@@QEAA@XZ","symbol_ids":["??1TYPE_DATA@@QEAA@XZ"]}
 {"@id":"?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z","symbol_ids":["?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z"]}
 {"@id":"?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
