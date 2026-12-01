@@ -6,6 +6,7 @@
 {"@id":"?GetDllEntry@STL_TYPEINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z","symbol_ids":["?GetDllEntry@STL_TYPEINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"]}
 {"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z","symbol_ids":["?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"]}
 {"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z","symbol_ids":["?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_OLEAUT32RaceCondition@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_OLEAUT32RaceCondition@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?UM230@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM230@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM351@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM351@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM730@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM730@@YAJPEAVCProxUniv@@ZZ"]}
