@@ -3,6 +3,7 @@
 {"@id":"?Create@CDefnTypeComp@@SAJPEAPEAV1@PEAVDEFN_TYPEBIND@@@Z","symbol_ids":["?Create@CDefnTypeComp@@SAJPEAPEAV1@PEAVDEFN_TYPEBIND@@@Z"]}
 {"@id":"?EnsurePartsRead@GEN_DTINFO@@UEAAJXZ","symbol_ids":["?EnsurePartsRead@GEN_DTINFO@@UEAAJXZ"]}
 {"@id":"?Get@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z","symbol_ids":["?Get@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FixNonAtomicAccessInCombaseAndRpcss@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FixNonAtomicAccessInCombaseAndRpcss@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?Init@CNumInfo@@AEAAJKKPEAPEAD@Z","symbol_ids":["?Init@CNumInfo@@AEAAJKKPEAPEAD@Z"]}
 {"@id":"?InitNumInfo@@YAJH@Z","symbol_ids":["?InitNumInfo@@YAJH@Z"]}
 {"@id":"?IsLegalInvokeFlags@@YAHG@Z","symbol_ids":["?IsLegalInvokeFlags@@YAHG@Z"]}

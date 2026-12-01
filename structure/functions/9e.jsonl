@@ -1,6 +1,7 @@
 {"@id":"??1CDefnTypeComp@@UEAA@XZ","symbol_ids":["??1CDefnTypeComp@@UEAA@XZ"]}
 {"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z","symbol_ids":["?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"]}
 {"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FixNonAtomicAccessInCombaseAndRpcss@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FixNonAtomicAccessInCombaseAndRpcss@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"SafeArrayAllocDescriptor","symbol_ids":["SafeArrayAllocDescriptor"]}
 {"@id":"VarUI1FromCy","symbol_ids":["VarUI1FromCy"]}
 {"@id":"VarUI1FromI2","symbol_ids":["VarUI1FromI2","VarUI1FromUI2"]}
