@@ -1,15 +1,17 @@
+{"@id":"??1DYN_TYPEROOT@@IEAA@XZ","symbol_ids":["??1DYN_TYPEROOT@@IEAA@XZ"]}
+{"@id":"?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z","symbol_ids":["?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z"]}
+{"@id":"?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z"]}
+{"@id":"?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z","symbol_ids":["?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z"]}
+{"@id":"?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","symbol_ids":["?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"]}
+{"@id":"?Read@DYN_TYPEROOT@@MEAAJXZ","symbol_ids":["?Read@DYN_TYPEROOT@@MEAAJXZ"]}
+{"@id":"?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z","symbol_ids":["?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z"]}
+{"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM564@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM590@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM689@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"IPersistMemory_Save_Proxy","symbol_ids":["IPersistMemory_Save_Proxy"]}
+{"@id":"LoadRegTypeLibIsolated","symbol_ids":["LoadRegTypeLibIsolated"]}
 {"@id":"VarDecCmp","symbol_ids":["VarDecCmp"]}
 {"@id":"VarR8FromI4","symbol_ids":["VarR8FromI4"]}
-{"@id":"sub_0002CD24","symbol_ids":["sub_0002CD24"]}
-{"@id":"sub_000435A0","symbol_ids":["sub_000435A0"]}
-{"@id":"sub_000539CC","symbol_ids":["sub_000539CC"]}
-{"@id":"sub_0005EAB0","symbol_ids":["sub_0005EAB0"]}
-{"@id":"sub_000646E0","symbol_ids":["sub_000646E0"]}
-{"@id":"sub_00064D60","symbol_ids":["sub_00064D60"]}
-{"@id":"sub_0006C160","symbol_ids":["sub_0006C160"]}
-{"@id":"sub_00078110","symbol_ids":["sub_00078110"]}
-{"@id":"sub_00078150","symbol_ids":["sub_00078150"]}
-{"@id":"sub_0008C5F0","symbol_ids":["sub_0008C5F0"]}
-{"@id":"sub_0008E2F0","symbol_ids":["sub_0008E2F0"]}
-{"@id":"sub_00097BB0","symbol_ids":["sub_00097BB0"]}
-{"@id":"sub_000985F0","symbol_ids":["sub_000985F0"]}
+{"@id":"__scrt_dllmain_uninitialize_c","symbol_ids":["__scrt_dllmain_uninitialize_c"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}
