@@ -17,4 +17,3 @@
 {"@id":"IsChinaT","symbol_ids":["IsChinaT"]}
 {"@id":"SafeArrayCreateVectorEx","symbol_ids":["SafeArrayCreateVectorEx"]}
 {"@id":"VarAnd","symbol_ids":["VarAnd"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$22","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$22","`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::_Insert_nohint<std::pair<void * const,int> &,std::_Tree_node<std::pair<void * const,int>,void *> *>'::`1'::catch$22"]}

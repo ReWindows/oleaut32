@@ -4,15 +4,15 @@
 // Reconstructed from oleaut32.dll by Windissect. 9 member(s).
 class OLE_TYPEMGR {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z
+    static long Create(OLE_TYPEMGR * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z
     unsigned short const * GetPathOfLoadedTypelib(ITypeLib *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LookupRefdTypeLib@OLE_TYPEMGR@@QEAAPEAUITypeLib@@PEAUREFLIBATTR@@@Z
     ITypeLib * LookupRefdTypeLib(REFLIBATTR *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LookupTypeLib@OLE_TYPEMGR@@QEAAPEAUITypeLib@@PEBGW4tagSYSKIND@@@Z
-    ITypeLib * LookupTypeLib(unsigned short const *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?RefLibAttrOfLoadedTypeLib@OLE_TYPEMGR@@QEAAPEAUREFLIBATTR@@PEAUITypeLib@@@Z
     REFLIBATTR * RefLibAttrOfLoadedTypeLib(ITypeLib *);

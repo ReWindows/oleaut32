@@ -14,3 +14,4 @@
 {"@id":"OleTranslateColor","symbol_ids":["OleTranslateColor"]}
 {"@id":"SysStringLen","symbol_ids":["SysStringLen"]}
 {"@id":"VariantInit","symbol_ids":["VariantInit"]}
+{"@id":"__scrt_stub_for_is_c_termination_complete","symbol_ids":["__scrt_stub_for_is_c_termination_complete","_is_c_termination_complete"]}

@@ -11,4 +11,3 @@
 {"@id":"LPSAFEARRAY_UserMarshal","symbol_ids":["LPSAFEARRAY_UserMarshal"]}
 {"@id":"VarBstrFromI2","symbol_ids":["VarBstrFromI2"]}
 {"@id":"_mbsrchr","symbol_ids":["_mbsrchr"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_hint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$43","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_hint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$43"]}

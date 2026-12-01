@@ -2,7 +2,7 @@
 {"@id":"?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z","symbol_ids":["?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z"]}
 {"@id":"?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z","symbol_ids":["?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z"]}
 {"@id":"?IndexOfName@ElemInfoTable@@QEAAIKI@Z","symbol_ids":["?IndexOfName@ElemInfoTable@@QEAAIKI@Z"]}
-{"@id":"?ReleaseTLibAttr@CTypeLib2@@UEAAXPEAUtagTLIBATTR@@@Z","symbol_ids":["?ReleaseTLibAttr@CTypeLib2@@UEAAXPEAUtagTLIBATTR@@@Z"]}
+{"@id":"?ReleaseTLibAttr@CTypeLib2@@UEAAXPEAUtagTLIBATTR@@@Z","symbol_ids":["?ReleaseTLibAttr@CTypeLib2@@UEAAXPEAUtagTLIBATTR@@@Z","CTypeLib2::ReleaseTLibAttr"]}
 {"@id":"?UM735@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM735@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM870@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM870@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM920@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM920@@YAJPEAVCProxUniv@@ZZ"]}

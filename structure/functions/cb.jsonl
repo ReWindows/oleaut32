@@ -18,6 +18,7 @@
 {"@id":"?Win16ScodeFromWin32Scode@@YAJJ@Z","symbol_ids":["?Win16ScodeFromWin32Scode@@YAJJ@Z"]}
 {"@id":"IAdviseSinkEx_RemoteOnViewStatusChange_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnViewStatusChange_Thunk"]}
 {"@id":"ObjectStublessClient18","symbol_ids":["ObjectStublessClient18"]}
+{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"VarNumFromParseNum","symbol_ids":["VarNumFromParseNum"]}
 {"@id":"VarWeekdayName","symbol_ids":["VarWeekdayName"]}
 {"@id":"__imp_load_RegisterActiveObjectExt","symbol_ids":["__imp_load_RegisterActiveObjectExt"]}

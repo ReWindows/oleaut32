@@ -7,4 +7,5 @@
 {"@id":"IEnumVARIANT_RemoteNext_Thunk","symbol_ids":["IEnumVARIANT_RemoteNext_Thunk"]}
 {"@id":"VarDateFromI1","symbol_ids":["VarDateFromI1"]}
 {"@id":"VarUI4FromCy","symbol_ids":["VarUI4FromCy"]}
+{"@id":"__imp_load_StringFromGUID2","symbol_ids":["__imp_load_StringFromGUID2"]}
 {"@id":"oWNetGetConnection","symbol_ids":["oWNetGetConnection"]}

@@ -47,9 +47,6 @@ public:
     // Symbol: ?CreateTypeInfo@CTypeLib2@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z
     virtual long CreateTypeInfo(unsigned short *, int, ICreateTypeInfo * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z
-    void DeleteCTypeInfo2(CTypeInfo2*);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteMemberName@CTypeLib2@@QEAAXK@Z
     void DeleteMemberName(unsigned long);
     // Category: Method | Source: PDB Internal
@@ -160,6 +157,9 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CTypeLib2@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReadAt@CTypeLib2@@QEAAJKPEAXK@Z
+    long ReadAt(unsigned long, void *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReadBytes@CTypeLib2@@QEAAJPEAXK@Z
     long ReadBytes(void *, unsigned long);

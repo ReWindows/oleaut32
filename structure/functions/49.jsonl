@@ -9,3 +9,4 @@
 {"@id":"StripDirsFromEnd","symbol_ids":["StripDirsFromEnd"]}
 {"@id":"UnRegisterTypeLib","symbol_ids":["UnRegisterTypeLib"]}
 {"@id":"VarFormatFromTokens","symbol_ids":["VarFormatFromTokens"]}
+{"@id":"__imp_load_CoReleaseMarshalData","symbol_ids":["__imp_load_CoReleaseMarshalData"]}

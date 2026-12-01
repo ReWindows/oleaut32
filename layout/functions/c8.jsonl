@@ -1,11 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":457728,"/size":96,"@id":"?GetFuncCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309712,"/size":192,"@id":"?GetFuncIndexOfMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251900,"/size":52,"@id":"?IndexNextOfHlnam@DYN_BINDNAME_TABLE@@QEBAIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499200,"/size":48,"@id":"?UM1019@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507744,"/size":48,"@id":"?UM259@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220240,"/size":104,"@id":"?Write@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574704,"/size":224,"@id":"ITypeInfo_GetDocumentation_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404656,"/size":16,"@id":"VarDecFromDate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131272,"/size":36,"@id":"__GSHandlerCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129137,"/size":18,"@id":"__imp_load_HWND_UserMarshalExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563712,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Buynode0'::`1'::catch$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470864,"/size":96,"@id":"?GetFuncCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321520,"/size":192,"@id":"?GetFuncIndexOfMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263580,"/size":52,"@id":"?IndexNextOfHlnam@DYN_BINDNAME_TABLE@@QEBAIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513376,"/size":64,"@id":"?UM1019@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524768,"/size":64,"@id":"?UM259@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231252,"/size":104,"@id":"?Write@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605424,"/size":240,"@id":"ITypeInfo_GetDocumentation_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417280,"/size":16,"@id":"VarDecFromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120456,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118429,"/size":18,"@id":"__imp_load_HWND_UserMarshalExt"}

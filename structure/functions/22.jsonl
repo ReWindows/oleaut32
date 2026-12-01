@@ -10,4 +10,5 @@
 {"@id":"ITypeLib_GetTypeInfoCount_Proxy","symbol_ids":["ITypeLib_GetTypeInfoCount_Proxy"]}
 {"@id":"SafeArrayAllocDescriptorEx","symbol_ids":["SafeArrayAllocDescriptorEx"]}
 {"@id":"VarI8FromBool","symbol_ids":["VarI8FromBool","VarI8FromI2","VarUI8FromBool"]}
+{"@id":"__imp_load_CoUnmarshalHresult","symbol_ids":["__imp_load_CoUnmarshalHresult"]}
 {"@id":"__stdio_common_vsscanf","symbol_ids":["__stdio_common_vsscanf","_o___stdio_common_vsscanf"]}

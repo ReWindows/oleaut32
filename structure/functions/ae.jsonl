@@ -13,5 +13,4 @@
 {"@id":"BSTR_UserUnmarshal64","symbol_ids":["BSTR_UserUnmarshal64"]}
 {"@id":"HPALETTE_UserMarshal","symbol_ids":["HPALETTE_UserMarshal"]}
 {"@id":"ITypeComp_RemoteBind_Thunk","symbol_ids":["ITypeComp_RemoteBind_Thunk"]}
-{"@id":"QueryClassesRootValueW","symbol_ids":["QueryClassesRootValueW"]}
 {"@id":"__imp_load_CLIPFORMAT_UserFreeExt","symbol_ids":["__imp_load_CLIPFORMAT_UserFreeExt"]}

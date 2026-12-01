@@ -1,4 +1,3 @@
-{"@id":"??1FileLockBytesMemory@@IEAA@XZ","symbol_ids":["??1FileLockBytesMemory@@IEAA@XZ"]}
 {"@id":"?AddRef@CTypeInfo2@@UEAAKXZ","symbol_ids":["?AddRef@CTypeInfo2@@UEAAKXZ"]}
 {"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z","symbol_ids":["?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"]}
 {"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ","symbol_ids":["?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"]}
@@ -14,5 +13,6 @@
 {"@id":"ObjectStublessClient6","symbol_ids":["ObjectStublessClient6"]}
 {"@id":"VarI2FromBool","symbol_ids":["VarI2FromBool","VarUI2FromBool"]}
 {"@id":"VarUI2FromI1","symbol_ids":["VarUI2FromI1"]}
+{"@id":"__imp_load_CoMarshalInterface","symbol_ids":["__imp_load_CoMarshalInterface"]}
 {"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''","symbol_ids":["`dynamic initializer for 'SafeArrayDataRefCounts''"]}
 {"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}

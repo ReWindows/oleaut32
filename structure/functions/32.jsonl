@@ -7,4 +7,3 @@
 {"@id":"?UM614@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM614@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM77@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM77@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM818@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM818@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Buyheadnode'::`1'::catch$11","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Buyheadnode'::`1'::catch$11","`std::_Tree_comp_alloc<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::_Buyheadnode'::`1'::catch$11"]}

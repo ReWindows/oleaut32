@@ -1,4 +1,4 @@
-{"@id":"??_ECStubWrapper@@UEAAPEAXI@Z","symbol_ids":["??_ECStubWrapper@@UEAAPEAXI@Z","??_ECUnivStubWrapper@@UEAAPEAXI@Z","??_GCStubWrapper@@UEAAPEAXI@Z","??_GCUnivStubWrapper@@UEAAPEAXI@Z"]}
+{"@id":"??_ECStubWrapper@@UEAAPEAXI@Z","symbol_ids":["??_ECStubWrapper@@UEAAPEAXI@Z","??_GCStubWrapper@@UEAAPEAXI@Z","CStubWrapper::`scalar deleting destructor'"]}
 {"@id":"?AddRef@GenericTypeLibOLE@@W7EAAKXZ","symbol_ids":["?AddRef@GenericTypeLibOLE@@W7EAAKXZ"]}
 {"@id":"?DpMul@@YAXAEAUDBLPREC@@0@Z","symbol_ids":["?DpMul@@YAXAEAUDBLPREC@@0@Z"]}
 {"@id":"?SetGuid@GEN_DTINFO@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?SetGuid@GEN_DTINFO@@UEAAJAEBU_GUID@@@Z"]}

@@ -12,7 +12,8 @@
 {"@id":"?UM604@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM604@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM686@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM686@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z"]}
-{"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z","symbol_ids":["?_Erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z","?_Erase@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"]}
 {"@id":"ITypeLib_ReleaseTLibAttr_Proxy","symbol_ids":["ITypeLib_ReleaseTLibAttr_Proxy"]}
 {"@id":"SetErrorInfo","symbol_ids":["SetErrorInfo"]}
 {"@id":"VarDateFromI8","symbol_ids":["VarDateFromI8"]}
+{"@id":"__imp_load_CoCreateInstanceEx","symbol_ids":["__imp_load_CoCreateInstanceEx"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<tagSAFEARRAY * const &>,std::tuple<> >'::`1'::dtor$4","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<tagSAFEARRAY * const &>,std::tuple<> >'::`1'::dtor$4","`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$4"]}

@@ -10,6 +10,7 @@
 {"@id":"?UM784@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM784@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM889@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM889@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"BSTR_UserMarshal64","symbol_ids":["BSTR_UserMarshal64"]}
+{"@id":"IPropertyBag_Read_Proxy","symbol_ids":["IPropertyBag_Read_Proxy"]}
 {"@id":"LoadTypeLib","symbol_ids":["LoadTypeLib"]}
 {"@id":"OaInitializeCriticalSectionAndSpinCount","symbol_ids":["OaInitializeCriticalSectionAndSpinCount"]}
 {"@id":"VarDecFromUI8","symbol_ids":["VarDecFromUI8"]}

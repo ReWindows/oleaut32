@@ -9,4 +9,4 @@
 {"@id":"ITypeInfo_GetContainingTypeLib_Proxy","symbol_ids":["ITypeInfo_GetContainingTypeLib_Proxy"]}
 {"@id":"STGMEDIUM_UserFree","symbol_ids":["STGMEDIUM_UserFree"]}
 {"@id":"VarR8FromI8","symbol_ids":["VarR8FromI8"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buynode<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::catch$10","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buynode<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::catch$10"]}
+{"@id":"__imp_load_IIDFromString","symbol_ids":["__imp_load_IIDFromString"]}

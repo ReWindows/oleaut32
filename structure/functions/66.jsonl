@@ -6,4 +6,5 @@
 {"@id":"UnivAddRef","symbol_ids":["UnivAddRef"]}
 {"@id":"VarFormatNumber","symbol_ids":["VarFormatNumber"]}
 {"@id":"VarI8FromDisp","symbol_ids":["VarI8FromDisp"]}
+{"@id":"__imp_load_WindowsDeleteString","symbol_ids":["__imp_load_WindowsDeleteString"]}
 {"@id":"__scrt_get_dyn_tls_init_callback","symbol_ids":["__scrt_get_dyn_tls_init_callback"]}

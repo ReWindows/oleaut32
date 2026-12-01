@@ -2,6 +2,7 @@
 {"@id":"?AddRef@CRecordInfo@@WBA@EAAKXZ","symbol_ids":["?AddRef@CRecordInfo@@WBA@EAAKXZ"]}
 {"@id":"?DefineFuncAsDllEntry@CTypeInfo2@@UEAAJIPEAG0@Z","symbol_ids":["?DefineFuncAsDllEntry@CTypeInfo2@@UEAAJIPEAG0@Z"]}
 {"@id":"?InitializeIteration@GEN_DTINFO@@UEAAJXZ","symbol_ids":["?InitializeIteration@GEN_DTINFO@@UEAAJXZ"]}
+{"@id":"?IsInfoDef@@YAHK@Z","symbol_ids":["?IsInfoDef@@YAHK@Z"]}
 {"@id":"?MakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAPEAUtagSAFEARRAY@@PEAXKPEAUtagVARIANT@@PEAPEAX@Z","symbol_ids":["?MakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAPEAUtagSAFEARRAY@@PEAXKPEAUtagVARIANT@@PEAPEAX@Z"]}
 {"@id":"?UM864@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM864@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM979@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM979@@YAJPEAVCProxUniv@@ZZ"]}

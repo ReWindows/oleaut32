@@ -1,15 +1,15 @@
-{"/rva":606768,"/size":0,"/vaddr":6443057712,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
-{"/rva":671544,"/size":0,"/vaddr":6443122488,"@id":"??_C@_0BE@GBHPJPDJ@IPersistPropertyBag@"}
-{"/rva":329776,"/size":136,"/vaddr":6442780720,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
-{"/rva":525744,"/size":48,"/vaddr":6442976688,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530688,"/size":48,"/vaddr":6442981632,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":536304,"/size":48,"/vaddr":6442987248,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":538656,"/size":48,"/vaddr":6442989600,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":546672,"/size":48,"/vaddr":6442997616,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":546960,"/size":48,"/vaddr":6442997904,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":655432,"/size":0,"/vaddr":6443106376,"@id":"CLSID_GlobalOptions"}
-{"/rva":377920,"/size":64,"/vaddr":6442828864,"@id":"GetAltMonthNames"}
-{"/rva":669968,"/size":0,"/vaddr":6443120912,"@id":"IID_IFontDisp"}
-{"/rva":368720,"/size":16,"/vaddr":6442819664,"@id":"VarUI4FromR4"}
-{"/rva":128800,"/size":139,"/vaddr":6442579744,"@id":"__imp_load_ReadStorageProperties"}
-{"/procedure_size":12,"/rva":132528,"/size":12,"/vaddr":6442583472,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
+{"/rva":639464,"/size":0,"/vaddr":6443090408,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
+{"/rva":703112,"/size":0,"/vaddr":6443154056,"@id":"??_C@_0BE@GBHPJPDJ@IPersistPropertyBag@"}
+{"/rva":341760,"/size":136,"/vaddr":6442792704,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
+{"/rva":548768,"/size":64,"/vaddr":6442999712,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":555360,"/size":64,"/vaddr":6443006304,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":562848,"/size":64,"/vaddr":6443013792,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":565984,"/size":64,"/vaddr":6443016928,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":576672,"/size":64,"/vaddr":6443027616,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":577056,"/size":64,"/vaddr":6443028000,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":688248,"/size":0,"/vaddr":6443139192,"@id":"CLSID_GlobalOptions"}
+{"/rva":390208,"/size":64,"/vaddr":6442841152,"@id":"GetAltMonthNames"}
+{"/rva":701536,"/size":0,"/vaddr":6443152480,"@id":"IID_IFontDisp"}
+{"/rva":380944,"/size":16,"/vaddr":6442831888,"@id":"VarUI4FromR4"}
+{"/rva":118092,"/size":139,"/vaddr":6442569036,"@id":"__imp_load_ReadStorageProperties"}
+{"/procedure_size":12,"/rva":121740,"/size":12,"/vaddr":6442572684,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}

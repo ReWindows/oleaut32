@@ -15,3 +15,4 @@
 {"@id":"VarDecAbs","symbol_ids":["VarDecAbs"]}
 {"@id":"VarEqv","symbol_ids":["VarEqv"]}
 {"@id":"VarPow","symbol_ids":["VarPow"]}
+{"@id":"__imp_load_CoCreateInstance","symbol_ids":["__imp_load_CoCreateInstance"]}

@@ -11,3 +11,4 @@
 {"@id":"?UM854@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM854@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM948@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM948@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"IsDBCSAmPm","symbol_ids":["IsDBCSAmPm"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_hint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$25","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_hint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$25"]}

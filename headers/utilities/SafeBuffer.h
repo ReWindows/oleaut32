@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 7 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 8 member(s).
 class SafeBuffer {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Increment@SafeBuffer@@QEAAXI@Z
+    void Increment(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Mul@SafeBuffer@@QEAAIII@Z
     unsigned int Mul(unsigned int, unsigned int);
