@@ -1,12 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":419956,"/size":220,"@id":"?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255040,"/size":148,"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406548,"/size":52,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250224,"/size":112,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532612,"/size":464,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479792,"/size":48,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488336,"/size":48,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505280,"/size":48,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519632,"/size":48,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419988,"/size":220,"@id":"?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255072,"/size":148,"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406580,"/size":52,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250256,"/size":112,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532596,"/size":464,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479776,"/size":48,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488320,"/size":48,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505264,"/size":48,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519616,"/size":48,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530496,"/size":445,"@id":"SafeArrayReadData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70992,"/size":16,"@id":"SysFreeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362592,"/size":32,"@id":"VarUI4FromI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362576,"/size":32,"@id":"VarUI4FromI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129304,"/size":28,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4976,"/size":25,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}

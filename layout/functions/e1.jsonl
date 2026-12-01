@@ -1,14 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":238580,"/size":124,"@id":"?EnsureInDeclaredState@DYN_TYPEROOT@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272616,"/size":52,"@id":"?HfdefnOfIndex@TYPE_DATA@@QEAAJIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272648,"/size":52,"@id":"?HfdefnOfIndex@TYPE_DATA@@QEAAJIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194972,"/size":72,"@id":"?MakeLocalTypeId@GenericTypeLibOLE@@IEAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219516,"/size":292,"@id":"?OpenFileLockBytes@@YAJHPEAGPEAPEAUILockBytes@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231648,"/size":360,"@id":"?ParseString@DOCSTR_MGR@@AEAAJPEBDPEAPEAPEADPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136624,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415064,"/size":272,"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480272,"/size":48,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505568,"/size":48,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390784,"/size":368,"@id":"GetRecordInfoFromGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549648,"/size":96,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554448,"/size":284,"@id":"ITypeComp_Bind_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136592,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415096,"/size":272,"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480256,"/size":48,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505552,"/size":48,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390816,"/size":368,"@id":"GetRecordInfoFromGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549584,"/size":96,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554384,"/size":284,"@id":"ITypeComp_Bind_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134960,"/size":16,"@id":"ObjectStublessClient21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104396,"/size":200,"@id":"disp_itoa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544930,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104396,"/size":20,"@id":"disp_itoa"}

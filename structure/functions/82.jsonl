@@ -9,6 +9,7 @@
 {"@id":"?UM726@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM726@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM732@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM732@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM805@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM805@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"GetInteger","symbol_ids":["GetInteger"]}
 {"@id":"ITypeInfo_RemoteGetFuncDesc_Thunk","symbol_ids":["ITypeInfo_RemoteGetFuncDesc_Thunk"]}
 {"@id":"OleIconToCursor","symbol_ids":["OleIconToCursor"]}
 {"@id":"VarI4FromUI2","symbol_ids":["VarI4FromUI2"]}

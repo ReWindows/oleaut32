@@ -11,4 +11,5 @@
 {"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk","symbol_ids":["IClassFactory2_RemoteCreateInstanceLic_Thunk"]}
 {"@id":"ITypeComp_Bind_Proxy","symbol_ids":["ITypeComp_Bind_Proxy"]}
 {"@id":"ObjectStublessClient21","symbol_ids":["ObjectStublessClient21"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$11","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$11","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$11","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$11"]}
 {"@id":"disp_itoa","symbol_ids":["disp_itoa"]}

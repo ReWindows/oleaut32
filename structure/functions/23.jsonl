@@ -9,6 +9,8 @@
 {"@id":"?WriteBytes@CTypeLib2@@QEAAJPEAXK@Z","symbol_ids":["?WriteBytes@CTypeLib2@@QEAAJPEAXK@Z"]}
 {"@id":"IPersistMemory_RemoteLoad_Thunk","symbol_ids":["IPersistMemory_RemoteLoad_Thunk"]}
 {"@id":"ITypeInfo_LocalAddressOfMember_Thunk","symbol_ids":["ITypeInfo_LocalAddressOfMember_Thunk","ITypeInfo_LocalGetIDsOfNames_Thunk","ITypeInfo_LocalInvoke_Thunk","ITypeInfo_LocalReleaseFuncDesc_Thunk","ITypeInfo_LocalReleaseTypeAttr_Thunk","ITypeInfo_LocalReleaseVarDesc_Thunk","ITypeLib_LocalReleaseTLibAttr_Thunk"]}
+{"@id":"IsImperialEra","symbol_ids":["IsImperialEra"]}
 {"@id":"SafeArrayPtrOfIndex","symbol_ids":["SafeArrayPtrOfIndex"]}
 {"@id":"VarR4FromDate","symbol_ids":["VarR4FromDate"]}
 {"@id":"__local_stdio_scanf_options","symbol_ids":["__local_stdio_scanf_options"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8"]}

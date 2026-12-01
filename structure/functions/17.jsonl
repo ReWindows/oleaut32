@@ -5,6 +5,8 @@
 {"@id":"?UM261@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM261@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM45@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM45@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM802@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM802@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"GetRealClassFactory","symbol_ids":["GetRealClassFactory"]}
+{"@id":"LEGAL_DAY","symbol_ids":["LEGAL_DAY"]}
 {"@id":"VarI2FromI1","symbol_ids":["VarI2FromI1"]}
 {"@id":"VarUI4FromDec","symbol_ids":["VarUI4FromDec"]}
 {"@id":"__scrt_dllmain_before_initialize_c","symbol_ids":["__scrt_dllmain_before_initialize_c"]}
