@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9008,"/size":112,"@id":"??_G?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286640,"/size":20,"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287536,"/size":20,"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58796,"/size":99,"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98192,"/size":16,"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109520,"/size":112,"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536064,"/size":300,"@id":"?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483616,"/size":48,"@id":"?UM124@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489712,"/size":48,"@id":"?UM23@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515680,"/size":48,"@id":"?UM728@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518272,"/size":48,"@id":"?UM777@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399424,"/size":144,"@id":"SafeArrayAddRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365664,"/size":32,"@id":"VarR4FromUI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367296,"/size":64,"@id":"VarUI4FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544705,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98176,"/size":16,"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111968,"/size":112,"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536960,"/size":300,"@id":"?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484512,"/size":48,"@id":"?UM124@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490608,"/size":48,"@id":"?UM23@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516576,"/size":48,"@id":"?UM728@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519168,"/size":48,"@id":"?UM777@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400288,"/size":144,"@id":"SafeArrayAddRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366512,"/size":32,"@id":"VarR4FromUI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368128,"/size":64,"@id":"VarUI4FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545601,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54"}
