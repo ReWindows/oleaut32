@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":549344,"/size":220,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457648,"/size":768,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275888,"/size":412,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289240,"/size":288,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262880,"/size":160,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519312,"/size":48,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550336,"/size":220,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458640,"/size":768,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276768,"/size":412,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290120,"/size":288,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263760,"/size":160,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520304,"/size":48,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52656,"/size":520,"@id":"SafeArrayPutElement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137187,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141843,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$40"}
