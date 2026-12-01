@@ -9,6 +9,7 @@
 {"@id":"?UM292@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM292@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM345@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM345@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM751@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM751@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAA_N_K_N@Z","symbol_ids":["?_Grow@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAA_N_K_N@Z"]}
 {"@id":"CStdStubBuffer_Disconnect","symbol_ids":["CStdStubBuffer_Disconnect"]}
 {"@id":"VarI1FromDec","symbol_ids":["VarI1FromDec"]}
 {"@id":"ddlex","symbol_ids":["ddlex"]}

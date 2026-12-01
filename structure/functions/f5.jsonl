@@ -1,7 +1,7 @@
 {"@id":"??1FileLockBytesMemory@@IEAA@XZ","symbol_ids":["??1FileLockBytesMemory@@IEAA@XZ"]}
 {"@id":"?AddRef@CTypeInfo2@@UEAAKXZ","symbol_ids":["?AddRef@CTypeInfo2@@UEAAKXZ"]}
 {"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z","symbol_ids":["?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"]}
-{"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ","symbol_ids":["?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ","InfodefOffsetsPatched::EmptyTheList"]}
+{"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ","symbol_ids":["?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"]}
 {"@id":"?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEAG1HK@Z","symbol_ids":["?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEAG1HK@Z"]}
 {"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ","symbol_ids":["?GetLibStatistics@CStubTypeLib@@QEAAJXZ"]}
 {"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z","CTypeLib2::GetTypeInfoOfInfoRef"]}
@@ -14,3 +14,4 @@
 {"@id":"ObjectStublessClient6","symbol_ids":["ObjectStublessClient6"]}
 {"@id":"VarI2FromBool","symbol_ids":["VarI2FromBool","VarUI2FromBool"]}
 {"@id":"VarUI2FromI1","symbol_ids":["VarUI2FromI1"]}
+{"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''","symbol_ids":["`dynamic initializer for 'SafeArrayDataRefCounts''"]}

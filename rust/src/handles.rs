@@ -5,6 +5,18 @@
 pub struct APP_DATA { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CAtlException { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CCritSecLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CCriticalSection { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct BLK_DESC { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -260,6 +272,9 @@ pub struct InfoDef { _opaque: [u8; 0] }
 pub struct InfodefOffsetsPatched { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct InitOnceHolder { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct LinearCookieSegManager_29 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -276,6 +291,15 @@ pub struct OLE_TYPEMGR { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct PROPERTY_NODE { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RefCountMap_struct_tagSAFEARRAY { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RefCountMap_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct RefCountMap_void { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SHEAP_MGR { _opaque: [u8; 0] }
@@ -297,4 +321,10 @@ pub struct TYPE_DEFN { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct VAR_DEFN { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct exception { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct type_info { _opaque: [u8; 0] }
 
