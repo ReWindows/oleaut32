@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101248,"/size":256,"@id":"?FreeCachedMem@APP_DATA@@QEAAXPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202416,"/size":656,"@id":"?GetDocumentation2@CTypeInfo2@@UEAAJJKPEAPEAGPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534800,"/size":384,"@id":"?GetTypeInfoType@CPTLibTypeLibImpl@@UEAAJIPEAW4tagTYPEKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511808,"/size":112,"@id":"?Invoke@CPDDispImpl@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538608,"/size":160,"@id":"?QueryInterface@CPTCompUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230524,"/size":100,"@id":"?SplitResID@@YAJPEAGPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621984,"/size":64,"@id":"?UM936@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622496,"/size":64,"@id":"?UM943@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325667,"/size":18,"@id":"__imp_load_HWND_UserFreeExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":656,"@id":"?GetDocumentation2@CTypeInfo2@@UEAAJJKPEAPEAGPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534832,"/size":384,"@id":"?GetTypeInfoType@CPTLibTypeLibImpl@@UEAAJIPEAW4tagTYPEKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511840,"/size":112,"@id":"?Invoke@CPDDispImpl@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538640,"/size":160,"@id":"?QueryInterface@CPTCompUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230492,"/size":100,"@id":"?SplitResID@@YAJPEAGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622016,"/size":64,"@id":"?UM936@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622528,"/size":64,"@id":"?UM943@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325635,"/size":18,"@id":"__imp_load_HWND_UserFreeExt"}
