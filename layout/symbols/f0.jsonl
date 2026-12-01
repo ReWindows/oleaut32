@@ -1,16 +1,16 @@
-{"/rva":466684,"/size":116,"/vaddr":6442917628,"@id":"?Create@CProxTypeComp@@SAPEAUIUnknown@@PEAU2@@Z"}
+{"/rva":466732,"/size":116,"/vaddr":6442917676,"@id":"?Create@CProxTypeComp@@SAPEAUIUnknown@@PEAU2@@Z"}
 {"/rva":192412,"/size":60,"/vaddr":6442643356,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
-{"/rva":495360,"/size":48,"/vaddr":6442946304,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":498000,"/size":48,"/vaddr":6442948944,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":502944,"/size":48,"/vaddr":6442953888,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":516048,"/size":48,"/vaddr":6442966992,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":516864,"/size":48,"/vaddr":6442967808,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":532320,"/size":48,"/vaddr":6442983264,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":538032,"/size":48,"/vaddr":6442988976,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":39568,"/size":0,"/vaddr":6442490512,"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z"}
+{"/rva":495344,"/size":48,"/vaddr":6442946288,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497984,"/size":48,"/vaddr":6442948928,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":502928,"/size":48,"/vaddr":6442953872,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516032,"/size":48,"/vaddr":6442966976,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516848,"/size":48,"/vaddr":6442967792,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":532304,"/size":48,"/vaddr":6442983248,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":538016,"/size":48,"/vaddr":6442988960,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":39344,"/size":0,"/vaddr":6442490288,"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z"}
 {"/rva":8144,"/size":16,"/vaddr":6442459088,"@id":"LPSAFEARRAY_UserMarshal"}
-{"/procedure_size":49,"/rva":98400,"/size":49,"/vaddr":6442549344,"@id":"RefCountMap<void * __ptr64>::Get"}
-{"/rva":357232,"/size":160,"/vaddr":6442808176,"@id":"VarBstrFromI2"}
+{"/procedure_size":49,"/rva":98176,"/size":49,"/vaddr":6442549120,"@id":"RefCountMap<void * __ptr64>::Get"}
+{"/rva":357200,"/size":160,"/vaddr":6442808144,"@id":"VarBstrFromI2"}
 {"/rva":618056,"/size":0,"/vaddr":6443069000,"@id":"__imp_OutputDebugStringW"}
-{"/rva":296188,"/size":168,"/vaddr":6442747132,"@id":"_mbsrchr"}
+{"/rva":296156,"/size":168,"/vaddr":6442747100,"@id":"_mbsrchr"}
 {"/rva":734992,"/size":0,"/vaddr":6443185936,"@id":"g_rgchLeadByteTable"}

@@ -1,19 +1,19 @@
 {"/rva":596952,"/size":0,"/vaddr":6443047896,"@id":"??_7CRecordInfo@@6BIMarshal@@@"}
 {"/rva":596856,"/size":0,"/vaddr":6443047800,"@id":"??_7CRecordInfo@@6BITypeMarshal@@@"}
-{"/rva":431640,"/size":432,"/vaddr":6442882584,"@id":"?Create@CProxUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAU2@@Z"}
-{"/rva":285716,"/size":376,"/vaddr":6442736660,"@id":"?FreeFuncDefn@TYPE_DATA@@QEAAXI@Z"}
-{"/rva":107296,"/size":0,"/vaddr":6442558240,"@id":"?GetImplTypeFlags@STL_TYPEINFO@@UEAAJIPEAH@Z"}
-{"/rva":430332,"/size":36,"/vaddr":6442881276,"@id":"?IsValidDate@@YAJN@Z"}
-{"/rva":312160,"/size":176,"/vaddr":6442763104,"@id":"?SetAlignment@CTypeInfo2@@UEAAJG@Z"}
-{"/rva":498624,"/size":48,"/vaddr":6442949568,"@id":"?UM241@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518112,"/size":48,"/vaddr":6442969056,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":528432,"/size":48,"/vaddr":6442979376,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":64928,"/size":720,"/vaddr":6442515872,"@id":"DispCallFunc"}
-{"/procedure_size":161,"/rva":331148,"/size":161,"/vaddr":6442782092,"@id":"GetValuePropOfDispatch"}
+{"/rva":431608,"/size":432,"/vaddr":6442882552,"@id":"?Create@CProxUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAU2@@Z"}
+{"/rva":285684,"/size":376,"/vaddr":6442736628,"@id":"?FreeFuncDefn@TYPE_DATA@@QEAAXI@Z"}
+{"/rva":107072,"/size":0,"/vaddr":6442558016,"@id":"?GetImplTypeFlags@STL_TYPEINFO@@UEAAJIPEAH@Z"}
+{"/rva":430300,"/size":36,"/vaddr":6442881244,"@id":"?IsValidDate@@YAJN@Z"}
+{"/rva":312128,"/size":176,"/vaddr":6442763072,"@id":"?SetAlignment@CTypeInfo2@@UEAAJG@Z"}
+{"/rva":498608,"/size":48,"/vaddr":6442949552,"@id":"?UM241@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518096,"/size":48,"/vaddr":6442969040,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528416,"/size":48,"/vaddr":6442979360,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":64704,"/size":720,"/vaddr":6442515648,"@id":"DispCallFunc"}
+{"/procedure_size":161,"/rva":331116,"/size":161,"/vaddr":6442782060,"@id":"GetValuePropOfDispatch"}
 {"/rva":219904,"/size":56,"/vaddr":6442670848,"@id":"MemZalloc"}
-{"/rva":362304,"/size":32,"/vaddr":6442813248,"@id":"VarUI2FromI2"}
+{"/rva":362256,"/size":32,"/vaddr":6442813200,"@id":"VarUI2FromI2"}
 {"/rva":582720,"/size":0,"/vaddr":6443033664,"@id":"_IPicture2ProxyVtbl"}
 {"/rva":619944,"/size":0,"/vaddr":6443070888,"@id":"__imp_DcomChannelSetHResult"}
-{"/rva":124967,"/size":12,"/vaddr":6442575911,"@id":"__imp_load_OleCreateFontIndirectExt"}
+{"/rva":124743,"/size":12,"/vaddr":6442575687,"@id":"__imp_load_OleCreateFontIndirectExt"}
 {"/rva":662696,"/size":0,"/vaddr":6443113640,"@id":"__real@40c3880000000000"}
-{"/procedure_size":27,"/rva":128360,"/size":27,"/vaddr":6442579304,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$57"}
+{"/procedure_size":27,"/rva":128136,"/size":27,"/vaddr":6442579080,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$57"}
