@@ -11,5 +11,5 @@
 {"/rva":813736,"/size":0,"/vaddr":6443264680,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmxlivUxlnUlovzfgDCUgbkvoryCUlyquivUznwGEUgoryCkxsOlyq@typelib2"}
 {"/rva":856328,"/size":0,"/vaddr":6443307272,"@id":"__imp_OleCreatePropertyFrameIndirectExt"}
 {"/rva":705888,"/size":0,"/vaddr":6443156832,"@id":"__imp_wcschr"}
-{"/rva":809320,"/size":0,"/vaddr":6443260264,"@id":"__scrt_ucrt_dll_is_in_use"}
+{"/rva":809312,"/size":0,"/vaddr":6443260256,"@id":"__scrt_ucrt_dll_is_in_use"}
 {"/rva":646044,"/size":12,"/vaddr":6443096988,"@id":"memcmp"}

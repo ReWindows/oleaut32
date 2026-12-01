@@ -15,4 +15,3 @@
 {"@id":"LoadTypeLib","symbol_ids":["LoadTypeLib"]}
 {"@id":"OaInitializeCriticalSectionAndSpinCount","symbol_ids":["OaInitializeCriticalSectionAndSpinCount"]}
 {"@id":"VarDecFromUI8","symbol_ids":["VarDecFromUI8"]}
-{"@id":"_guard_check_icall_$fo_default$","symbol_ids":["_guard_check_icall_$fo_default$"]}

@@ -23,7 +23,6 @@
 {"/rva":706664,"/size":0,"/vaddr":6443157608,"@id":"__imp_NdrCStdStubBuffer2_Release"}
 {"/rva":706496,"/size":0,"/vaddr":6443157440,"@id":"__imp_NdrProxyForwardingFunction4"}
 {"/rva":705416,"/size":0,"/vaddr":6443156360,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":809318,"/size":7514,"/vaddr":6443260262,"@id":"_guard_check_icall_$fo_default$"}
 {"/rva":810168,"/size":0,"/vaddr":6443261112,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
 {"/rva":753780,"/size":0,"/vaddr":6443204724,"@id":"g_wszNull"}
 {"/rva":704400,"/size":0,"/vaddr":6443155344,"@id":"RPCRT4_NULL_THUNK_DATA"}
