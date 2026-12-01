@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148608,"/size":16,"@id":"?EndDepIteration@GEN_DTINFO@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223288,"/size":88,"@id":"?Read@NAMMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284512,"/size":24,"@id":"?Release@DYN_TYPEMEMBERS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484464,"/size":48,"@id":"?UM116@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502368,"/size":48,"@id":"?UM454@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510720,"/size":48,"@id":"?UM610@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510960,"/size":48,"@id":"?UM615@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527088,"/size":48,"@id":"?UM918@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359472,"/size":176,"@id":"VarBstrFromI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415504,"/size":80,"@id":"VarI2FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362480,"/size":16,"@id":"VarI8FromUI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141264,"/size":40,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548939,"/size":27,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223304,"/size":88,"@id":"?Read@NAMMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284496,"/size":24,"@id":"?Release@DYN_TYPEMEMBERS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485120,"/size":48,"@id":"?UM116@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503024,"/size":48,"@id":"?UM454@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511376,"/size":48,"@id":"?UM610@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511616,"/size":48,"@id":"?UM615@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527744,"/size":48,"@id":"?UM918@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360048,"/size":176,"@id":"VarBstrFromI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416080,"/size":80,"@id":"VarI2FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363072,"/size":16,"@id":"VarI8FromUI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141280,"/size":40,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549595,"/size":27,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$0"}
