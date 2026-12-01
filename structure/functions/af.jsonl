@@ -1,6 +1,7 @@
 {"@id":"??$Read@G@SafeBuffer@@QEAAGXZ","symbol_ids":["??$Read@G@SafeBuffer@@QEAAGXZ"]}
 {"@id":"??1?$_Alloc_construct_ptr@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@@std@@QEAA@XZ","symbol_ids":["??1?$_Alloc_construct_ptr@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@@@std@@QEAA@XZ","??1?$_Alloc_construct_ptr@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@std@@@@@std@@QEAA@XZ","??1?$_Alloc_construct_ptr@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@@@std@@QEAA@XZ"]}
 {"@id":"?EnsureAllocated@ThreadLocalData@details_abi@wil@@QEAA_N_N@Z","symbol_ids":["?EnsureAllocated@ThreadLocalData@details_abi@wil@@QEAA_N_N@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM10@@YAJPEAVCProxUniv@@ZZ"]}

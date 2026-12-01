@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206860,"/size":140,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292992,"/size":172,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598032,"/size":64,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604624,"/size":64,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612112,"/size":64,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615248,"/size":64,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625936,"/size":64,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626320,"/size":64,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294720,"/size":64,"@id":"GetAltMonthNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295280,"/size":16,"@id":"VarUI4FromR4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325113,"/size":18,"@id":"__imp_load_ReadStorageProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647694,"/size":30,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292128,"/size":172,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631168,"/size":64,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637760,"/size":64,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645248,"/size":64,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648384,"/size":64,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659072,"/size":64,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659456,"/size":64,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293856,"/size":64,"@id":"GetAltMonthNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294416,"/size":16,"@id":"VarUI4FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325401,"/size":18,"@id":"__imp_load_ReadStorageProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680994,"/size":30,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

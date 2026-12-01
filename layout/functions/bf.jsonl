@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":545232,"/size":100,"@id":"?Connect@CStubTypeInfo@@UEAAJPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349568,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349776,"/size":200,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518848,"/size":96,"@id":"?GetAllParamCustData@CPTITypeInfoImpl@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578368,"/size":100,"@id":"?Connect@CStubTypeInfo@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349856,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350064,"/size":200,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551984,"/size":96,"@id":"?GetAllParamCustData@CPTITypeInfoImpl@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203100,"/size":1020,"@id":"?GetDocumentation2Helper@CTypeLib2@@QEAAJKKKKPEAPEAGPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367904,"/size":64,"@id":"?GetLibIdKind@@YA?AW4LIBIDKIND@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556188,"/size":196,"@id":"?GetTypeInfoType@CStubTypeLib@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223044,"/size":60,"@id":"?Increment@SafeBuffer@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383200,"/size":160,"@id":"?Init@GENPROJ_TYPEBIND@@QEAAJPEAVSHEAP_MGR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566224,"/size":64,"@id":"?UM148@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581008,"/size":64,"@id":"?UM358@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616208,"/size":64,"@id":"?UM853@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625296,"/size":64,"@id":"?UM981@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626512,"/size":64,"@id":"?UM999@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438520,"/size":468,"@id":"?UpdateBinderOptimization@DYN_TYPEMEMBERS@@IEAAJIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495944,"/size":63,"@id":"ChinaDigit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641792,"/size":48,"@id":"IAdviseSinkEx_RemoteOnClose_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225076,"/size":108,"@id":"InitMbString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648032,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368224,"/size":64,"@id":"?GetLibIdKind@@YA?AW4LIBIDKIND@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589324,"/size":196,"@id":"?GetTypeInfoType@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220356,"/size":60,"@id":"?Increment@SafeBuffer@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383520,"/size":160,"@id":"?Init@GENPROJ_TYPEBIND@@QEAAJPEAVSHEAP_MGR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599360,"/size":64,"@id":"?UM148@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614144,"/size":64,"@id":"?UM358@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649344,"/size":64,"@id":"?UM853@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658432,"/size":64,"@id":"?UM981@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659648,"/size":64,"@id":"?UM999@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438840,"/size":468,"@id":"?UpdateBinderOptimization@DYN_TYPEMEMBERS@@IEAAJIIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529080,"/size":63,"@id":"ChinaDigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674928,"/size":48,"@id":"IAdviseSinkEx_RemoteOnClose_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222948,"/size":108,"@id":"InitMbString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681328,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

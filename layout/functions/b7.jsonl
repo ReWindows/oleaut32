@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129140,"/size":188,"@id":"?FIsLCID@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375236,"/size":128,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404496,"/size":80,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568528,"/size":64,"@id":"?UM180@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568784,"/size":64,"@id":"?UM184@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569488,"/size":64,"@id":"?UM194@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570192,"/size":64,"@id":"?UM204@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571600,"/size":64,"@id":"?UM224@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594768,"/size":64,"@id":"?UM551@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622800,"/size":64,"@id":"?UM946@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626576,"/size":64,"@id":"?UM99@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263968,"/size":148,"@id":"ITypeInfo_GetFuncDesc_Stub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473664,"/size":96,"@id":"VarDateFromUI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647808,"/size":12,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375556,"/size":128,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404816,"/size":80,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601664,"/size":64,"@id":"?UM180@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601920,"/size":64,"@id":"?UM184@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602624,"/size":64,"@id":"?UM194@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603328,"/size":64,"@id":"?UM204@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604736,"/size":64,"@id":"?UM224@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627904,"/size":64,"@id":"?UM551@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655936,"/size":64,"@id":"?UM946@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659712,"/size":64,"@id":"?UM99@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263104,"/size":148,"@id":"ITypeInfo_GetFuncDesc_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506800,"/size":96,"@id":"VarDateFromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681104,"/size":12,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

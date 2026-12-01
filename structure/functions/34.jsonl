@@ -7,6 +7,7 @@
 {"@id":"ITypeLib_GetLibAttr_Stub","symbol_ids":["ITypeLib_GetLibAttr_Stub"]}
 {"@id":"IUnknown_Release_Proxy","symbol_ids":["IUnknown_Release_Proxy"]}
 {"@id":"IsArabic","symbol_ids":["IsArabic"]}
+{"@id":"LPSAFEARRAY_UserMarshal64$fin$1","symbol_ids":["LPSAFEARRAY_UserMarshal64$fin$1"]}
 {"@id":"VarI1FromR8","symbol_ids":["VarI1FromR8"]}
 {"@id":"VarR4FromR8","symbol_ids":["VarR4FromR8"]}
 {"@id":"VarUI4FromDisp","symbol_ids":["VarUI4FromDisp"]}

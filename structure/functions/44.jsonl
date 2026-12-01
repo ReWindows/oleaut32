@@ -14,6 +14,7 @@
 {"@id":"?UM630@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM630@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM957@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"LHashValOfNameSys","symbol_ids":["LHashValOfNameSys"]}
+{"@id":"LPSAFEARRAY_Size$fin$0","symbol_ids":["LPSAFEARRAY_Size$fin$0"]}
 {"@id":"VARIANT_UserMarshal64","symbol_ids":["VARIANT_UserMarshal64"]}
 {"@id":"VarBstrFromUI2","symbol_ids":["VarBstrFromUI2"]}
 {"@id":"VarDateFromR4","symbol_ids":["VarDateFromR4"]}
