@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":476008,"/size":216,"@id":"?GetImplTypeFlags@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17128,"/size":603,"@id":"?GetOffsetOfResource@@YAJHPEADHPEAU_IMAGE_DOS_HEADER@@PEAJ2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248420,"/size":240,"@id":"?Read@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289532,"/size":56,"@id":"?ReleaseTable@DYN_BINDNAME_TABLE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528256,"/size":48,"@id":"?UM811@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22176,"/size":480,"@id":"VARIANT_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407776,"/size":256,"@id":"VarCyFromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353904,"/size":16,"@id":"VarI4FromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331744,"/size":192,"@id":"VarR8Pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356528,"/size":48,"@id":"VarUI8FromCy"}

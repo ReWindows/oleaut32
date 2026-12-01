@@ -1,0 +1,10 @@
+{"/rva":550684,"/size":164,"/vaddr":6443001628,"@id":"??0CStreamOnBuffer@@QEAA@PEAUIRpcChannelBuffer@@PEAUtagRPCOLEMESSAGE@@AEBU_GUID@@K@Z"}
+{"/rva":116692,"/size":60,"/vaddr":6442567636,"@id":"??_GCRecordInfo@@QEAAPEAXI@Z"}
+{"/rva":118704,"/size":0,"/vaddr":6442569648,"@id":"?AddRef@CStubTypeComp@@UEAAKXZ"}
+{"/rva":116336,"/size":16,"/vaddr":6442567280,"@id":"?GetOPvft@DEFN_TYPEBIND@@UEAAJXZ"}
+{"/rva":111936,"/size":0,"/vaddr":6442562880,"@id":"?ReleaseTypeAttr@STL_TYPEINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
+{"/rva":515104,"/size":48,"/vaddr":6442966048,"@id":"?UM565@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":91,"/rva":365828,"/size":91,"/vaddr":6442816772,"@id":"IsGYLeap"}
+{"/rva":625424,"/size":0,"/vaddr":6443076368,"@id":"_IFontStubVtbl"}
+{"/rva":569704,"/size":0,"/vaddr":6443020648,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":571032,"/size":0,"/vaddr":6443021976,"@id":"__imp__itoa_s"}

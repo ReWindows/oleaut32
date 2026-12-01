@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20132,"/size":88,"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238032,"/size":16,"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501040,"/size":48,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520000,"/size":48,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527008,"/size":48,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114784,"/size":16,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394880,"/size":165,"@id":"DayOfMN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334572,"/size":349,"@id":"GetIntegerI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487572,"/size":548,"@id":"NdrpRegisterInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336608,"/size":416,"@id":"VarOr"}

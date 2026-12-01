@@ -1,0 +1,17 @@
+{"/rva":636304,"/size":0,"/vaddr":6443087248,"@id":"??_7GTLibStorage@@6B@"}
+{"/rva":107028,"/size":92,"/vaddr":6442557972,"@id":"?ConvertStringFree@@YAXPEAD@Z"}
+{"/rva":452020,"/size":412,"/vaddr":6442902964,"@id":"?GetVariantProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@K1PEAUtagVARIANT@@@Z"}
+{"/rva":489376,"/size":48,"/vaddr":6442940320,"@id":"?UM1001@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":508432,"/size":48,"/vaddr":6442959376,"@id":"?UM43@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521824,"/size":48,"/vaddr":6442972768,"@id":"?UM691@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":98,"/rva":109080,"/size":98,"/vaddr":6442560024,"@id":"ElemInfoTable::ProcessElemMatch"}
+{"/rva":89328,"/size":56,"/vaddr":6442540272,"@id":"IsKorea"}
+{"/rva":112508,"/size":0,"/vaddr":6442563452,"@id":"IsOleLoadPictureFileExtPresent"}
+{"/rva":114272,"/size":16,"/vaddr":6442565216,"@id":"ObjectStublessClient4"}
+{"/rva":389216,"/size":96,"/vaddr":6442840160,"@id":"OleCreatePropertyFrame"}
+{"/rva":356384,"/size":32,"/vaddr":6442807328,"@id":"VarUI4FromI4"}
+{"/rva":705240,"/size":0,"/vaddr":6443156184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
+{"/rva":570408,"/size":0,"/vaddr":6443021352,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":570856,"/size":0,"/vaddr":6443021800,"@id":"__imp_ObjectStublessClient4"}
+{"/rva":571016,"/size":0,"/vaddr":6443021960,"@id":"__imp__ui64tow_s"}
+{"/rva":669792,"/size":0,"/vaddr":6443120736,"@id":"__real@41dfffffffc00000"}

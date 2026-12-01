@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":202576,"/size":528,"@id":"?Commit@GTLibStorage@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489072,"/size":112,"@id":"?DebugServerQueryInterface@CStubWrapper@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319164,"/size":140,"@id":"?DeleteElemDescr@ElemInfoTable@@QEAAXPEAVCTypeLib2@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448832,"/size":336,"@id":"?GetRefTypeInfo@CPTITypeInfoImpl@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232608,"/size":256,"@id":"?GetRefTypeOfImplType@GEN_DTINFO@@UEAAJIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237088,"/size":64,"@id":"?QtdefnResultOfHfdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23792,"/size":190,"@id":"?QueryInterface@CProxyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116176,"/size":16,"@id":"?QueryInterface@GEN_DTINFO@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216112,"/size":76,"@id":"?QueryProtocol@GENPROJ_TYPEBIND@@UEAAPEAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430288,"/size":96,"@id":"?Release@CStubUniv@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503680,"/size":48,"@id":"?UM350@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513520,"/size":48,"@id":"?UM535@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531472,"/size":48,"@id":"?UM872@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561344,"/size":80,"@id":"ITypeInfo_GetNames_Proxy"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":172156,"/size":120,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26048,"/size":114,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313520,"/size":168,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373344,"/size":432,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267756,"/size":100,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431104,"/size":196,"@id":"?ReleasePSFunctionInArgs@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490000,"/size":48,"@id":"?UM1013@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500416,"/size":48,"@id":"?UM289@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507088,"/size":48,"@id":"?UM414@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527536,"/size":48,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536464,"/size":48,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194112,"/size":32,"@id":"OaEnablePerUserTLibRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114432,"/size":16,"@id":"ObjectStublessClient13"}

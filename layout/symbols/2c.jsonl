@@ -1,0 +1,13 @@
+{"/rva":486832,"/size":0,"/vaddr":6442937776,"@id":"?CountRefs@CStubDisp@@UEAAKXZ"}
+{"/rva":455776,"/size":84,"/vaddr":6442906720,"@id":"?Disconnect@CPTLibProxImpl@@UEAAXXZ"}
+{"/rva":443084,"/size":148,"/vaddr":6442894028,"@id":"?FuncdescWrite@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":372744,"/size":168,"/vaddr":6442823688,"@id":"?GetRpcTypeMarshal@@YAJPEAUITypeInfo@@PEAPEAUITypeMarshal@@@Z"}
+{"/rva":359040,"/size":208,"/vaddr":6442809984,"@id":"?GetTypeAttr@CDispTypeInfo@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/rva":274580,"/size":28,"/vaddr":6442725524,"@id":"?PnodeOfHlnam@PROPERTY_NODE@@QEAAPEAU1@I@Z"}
+{"/rva":529120,"/size":48,"/vaddr":6442980064,"@id":"?UM828@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":268464,"/size":328,"/vaddr":6442719408,"@id":"?Write@IMPMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/procedure_size":906,"/rva":39728,"/size":906,"/vaddr":6442490672,"@id":"CTypeLib2::~CTypeLib2"}
+{"/procedure_size":1060,"/rva":42416,"/size":1060,"/vaddr":6442493360,"@id":"ElemInfoTable::Read"}
+{"/procedure_size":46,"/rva":79664,"/size":46,"/vaddr":6442530608,"@id":"ISOADIGIT"}
+{"/rva":70092,"/size":64,"/vaddr":6442521036,"@id":"IsThai"}
+{"/rva":758064,"/size":0,"/vaddr":6443209008,"@id":"__imp_SxsOleAut32RedirectTypeLibrary"}

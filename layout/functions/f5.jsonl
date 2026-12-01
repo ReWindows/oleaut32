@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":43660,"/size":76,"@id":"??1FileLockBytesMemory@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":64,"@id":"?AddRef@CTypeInfo2@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489184,"/size":64,"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91684,"/size":109,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196528,"/size":116,"@id":"?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEAG1HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482840,"/size":184,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35200,"/size":913,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203924,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503344,"/size":48,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532000,"/size":48,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62108,"/size":872,"@id":"CoerceArg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108592,"/size":312,"@id":"DosDateTimeToVariantTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114256,"/size":16,"@id":"ObjectStublessClient17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114448,"/size":16,"@id":"ObjectStublessClient6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353408,"/size":16,"@id":"VarI2FromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355984,"/size":32,"@id":"VarUI2FromI1"}

@@ -1,0 +1,13 @@
+{"@id":"?BindProjLevel@GENPROJ_TYPEBIND@@QEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z","symbol_ids":["?BindProjLevel@GENPROJ_TYPEBIND@@QEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"]}
+{"@id":"?FreeTypeDefn@TYPE_DATA@@QEAAXI@Z","symbol_ids":["?FreeTypeDefn@TYPE_DATA@@QEAAXI@Z"]}
+{"@id":"?Read@BLK_MGR@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@BLK_MGR@@QEAAJPEAVSTREAM@@@Z"]}
+{"@id":"?UM179@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM179@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM491@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM491@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM57@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM57@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM584@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM584@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM759@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM759@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM7@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM7@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UpdateADocString@TYPE_DATA@@QEAAJPEAVDOCSTR_MGR@@IPEAI@Z","symbol_ids":["?UpdateADocString@TYPE_DATA@@QEAAJPEAVDOCSTR_MGR@@IPEAI@Z"]}
+{"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z","symbol_ids":["?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z","CTypeLib2::VariantFromConstData"]}
+{"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z","symbol_ids":["?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"]}
+{"@id":"DllRegisterServer","symbol_ids":["DllRegisterServer"]}

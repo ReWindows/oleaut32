@@ -1,0 +1,13 @@
+{"/rva":424824,"/size":460,"/vaddr":6442875768,"@id":"?CacheFuncDescs@CProxUniv@@QEAAJPEAUITypeInfo@@@Z"}
+{"/rva":302368,"/size":240,"/vaddr":6442753312,"@id":"?DeleteImplType@CTypeInfo2@@UEAAJI@Z"}
+{"/rva":242572,"/size":72,"/vaddr":6442693516,"@id":"?GetTimeStamp@@YAXPEAG@Z"}
+{"/rva":428068,"/size":508,"/vaddr":6442879012,"@id":"?GetVtableSize@CVtableSizeCache@@SAJAEBU_GUID@@PEAK@Z"}
+{"/rva":471312,"/size":48,"/vaddr":6442922256,"@id":"?IsIIDSupported@CStubEnumVARIANT@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":186848,"/size":156,"/vaddr":6442637792,"@id":"?SetName@GenericTypeLibOLE@@UEAAJPEAG@Z"}
+{"/rva":493072,"/size":48,"/vaddr":6442944016,"@id":"?UM14@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":116032,"/size":0,"/vaddr":6442566976,"@id":"?UnlockRegion@GTLibStream@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":189924,"/size":188,"/vaddr":6442640868,"@id":"?WriteTypeId@GenericTypeLibOLE@@QEAAJPEAVSTREAM@@PEAUITypeInfo@@@Z"}
+{"/procedure_size":250,"/rva":106372,"/size":250,"/vaddr":6442557316,"@id":"ElemInfoTable::AddElemDescr"}
+{"/rva":560288,"/size":160,"/vaddr":6443011232,"@id":"ITypeInfo_GetContainingTypeLib_Proxy"}
+{"/rva":390032,"/size":80,"/vaddr":6442840976,"@id":"STGMEDIUM_UserFree"}
+{"/rva":355296,"/size":32,"/vaddr":6442806240,"@id":"VarR8FromI8"}
