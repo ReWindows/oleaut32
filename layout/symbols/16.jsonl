@@ -1,13 +1,13 @@
-{"/rva":136864,"/size":16,"/vaddr":6442587808,"@id":"?QueryInterface@CRecordInfo@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":519520,"/size":48,"/vaddr":6442970464,"@id":"?UM112@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":528640,"/size":48,"/vaddr":6442979584,"@id":"?UM285@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530128,"/size":48,"/vaddr":6442981072,"@id":"?UM313@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":558112,"/size":48,"/vaddr":6443009056,"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":676696,"/size":0,"/vaddr":6443127640,"@id":"IID_IRpcChannelBuffer"}
+{"/rva":136832,"/size":16,"/vaddr":6442587776,"@id":"?QueryInterface@CRecordInfo@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":519488,"/size":48,"/vaddr":6442970432,"@id":"?UM112@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528608,"/size":48,"/vaddr":6442979552,"@id":"?UM285@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530096,"/size":48,"/vaddr":6442981040,"@id":"?UM313@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":558080,"/size":48,"/vaddr":6443009024,"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":676648,"/size":0,"/vaddr":6443127592,"@id":"IID_IRpcChannelBuffer"}
 {"/rva":132572,"/size":0,"/vaddr":6442583516,"@id":"__acrt_thread_detach"}
 {"/rva":815168,"/size":0,"/vaddr":6443266112,"@id":"__imp_GetActiveObjectExt"}
-{"/rva":650896,"/size":0,"/vaddr":6443101840,"@id":"__imp_RpcRaiseException"}
+{"/rva":650848,"/size":0,"/vaddr":6443101792,"@id":"__imp_RpcRaiseException"}
 {"/rva":815352,"/size":0,"/vaddr":6443266296,"@id":"__imp_STGMEDIUM_UserSizeExt"}
-{"/procedure_size":24,"/rva":137689,"/size":24,"/vaddr":6442588633,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
-{"/procedure_size":29,"/rva":582545,"/size":29,"/vaddr":6443033489,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"}
-{"/procedure_size":26,"/rva":462912,"/size":26,"/vaddr":6442913856,"@id":"`TryInvokeCall'::`1'::fin$0"}
+{"/procedure_size":24,"/rva":137657,"/size":24,"/vaddr":6442588601,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/procedure_size":29,"/rva":582513,"/size":29,"/vaddr":6443033457,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"}
+{"/procedure_size":26,"/rva":462880,"/size":26,"/vaddr":6442913824,"@id":"`TryInvokeCall'::`1'::fin$0"}

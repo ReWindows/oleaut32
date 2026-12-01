@@ -1,18 +1,18 @@
 {"/rva":124824,"/size":56,"/vaddr":6442575768,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":688816,"/size":0,"/vaddr":6443139760,"@id":"??_C@_0BG@HONLDILG@_IPerPropertyBrowsing?$AA@"}
-{"/rva":697760,"/size":0,"/vaddr":6443148704,"@id":"??_R2type_info@@8"}
-{"/rva":210212,"/size":48,"/vaddr":6442661156,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
+{"/rva":688768,"/size":0,"/vaddr":6443139712,"@id":"??_C@_0BG@HONLDILG@_IPerPropertyBrowsing?$AA@"}
+{"/rva":697712,"/size":0,"/vaddr":6443148656,"@id":"??_R2type_info@@8"}
+{"/rva":210180,"/size":48,"/vaddr":6442661124,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
 {"/rva":113408,"/size":0,"/vaddr":6442564352,"@id":"?LockServer@CStubRecordInfoCF@@UEAAJH@Z"}
-{"/rva":533872,"/size":48,"/vaddr":6442984816,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":561856,"/size":48,"/vaddr":6443012800,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":562672,"/size":48,"/vaddr":6443013616,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":533840,"/size":48,"/vaddr":6442984784,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":561824,"/size":48,"/vaddr":6443012768,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":562640,"/size":48,"/vaddr":6443013584,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":766132,"/size":0,"/vaddr":6443217076,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
-{"/rva":376416,"/size":468,"/vaddr":6442827360,"@id":"BRECORD_UserSize"}
+{"/rva":376384,"/size":468,"/vaddr":6442827328,"@id":"BRECORD_UserSize"}
 {"/rva":132032,"/size":16,"/vaddr":6442582976,"@id":"ObjectStublessClient15"}
-{"/rva":381600,"/size":0,"/vaddr":6442832544,"@id":"VarBoolFromI2"}
-{"/rva":395824,"/size":160,"/vaddr":6442846768,"@id":"VariantTimeToDosDateTime"}
-{"/rva":652072,"/size":0,"/vaddr":6443103016,"@id":"__imp_InitOnceComplete"}
-{"/rva":653560,"/size":0,"/vaddr":6443104504,"@id":"__scrt_stdio_legacy_msvcrt_compatibility"}
-{"/procedure_size":40,"/rva":581003,"/size":40,"/vaddr":6443031947,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
-{"/procedure_size":40,"/rva":581003,"/size":40,"/vaddr":6443031947,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/rva":381568,"/size":0,"/vaddr":6442832512,"@id":"VarBoolFromI2"}
+{"/rva":395792,"/size":160,"/vaddr":6442846736,"@id":"VariantTimeToDosDateTime"}
+{"/rva":652024,"/size":0,"/vaddr":6443102968,"@id":"__imp_InitOnceComplete"}
+{"/rva":653512,"/size":0,"/vaddr":6443104456,"@id":"__scrt_stdio_legacy_msvcrt_compatibility"}
+{"/procedure_size":40,"/rva":580971,"/size":40,"/vaddr":6443031915,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/procedure_size":40,"/rva":580971,"/size":40,"/vaddr":6443031915,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
 {"/rva":771096,"/size":0,"/vaddr":6443222040,"@id":"g_pWNetGetConnection"}
