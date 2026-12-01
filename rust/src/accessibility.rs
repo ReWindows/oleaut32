@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@CProxyWrapper@@UEAAKXZ
 pub unsafe fn CProxyWrapper_Release(this: *mut CProxyWrapper) -> u32 {
-    let address = crate::resolve(0xcc10);
+    let address = crate::resolve(0xcc00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CProxyWrapper) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -17,7 +17,7 @@ pub unsafe fn CProxyWrapper_Release(this: *mut CProxyWrapper) -> u32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z
 pub unsafe fn CProxyWrapper_Connect(this: *mut CProxyWrapper, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x116e0);
+    let address = crate::resolve(0x116d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CProxyWrapper, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -25,7 +25,7 @@ pub unsafe fn CProxyWrapper_Connect(this: *mut CProxyWrapper, p0: *mut ::core::f
 
 /// Refcount | PDB Internal | ABI __cdecl | ?QueryInterface@CProxyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z
 pub unsafe fn CProxyWrapper_QueryInterface(this: *mut CProxyWrapper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x15b00);
+    let address = crate::resolve(0x15af0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CProxyWrapper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -33,7 +33,7 @@ pub unsafe fn CProxyWrapper_QueryInterface(this: *mut CProxyWrapper, p0: *mut ::
 
 /// Method | PDB Internal | ABI __cdecl | ?Disconnect@CProxyWrapper@@UEAAXXZ
 pub unsafe fn CProxyWrapper_Disconnect(this: *mut CProxyWrapper) -> () {
-    let address = crate::resolve(0x16330);
+    let address = crate::resolve(0x16320);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CProxyWrapper) -> () = ::core::mem::transmute(address);
     f(this)
@@ -41,7 +41,7 @@ pub unsafe fn CProxyWrapper_Disconnect(this: *mut CProxyWrapper) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?InternalRelease@?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@IEAAKXZ
 pub unsafe fn Microsoft_WRL_ComPtr_struct_IPackagedComProxyStubCatalogInternal_InternalRelease(this: *mut Microsoft_WRL_ComPtr_struct_IPackagedComProxyStubCatalogInternal) -> u32 {
-    let address = crate::resolve(0x16c1c);
+    let address = crate::resolve(0x16c0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_struct_IPackagedComProxyStubCatalogInternal) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -49,7 +49,7 @@ pub unsafe fn Microsoft_WRL_ComPtr_struct_IPackagedComProxyStubCatalogInternal_I
 
 /// Refcount | PDB Internal | ABI __cdecl | ?AddRef@CProxyWrapper@@UEAAKXZ
 pub unsafe fn CProxyWrapper_AddRef(this: *mut CProxyWrapper) -> u32 {
-    let address = crate::resolve(0x17af0);
+    let address = crate::resolve(0x17ae0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CProxyWrapper) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -57,7 +57,7 @@ pub unsafe fn CProxyWrapper_AddRef(this: *mut CProxyWrapper) -> u32 {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCProxyWrapper@@QEAAPEAXI@Z
 pub unsafe fn CProxyWrapper_scalar_deleting_destructor(this: *mut CProxyWrapper, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x7d11c);
+    let address = crate::resolve(0x7d69c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CProxyWrapper, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)

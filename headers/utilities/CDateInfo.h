@@ -10,6 +10,9 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CDateInfo@@QEAAKXZ
     unsigned long Release();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CDateInfo@@QEAA@XZ
+    ~CDateInfo();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Init@CDateInfo@@AEAAJKKPEAPEAD@Z
