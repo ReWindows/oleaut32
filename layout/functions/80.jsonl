@@ -1,14 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102516,"/size":236,"@id":"sub_00019074"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254164,"/size":22,"@id":"sub_0003E0D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287408,"/size":43,"@id":"sub_000462B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378320,"/size":53,"@id":"sub_0005C5D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411216,"/size":128,"@id":"sub_00064650"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449400,"/size":328,"@id":"sub_0006DB78"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538256,"/size":20,"@id":"sub_00083690"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553444,"/size":109,"@id":"sub_000871E4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591280,"/size":51,"@id":"sub_000905B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596656,"/size":51,"@id":"sub_00091AB0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610352,"/size":51,"@id":"sub_00095030"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612848,"/size":51,"@id":"sub_000959F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618288,"/size":51,"@id":"sub_00096F30"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628016,"/size":51,"@id":"sub_00099530"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647296,"/size":192,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522752,"/size":16,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380048,"/size":192,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380240,"/size":60,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466496,"/size":112,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580368,"/size":64,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621712,"/size":64,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625360,"/size":64,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625616,"/size":64,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271308,"/size":278,"@id":"IsDispatchType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505748,"/size":846,"@id":"MonthNumOfMonthName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657536,"/size":12,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}

@@ -1,0 +1,1 @@
+{"@id":"CPTLibUnkImpl","confidence":"certain","evidence_symbol":"?Create@CProxTypeLib@@SAPEAUIUnknown@@PEAU2@H@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CPTLibUnkImpl","size":88,"source":"pe-allocation-vftable-dataflow"}

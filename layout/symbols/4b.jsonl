@@ -1,10 +1,13 @@
-{"/procedure_size":40,"/rva":116400,"/size":40,"/vaddr":6442567344,"@id":"BSTR_UserFree"}
-{"/rva":483120,"/size":9,"/vaddr":6442934064,"@id":"VarUI1FromI1"}
-{"/rva":131892,"/size":154,"/vaddr":6442582836,"@id":"sub_00020334"}
-{"/procedure_size":37,"/rva":215024,"/size":37,"/vaddr":6442665968,"@id":"sub_000347F0"}
-{"/procedure_size":124,"/rva":328224,"/size":124,"/vaddr":6442779168,"@id":"sub_00050220"}
-{"/rva":332604,"/size":24,"/vaddr":6442783548,"@id":"sub_0005133C"}
-{"/procedure_size":291,"/rva":376480,"/size":291,"/vaddr":6442827424,"@id":"sub_0005BEA0"}
-{"/procedure_size":51,"/rva":570352,"/size":51,"/vaddr":6443021296,"@id":"sub_0008B3F0"}
-{"/procedure_size":51,"/rva":591088,"/size":51,"/vaddr":6443042032,"@id":"sub_000904F0"}
-{"/procedure_size":51,"/rva":598576,"/size":51,"/vaddr":6443049520,"@id":"sub_00092230"}
+{"/rva":706464,"/size":0,"/vaddr":6443157408,"@id":"??_7CStreamOnBuffer@@6B@"}
+{"/rva":548316,"/size":132,"/vaddr":6442999260,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":460496,"/size":16,"/vaddr":6442911440,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":50764,"/size":60,"/vaddr":6442501708,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
+{"/rva":570384,"/size":64,"/vaddr":6443021328,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":601488,"/size":64,"/vaddr":6443052432,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":359984,"/size":0,"/vaddr":6442810928,"@id":"?__clone@?$__func@V<lambda_1>@?3??RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@34@@Z@$$A6A_NPEAX131I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/rva":116416,"/size":0,"/vaddr":6442567360,"@id":"BSTR_UserFree"}
+{"/rva":483152,"/size":32,"/vaddr":6442934096,"@id":"VarUI1FromI1"}
+{"/rva":716680,"/size":0,"/vaddr":6443167624,"@id":"__imp_lstrcmpiA"}
+{"/rva":718216,"/size":0,"/vaddr":6443169160,"@id":"__imp_modf"}
+{"/rva":322307,"/size":0,"/vaddr":6442773251,"@id":"__tailMerge_api_ms_win_core_winrt_string_l1_1_0_dll"}
+{"/procedure_size":39,"/rva":569592,"/size":39,"/vaddr":6443020536,"@id":"wil::details::lambda_call<`CStubWrapper::Invoke'::`30'::<lambda_2> >::~lambda_call<`CStubWrapper::Invoke'::`30'::<lambda_2> >"}

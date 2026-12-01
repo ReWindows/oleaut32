@@ -1,10 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200816,"/size":233,"@id":"VarR8FromDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6496,"/size":63,"@id":"sub_00001960"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51396,"/size":456,"@id":"sub_0000C8C4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269808,"/size":35,"@id":"sub_00041DF0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298520,"/size":24,"@id":"sub_00048E18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318100,"/size":152,"@id":"sub_0004DA94"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342428,"/size":39,"@id":"sub_0005399C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438824,"/size":23,"@id":"sub_0006B228"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470000,"/size":9,"@id":"sub_00072BF0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585328,"/size":51,"@id":"sub_0008EE70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134120,"/size":40,"@id":"??0CCritSecLock@ATL@@QEAA@AEAU_RTL_CRITICAL_SECTION@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510640,"/size":112,"@id":"?Connect@CPriv@CProxUniv@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575440,"/size":64,"@id":"?UM157@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575952,"/size":64,"@id":"?UM164@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583824,"/size":64,"@id":"?UM276@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594448,"/size":64,"@id":"?UM426@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596688,"/size":64,"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650784,"/size":48,"@id":"IAdviseSinkEx_RemoteOnSave_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355084,"/size":23,"@id":"StringValidateDestA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200832,"/size":240,"@id":"VarR8FromDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656594,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569640,"/size":31,"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >::~lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >"}
