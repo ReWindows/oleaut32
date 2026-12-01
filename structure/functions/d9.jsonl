@@ -9,3 +9,4 @@
 {"@id":"VarUI8FromDate","symbol_ids":["VarUI8FromDate"]}
 {"@id":"__imp_load_HPALETTE_UserFreeExt","symbol_ids":["__imp_load_HPALETTE_UserFreeExt"]}
 {"@id":"__imp_load_OleTranslateColorExt","symbol_ids":["__imp_load_OleTranslateColorExt"]}
+{"@id":"_crt_atexit","symbol_ids":["_crt_atexit","_o__crt_atexit"]}

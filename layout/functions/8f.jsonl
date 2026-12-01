@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379928,"/size":176,"@id":"?Lookup@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51824,"/size":37,"@id":"?ReleaseVarDesc@CTypeInfo2@@UEAAXPEAUtagVARDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480000,"/size":48,"@id":"?UM129@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490800,"/size":48,"@id":"?UM333@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495840,"/size":48,"@id":"?UM428@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525024,"/size":48,"@id":"?UM976@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127664,"/size":16,"@id":"NdrProxyForwardingFunction10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370256,"/size":96,"@id":"RegisterActiveObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396960,"/size":48,"@id":"VarDecFromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380072,"/size":176,"@id":"?Lookup@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52912,"/size":37,"@id":"?ReleaseVarDesc@CTypeInfo2@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480752,"/size":48,"@id":"?UM129@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491552,"/size":48,"@id":"?UM333@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496592,"/size":48,"@id":"?UM428@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525776,"/size":48,"@id":"?UM976@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134816,"/size":16,"@id":"NdrProxyForwardingFunction10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370400,"/size":96,"@id":"RegisterActiveObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397680,"/size":48,"@id":"VarDecFromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545226,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$39"}

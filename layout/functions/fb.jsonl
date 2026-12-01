@@ -1,11 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427256,"/size":136,"@id":"??_GCProxDisp@@AEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129312,"/size":16,"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377936,"/size":112,"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316208,"/size":208,"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485520,"/size":48,"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493440,"/size":48,"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508128,"/size":48,"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524208,"/size":48,"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127888,"/size":16,"@id":"IUnknown_AddRef_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127968,"/size":16,"@id":"NdrStubForwardingFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397024,"/size":96,"@id":"VarDecFromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427976,"/size":136,"@id":"??_GCProxDisp@@AEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136496,"/size":16,"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378080,"/size":112,"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316352,"/size":208,"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486272,"/size":48,"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494192,"/size":48,"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508880,"/size":48,"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524960,"/size":48,"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135040,"/size":16,"@id":"IUnknown_AddRef_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135120,"/size":16,"@id":"NdrStubForwardingFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397744,"/size":96,"@id":"VarDecFromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544805,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540452,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$25"}

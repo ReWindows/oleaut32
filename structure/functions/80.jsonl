@@ -10,3 +10,4 @@
 {"@id":"IsDispatchType","symbol_ids":["IsDispatchType"]}
 {"@id":"MonthNumOfMonthName","symbol_ids":["MonthNumOfMonthName"]}
 {"@id":"__tailMerge_ext_ms_win_ole32_oleautomation_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_ole32_oleautomation_l1_1_0_dll"]}
+{"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''","symbol_ids":["`dynamic atexit destructor for 'SafeArrayDataRefCounts''"]}

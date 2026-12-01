@@ -1,3 +1,4 @@
+{"@id":"??1CCritSecLock@ATL@@QEAA@XZ","symbol_ids":["??1CCritSecLock@ATL@@QEAA@XZ"]}
 {"@id":"?CreateStream@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z","symbol_ids":["?CreateStream@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z"]}
 {"@id":"?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z","symbol_ids":["?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z"]}
 {"@id":"?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ","symbol_ids":["?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ"]}
@@ -10,4 +11,5 @@
 {"@id":"VarCyFromUI2","symbol_ids":["VarCyFromUI2"]}
 {"@id":"VarDateFromUI1","symbol_ids":["VarDateFromUI1","VarR8FromUI1"]}
 {"@id":"__crt_debugger_hook","symbol_ids":["__crt_debugger_hook"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1"]}
 {"@id":"nDays2HD","symbol_ids":["nDays2HD"]}

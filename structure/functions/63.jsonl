@@ -9,5 +9,7 @@
 {"@id":"?UM4@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM4@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM596@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM596@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z","symbol_ids":["?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"]}
+{"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z","symbol_ids":["?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z","?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z","?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"]}
 {"@id":"VarCat","symbol_ids":["VarCat"]}
 {"@id":"__chkstk","symbol_ids":["__chkstk","_alloca_probe"]}
+{"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2"]}

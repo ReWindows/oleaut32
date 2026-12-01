@@ -12,3 +12,4 @@
 {"@id":"VarR4FromStr","symbol_ids":["VarR4FromStr"]}
 {"@id":"VarSub","symbol_ids":["VarSub"]}
 {"@id":"__imp_load_OleIconToCursorExt","symbol_ids":["__imp_load_OleIconToCursorExt"]}
+{"@id":"_onexit","symbol_ids":["_onexit"]}

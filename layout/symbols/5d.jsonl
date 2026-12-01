@@ -1,20 +1,24 @@
-{"/rva":616672,"/size":0,"/vaddr":6443067616,"@id":"??_C@_09KCAAJAHP@OANOCACHE?$AA@"}
-{"/rva":320700,"/size":484,"/vaddr":6442771644,"@id":"?FindAllNamesSlowly@CTypeLib2@@QEAAJPEAGKKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/rva":460640,"/size":0,"/vaddr":6442911584,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":366336,"/size":48,"/vaddr":6442817280,"@id":"?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z"}
-{"/rva":423676,"/size":100,"/vaddr":6442874620,"@id":"?ReleasePSFunctionOutArgs@@YAJPEAUIStream@@HW4tagSYSKIND@@@Z"}
-{"/rva":347984,"/size":464,"/vaddr":6442798928,"@id":"?ScaleResult@@YAHPEAKHH@Z"}
-{"/rva":199980,"/size":300,"/vaddr":6442650924,"@id":"?TypeInfoFromCompressedTypeId@GenericTypeLibOLE@@QEAAJPEAGPEAPEAUITypeInfo@@@Z"}
-{"/rva":485712,"/size":48,"/vaddr":6442936656,"@id":"?UM237@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":497856,"/size":48,"/vaddr":6442948800,"@id":"?UM466@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500880,"/size":48,"/vaddr":6442951824,"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":512688,"/size":48,"/vaddr":6442963632,"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":34,"/rva":94652,"/size":34,"/vaddr":6442545596,"@id":"CDateInfo::Release"}
-{"/procedure_size":114,"/rva":38912,"/size":114,"/vaddr":6442489856,"@id":"CTypeLib2::ReadBytes"}
-{"/rva":77424,"/size":80,"/vaddr":6442528368,"@id":"ErrStringCopy"}
-{"/rva":638208,"/size":0,"/vaddr":6443089152,"@id":"IID_ISimpleFrameSite"}
-{"/rva":543200,"/size":64,"/vaddr":6442994144,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
-{"/rva":90000,"/size":988,"/vaddr":6442540944,"@id":"LPSAFEARRAY_Marshal"}
-{"/rva":329872,"/size":128,"/vaddr":6442780816,"@id":"VarCyRound"}
-{"/rva":127088,"/size":32,"/vaddr":6442578032,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
-{"/rva":657672,"/size":0,"/vaddr":6443108616,"@id":"__real@416312d000000000"}
+{"/rva":540188,"/size":0,"/vaddr":6442991132,"@id":"??$_Buynode@AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAUtagSAFEARRAY@@@2@V?$tuple@$$V@2@@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAUtagSAFEARRAY@@@1@$$QEAV?$tuple@$$V@1@@Z"}
+{"/rva":620840,"/size":0,"/vaddr":6443071784,"@id":"??_C@_09KCAAJAHP@OANOCACHE?$AA@"}
+{"/rva":320844,"/size":484,"/vaddr":6442771788,"@id":"?FindAllNamesSlowly@CTypeLib2@@QEAAJPEAGKKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/rva":475008,"/size":0,"/vaddr":6442925952,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":366480,"/size":48,"/vaddr":6442817424,"@id":"?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z"}
+{"/rva":424396,"/size":100,"/vaddr":6442875340,"@id":"?ReleasePSFunctionOutArgs@@YAJPEAUIStream@@HW4tagSYSKIND@@@Z"}
+{"/rva":348128,"/size":464,"/vaddr":6442799072,"@id":"?ScaleResult@@YAHPEAKHH@Z"}
+{"/rva":200156,"/size":300,"/vaddr":6442651100,"@id":"?TypeInfoFromCompressedTypeId@GenericTypeLibOLE@@QEAAJPEAGPEAPEAUITypeInfo@@@Z"}
+{"/rva":486464,"/size":48,"/vaddr":6442937408,"@id":"?UM237@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":498608,"/size":48,"/vaddr":6442949552,"@id":"?UM466@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501632,"/size":48,"/vaddr":6442952576,"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":513440,"/size":48,"/vaddr":6442964384,"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":34,"/rva":101124,"/size":34,"/vaddr":6442552068,"@id":"CDateInfo::Release"}
+{"/procedure_size":114,"/rva":38256,"/size":114,"/vaddr":6442489200,"@id":"CTypeLib2::ReadBytes"}
+{"/rva":80912,"/size":80,"/vaddr":6442531856,"@id":"ErrStringCopy"}
+{"/rva":642992,"/size":0,"/vaddr":6443093936,"@id":"IID_ISimpleFrameSite"}
+{"/rva":550464,"/size":64,"/vaddr":6443001408,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
+{"/rva":89296,"/size":988,"/vaddr":6442540240,"@id":"LPSAFEARRAY_Marshal"}
+{"/rva":330016,"/size":128,"/vaddr":6442780960,"@id":"VarCyRound"}
+{"/rva":134240,"/size":32,"/vaddr":6442585184,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
+{"/rva":662584,"/size":0,"/vaddr":6443113528,"@id":"__real@416312d000000000"}
+{"/procedure_size":7,"/rva":545072,"/size":7,"/vaddr":6442996016,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$17"}
+{"/procedure_size":7,"/rva":545177,"/size":7,"/vaddr":6442996121,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$32"}
+{"/procedure_size":7,"/rva":545226,"/size":7,"/vaddr":6442996170,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$39"}
