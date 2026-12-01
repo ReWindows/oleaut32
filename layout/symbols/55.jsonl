@@ -1,16 +1,16 @@
-{"/rva":66316,"/size":120,"/vaddr":6442517260,"@id":"?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z"}
+{"/rva":67244,"/size":120,"/vaddr":6442518188,"@id":"?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z"}
 {"/rva":419308,"/size":408,"/vaddr":6442870252,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
 {"/rva":383904,"/size":272,"/vaddr":6442834848,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
-{"/rva":193728,"/size":156,"/vaddr":6442644672,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
-{"/rva":21232,"/size":0,"/vaddr":6442472176,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
-{"/rva":70776,"/size":0,"/vaddr":6442521720,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/rva":193732,"/size":156,"/vaddr":6442644676,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
+{"/rva":22160,"/size":0,"/vaddr":6442473104,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
+{"/rva":71704,"/size":0,"/vaddr":6442522648,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
 {"/rva":488048,"/size":48,"/vaddr":6442938992,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":504656,"/size":48,"/vaddr":6442955600,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":529760,"/size":48,"/vaddr":6442980704,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":559040,"/size":64,"/vaddr":6443009984,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
 {"/rva":366816,"/size":352,"/vaddr":6442817760,"@id":"VarI8FromStr"}
 {"/rva":611016,"/size":0,"/vaddr":6443061960,"@id":"__imp__o_iswspace"}
-{"/rva":136032,"/size":28,"/vaddr":6442586976,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/rva":136960,"/size":28,"/vaddr":6442587904,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/procedure_size":32,"/rva":545189,"/size":32,"/vaddr":6442996133,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$40"}
 {"/rva":606864,"/size":0,"/vaddr":6443057808,"@id":"g_rgfdescElemdesc"}
 {"/procedure_size":15,"/rva":4912,"/size":15,"/vaddr":6442455856,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

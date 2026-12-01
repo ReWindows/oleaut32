@@ -4,8 +4,8 @@
 {"/rva":480032,"/size":0,"/vaddr":6442930976,"@id":"?Disconnect@CStubEnumVARIANT@@UEAAXXZ"}
 {"/rva":447200,"/size":336,"/vaddr":6442898144,"@id":"?GetTypeFlags@CPTITypeInfoImpl@@UEAAJPEAK@Z"}
 {"/rva":270168,"/size":44,"/vaddr":6442721112,"@id":"?IndexFirstOfHlnam@DYN_BINDNAME_TABLE@@QEBAII@Z"}
-{"/rva":95740,"/size":0,"/vaddr":6442546684,"@id":"?IsDBCS@@YAHK@Z"}
-{"/rva":141408,"/size":16,"/vaddr":6442592352,"@id":"?QueryInterface@CRecordInfo@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":96668,"/size":0,"/vaddr":6442547612,"@id":"?IsDBCS@@YAHK@Z"}
+{"/rva":142336,"/size":16,"/vaddr":6442593280,"@id":"?QueryInterface@CRecordInfo@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":375824,"/size":48,"/vaddr":6442826768,"@id":"?Release@COleAutomationPSFactory@@UEAAKXZ"}
 {"/rva":209408,"/size":240,"/vaddr":6442660352,"@id":"?SetHelpFileName@GenericTypeLibOLE@@UEAAJPEAG@Z"}
 {"/rva":244428,"/size":216,"/vaddr":6442695372,"@id":"?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4_HCODE@@@Z"}
@@ -16,10 +16,10 @@
 {"/rva":230740,"/size":100,"/vaddr":6442681684,"@id":"?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":548324,"/size":0,"/vaddr":6442999268,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z"}
 {"/rva":651832,"/size":0,"/vaddr":6443102776,"@id":"?rcbFUNCDESC@CTypeLib2@@2QBEB"}
-{"/procedure_size":401,"/rva":38848,"/size":401,"/vaddr":6442489792,"@id":"CTypeInfo2::GetNamesInternal"}
+{"/procedure_size":401,"/rva":39776,"/size":401,"/vaddr":6442490720,"@id":"CTypeInfo2::GetNamesInternal"}
 {"/rva":559920,"/size":54,"/vaddr":6443010864,"@id":"ITypeLib_ReleaseTLibAttr_Proxy"}
-{"/rva":137440,"/size":16,"/vaddr":6442588384,"@id":"SetErrorInfo"}
+{"/rva":138368,"/size":16,"/vaddr":6442589312,"@id":"SetErrorInfo"}
 {"/rva":365024,"/size":64,"/vaddr":6442815968,"@id":"VarDateFromI8"}
 {"/rva":766112,"/size":0,"/vaddr":6443217056,"@id":"__imp_HPALETTE_UserUnmarshalExt"}
 {"/rva":611944,"/size":0,"/vaddr":6443062888,"@id":"__imp_RtlCaptureContext"}
-{"/rva":694320,"/size":0,"/vaddr":6443145264,"@id":"ext-ms-win-sxs-oleautomation-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":694272,"/size":0,"/vaddr":6443145216,"@id":"ext-ms-win-sxs-oleautomation-l1-1-0_NULL_THUNK_DATA_DLN"}

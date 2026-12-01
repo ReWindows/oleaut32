@@ -3,8 +3,8 @@
 {"/rva":590064,"/size":0,"/vaddr":6443041008,"@id":"??_7CPTCompUnkImpl@@6B@"}
 {"/rva":295460,"/size":460,"/vaddr":6442746404,"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"}
 {"/rva":307744,"/size":548,"/vaddr":6442758688,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
-{"/rva":13144,"/size":0,"/vaddr":6442464088,"@id":"?ISOADIGIT@@YAHKG@Z"}
-{"/rva":27636,"/size":52,"/vaddr":6442478580,"@id":"?ReadNames@CTypeLib2@@QEAAJXZ"}
+{"/rva":14072,"/size":0,"/vaddr":6442465016,"@id":"?ISOADIGIT@@YAHKG@Z"}
+{"/rva":28564,"/size":52,"/vaddr":6442479508,"@id":"?ReadNames@CTypeLib2@@QEAAJXZ"}
 {"/rva":429376,"/size":320,"/vaddr":6442880320,"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
 {"/rva":485120,"/size":48,"/vaddr":6442936064,"@id":"?UM113@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":489440,"/size":48,"/vaddr":6442940384,"@id":"?UM195@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,5 +15,5 @@
 {"/rva":548404,"/size":0,"/vaddr":6442999348,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
 {"/rva":342304,"/size":224,"/vaddr":6442793248,"@id":"VarCat"}
 {"/rva":717264,"/size":0,"/vaddr":6443168208,"@id":"_IPersistMemoryStubVtbl"}
-{"/rva":140496,"/size":0,"/vaddr":6442591440,"@id":"__chkstk"}
+{"/rva":141424,"/size":0,"/vaddr":6442592368,"@id":"__chkstk"}
 {"/procedure_size":12,"/rva":547918,"/size":12,"/vaddr":6442998862,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2"}

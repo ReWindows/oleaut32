@@ -7,8 +7,8 @@
 {"/rva":485408,"/size":48,"/vaddr":6442936352,"@id":"?UM119@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":516224,"/size":48,"/vaddr":6442967168,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530912,"/size":48,"/vaddr":6442981856,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":102624,"/size":0,"/vaddr":6442553568,"@id":"?__global_delete@@YAXPEAX_K@Z"}
+{"/rva":103552,"/size":0,"/vaddr":6442554496,"@id":"?__global_delete@@YAXPEAX_K@Z"}
 {"/rva":555232,"/size":48,"/vaddr":6443006176,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
-{"/rva":138848,"/size":16,"/vaddr":6442589792,"@id":"NdrProxyForwardingFunction4"}
+{"/rva":139776,"/size":16,"/vaddr":6442590720,"@id":"NdrProxyForwardingFunction4"}
 {"/rva":401936,"/size":48,"/vaddr":6442852880,"@id":"SafeArrayGetIID"}
 {"/rva":610976,"/size":0,"/vaddr":6443061920,"@id":"__imp_atoi"}

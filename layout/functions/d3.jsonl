@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":354628,"/size":120,"@id":"?FullDiv64By32@@YAKPEA_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371696,"/size":240,"@id":"?GetNames@CDispTypeInfo@@UEAAJJPEAPEAGIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224176,"/size":52,"@id":"?IsSimpleType@@YAHW4TYPEDESCKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457888,"/size":16,"@id":"?Release@CPTLibProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457952,"/size":16,"@id":"?Release@CPTLibProxImpl@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432788,"/size":292,"@id":"?SafeArray_RetrieveRecordSize@@YAIPEAKAEAVSafeBuffer@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483872,"/size":48,"@id":"?UM1011@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490832,"/size":48,"@id":"?UM221@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":507392,"/size":48,"@id":"?UM533@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531536,"/size":48,"@id":"?UM987@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362928,"/size":32,"@id":"VarBoolFromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140252,"/size":92,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141180,"/size":92,"@id":"__GSHandlerCheckCommon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379364,"/size":142,"@id":"nDays2HM"}

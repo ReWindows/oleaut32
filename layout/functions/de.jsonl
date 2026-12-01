@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":321152,"/size":32,"@id":"?GetTypeFlags@CTypeInfo2@@UEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554216,"/size":368,"@id":"?InvokeProxyPreCheck@@YAJPEAKPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAIPEAPEAIPEAPEAU2@5@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204840,"/size":248,"@id":"?LoadNameCache@GenericTypeLibOLE@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81436,"/size":119,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82364,"/size":119,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244268,"/size":160,"@id":"?ReleaseHuffmanTree@DOCSTR_MGR@@AEAAXPEAUHUFFMAN_TREE_MEM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515840,"/size":48,"@id":"?UM692@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531920,"/size":48,"@id":"?UM994@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231696,"/size":136,"@id":"?WriteAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEBXKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285984,"/size":160,"@id":"?WriteLayoutEntries@IMPMGR@@QEAAJPEAVSTREAM@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10620,"/size":265,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101780,"/size":25,"@id":"?fnDblPower10@@YANH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11548,"/size":265,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102708,"/size":25,"@id":"?fnDblPower10@@YANH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537084,"/size":603,"@id":"SafeArrayWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364544,"/size":32,"@id":"VarCyFromI1"}

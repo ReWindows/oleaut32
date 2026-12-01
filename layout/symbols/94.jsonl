@@ -1,7 +1,7 @@
 {"/rva":305568,"/size":100,"/vaddr":6442756512,"@id":"?FindIndexOfHlnam@DYN_BINDNAME_TABLE@@IEBAIII@Z"}
 {"/rva":232608,"/size":372,"/vaddr":6442683552,"@id":"?FindTextNam@NAMMGR@@AEAAIPEBDIHPEAHH@Z"}
 {"/rva":202352,"/size":152,"/vaddr":6442653296,"@id":"?GetLibAttr@GenericTypeLibOLE@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
-{"/rva":118692,"/size":0,"/vaddr":6442569636,"@id":"?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z"}
+{"/rva":119620,"/size":0,"/vaddr":6442570564,"@id":"?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z"}
 {"/rva":435292,"/size":312,"/vaddr":6442886236,"@id":"?ProxyGetTypeInfoCount@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@PEAI@Z"}
 {"/rva":208416,"/size":16,"/vaddr":6442659360,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJPEAUIStorage@@@Z"}
 {"/rva":515552,"/size":48,"/vaddr":6442966496,"@id":"?UM687@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,13 +9,13 @@
 {"/rva":520112,"/size":48,"/vaddr":6442971056,"@id":"?UM772@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":532256,"/size":48,"/vaddr":6442983200,"@id":"?UM9@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":298204,"/size":604,"/vaddr":6442749148,"@id":"?Write@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z"}
-{"/procedure_size":275,"/rva":31248,"/size":275,"/vaddr":6442482192,"@id":"CTypeLib2::VariantFromConstData"}
+{"/procedure_size":275,"/rva":32176,"/size":275,"/vaddr":6442483120,"@id":"CTypeLib2::VariantFromConstData"}
 {"/rva":555912,"/size":296,"/vaddr":6443006856,"@id":"IDispatch_Invoke_Stub"}
 {"/rva":647208,"/size":0,"/vaddr":6443098152,"@id":"IID_IEnumConnections"}
 {"/rva":553552,"/size":112,"/vaddr":6443004496,"@id":"ITypeLib2_RemoteGetDocumentation2_Thunk"}
-{"/rva":97120,"/size":256,"/vaddr":6442548064,"@id":"VarBstrCmp"}
-{"/rva":54800,"/size":240,"/vaddr":6442505744,"@id":"VarI4FromStr"}
-{"/rva":706920,"/size":0,"/vaddr":6443157864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-com-l1-1-1"}
+{"/rva":98048,"/size":256,"/vaddr":6442548992,"@id":"VarBstrCmp"}
+{"/rva":55728,"/size":240,"/vaddr":6442506672,"@id":"VarI4FromStr"}
+{"/rva":706872,"/size":0,"/vaddr":6443157816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-com-l1-1-1"}
 {"/rva":665988,"/size":0,"/vaddr":6443116932,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":609952,"/size":0,"/vaddr":6443060896,"@id":"__imp_GetDriveTypeW"}
 {"/procedure_size":27,"/rva":547930,"/size":27,"/vaddr":6442998874,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$15"}

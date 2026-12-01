@@ -1,6 +1,6 @@
 {"/rva":281008,"/size":72,"/vaddr":6442731952,"@id":"?PbConstVal@@YAPEAEPEAVTYPE_DATA@@PEAVVAR_DEFN@@@Z"}
-{"/rva":101824,"/size":0,"/vaddr":6442552768,"@id":"?Release@CStubRecordInfoCF@@UEAAKXZ"}
-{"/rva":102576,"/size":0,"/vaddr":6442553520,"@id":"?Stat@CStreamOnBuffer@@UEAAJPEAUtagSTATSTG@@K@Z"}
+{"/rva":102752,"/size":0,"/vaddr":6442553696,"@id":"?Release@CStubRecordInfoCF@@UEAAKXZ"}
+{"/rva":103504,"/size":0,"/vaddr":6442554448,"@id":"?Stat@CStreamOnBuffer@@UEAAJPEAUtagSTATSTG@@K@Z"}
 {"/rva":484304,"/size":48,"/vaddr":6442935248,"@id":"?UM101@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":484784,"/size":48,"/vaddr":6442935728,"@id":"?UM107@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":492320,"/size":48,"/vaddr":6442943264,"@id":"?UM24@@YAJPEAVCProxUniv@@ZZ"}
@@ -8,10 +8,10 @@
 {"/rva":502976,"/size":48,"/vaddr":6442953920,"@id":"?UM450@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515408,"/size":48,"/vaddr":6442966352,"@id":"?UM684@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":544480,"/size":176,"/vaddr":6442995424,"@id":"?Write@CStreamOnBuffer@@UEAAJPEBXKPEAK@Z"}
-{"/rva":10568,"/size":0,"/vaddr":6442461512,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
+{"/rva":11496,"/size":0,"/vaddr":6442462440,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
 {"/rva":400448,"/size":48,"/vaddr":6442851392,"@id":"OleLoadPicture"}
 {"/rva":418240,"/size":32,"/vaddr":6442869184,"@id":"VarCyFromI4"}
 {"/rva":611528,"/size":0,"/vaddr":6443062472,"@id":"__imp_ObjectStublessClient15"}
 {"/rva":611048,"/size":0,"/vaddr":6443061992,"@id":"__imp__o_remove"}
 {"/rva":574128,"/size":0,"/vaddr":6443025072,"@id":"_dcomoff_StubVtblList"}
-{"/procedure_size":32,"/rva":141712,"/size":32,"/vaddr":6442592656,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":142640,"/size":32,"/vaddr":6442593584,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}

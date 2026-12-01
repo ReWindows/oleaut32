@@ -4,11 +4,11 @@
 {"/rva":198848,"/size":128,"/vaddr":6442649792,"@id":"?CreateHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"}
 {"/rva":296200,"/size":88,"/vaddr":6442747144,"@id":"?DefnSize@TYPE_DEFN@@QEAAIXZ"}
 {"/rva":242572,"/size":116,"/vaddr":6442693516,"@id":"?GetNthBit@DOCSTR_MGR@@AEAA?AW4_HCODE@@IPEAE@Z"}
-{"/rva":102800,"/size":16,"/vaddr":6442553744,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
-{"/rva":102816,"/size":0,"/vaddr":6442553760,"@id":"?LockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":103728,"/size":16,"/vaddr":6442554672,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
+{"/rva":103744,"/size":0,"/vaddr":6442554688,"@id":"?LockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
 {"/rva":436880,"/size":48,"/vaddr":6442887824,"@id":"?Release@CPDUnkImpl@@UEAAKXZ"}
-{"/rva":111468,"/size":88,"/vaddr":6442562412,"@id":"?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z"}
-{"/rva":463788,"/size":124,"/vaddr":6442914732,"@id":"?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
+{"/rva":112396,"/size":88,"/vaddr":6442563340,"@id":"?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z"}
+{"/rva":463868,"/size":124,"/vaddr":6442914812,"@id":"?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
 {"/rva":485792,"/size":48,"/vaddr":6442936736,"@id":"?UM126@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":487520,"/size":48,"/vaddr":6442938464,"@id":"?UM159@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":488432,"/size":48,"/vaddr":6442939376,"@id":"?UM176@@YAJPEAVCProxUniv@@ZZ"}
@@ -18,8 +18,8 @@
 {"/rva":515456,"/size":48,"/vaddr":6442966400,"@id":"?UM685@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":524576,"/size":48,"/vaddr":6442975520,"@id":"?UM856@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":524720,"/size":48,"/vaddr":6442975664,"@id":"?UM859@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":97376,"/size":80,"/vaddr":6442548320,"@id":"SafeArrayGetVartype"}
+{"/rva":98304,"/size":80,"/vaddr":6442549248,"@id":"SafeArrayGetVartype"}
 {"/rva":369728,"/size":16,"/vaddr":6442820672,"@id":"VarUI8FromUI2"}
 {"/rva":766160,"/size":0,"/vaddr":6443217104,"@id":"__imp_CLIPFORMAT_UserSizeExt"}
 {"/rva":609608,"/size":0,"/vaddr":6443060552,"@id":"__imp_NdrGetDcomProtocolVersion"}
-{"/rva":139256,"/size":0,"/vaddr":6442590200,"@id":"__vcrt_uninitialize"}
+{"/rva":140184,"/size":0,"/vaddr":6442591128,"@id":"__vcrt_uninitialize"}

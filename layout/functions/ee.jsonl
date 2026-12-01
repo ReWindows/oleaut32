@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277520,"/size":240,"@id":"?GetFuncDefnForDoc@TYPE_DATA@@QEAAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444608,"/size":80,"@id":"?GetImplTypeCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455696,"/size":320,"@id":"?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455728,"/size":320,"@id":"?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438496,"/size":208,"@id":"?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412348,"/size":304,"@id":"?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234376,"/size":72,"@id":"?StrOfHlnam@NAMMGR@@QEBAJIPEADI@Z"}

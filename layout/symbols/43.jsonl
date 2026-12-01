@@ -11,4 +11,4 @@
 {"/rva":402096,"/size":112,"/vaddr":6442853040,"@id":"SafeArraySetRecordInfo"}
 {"/rva":580944,"/size":0,"/vaddr":6443031888,"@id":"_IEnumConnectionsStubVtbl"}
 {"/rva":611184,"/size":0,"/vaddr":6443062128,"@id":"__imp___stdio_common_vswprintf"}
-{"/rva":137819,"/size":12,"/vaddr":6442588763,"@id":"__imp_load_STGMEDIUM_UserFreeExt"}
+{"/rva":138747,"/size":12,"/vaddr":6442589691,"@id":"__imp_load_STGMEDIUM_UserFreeExt"}

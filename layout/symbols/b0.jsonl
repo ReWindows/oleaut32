@@ -1,8 +1,8 @@
 {"/rva":626936,"/size":0,"/vaddr":6443077880,"@id":"??_C@_0DP@GFOPFOE@Input?5value?$CIs?$CJ?5too?5large?3?5causes@"}
 {"/rva":718528,"/size":0,"/vaddr":6443169472,"@id":"??_R0?AVbad_alloc@std@@@8"}
-{"/rva":17200,"/size":80,"/vaddr":6442468144,"@id":"?Disconnect@CProxyWrapper@@UEAAXXZ"}
-{"/rva":456064,"/size":320,"/vaddr":6442907008,"@id":"?GetTypeInfoOfGuid@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
-{"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"?IsProtocol@GENPROJ_TYPEBIND@@UEAAHXZ"}
+{"/rva":18128,"/size":80,"/vaddr":6442469072,"@id":"?Disconnect@CProxyWrapper@@UEAAXXZ"}
+{"/rva":456096,"/size":320,"/vaddr":6442907040,"@id":"?GetTypeInfoOfGuid@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?IsProtocol@GENPROJ_TYPEBIND@@UEAAHXZ"}
 {"/rva":543872,"/size":112,"/vaddr":6442994816,"@id":"?Read@CStreamOnBuffer@@UEAAJPEAXKPEAK@Z"}
 {"/rva":332992,"/size":16,"/vaddr":6442783936,"@id":"?SetHelpStringDll@CTypeLib2@@UEAAJPEAG@Z"}
 {"/rva":487568,"/size":48,"/vaddr":6442938512,"@id":"?UM15@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,12 +11,12 @@
 {"/rva":512960,"/size":48,"/vaddr":6442963904,"@id":"?UM638@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":527984,"/size":48,"/vaddr":6442978928,"@id":"?UM91@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530528,"/size":48,"/vaddr":6442981472,"@id":"?UM968@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":137408,"/size":16,"/vaddr":6442588352,"@id":"CreateErrorInfo"}
-{"/procedure_size":725,"/rva":67060,"/size":725,"/vaddr":6442518004,"@id":"GetRsrcDirEntry"}
+{"/rva":138336,"/size":16,"/vaddr":6442589280,"@id":"CreateErrorInfo"}
+{"/procedure_size":725,"/rva":67988,"/size":725,"/vaddr":6442518932,"@id":"GetRsrcDirEntry"}
 {"/procedure_size":548,"/rva":352544,"/size":548,"/vaddr":6442803488,"@id":"HardTypeCheck"}
 {"/rva":559760,"/size":160,"/vaddr":6443010704,"@id":"ITypeLib_IsName_Proxy"}
 {"/procedure_size":807,"/rva":410504,"/size":807,"/vaddr":6442861448,"@id":"IsRepublicEra"}
-{"/rva":98960,"/size":216,"/vaddr":6442549904,"@id":"LPSAFEARRAY_UserFree"}
+{"/rva":99888,"/size":216,"/vaddr":6442550832,"@id":"LPSAFEARRAY_UserFree"}
 {"/rva":364576,"/size":32,"/vaddr":6442815520,"@id":"VarCyFromUI1"}
 {"/rva":354128,"/size":44,"/vaddr":6442805072,"@id":"VarCySub"}
 {"/rva":717936,"/size":0,"/vaddr":6443168880,"@id":"_IOleInPlaceSiteExStubVtbl"}
