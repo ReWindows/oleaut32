@@ -2,21 +2,21 @@
 {"/rva":645640,"/size":0,"/vaddr":6443096584,"@id":"??_7CTypeInfo2@@6BITypeInfo2@@@"}
 {"/rva":241696,"/size":188,"/vaddr":6442692640,"@id":"?CompareHimptypes@@YAJQEAVTYPE_DATA@@I0IPEAH@Z"}
 {"/rva":209836,"/size":128,"/vaddr":6442660780,"@id":"?GenerateSortKey@NAMMGR@@QEAAJXZ"}
-{"/rva":565440,"/size":32,"/vaddr":6443016384,"@id":"?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z"}
+{"/rva":565424,"/size":32,"/vaddr":6443016368,"@id":"?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z"}
 {"/rva":448928,"/size":64,"/vaddr":6442899872,"@id":"?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z"}
 {"/rva":135360,"/size":16,"/vaddr":6442586304,"@id":"?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/rva":442352,"/size":224,"/vaddr":6442893296,"@id":"?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":114048,"/size":0,"/vaddr":6442564992,"@id":"?Release@CStubRecordInfo@@UEAAKXZ"}
 {"/rva":361192,"/size":116,"/vaddr":6442812136,"@id":"?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z"}
 {"/rva":187384,"/size":48,"/vaddr":6442638328,"@id":"?SetLibId@GenericTypeLibOLE@@QEAAJPEAG@Z"}
-{"/rva":495312,"/size":48,"/vaddr":6442946256,"@id":"?UM130@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":499056,"/size":48,"/vaddr":6442950000,"@id":"?UM201@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":538224,"/size":48,"/vaddr":6442989168,"@id":"?UM938@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":540048,"/size":48,"/vaddr":6442990992,"@id":"?UM972@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":495296,"/size":48,"/vaddr":6442946240,"@id":"?UM130@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499040,"/size":48,"/vaddr":6442949984,"@id":"?UM201@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":538208,"/size":48,"/vaddr":6442989152,"@id":"?UM938@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":540032,"/size":48,"/vaddr":6442990976,"@id":"?UM972@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":574324,"/size":188,"/vaddr":6443025268,"@id":"ITypeLib_GetDocumentation_Stub"}
 {"/rva":351952,"/size":80,"/vaddr":6442802896,"@id":"VarBstrFromDisp"}
 {"/rva":354816,"/size":32,"/vaddr":6442805760,"@id":"VarI2FromUI8"}
 {"/rva":679592,"/size":0,"/vaddr":6443130536,"@id":"__real@c3d0000000000000"}
-{"/procedure_size":32,"/rva":559629,"/size":32,"/vaddr":6443010573,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":559613,"/size":32,"/vaddr":6443010557,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0"}
 {"/rva":618480,"/size":0,"/vaddr":6443069424,"@id":"dcomoc_ProxyFileInfo"}
 {"/rva":578376,"/size":0,"/vaddr":6443029320,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

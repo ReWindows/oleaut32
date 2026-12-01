@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134704,"/size":16,"@id":"?AddFuncDesc@STL_TYPEINFO@@UEAAJIPEAUtagFUNCDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270080,"/size":828,"@id":"?AllocHmembers@DYN_TYPEMEMBERS@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380096,"/size":304,"@id":"?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471148,"/size":304,"@id":"?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497760,"/size":48,"@id":"?UM177@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519264,"/size":48,"@id":"?UM582@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522672,"/size":48,"@id":"?UM646@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532704,"/size":48,"@id":"?UM834@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536256,"/size":48,"@id":"?UM900@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471132,"/size":304,"@id":"?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497744,"/size":48,"@id":"?UM177@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519248,"/size":48,"@id":"?UM582@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522656,"/size":48,"@id":"?UM646@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532688,"/size":48,"@id":"?UM834@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536240,"/size":48,"@id":"?UM900@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353376,"/size":96,"@id":"VarDateFromDisp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354384,"/size":32,"@id":"VarI1FromUI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354480,"/size":16,"@id":"VarI2FromDate"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":848,"@id":"VarUdateFromDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137640,"/size":84,"@id":"__DllMainCRTStartup$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131648,"/size":32,"@id":"__imp_load_RevokeActiveObjectExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557731,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Decrement'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557715,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Decrement'::`1'::dtor$0"}

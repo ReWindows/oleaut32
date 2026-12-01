@@ -1,11 +1,11 @@
 {"/rva":604824,"/size":0,"/vaddr":6443055768,"@id":"??_7CStubTypeLib@@6B@"}
 {"/rva":375624,"/size":196,"/vaddr":6442826568,"@id":"?Lookup@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"}
 {"/rva":31760,"/size":0,"/vaddr":6442482704,"@id":"?ReleaseVarDesc@CTypeInfo2@@UEAAXPEAUtagVARDESC@@@Z"}
-{"/rva":495216,"/size":48,"/vaddr":6442946160,"@id":"?UM129@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":506016,"/size":48,"/vaddr":6442956960,"@id":"?UM333@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511056,"/size":48,"/vaddr":6442962000,"@id":"?UM428@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":540240,"/size":48,"/vaddr":6442991184,"@id":"?UM976@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":561464,"/size":0,"/vaddr":6443012408,"@id":"?allocate@?$throwingAllocator@U_Node@?$_Tree_nod@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@@@QEAAPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@_K@Z"}
+{"/rva":495200,"/size":48,"/vaddr":6442946144,"@id":"?UM129@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":506000,"/size":48,"/vaddr":6442956944,"@id":"?UM333@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511040,"/size":48,"/vaddr":6442961984,"@id":"?UM428@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":540224,"/size":48,"/vaddr":6442991168,"@id":"?UM976@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":561448,"/size":0,"/vaddr":6443012392,"@id":"?allocate@?$throwingAllocator@U_Node@?$_Tree_nod@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@@@QEAAPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@_K@Z"}
 {"/procedure_size":538,"/rva":118112,"/size":538,"/vaddr":6442569056,"@id":"CTypeInfo2::AddImplType"}
 {"/rva":131244,"/size":0,"/vaddr":6442582188,"@id":"IsReadStoragePropertiesPresent"}
 {"/rva":131244,"/size":0,"/vaddr":6442582188,"@id":"IsRevokeActiveObjectExtPresent"}

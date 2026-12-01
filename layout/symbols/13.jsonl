@@ -6,16 +6,16 @@
 {"/rva":134608,"/size":0,"/vaddr":6442585552,"@id":"?LockRegion@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
 {"/rva":78652,"/size":304,"/vaddr":6442529596,"@id":"?ProxyStubCLSIDOfInterface@@YAJAEBU_GUID@@PEAU1@@Z"}
 {"/rva":264052,"/size":108,"/vaddr":6442714996,"@id":"?SetFuncDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
-{"/rva":504384,"/size":48,"/vaddr":6442955328,"@id":"?UM302@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":504912,"/size":48,"/vaddr":6442955856,"@id":"?UM312@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515520,"/size":48,"/vaddr":6442966464,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504368,"/size":48,"/vaddr":6442955312,"@id":"?UM302@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504896,"/size":48,"/vaddr":6442955840,"@id":"?UM312@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515504,"/size":48,"/vaddr":6442966448,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":117044,"/size":0,"/vaddr":6442567988,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
 {"/procedure_size":54,"/rva":396656,"/size":54,"/vaddr":6442847600,"@id":"AdjustUDSTime"}
 {"/procedure_size":125,"/rva":117044,"/size":125,"/vaddr":6442567988,"@id":"CTypeInfo2::UpdateInfoDefOfName"}
-{"/rva":570400,"/size":48,"/vaddr":6443021344,"@id":"IPersistMemory_Load_Proxy"}
-{"/rva":571504,"/size":140,"/vaddr":6443022448,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
-{"/rva":573108,"/size":172,"/vaddr":6443024052,"@id":"ITypeInfo_GetTypeAttr_Stub"}
-{"/rva":456896,"/size":16,"/vaddr":6442907840,"@id":"ITypeInfo_ReleaseVarDesc_Proxy"}
+{"/rva":570384,"/size":48,"/vaddr":6443021328,"@id":"IPersistMemory_Load_Proxy"}
+{"/rva":571488,"/size":140,"/vaddr":6443022432,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
+{"/rva":573092,"/size":172,"/vaddr":6443024036,"@id":"ITypeInfo_GetTypeAttr_Stub"}
+{"/rva":456880,"/size":16,"/vaddr":6442907824,"@id":"ITypeInfo_ReleaseVarDesc_Proxy"}
 {"/procedure_size":41,"/rva":98428,"/size":41,"/vaddr":6442549372,"@id":"SafeBuffer::Read<unsigned int>"}
 {"/rva":354224,"/size":16,"/vaddr":6442805168,"@id":"VarI1FromR4"}
 {"/rva":356464,"/size":32,"/vaddr":6442807408,"@id":"VarR8FromUI2"}

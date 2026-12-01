@@ -6,7 +6,7 @@
 {"/rva":65408,"/size":56,"/vaddr":6442516352,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
 {"/rva":135056,"/size":16,"/vaddr":6442586000,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
 {"/rva":185920,"/size":476,"/vaddr":6442636864,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
-{"/rva":538272,"/size":48,"/vaddr":6442989216,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":538256,"/size":48,"/vaddr":6442989200,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":730248,"/size":0,"/vaddr":6443181192,"@id":"?pCache@CVtableSizeCache@@0PEAUVtableSize@1@EA"}
 {"/rva":137360,"/size":0,"/vaddr":6442588304,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
 {"/rva":338992,"/size":112,"/vaddr":6442789936,"@id":"VarCyInt"}

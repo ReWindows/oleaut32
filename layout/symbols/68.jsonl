@@ -5,9 +5,9 @@
 {"/rva":134704,"/size":0,"/vaddr":6442585648,"@id":"?GetImplTypeFlags@STL_TYPEINFO@@UEAAJIPEAH@Z"}
 {"/rva":427556,"/size":40,"/vaddr":6442878500,"@id":"?IsValidDate@@YAJN@Z"}
 {"/rva":306896,"/size":160,"/vaddr":6442757840,"@id":"?SetAlignment@CTypeInfo2@@UEAAJG@Z"}
-{"/rva":501168,"/size":48,"/vaddr":6442952112,"@id":"?UM241@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520656,"/size":48,"/vaddr":6442971600,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530976,"/size":48,"/vaddr":6442981920,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501152,"/size":48,"/vaddr":6442952096,"@id":"?UM241@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520640,"/size":48,"/vaddr":6442971584,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530960,"/size":48,"/vaddr":6442981904,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":28048,"/size":752,"/vaddr":6442478992,"@id":"DispCallFunc"}
 {"/procedure_size":198,"/rva":324944,"/size":198,"/vaddr":6442775888,"@id":"GetValuePropOfDispatch"}
 {"/rva":86204,"/size":52,"/vaddr":6442537148,"@id":"GetWrapperPSFactory_Imp"}

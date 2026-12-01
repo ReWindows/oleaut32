@@ -5,13 +5,13 @@
 {"/rva":404260,"/size":52,"/vaddr":6442855204,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
 {"/rva":137200,"/size":0,"/vaddr":6442588144,"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z"}
 {"/rva":240224,"/size":112,"/vaddr":6442691168,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
-{"/rva":547612,"/size":496,"/vaddr":6442998556,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/rva":547596,"/size":496,"/vaddr":6442998540,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
 {"/rva":344008,"/size":44,"/vaddr":6442794952,"@id":"?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z"}
-{"/rva":494256,"/size":48,"/vaddr":6442945200,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":502800,"/size":48,"/vaddr":6442953744,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519744,"/size":48,"/vaddr":6442970688,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":534096,"/size":48,"/vaddr":6442985040,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":476,"/rva":545396,"/size":476,"/vaddr":6442996340,"@id":"SafeArrayReadData"}
+{"/rva":494240,"/size":48,"/vaddr":6442945184,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":502784,"/size":48,"/vaddr":6442953728,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":519728,"/size":48,"/vaddr":6442970672,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":534080,"/size":48,"/vaddr":6442985024,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":476,"/rva":545380,"/size":476,"/vaddr":6442996324,"@id":"SafeArrayReadData"}
 {"/procedure_size":104,"/rva":98548,"/size":104,"/vaddr":6442549492,"@id":"SafeBuffer::SafeBuffer"}
 {"/rva":49024,"/size":16,"/vaddr":6442499968,"@id":"SysFreeString"}
 {"/rva":357472,"/size":32,"/vaddr":6442808416,"@id":"VarUI4FromI2"}
@@ -23,4 +23,4 @@
 {"/rva":774312,"/size":0,"/vaddr":6443225256,"@id":"__imp_OleCreateFontIndirectExt"}
 {"/rva":129544,"/size":264,"/vaddr":6442580488,"@id":"__report_rangecheckfailure"}
 {"/procedure_size":25,"/rva":5072,"/size":25,"/vaddr":6442456016,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}
-{"/procedure_size":12,"/rva":563045,"/size":12,"/vaddr":6443013989,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::erase'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":563029,"/size":12,"/vaddr":6443013973,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::erase'::`1'::dtor$0"}
