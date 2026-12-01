@@ -1,8 +1,8 @@
 {"/rva":672032,"/size":0,"/vaddr":6443122976,"@id":"??_C@_1CM@JHNJOPLI@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAB?$AAS?$AAT?$AAR?$AAV?$AAa?$AAl?$AAi?$AAd?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":345992,"/size":256,"/vaddr":6442796936,"@id":"?BRECORD_GetCbRec@@YAXPEAKPEAE0@Z"}
-{"/rva":475732,"/size":112,"/vaddr":6442926676,"@id":"?GetTypeFlags@CStubTypeInfo@@QEAAJXZ"}
-{"/rva":168448,"/size":32,"/vaddr":6442619392,"@id":"?LookupFuncDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
-{"/rva":441264,"/size":16,"/vaddr":6442892208,"@id":"?Release@CPEVProxImpl@@UEAAKXZ"}
+{"/rva":346008,"/size":256,"/vaddr":6442796952,"@id":"?BRECORD_GetCbRec@@YAXPEAKPEAE0@Z"}
+{"/rva":475748,"/size":112,"/vaddr":6442926692,"@id":"?GetTypeFlags@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":168464,"/size":32,"/vaddr":6442619408,"@id":"?LookupFuncDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
+{"/rva":441280,"/size":16,"/vaddr":6442892224,"@id":"?Release@CPEVProxImpl@@UEAAKXZ"}
 {"/rva":504128,"/size":48,"/vaddr":6442955072,"@id":"?UM413@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":511088,"/size":48,"/vaddr":6442962032,"@id":"?UM544@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515792,"/size":48,"/vaddr":6442966736,"@id":"?UM632@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,8 +12,8 @@
 {"/rva":532688,"/size":48,"/vaddr":6442983632,"@id":"?UM94@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":532784,"/size":48,"/vaddr":6442983728,"@id":"?UM951@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":646192,"/size":0,"/vaddr":6443097136,"@id":"?ulPower10@@3QB_KB"}
-{"/procedure_size":214,"/rva":67056,"/size":214,"/vaddr":6442518000,"@id":"CTypeLib2::GetLibAttr"}
+{"/procedure_size":214,"/rva":67072,"/size":214,"/vaddr":6442518016,"@id":"CTypeLib2::GetLibAttr"}
 {"/rva":709277,"/size":0,"/vaddr":6443160221,"@id":"HWND_UserSize#1"}
 {"/procedure_size":13,"/rva":5416,"/size":13,"/vaddr":6442456360,"@id":"InitOnceHolder::~InitOnceHolder"}
-{"/rva":356272,"/size":0,"/vaddr":6442807216,"@id":"VarI2FromUI1"}
-{"/rva":96016,"/size":16,"/vaddr":6442546960,"@id":"_get_startup_argv_mode"}
+{"/rva":356288,"/size":0,"/vaddr":6442807232,"@id":"VarI2FromUI1"}
+{"/rva":96032,"/size":16,"/vaddr":6442546976,"@id":"_get_startup_argv_mode"}

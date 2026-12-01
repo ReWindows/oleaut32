@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68376,"/size":214,"@id":"?CheckForBad64BitLayout@CTypeLib2@@AEAAJW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441088,"/size":176,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68392,"/size":214,"@id":"?CheckForBad64BitLayout@CTypeLib2@@AEAAJW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441104,"/size":176,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554976,"/size":128,"@id":"?QueryInterface@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498368,"/size":48,"@id":"?UM305@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512336,"/size":48,"@id":"?UM568@@YAJPEAVCProxUniv@@ZZ"}
@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527744,"/size":48,"@id":"?UM857@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528272,"/size":48,"@id":"?UM867@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529136,"/size":48,"@id":"?UM883@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56680,"/size":145,"@id":"?VariantVtOfHtype@CTypeInfo2@@QEAAJTHTYPE@@PEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58632,"/size":184,"@id":"InitAppData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353424,"/size":16,"@id":"VarBstrFromI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341072,"/size":96,"@id":"VarCyCmpR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330304,"/size":1680,"@id":"VarDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56696,"/size":145,"@id":"?VariantVtOfHtype@CTypeInfo2@@QEAAJTHTYPE@@PEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58648,"/size":184,"@id":"InitAppData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353440,"/size":16,"@id":"VarBstrFromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341088,"/size":96,"@id":"VarCyCmpR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330320,"/size":1680,"@id":"VarDiv"}

@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526832,"/size":48,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534848,"/size":48,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535136,"/size":48,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368448,"/size":56,"@id":"GetAltMonthNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359408,"/size":16,"@id":"VarUI4FromR4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111910,"/size":133,"@id":"__imp_load_ReadStorageProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368464,"/size":56,"@id":"GetAltMonthNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359424,"/size":16,"@id":"VarUI4FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111926,"/size":133,"@id":"__imp_load_ReadStorageProperties"}

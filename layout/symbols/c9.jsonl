@@ -6,7 +6,7 @@
 {"/rva":534848,"/size":48,"/vaddr":6442985792,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":535136,"/size":48,"/vaddr":6442986080,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":643080,"/size":0,"/vaddr":6443094024,"@id":"CLSID_GlobalOptions"}
-{"/rva":368448,"/size":56,"/vaddr":6442819392,"@id":"GetAltMonthNames"}
+{"/rva":368464,"/size":56,"/vaddr":6442819408,"@id":"GetAltMonthNames"}
 {"/rva":654816,"/size":0,"/vaddr":6443105760,"@id":"IID_IFontDisp"}
-{"/rva":359408,"/size":16,"/vaddr":6442810352,"@id":"VarUI4FromR4"}
-{"/rva":111910,"/size":133,"/vaddr":6442562854,"@id":"__imp_load_ReadStorageProperties"}
+{"/rva":359424,"/size":16,"/vaddr":6442810368,"@id":"VarUI4FromR4"}
+{"/rva":111926,"/size":133,"/vaddr":6442562870,"@id":"__imp_load_ReadStorageProperties"}

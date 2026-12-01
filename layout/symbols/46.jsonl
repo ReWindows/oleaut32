@@ -1,9 +1,9 @@
-{"/rva":167436,"/size":240,"/vaddr":6442618380,"@id":"?ComputeCbFUNCDESC@CTypeLib2@@QEAAJPEAUtagFuncDescr@@W4tagSYSKIND@@PEAK@Z"}
-{"/rva":96992,"/size":0,"/vaddr":6442547936,"@id":"?CopyTo@GTLibStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z"}
-{"/rva":477804,"/size":656,"/vaddr":6442928748,"@id":"?FindName@CStubTypeLib@@QEAAJXZ"}
-{"/rva":175936,"/size":128,"/vaddr":6442626880,"@id":"?GetTypeComp@GenericTypeLibOLE@@UEAAJPEAPEAUITypeComp@@@Z"}
-{"/rva":192592,"/size":24,"/vaddr":6442643536,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/rva":463248,"/size":100,"/vaddr":6442914192,"@id":"?Release@CPTCompUnkImpl@@UEAAKXZ"}
+{"/rva":167452,"/size":240,"/vaddr":6442618396,"@id":"?ComputeCbFUNCDESC@CTypeLib2@@QEAAJPEAUtagFuncDescr@@W4tagSYSKIND@@PEAK@Z"}
+{"/rva":97008,"/size":0,"/vaddr":6442547952,"@id":"?CopyTo@GTLibStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z"}
+{"/rva":477820,"/size":656,"/vaddr":6442928764,"@id":"?FindName@CStubTypeLib@@QEAAJXZ"}
+{"/rva":175952,"/size":128,"/vaddr":6442626896,"@id":"?GetTypeComp@GenericTypeLibOLE@@UEAAJPEAPEAUITypeComp@@@Z"}
+{"/rva":192608,"/size":24,"/vaddr":6442643552,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":463264,"/size":100,"/vaddr":6442914208,"@id":"?Release@CPTCompUnkImpl@@UEAAKXZ"}
 {"/rva":547520,"/size":128,"/vaddr":6442998464,"@id":"?Seek@CStreamOnBuffer@@UEAAJT_LARGE_INTEGER@@KPEAT_ULARGE_INTEGER@@@Z"}
 {"/rva":499952,"/size":48,"/vaddr":6442950896,"@id":"?UM335@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501584,"/size":48,"/vaddr":6442952528,"@id":"?UM366@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,6 +11,6 @@
 {"/rva":521072,"/size":48,"/vaddr":6442972016,"@id":"?UM731@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":528080,"/size":48,"/vaddr":6442979024,"@id":"?UM863@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":635400,"/size":0,"/vaddr":6443086344,"@id":"CLSID_StdFont"}
-{"/procedure_size":51,"/rva":88976,"/size":51,"/vaddr":6442539920,"@id":"RefCountMap<tagSAFEARRAY * __ptr64>::Get"}
+{"/procedure_size":51,"/rva":88992,"/size":51,"/vaddr":6442539936,"@id":"RefCountMap<tagSAFEARRAY * __ptr64>::Get"}
 {"/rva":726464,"/size":0,"/vaddr":6443177408,"@id":"_IFontEventsDispStubVtbl"}
 {"/rva":619280,"/size":0,"/vaddr":6443070224,"@id":"__imp__o_floor"}

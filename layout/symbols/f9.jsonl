@@ -1,6 +1,6 @@
-{"/rva":435056,"/size":393,"/vaddr":6442886000,"@id":"?BRECORD_ValidateBuffer@@YAXPEAKPEAEIH@Z"}
-{"/rva":89264,"/size":196,"/vaddr":6442540208,"@id":"?Decrement@?$RefCountMap@PEAG@@QEAAHPEAG@Z"}
-{"/rva":55808,"/size":76,"/vaddr":6442506752,"@id":"?GetIDsOfNames@CTypeInfo2@@UEAAJPEAPEAGIPEAJ@Z"}
+{"/rva":435072,"/size":393,"/vaddr":6442886016,"@id":"?BRECORD_ValidateBuffer@@YAXPEAKPEAEIH@Z"}
+{"/rva":89280,"/size":196,"/vaddr":6442540224,"@id":"?Decrement@?$RefCountMap@PEAG@@QEAAHPEAG@Z"}
+{"/rva":55824,"/size":76,"/vaddr":6442506768,"@id":"?GetIDsOfNames@CTypeInfo2@@UEAAJPEAPEAGIPEAJ@Z"}
 {"/rva":505952,"/size":48,"/vaddr":6442956896,"@id":"?UM448@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":509888,"/size":48,"/vaddr":6442960832,"@id":"?UM521@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525152,"/size":48,"/vaddr":6442976096,"@id":"?UM808@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,11 +10,11 @@
 {"/rva":559344,"/size":424,"/vaddr":6443010288,"@id":"IDispatch_Invoke_Proxy"}
 {"/rva":654176,"/size":0,"/vaddr":6443105120,"@id":"IID__IErrorLog"}
 {"/rva":557232,"/size":64,"/vaddr":6443008176,"@id":"ITypeInfo_RemoteGetNames_Thunk"}
-{"/rva":391664,"/size":128,"/vaddr":6442842608,"@id":"OleLoadPicturePath"}
-{"/rva":409680,"/size":0,"/vaddr":6442860624,"@id":"VarCyFromBool"}
-{"/rva":358384,"/size":80,"/vaddr":6442809328,"@id":"VarUI1FromDisp"}
+{"/rva":391680,"/size":128,"/vaddr":6442842624,"@id":"OleLoadPicturePath"}
+{"/rva":409696,"/size":0,"/vaddr":6442860640,"@id":"VarCyFromBool"}
+{"/rva":358400,"/size":80,"/vaddr":6442809344,"@id":"VarUI1FromDisp"}
 {"/rva":619744,"/size":0,"/vaddr":6443070688,"@id":"__imp_ObjectStublessClient18"}
 {"/rva":619872,"/size":0,"/vaddr":6443070816,"@id":"__imp_ObjectStublessClient9"}
 {"/rva":618856,"/size":0,"/vaddr":6443069800,"@id":"__imp_WideCharToMultiByte"}
-{"/rva":112663,"/size":12,"/vaddr":6442563607,"@id":"__imp_load_SxsOleAut32MapIIDToProxyStubCLSID"}
-{"/rva":112043,"/size":12,"/vaddr":6442562987,"@id":"__imp_load_WriteStorageProperties"}
+{"/rva":112679,"/size":12,"/vaddr":6442563623,"@id":"__imp_load_SxsOleAut32MapIIDToProxyStubCLSID"}
+{"/rva":112059,"/size":12,"/vaddr":6442563003,"@id":"__imp_load_WriteStorageProperties"}
