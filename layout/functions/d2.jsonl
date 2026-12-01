@@ -5,5 +5,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88688,"/size":608,"@id":"SafeArrayCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130160,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132336,"/size":12,"@id":"_o_floor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544122,"/size":29,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544651,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$8"}

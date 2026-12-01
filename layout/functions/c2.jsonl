@@ -10,7 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":511904,"/size":48,"@id":"?UM715@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513872,"/size":48,"@id":"?UM752@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520544,"/size":48,"@id":"?UM878@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544844,"/size":109,"@id":"?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544844,"/size":444,"@id":"?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135024,"/size":16,"@id":"ObjectStublessClient25"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128984,"/size":104,"@id":"__raise_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544110,"/size":12,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$0"}

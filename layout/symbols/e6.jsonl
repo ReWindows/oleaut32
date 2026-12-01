@@ -7,10 +7,6 @@
 {"/rva":508784,"/size":48,"/vaddr":6442959728,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515792,"/size":48,"/vaddr":6442966736,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":134368,"/size":16,"/vaddr":6442585312,"@id":"CStdStubBuffer_DebugServerRelease"}
-{"/procedure_size":165,"/rva":399808,"/size":165,"/vaddr":6442850752,"@id":"DayOfMN"}
-{"/procedure_size":349,"/rva":342988,"/size":349,"/vaddr":6442793932,"@id":"GetIntegerI8"}
 {"/rva":644856,"/size":0,"/vaddr":6443095800,"@id":"IID_IOleInPlaceObject"}
 {"/rva":475972,"/size":544,"/vaddr":6442926916,"@id":"NdrpRegisterInterface"}
 {"/rva":345024,"/size":416,"/vaddr":6442795968,"@id":"VarOr"}
-{"/procedure_size":7,"/rva":544735,"/size":7,"/vaddr":6442995679,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$20"}
-{"/procedure_size":7,"/rva":544679,"/size":7,"/vaddr":6442995623,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$12"}

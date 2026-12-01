@@ -12,4 +12,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":520640,"/size":48,"@id":"?UM87@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78528,"/size":496,"@id":"SafeArrayCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359264,"/size":32,"@id":"VarI1FromI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544623,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$4"}

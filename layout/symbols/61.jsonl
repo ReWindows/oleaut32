@@ -2,7 +2,7 @@
 {"/rva":136752,"/size":32,"/vaddr":6442587696,"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ"}
 {"/rva":136160,"/size":16,"/vaddr":6442587104,"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ"}
 {"/rva":226048,"/size":504,"/vaddr":6442676992,"@id":"?BindModulesWithCaches@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
-{"/rva":475272,"/size":120,"/vaddr":6442926216,"@id":"?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":475272,"/size":376,"/vaddr":6442926216,"@id":"?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
 {"/rva":136016,"/size":0,"/vaddr":6442586960,"@id":"?CreateStorage@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z"}
 {"/rva":20236,"/size":204,"/vaddr":6442471180,"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"}
 {"/rva":365408,"/size":32,"/vaddr":6442816352,"@id":"?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z"}
@@ -20,7 +20,3 @@
 {"/rva":610880,"/size":0,"/vaddr":6443061824,"@id":"__imp__o_modf"}
 {"/rva":565776,"/size":0,"/vaddr":6443016720,"@id":"_dcomoa_ProxyVtblList"}
 {"/rva":132266,"/size":0,"/vaddr":6442583210,"@id":"_initialize_onexit_table"}
-{"/procedure_size":28,"/rva":137582,"/size":28,"/vaddr":6442588526,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
-{"/procedure_size":7,"/rva":540277,"/size":7,"/vaddr":6442991221,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$0"}
-{"/procedure_size":7,"/rva":545016,"/size":7,"/vaddr":6442995960,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$9"}
-{"/procedure_size":32,"/rva":540459,"/size":32,"/vaddr":6442991403,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$0"}

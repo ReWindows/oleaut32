@@ -1,5 +1,5 @@
 {"/rva":606608,"/size":0,"/vaddr":6443057552,"@id":"??_7CStreamOnBuffer@@6B@"}
-{"/rva":456524,"/size":148,"/vaddr":6442907468,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":456524,"/size":228,"/vaddr":6442907468,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
 {"/rva":136512,"/size":16,"/vaddr":6442587456,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":546832,"/size":48,"/vaddr":6442997776,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
 {"/rva":478448,"/size":48,"/vaddr":6442929392,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,4 +9,3 @@
 {"/rva":135616,"/size":12,"/vaddr":6442586560,"@id":"__CxxFrameHandler3"}
 {"/rva":609488,"/size":0,"/vaddr":6443060432,"@id":"__imp_lstrcmpiA"}
 {"/rva":610880,"/size":0,"/vaddr":6443061824,"@id":"__imp_modf"}
-{"/procedure_size":7,"/rva":540312,"/size":7,"/vaddr":6442991256,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$5"}

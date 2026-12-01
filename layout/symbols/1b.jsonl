@@ -7,7 +7,6 @@
 {"/rva":481856,"/size":48,"/vaddr":6442932800,"@id":"?UM14@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":136016,"/size":0,"/vaddr":6442586960,"@id":"?UnlockRegion@GTLibStream@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
 {"/rva":202712,"/size":184,"/vaddr":6442653656,"@id":"?WriteTypeId@GenericTypeLibOLE@@QEAAJPEAVSTREAM@@PEAUITypeInfo@@@Z"}
-{"/procedure_size":250,"/rva":113348,"/size":250,"/vaddr":6442564292,"@id":"ElemInfoTable::AddElemDescr"}
 {"/rva":555280,"/size":144,"/vaddr":6443006224,"@id":"ITypeInfo_GetContainingTypeLib_Proxy"}
 {"/rva":394976,"/size":80,"/vaddr":6442845920,"@id":"STGMEDIUM_UserFree"}
 {"/rva":361472,"/size":32,"/vaddr":6442812416,"@id":"VarR8FromI8"}
@@ -15,6 +14,3 @@
 {"/rva":610672,"/size":0,"/vaddr":6443061616,"@id":"__imp__o__initialize_narrow_environment"}
 {"/rva":610736,"/size":0,"/vaddr":6443061680,"@id":"__imp__o__seh_filter_dll"}
 {"/rva":132194,"/size":12,"/vaddr":6442583138,"@id":"_o___stdio_common_vswprintf_s"}
-{"/procedure_size":7,"/rva":544798,"/size":7,"/vaddr":6442995742,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$29"}
-{"/procedure_size":7,"/rva":545163,"/size":7,"/vaddr":6442996107,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$30"}
-{"/procedure_size":7,"/rva":540298,"/size":7,"/vaddr":6442991242,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$3"}

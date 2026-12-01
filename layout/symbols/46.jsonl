@@ -12,6 +12,3 @@
 {"/rva":621080,"/size":0,"/vaddr":6443072024,"@id":"CLSID_StdFont"}
 {"/rva":714144,"/size":0,"/vaddr":6443165088,"@id":"_IFontEventsDispStubVtbl"}
 {"/rva":610848,"/size":0,"/vaddr":6443061792,"@id":"__imp__o_floor"}
-{"/procedure_size":7,"/rva":544630,"/size":7,"/vaddr":6442995574,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$5"}
-{"/procedure_size":7,"/rva":545156,"/size":7,"/vaddr":6442996100,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$29"}
-{"/procedure_size":7,"/rva":540424,"/size":7,"/vaddr":6442991368,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$21"}

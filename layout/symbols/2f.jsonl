@@ -13,5 +13,4 @@
 {"/rva":362416,"/size":48,"/vaddr":6442813360,"@id":"VarUI4FromCy"}
 {"/rva":714032,"/size":0,"/vaddr":6443164976,"@id":"_IPersistPropertyBagStubVtbl"}
 {"/rva":611856,"/size":0,"/vaddr":6443062800,"@id":"__xp_z"}
-{"/procedure_size":7,"/rva":544988,"/size":7,"/vaddr":6442995932,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$5"}
 {"/rva":274996,"/size":316,"/vaddr":6442725940,"@id":"oWNetGetConnection"}

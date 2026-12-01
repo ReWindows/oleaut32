@@ -13,6 +13,3 @@
 {"/rva":218544,"/size":84,"/vaddr":6442669488,"@id":"?Write@GTLibStream@@UEAAJPEBXKPEAK@Z"}
 {"/rva":714592,"/size":0,"/vaddr":6443165536,"@id":"?g_itlsAppData@@3KA"}
 {"/rva":135164,"/size":0,"/vaddr":6442586108,"@id":"__scrt_stub_for_acrt_uninitialize"}
-{"/procedure_size":7,"/rva":544672,"/size":7,"/vaddr":6442995616,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$11"}
-{"/procedure_size":7,"/rva":544658,"/size":7,"/vaddr":6442995602,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$9"}
-{"/procedure_size":7,"/rva":544742,"/size":7,"/vaddr":6442995686,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$21"}

@@ -15,4 +15,3 @@
 {"/rva":358992,"/size":64,"/vaddr":6442809936,"@id":"VarDateFromUI8"}
 {"/rva":576136,"/size":0,"/vaddr":6443027080,"@id":"_IConnectionPointContainerProxyVtbl"}
 {"/rva":662656,"/size":0,"/vaddr":6443113600,"@id":"__real@47efffffe0000004"}
-{"/procedure_size":5,"/rva":137744,"/size":5,"/vaddr":6442588688,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

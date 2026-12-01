@@ -1,10 +1,10 @@
 {"/rva":644528,"/size":0,"/vaddr":6443095472,"@id":"??_C@_0BK@BKCJCJEL@IConnectionPointContainer?$AA@"}
 {"/rva":626040,"/size":0,"/vaddr":6443076984,"@id":"??_C@_17ENLFHPLN@?$AAM?$AAP?$AAM?$AA?$AA@"}
-{"/rva":27904,"/size":0,"/vaddr":6442478848,"@id":"?Connect@CStubWrapper@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":27904,"/size":96,"/vaddr":6442478848,"@id":"?Connect@CStubWrapper@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":461984,"/size":0,"/vaddr":6442912928,"@id":"?Disconnect@CStubTypeComp@@UEAAXXZ"}
 {"/rva":291368,"/size":72,"/vaddr":6442742312,"@id":"?DllEntryNameOfHchunk@ENTRYMGR@@QEAAJIPEADI@Z"}
 {"/rva":363664,"/size":112,"/vaddr":6442814608,"@id":"?GetDocumentation@CDispTypeInfo@@UEAAJJPEAPEAG0PEAK0@Z"}
-{"/rva":7760,"/size":0,"/vaddr":6442458704,"@id":"?GetFuncIndexOfElemInvkind@ElemInfoTable@@QEAAJIIHPEAI@Z"}
+{"/rva":7760,"/size":144,"/vaddr":6442458704,"@id":"?GetFuncIndexOfElemInvkind@ElemInfoTable@@QEAAJIIHPEAI@Z"}
 {"/rva":548872,"/size":92,"/vaddr":6442999816,"@id":"?RemoveConnectionPoint@GEN_CPCONTAINER@@QEAAJPEAVGEN_CONNECTIONPOINT@@@Z"}
 {"/rva":385796,"/size":268,"/vaddr":6442836740,"@id":"?RemoveInd@@YAXPEAUtagVARIANT@@@Z"}
 {"/rva":218400,"/size":144,"/vaddr":6442669344,"@id":"?SwapStreamInfos@GTLibStorage@@IEAAXPEAUStreamInfo@@0@Z"}
@@ -22,5 +22,3 @@
 {"/rva":721108,"/size":0,"/vaddr":6443172052,"@id":"__@@_PchSym_@00@nrmxlivUxlnUlovzfgDCUgbkvoryCUlyquivUznwGEUgoryCkxsOlyq@typelib2"}
 {"/rva":135164,"/size":0,"/vaddr":6442586108,"@id":"__vcrt_initialize"}
 {"/rva":132312,"/size":12,"/vaddr":6442583256,"@id":"_seh_filter_dll"}
-{"/procedure_size":7,"/rva":545072,"/size":7,"/vaddr":6442996016,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$17"}
-{"/procedure_size":7,"/rva":540340,"/size":7,"/vaddr":6442991284,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$9"}

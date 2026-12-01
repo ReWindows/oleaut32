@@ -12,8 +12,7 @@
 {"/rva":656088,"/size":0,"/vaddr":6443107032,"@id":"?g_rgcb64BitAlignment@@3QBDB"}
 {"/rva":396492,"/size":64,"/vaddr":6442847436,"@id":"ErrStringCopyNoNull"}
 {"/rva":203072,"/size":1064,"/vaddr":6442654016,"@id":"FilterReferencedTypeInfos"}
-{"/rva":371792,"/size":212,"/vaddr":6442822736,"@id":"GetCurrentYear"}
-{"/procedure_size":542,"/rva":19060,"/size":542,"/vaddr":6442470004,"@id":"OpenTypeLibKey"}
+{"/rva":371792,"/size":1368,"/vaddr":6442822736,"@id":"GetCurrentYear"}
 {"/rva":395680,"/size":320,"/vaddr":6442846624,"@id":"SafeArrayCreateEx"}
 {"/rva":206816,"/size":32,"/vaddr":6442657760,"@id":"SetOaNoCache"}
 {"/rva":558944,"/size":304,"/vaddr":6443009888,"@id":"VariantCopyInd"}

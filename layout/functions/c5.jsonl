@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":111840,"/size":64,"@id":"?SetName@CTypeLib2@@UEAAJPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503408,"/size":48,"@id":"?UM556@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512432,"/size":48,"@id":"?UM725@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328508,"/size":836,"@id":"?Write@ElemInfoTable32Bit@@QEAAJPEAVCTypeLib2@@PEAVElemInfoTable@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328508,"/size":900,"@id":"?Write@ElemInfoTable32Bit@@QEAAJPEAVCTypeLib2@@PEAVElemInfoTable@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351112,"/size":452,"@id":"BRECORD_UserMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134336,"/size":16,"@id":"CStdStubBuffer_CountRefs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134480,"/size":16,"@id":"ObjectStublessClient14"}

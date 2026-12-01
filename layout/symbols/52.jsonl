@@ -14,7 +14,3 @@
 {"/rva":717448,"/size":0,"/vaddr":6443168392,"@id":"?g_fSBCS@@3HA"}
 {"/rva":662440,"/size":0,"/vaddr":6443113384,"@id":"IID_IStorage"}
 {"/rva":610080,"/size":0,"/vaddr":6443061024,"@id":"__imp_GetUserDefaultLCID"}
-{"/procedure_size":7,"/rva":544749,"/size":7,"/vaddr":6442995693,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$22"}
-{"/procedure_size":7,"/rva":544735,"/size":7,"/vaddr":6442995679,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$20"}
-{"/procedure_size":7,"/rva":540284,"/size":7,"/vaddr":6442991228,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$1"}
-{"/procedure_size":7,"/rva":540410,"/size":7,"/vaddr":6442991354,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$19"}

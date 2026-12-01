@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127796,"/size":108,"@id":"??1?$RefCountMap@PEAX@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127796,"/size":144,"@id":"??1?$RefCountMap@PEAX@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375356,"/size":88,"@id":"?CanPack@?$LinearCookieSegManager@$0BN@@@AEAAHAEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434440,"/size":56,"@id":"?DoReleaseDanglingParamDesc@@YAXPEAUtagPARAMDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270972,"/size":308,"@id":"?GetTypeInfoOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAUITypeInfo@@PEAI@Z"}

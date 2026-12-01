@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":440704,"/size":320,"@id":"?GetRefTypeInfo@CPTITypeInfoImpl@@UEAAJKPEAPEAUITypeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243536,"/size":256,"@id":"?GetRefTypeOfImplType@GEN_DTINFO@@UEAAJIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247784,"/size":56,"@id":"?QtdefnResultOfHfdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25424,"/size":160,"@id":"?QueryInterface@CProxyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25424,"/size":176,"@id":"?QueryInterface@CProxyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136256,"/size":16,"@id":"?QueryInterface@GEN_DTINFO@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228128,"/size":76,"@id":"?QueryProtocol@GENPROJ_TYPEBIND@@UEAAPEAXPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423440,"/size":96,"@id":"?Release@CStubUniv@@UEAAKXZ"}

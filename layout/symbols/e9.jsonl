@@ -14,4 +14,3 @@
 {"/rva":610624,"/size":0,"/vaddr":6443061568,"@id":"__imp_GetSystemInfo"}
 {"/rva":610376,"/size":0,"/vaddr":6443061320,"@id":"__imp_RegGetValueW"}
 {"/rva":611864,"/size":0,"/vaddr":6443062808,"@id":"__xt_a"}
-{"/procedure_size":7,"/rva":544630,"/size":7,"/vaddr":6442995574,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$5"}

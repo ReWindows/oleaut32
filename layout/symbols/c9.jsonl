@@ -6,9 +6,7 @@
 {"/rva":526544,"/size":48,"/vaddr":6442977488,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":526832,"/size":48,"/vaddr":6442977776,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":621944,"/size":0,"/vaddr":6443072888,"@id":"CLSID_GlobalOptions"}
-{"/procedure_size":351,"/rva":111056,"/size":351,"/vaddr":6442562000,"@id":"CTypeLib2::HnameOfStrW"}
 {"/rva":371728,"/size":64,"/vaddr":6442822672,"@id":"GetAltMonthNames"}
 {"/rva":643104,"/size":0,"/vaddr":6443094048,"@id":"IID_IFontDisp"}
 {"/rva":362688,"/size":16,"/vaddr":6442813632,"@id":"VarUI4FromR4"}
 {"/rva":132720,"/size":32,"/vaddr":6442583664,"@id":"__imp_load_ReadStorageProperties"}
-{"/procedure_size":7,"/rva":545058,"/size":7,"/vaddr":6442996002,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15"}

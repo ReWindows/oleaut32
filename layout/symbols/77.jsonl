@@ -8,7 +8,6 @@
 {"/rva":508064,"/size":48,"/vaddr":6442959008,"@id":"?UM643@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":251504,"/size":16,"/vaddr":6442702448,"@id":"?WriteToStream@GEN_DTINFO@@UEAAJPEAVSTREAM@@@Z"}
 {"/rva":648188,"/size":0,"/vaddr":6443099132,"@id":"?rcbVARIANT@CTypeLib2@@2QBEB"}
-{"/procedure_size":100,"/rva":54400,"/size":100,"/vaddr":6442505344,"@id":"CTypeInfo2::GetNames"}
 {"/rva":655976,"/size":0,"/vaddr":6443106920,"@id":"IID_CDefnTypeComp"}
 {"/rva":254712,"/size":152,"/vaddr":6442705656,"@id":"StringFromGUID2A"}
 {"/rva":527440,"/size":24,"/vaddr":6442978384,"@id":"UnivRelease"}
@@ -16,4 +15,3 @@
 {"/rva":14736,"/size":648,"/vaddr":6442465680,"@id":"VarDateFromUdateEx"}
 {"/rva":611400,"/size":0,"/vaddr":6443062344,"@id":"__imp_CStdStubBuffer_Disconnect"}
 {"/rva":611056,"/size":0,"/vaddr":6443062000,"@id":"__imp___CxxFrameHandler3"}
-{"/procedure_size":7,"/rva":544953,"/size":7,"/vaddr":6442995897,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$0"}

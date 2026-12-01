@@ -1,8 +1,8 @@
 {"/rva":644272,"/size":0,"/vaddr":6443095216,"@id":"??_C@_0BK@MDCOIHMI@IOleInPlaceSiteWindowless?$AA@"}
 {"/rva":366912,"/size":24,"/vaddr":6442817856,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
-{"/rva":25088,"/size":0,"/vaddr":6442476032,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/rva":25088,"/size":208,"/vaddr":6442476032,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
 {"/rva":463188,"/size":468,"/vaddr":6442914132,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
-{"/rva":543892,"/size":218,"/vaddr":6442994836,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
+{"/rva":543892,"/size":304,"/vaddr":6442994836,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
 {"/rva":232008,"/size":620,"/vaddr":6442682952,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
 {"/rva":515696,"/size":48,"/vaddr":6442966640,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":306644,"/size":76,"/vaddr":6442757588,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
@@ -14,4 +14,3 @@
 {"/rva":609824,"/size":0,"/vaddr":6443060768,"@id":"__imp_SetLastError"}
 {"/rva":610720,"/size":0,"/vaddr":6443061664,"@id":"__imp__o__purecall"}
 {"/rva":632672,"/size":0,"/vaddr":6443083616,"@id":"__sz_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
-{"/procedure_size":7,"/rva":545093,"/size":7,"/vaddr":6442996037,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$20"}

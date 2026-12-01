@@ -6,4 +6,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":549584,"/size":64,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93856,"/size":508,"@id":"OpenClassesRootKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346416,"/size":80,"@id":"VarR4CmpR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545079,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}

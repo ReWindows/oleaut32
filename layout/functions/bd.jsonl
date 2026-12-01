@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":279876,"/size":636,"@id":"?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465744,"/size":540,"@id":"?GetNames@CStubTypeInfo@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257632,"/size":80,"@id":"?Release@CDefnTypeComp@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60288,"/size":579,"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60288,"/size":592,"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480896,"/size":48,"@id":"?UM131@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482960,"/size":48,"@id":"?UM170@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488240,"/size":48,"@id":"?UM270@@YAJPEAVCProxUniv@@ZZ"}

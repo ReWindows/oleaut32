@@ -11,5 +11,3 @@
 {"/rva":610800,"/size":0,"/vaddr":6443061744,"@id":"__imp__o__wmakepath_s"}
 {"/rva":130160,"/size":28,"/vaddr":6442581104,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/rva":132336,"/size":0,"/vaddr":6442583280,"@id":"_o_floor"}
-{"/procedure_size":29,"/rva":544122,"/size":29,"/vaddr":6442995066,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
-{"/procedure_size":7,"/rva":544651,"/size":7,"/vaddr":6442995595,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$8"}

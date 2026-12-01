@@ -1,6 +1,6 @@
 {"/rva":541448,"/size":0,"/vaddr":6442992392,"@id":"??$_Insert_nohint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
 {"/rva":185032,"/size":120,"/vaddr":6442635976,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
-{"/rva":27808,"/size":0,"/vaddr":6442478752,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
+{"/rva":27808,"/size":96,"/vaddr":6442478752,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
 {"/rva":322000,"/size":168,"/vaddr":6442772944,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
 {"/rva":378960,"/size":432,"/vaddr":6442829904,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
 {"/rva":277212,"/size":100,"/vaddr":6442728156,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
@@ -17,5 +17,3 @@
 {"/rva":611280,"/size":0,"/vaddr":6443062224,"@id":"__imp_ObjectStublessClient27"}
 {"/rva":611088,"/size":0,"/vaddr":6443062032,"@id":"__imp__configure_narrow_argv"}
 {"/rva":611776,"/size":0,"/vaddr":6443062720,"@id":"__xc_a"}
-{"/procedure_size":7,"/rva":545198,"/size":7,"/vaddr":6442996142,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"}
-{"/procedure_size":7,"/rva":545205,"/size":7,"/vaddr":6442996149,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$36"}

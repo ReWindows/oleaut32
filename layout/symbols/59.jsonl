@@ -2,14 +2,13 @@
 {"/rva":465220,"/size":336,"/vaddr":6442916164,"@id":"?GetImplTypeCustData@CStubTypeInfo@@QEAAJXZ"}
 {"/rva":245288,"/size":276,"/vaddr":6442696232,"@id":"?Init@DYN_TYPEROOT@@QEAAJPEAVGEN_DTINFO@@IIHW4ACCESS@@W4tagTYPEKIND@@W4tagSYSKIND@@@Z"}
 {"/rva":548100,"/size":108,"/vaddr":6442999044,"@id":"?Init@GEN_CONNECTIONPOINT@@QEAAJPEAVGEN_CPCONTAINER@@AEBU_GUID@@@Z"}
-{"/rva":94568,"/size":0,"/vaddr":6442545512,"@id":"?IsUserHiveOK@@YAJPEAXPEAH@Z"}
-{"/rva":102480,"/size":0,"/vaddr":6442553424,"@id":"?SafeGetLocaleInfoPooled@@YAJPEAUtagDATEINFO@@KPEAPEAGPEAH@Z"}
+{"/rva":94568,"/size":216,"/vaddr":6442545512,"@id":"?IsUserHiveOK@@YAJPEAXPEAH@Z"}
+{"/rva":102480,"/size":176,"/vaddr":6442553424,"@id":"?SafeGetLocaleInfoPooled@@YAJPEAUtagDATEINFO@@KPEAPEAGPEAH@Z"}
 {"/rva":485264,"/size":48,"/vaddr":6442936208,"@id":"?UM214@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":496544,"/size":48,"/vaddr":6442947488,"@id":"?UM427@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501200,"/size":48,"/vaddr":6442952144,"@id":"?UM514@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":514784,"/size":48,"/vaddr":6442965728,"@id":"?UM76@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":285384,"/size":116,"/vaddr":6442736328,"@id":"?UpdateNameCacheOfHdefnList@DYN_TYPEMEMBERS@@IEAAJIW4INFOKIND@@I@Z"}
-{"/procedure_size":107,"/rva":399552,"/size":107,"/vaddr":6442850496,"@id":"AdjustUDSDate"}
 {"/rva":359136,"/size":80,"/vaddr":6442810080,"@id":"VarI1FromDisp"}
 {"/rva":360336,"/size":16,"/vaddr":6442811280,"@id":"VarI8FromI1"}
 {"/rva":570112,"/size":0,"/vaddr":6443021056,"@id":"_IEnumVARIANTStubVtbl"}
@@ -18,4 +17,3 @@
 {"/rva":609640,"/size":0,"/vaddr":6443060584,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":130268,"/size":208,"/vaddr":6442581212,"@id":"__scrt_initialize_onexit_tables"}
 {"/rva":132300,"/size":12,"/vaddr":6442583244,"@id":"_register_onexit_function"}
-{"/procedure_size":7,"/rva":544728,"/size":7,"/vaddr":6442995672,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$19"}

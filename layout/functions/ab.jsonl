@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257192,"/size":120,"@id":"?Create@CDefnTypeComp@@SAJPEAPEAV1@PEAVDEFN_TYPEBIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238928,"/size":16,"@id":"?EnsurePartsRead@GEN_DTINFO@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543020,"/size":132,"@id":"?Get@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":1082,"@id":"?Init@CNumInfo@@AEAAJKKPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":1088,"@id":"?Init@CNumInfo@@AEAAJKKPEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20552,"/size":96,"@id":"?InitNumInfo@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40816,"/size":52,"@id":"?ReadGuids@CTypeLib2@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491744,"/size":48,"@id":"?UM337@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93120,"/size":256,"@id":"LPSAFEARRAY_UserSize64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82576,"/size":148,"@id":"VarBstrCat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359056,"/size":16,"@id":"VarI1FromBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345440,"/size":296,"@id":"VarXor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345440,"/size":864,"@id":"VarXor"}

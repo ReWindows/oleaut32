@@ -10,12 +10,9 @@
 {"/rva":505424,"/size":48,"/vaddr":6442956368,"@id":"?UM594@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":513968,"/size":48,"/vaddr":6442964912,"@id":"?UM754@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":522512,"/size":48,"/vaddr":6442973456,"@id":"?UM914@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":82972,"/size":0,"/vaddr":6442533916,"@id":"?_Confirm@SafeBuffer@@QEAAXH@Z"}
+{"/rva":82972,"/size":24,"/vaddr":6442533916,"@id":"?_Confirm@SafeBuffer@@QEAAXH@Z"}
 {"/rva":99648,"/size":32,"/vaddr":6442550592,"@id":"CStdStubBuffer_Release"}
-{"/procedure_size":579,"/rva":60288,"/size":579,"/vaddr":6442511232,"@id":"CTypeInfo2::SysSpecificLayOut"}
-{"/procedure_size":271,"/rva":37968,"/size":271,"/vaddr":6442488912,"@id":"HEAP::ReadHeap"}
 {"/rva":695580,"/size":0,"/vaddr":6443146524,"@id":"HWND_UserMarshal64"}
 {"/rva":90400,"/size":304,"/vaddr":6442541344,"@id":"LPSAFEARRAY_Size"}
 {"/rva":572624,"/size":0,"/vaddr":6443023568,"@id":"_IAdviseSinkExProxyVtbl"}
 {"/rva":132944,"/size":32,"/vaddr":6442583888,"@id":"__imp_load_StdTypesGetClassObject"}
-{"/procedure_size":7,"/rva":544742,"/size":7,"/vaddr":6442995686,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$21"}

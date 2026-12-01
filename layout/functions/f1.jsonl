@@ -10,4 +10,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302996,"/size":92,"@id":"?WriteSeek@CTypeLib2@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556272,"/size":72,"@id":"ITypeInfo_GetVarDesc_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397952,"/size":80,"@id":"VarDecFromI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543847,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$2"}

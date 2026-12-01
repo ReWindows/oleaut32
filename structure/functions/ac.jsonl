@@ -1,4 +1,4 @@
-{"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z","symbol_ids":["?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z","ElemInfoTable::AddFuncDescr"]}
+{"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z","symbol_ids":["?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z"]}
 {"@id":"?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z"]}
 {"@id":"?GetName@CRecordInfo@@UEAAJPEAPEAG@Z","symbol_ids":["?GetName@CRecordInfo@@UEAAJPEAPEAG@Z"]}
 {"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","symbol_ids":["?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"]}
@@ -7,4 +7,3 @@
 {"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM140@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"UnivInvoke","symbol_ids":["UnivInvoke"]}
 {"@id":"VarUI4FromStr","symbol_ids":["VarUI4FromStr"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$6","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$6","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$6","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$6"]}

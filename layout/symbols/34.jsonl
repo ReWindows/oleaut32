@@ -1,5 +1,5 @@
 {"/rva":657056,"/size":0,"/vaddr":6443108000,"@id":"??_C@_1BG@JJLDIMLB@?$AAI?$AAT?$AAy?$AAp?$AAe?$AAI?$AAn?$AAf?$AAo?$AA2?$AA?$AA@"}
-{"/rva":37968,"/size":0,"/vaddr":6442488912,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/rva":37968,"/size":288,"/vaddr":6442488912,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
 {"/rva":135184,"/size":0,"/vaddr":6442586128,"@id":"?SetVarName@STL_TYPEINFO@@UEAAJIPEAD@Z"}
 {"/rva":498848,"/size":48,"/vaddr":6442949792,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":425116,"/size":372,"/vaddr":6442876060,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
@@ -13,4 +13,3 @@
 {"/rva":581408,"/size":0,"/vaddr":6443032352,"@id":"_IPropertyPage2StubVtbl"}
 {"/rva":662648,"/size":0,"/vaddr":6443113592,"@id":"__real@43e0000000000000"}
 {"/rva":129972,"/size":28,"/vaddr":6442580916,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/procedure_size":7,"/rva":540333,"/size":7,"/vaddr":6442991277,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$8"}

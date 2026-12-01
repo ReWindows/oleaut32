@@ -4,12 +4,9 @@
 {"/rva":436832,"/size":672,"/vaddr":6442887776,"@id":"?GetDllEntry@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/rva":454928,"/size":32,"/vaddr":6442905872,"@id":"?QueryInterface@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":548336,"/size":144,"/vaddr":6442999280,"@id":"?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":94784,"/size":0,"/vaddr":6442545728,"@id":"?RegOpenOtherKeyEx@@YAJPEAUHKEY__@@PEBGKKPEAPEAU1@PEAG@Z"}
+{"/rva":94784,"/size":408,"/vaddr":6442545728,"@id":"?RegOpenOtherKeyEx@@YAJPEAUHKEY__@@PEBGKKPEAPEAU1@PEAG@Z"}
 {"/rva":495776,"/size":48,"/vaddr":6442946720,"@id":"?UM412@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515456,"/size":48,"/vaddr":6442966400,"@id":"?UM782@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515648,"/size":48,"/vaddr":6442966592,"@id":"?UM786@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":173,"/rva":104416,"/size":173,"/vaddr":6442555360,"@id":"AppendAmPm"}
-{"/procedure_size":105,"/rva":7460,"/size":105,"/vaddr":6442458404,"@id":"CTypeLib2::GetItemCustomData"}
-{"/procedure_size":262,"/rva":399984,"/size":262,"/vaddr":6442850928,"@id":"DayOfMNN"}
 {"/rva":359792,"/size":64,"/vaddr":6442810736,"@id":"VarI2FromR8"}
 {"/rva":611072,"/size":0,"/vaddr":6443062016,"@id":"__imp__o___std_exception_destroy"}

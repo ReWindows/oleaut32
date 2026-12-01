@@ -14,6 +14,4 @@
 {"/rva":362768,"/size":0,"/vaddr":6442813712,"@id":"VarI4FromUI1"}
 {"/rva":610032,"/size":0,"/vaddr":6443060976,"@id":"__imp_LoadLibraryExW"}
 {"/rva":633680,"/size":0,"/vaddr":6443084624,"@id":"__real@42d6bcc41e900000"}
-{"/procedure_size":7,"/rva":540445,"/size":7,"/vaddr":6442991389,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$24"}
-{"/procedure_size":7,"/rva":544967,"/size":7,"/vaddr":6442995911,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$2"}
 {"/rva":610192,"/size":0,"/vaddr":6443061136,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

@@ -11,5 +11,3 @@
 {"/rva":204708,"/size":284,"/vaddr":6442655652,"@id":"LoadTypeLib1LockBytes"}
 {"/rva":135056,"/size":16,"/vaddr":6442586000,"@id":"NdrOleFree"}
 {"/rva":610744,"/size":0,"/vaddr":6443061688,"@id":"__imp__o__stat64i32"}
-{"/procedure_size":7,"/rva":545768,"/size":7,"/vaddr":6442996712,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::erase'::`1'::dtor$16"}
-{"/procedure_size":7,"/rva":540361,"/size":7,"/vaddr":6442991305,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$12"}

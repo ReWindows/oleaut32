@@ -17,6 +17,4 @@
 {"/rva":359264,"/size":32,"/vaddr":6442810208,"@id":"VarI1FromI4"}
 {"/rva":761936,"/size":0,"/vaddr":6443212880,"@id":"__imp_HPALETTE_UserSizeExt"}
 {"/rva":610584,"/size":0,"/vaddr":6443061528,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
-{"/procedure_size":7,"/rva":544623,"/size":7,"/vaddr":6442995567,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$4"}
-{"/procedure_size":7,"/rva":545233,"/size":7,"/vaddr":6442996177,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$40"}
 {"/rva":611696,"/size":0,"/vaddr":6443062640,"@id":"msvcp_win_NULL_THUNK_DATA"}

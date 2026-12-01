@@ -20,6 +20,4 @@
 {"/rva":611024,"/size":0,"/vaddr":6443061968,"@id":"__imp__errno"}
 {"/rva":610696,"/size":0,"/vaddr":6443061640,"@id":"__imp__o__itoa_s"}
 {"/rva":130188,"/size":80,"/vaddr":6442581132,"@id":"__scrt_initialize_crt"}
-{"/procedure_size":25,"/rva":4912,"/size":25,"/vaddr":6442455856,"@id":"`dynamic initializer for 'BstrRefCounts''"}
-{"/procedure_size":7,"/rva":544672,"/size":7,"/vaddr":6442995616,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$11"}
 {"/rva":688944,"/size":0,"/vaddr":6443139888,"@id":"ext-ms-win-ole32-oleautomation-l1-1-0_NULL_THUNK_DATA_DLN"}

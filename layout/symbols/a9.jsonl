@@ -11,7 +11,7 @@
 {"/rva":514208,"/size":48,"/vaddr":6442965152,"@id":"?UM759@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":516416,"/size":48,"/vaddr":6442967360,"@id":"?UM7@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":274372,"/size":148,"/vaddr":6442725316,"@id":"?UpdateADocString@TYPE_DATA@@QEAAJPEAVDOCSTR_MGR@@IPEAI@Z"}
-{"/rva":44856,"/size":0,"/vaddr":6442495800,"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z"}
+{"/rva":44856,"/size":296,"/vaddr":6442495800,"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z"}
 {"/rva":648312,"/size":0,"/vaddr":6443099256,"@id":"?dsR4Max@@3TDBLSTRUCT@@B"}
 {"/rva":355624,"/size":280,"/vaddr":6442806568,"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"}
 {"/rva":369440,"/size":768,"/vaddr":6442820384,"@id":"DllRegisterServer"}

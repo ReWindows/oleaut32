@@ -9,13 +9,10 @@
 {"/rva":506336,"/size":48,"/vaddr":6442957280,"@id":"?UM610@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":506576,"/size":48,"/vaddr":6442957520,"@id":"?UM615@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":522704,"/size":48,"/vaddr":6442973648,"@id":"?UM918@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":382,"/rva":104972,"/size":382,"/vaddr":6442555916,"@id":"CDateInfo::Create"}
 {"/rva":137376,"/size":0,"/vaddr":6442588320,"@id":"ITypeInfo_LocalReleaseFuncDesc_Thunk"}
 {"/rva":357792,"/size":176,"/vaddr":6442808736,"@id":"VarBstrFromI8"}
 {"/rva":412960,"/size":80,"/vaddr":6442863904,"@id":"VarI2FromCy"}
 {"/rva":360800,"/size":0,"/vaddr":6442811744,"@id":"VarI8FromUI1"}
 {"/rva":662512,"/size":0,"/vaddr":6443113456,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":128944,"/size":40,"/vaddr":6442579888,"@id":"__security_check_cookie"}
-{"/procedure_size":27,"/rva":544163,"/size":27,"/vaddr":6442995107,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$0"}
-{"/procedure_size":7,"/rva":540284,"/size":7,"/vaddr":6442991228,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$1"}
 {"/rva":609968,"/size":0,"/vaddr":6443060912,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}

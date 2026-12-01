@@ -6,9 +6,7 @@
 {"/rva":516896,"/size":48,"/vaddr":6442967840,"@id":"?UM809@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":521696,"/size":48,"/vaddr":6442972640,"@id":"?UM89@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525872,"/size":48,"/vaddr":6442976816,"@id":"?UM978@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":268,"/rva":210840,"/size":268,"/vaddr":6442661784,"@id":"RegisterInterfaceWorker"}
 {"/rva":83552,"/size":692,"/vaddr":6442534496,"@id":"VARIANT_UserUnmarshal64"}
 {"/rva":579392,"/size":0,"/vaddr":6443030336,"@id":"_IPicture2StubVtbl"}
 {"/rva":701444,"/size":0,"/vaddr":6443152388,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":611592,"/size":0,"/vaddr":6443062536,"@id":"__imp_WdtpInterfacePointer_UserUnmarshal"}
-{"/procedure_size":7,"/rva":545037,"/size":7,"/vaddr":6442995981,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$12"}

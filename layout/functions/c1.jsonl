@@ -1,16 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":223704,"/size":48,"@id":"?CbSizeChunkTrue@BLK_MGR@@AEBAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475184,"/size":88,"@id":"?Connect@CStubSupportErrorInfo@@UEAAJPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309920,"/size":272,"@id":"?CreateInstance@CTypeInfo2@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109484,"/size":102,"@id":"?LookupGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109484,"/size":108,"@id":"?LookupGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493040,"/size":48,"@id":"?UM361@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493472,"/size":48,"@id":"?UM36@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510944,"/size":48,"@id":"?UM698@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510992,"/size":48,"@id":"?UM699@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522080,"/size":48,"@id":"?UM906@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525968,"/size":48,"@id":"?UM97@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76560,"/size":1051,"@id":"?Variant_ValidateBuffer@@YAXPEAKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76560,"/size":1072,"@id":"?Variant_ValidateBuffer@@YAXPEAKPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551152,"/size":144,"@id":"ITypeLib_RemoteFindName_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360128,"/size":16,"@id":"VarI4FromR4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362464,"/size":16,"@id":"VarUI4FromDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132360,"/size":12,"@id":"_o_memset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545107,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$22"}

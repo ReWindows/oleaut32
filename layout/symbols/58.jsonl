@@ -15,7 +15,3 @@
 {"/rva":611312,"/size":0,"/vaddr":6443062256,"@id":"__imp_ObjectStublessClient15"}
 {"/rva":610896,"/size":0,"/vaddr":6443061840,"@id":"__imp__o_remove"}
 {"/rva":573920,"/size":0,"/vaddr":6443024864,"@id":"_dcomoff_StubVtblList"}
-{"/procedure_size":32,"/rva":541833,"/size":32,"/vaddr":6442992777,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}
-{"/procedure_size":7,"/rva":540284,"/size":7,"/vaddr":6442991228,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$1"}
-{"/procedure_size":7,"/rva":544644,"/size":7,"/vaddr":6442995588,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$7"}
-{"/procedure_size":32,"/rva":544805,"/size":32,"/vaddr":6442995749,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$0"}

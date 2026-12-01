@@ -12,10 +12,7 @@
 {"/rva":522800,"/size":48,"/vaddr":6442973744,"@id":"?UM91@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525344,"/size":48,"/vaddr":6442976288,"@id":"?UM968@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":132576,"/size":16,"/vaddr":6442583520,"@id":"CreateErrorInfo"}
-{"/procedure_size":712,"/rva":29152,"/size":712,"/vaddr":6442480096,"@id":"GetRsrcDirEntry"}
-{"/procedure_size":554,"/rva":345736,"/size":554,"/vaddr":6442796680,"@id":"HardTypeCheck"}
 {"/rva":557424,"/size":160,"/vaddr":6443008368,"@id":"ITypeLib_IsName_Proxy"}
-{"/procedure_size":815,"/rva":404724,"/size":815,"/vaddr":6442855668,"@id":"IsRepublicEra"}
 {"/rva":88336,"/size":240,"/vaddr":6442539280,"@id":"LPSAFEARRAY_UserFree"}
 {"/rva":358256,"/size":32,"/vaddr":6442809200,"@id":"VarCyFromUI1"}
 {"/rva":347472,"/size":60,"/vaddr":6442798416,"@id":"VarCySub"}

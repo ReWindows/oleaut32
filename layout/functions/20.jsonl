@@ -4,8 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248256,"/size":208,"@id":"?ReadFixed@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523904,"/size":48,"@id":"?UM940@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251296,"/size":208,"@id":"?WriteToStream@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6744,"/size":57,"@id":"ConvI4FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137397,"/size":54,"@id":"LPSAFEARRAY_Unmarshal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90736,"/size":16,"@id":"LPSAFEARRAY_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396048,"/size":80,"@id":"SafeArrayGetRecordInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397840,"/size":48,"@id":"VarDecFromI1"}

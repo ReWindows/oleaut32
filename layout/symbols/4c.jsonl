@@ -18,4 +18,3 @@
 {"/rva":129088,"/size":216,"/vaddr":6442580032,"@id":"__report_gsfailure"}
 {"/rva":611808,"/size":0,"/vaddr":6443062752,"@id":"__xc_z"}
 {"/rva":648384,"/size":0,"/vaddr":6443099328,"@id":"__xmm@000000d4000000b50000009700000078"}
-{"/procedure_size":7,"/rva":540361,"/size":7,"/vaddr":6442991305,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$12"}

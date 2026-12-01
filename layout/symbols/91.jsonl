@@ -9,5 +9,3 @@
 {"/rva":506768,"/size":48,"/vaddr":6442957712,"@id":"?UM619@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":521504,"/size":48,"/vaddr":6442972448,"@id":"?UM896@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":212820,"/size":2044,"/vaddr":6442663764,"@id":"RegisterTypeLib_Impl"}
-{"/procedure_size":154,"/rva":102656,"/size":154,"/vaddr":6442553600,"@id":"SafeGetLocaleInfo"}
-{"/procedure_size":32,"/rva":545247,"/size":32,"/vaddr":6442996191,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$0"}

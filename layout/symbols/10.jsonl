@@ -11,11 +11,8 @@
 {"/rva":211940,"/size":316,"/vaddr":6442662884,"@id":"MakeAbsolutePath"}
 {"/rva":134608,"/size":16,"/vaddr":6442585552,"@id":"ObjectStublessClient20"}
 {"/rva":80992,"/size":20,"/vaddr":6442531936,"@id":"SysStringByteLen"}
-{"/procedure_size":73,"/rva":22064,"/size":73,"/vaddr":6442473008,"@id":"TiperrOfOFErr"}
 {"/rva":135164,"/size":0,"/vaddr":6442586108,"@id":"__acrt_initialize"}
 {"/rva":611624,"/size":0,"/vaddr":6443062568,"@id":"__imp_CStdStubBuffer_QueryInterface"}
 {"/rva":611408,"/size":0,"/vaddr":6443062352,"@id":"__imp_NdrProxyForwardingFunction10"}
 {"/rva":133840,"/size":32,"/vaddr":6442584784,"@id":"__imp_load_HPALETTE_UserMarshalExt"}
 {"/rva":662512,"/size":0,"/vaddr":6443113456,"@id":"__pfnDliFailureHook2"}
-{"/procedure_size":7,"/rva":544721,"/size":7,"/vaddr":6442995665,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$18"}
-{"/procedure_size":7,"/rva":540417,"/size":7,"/vaddr":6442991361,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$20"}

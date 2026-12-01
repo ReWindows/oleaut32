@@ -13,7 +13,6 @@
 {"/rva":526976,"/size":48,"/vaddr":6442977920,"@id":"?UM999@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":284024,"/size":420,"/vaddr":6442734968,"@id":"?UpdateBinderOptimization@DYN_TYPEMEMBERS@@IEAAJIIH@Z"}
 {"/rva":545372,"/size":80,"/vaddr":6442996316,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"}
-{"/procedure_size":64,"/rva":399728,"/size":64,"/vaddr":6442850672,"@id":"ChinaDigit"}
 {"/rva":549248,"/size":48,"/vaddr":6443000192,"@id":"IAdviseSinkEx_RemoteOnClose_Thunk"}
 {"/rva":96104,"/size":88,"/vaddr":6442547048,"@id":"InitMbString"}
 {"/rva":360816,"/size":16,"/vaddr":6442811760,"@id":"VarUI8FromUI4"}

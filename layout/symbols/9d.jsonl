@@ -3,10 +3,8 @@
 {"/rva":238224,"/size":356,"/vaddr":6442689168,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
 {"/rva":136688,"/size":16,"/vaddr":6442587632,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
 {"/rva":513344,"/size":48,"/vaddr":6442964288,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":352768,"/size":1175,"/vaddr":6442803712,"@id":"BRECORD_UserUnmarshal"}
+{"/rva":352768,"/size":1284,"/vaddr":6442803712,"@id":"BRECORD_UserUnmarshal"}
 {"/rva":621624,"/size":0,"/vaddr":6443072568,"@id":"IID_CTypeInfo2"}
 {"/rva":346752,"/size":64,"/vaddr":6442797696,"@id":"VarCyFix"}
 {"/rva":416288,"/size":128,"/vaddr":6442867232,"@id":"VarFormatDateTime"}
 {"/rva":611736,"/size":0,"/vaddr":6443062680,"@id":"__imp_RtlLookupFunctionEntry"}
-{"/procedure_size":7,"/rva":544609,"/size":7,"/vaddr":6442995553,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$2"}
-{"/procedure_size":7,"/rva":545149,"/size":7,"/vaddr":6442996093,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$28"}

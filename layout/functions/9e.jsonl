@@ -4,6 +4,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":361616,"/size":48,"@id":"VarUI1FromCy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361952,"/size":32,"@id":"VarUI1FromI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133712,"/size":32,"@id":"__imp_load_HWND_UserUnmarshalExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545247,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540417,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129496,"/size":109,"@id":"capture_current_context"}

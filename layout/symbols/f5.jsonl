@@ -4,7 +4,7 @@
 {"/rva":22144,"/size":44,"/vaddr":6442473088,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
 {"/rva":209200,"/size":116,"/vaddr":6442660144,"@id":"?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEAG1HK@Z"}
 {"/rva":471672,"/size":168,"/vaddr":6442922616,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
-{"/rva":38680,"/size":0,"/vaddr":6442489624,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":38680,"/size":872,"/vaddr":6442489624,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
 {"/rva":216340,"/size":140,"/vaddr":6442667284,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
 {"/rva":136016,"/size":0,"/vaddr":6442586960,"@id":"?Revert@GTLibStorage@@UEAAJXZ"}
 {"/rva":492128,"/size":48,"/vaddr":6442943072,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
@@ -18,7 +18,4 @@
 {"/rva":362176,"/size":32,"/vaddr":6442813120,"@id":"VarUI2FromI1"}
 {"/rva":609840,"/size":0,"/vaddr":6443060784,"@id":"__imp_SetUnhandledExceptionFilter"}
 {"/rva":633672,"/size":0,"/vaddr":6443084616,"@id":"__real@4000000000000000"}
-{"/procedure_size":25,"/rva":4944,"/size":25,"/vaddr":6442455888,"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''"}
-{"/procedure_size":7,"/rva":540375,"/size":7,"/vaddr":6442991319,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$14"}
-{"/procedure_size":300,"/rva":128552,"/size":300,"/vaddr":6442579496,"@id":"dllmain_dispatch"}
 {"/rva":609936,"/size":0,"/vaddr":6443060880,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

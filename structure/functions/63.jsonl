@@ -1,6 +1,6 @@
 {"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ","symbol_ids":["?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"]}
 {"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z","symbol_ids":["?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"]}
-{"@id":"?ISOADIGIT@@YAHKG@Z","symbol_ids":["?ISOADIGIT@@YAHKG@Z","ISOADIGIT"]}
+{"@id":"?ISOADIGIT@@YAHKG@Z","symbol_ids":["?ISOADIGIT@@YAHKG@Z"]}
 {"@id":"?ReadNames@CTypeLib2@@QEAAJXZ","symbol_ids":["?ReadNames@CTypeLib2@@QEAAJXZ"]}
 {"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z","symbol_ids":["?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"]}
 {"@id":"?UM113@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM113@@YAJPEAVCProxUniv@@ZZ"]}
@@ -12,4 +12,3 @@
 {"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z","symbol_ids":["?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z","?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z","?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"]}
 {"@id":"VarCat","symbol_ids":["VarCat"]}
 {"@id":"__chkstk","symbol_ids":["__chkstk","_alloca_probe"]}
-{"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2"]}

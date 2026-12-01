@@ -9,9 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522800,"/size":48,"@id":"?UM91@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525344,"/size":48,"@id":"?UM968@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132576,"/size":16,"@id":"CreateErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345736,"/size":554,"@id":"HardTypeCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557424,"/size":160,"@id":"ITypeLib_IsName_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404724,"/size":815,"@id":"IsRepublicEra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88336,"/size":240,"@id":"LPSAFEARRAY_UserFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358256,"/size":32,"@id":"VarCyFromUI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347472,"/size":60,"@id":"VarCySub"}

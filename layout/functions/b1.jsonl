@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":313920,"/size":32,"@id":"?GetTypeKind@CTypeInfo2@@UEAAJPEAW4tagTYPEKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552280,"/size":324,"@id":"?InvokeStubPreCheck@@YAJPEAUtagDISPPARAMS@@PEAPEAGKPEAPEAUtagVARIANT@@PEAPEAUtagEXCEPINFO@@PEAPEAIIPEAIPEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245844,"/size":276,"@id":"?IsIdMungable@DYN_TYPEROOT@@QEAAHKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14364,"/size":355,"@id":"?MulPower10@@YAJPEANNH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14364,"/size":372,"@id":"?MulPower10@@YAJPEANNH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289756,"/size":496,"@id":"?Read@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481616,"/size":48,"@id":"?UM145@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485600,"/size":48,"@id":"?UM220@@YAJPEAVCProxUniv@@ZZ"}
@@ -16,5 +16,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526256,"/size":48,"@id":"?UM985@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100064,"/size":168,"@id":"TlbGetErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133488,"/size":32,"@id":"__imp_load_HPALETTE_UserUnmarshalExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544756,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$23"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540438,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$23"}

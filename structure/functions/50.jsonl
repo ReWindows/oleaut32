@@ -1,5 +1,5 @@
 {"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z","symbol_ids":["?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"]}
-{"@id":"?Disconnect@CStubWrapper@@UEAAXXZ","symbol_ids":["?Disconnect@CStubWrapper@@UEAAXXZ","CStubWrapper::Disconnect"]}
+{"@id":"?Disconnect@CStubWrapper@@UEAAXXZ","symbol_ids":["?Disconnect@CStubWrapper@@UEAAXXZ"]}
 {"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z","symbol_ids":["?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"]}
 {"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z","symbol_ids":["?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"]}
 {"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z","symbol_ids":["?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"]}
@@ -11,4 +11,3 @@
 {"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM966@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"OaEnablePerUserTLibRegistration","symbol_ids":["OaEnablePerUserTLibRegistration"]}
 {"@id":"ObjectStublessClient13","symbol_ids":["ObjectStublessClient13"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"]}

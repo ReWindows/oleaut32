@@ -23,7 +23,3 @@
 {"/rva":762064,"/size":0,"/vaddr":6443213008,"@id":"__imp_CLIPFORMAT_UserSizeExt"}
 {"/rva":609624,"/size":0,"/vaddr":6443060568,"@id":"__imp_NdrGetDcomProtocolVersion"}
 {"/rva":135164,"/size":0,"/vaddr":6442586108,"@id":"__vcrt_uninitialize"}
-{"/procedure_size":7,"/rva":540340,"/size":7,"/vaddr":6442991284,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$9"}
-{"/procedure_size":7,"/rva":540424,"/size":7,"/vaddr":6442991368,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$21"}
-{"/procedure_size":7,"/rva":544784,"/size":7,"/vaddr":6442995728,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$27"}
-{"/procedure_size":7,"/rva":545100,"/size":7,"/vaddr":6442996044,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$21"}

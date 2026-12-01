@@ -13,13 +13,10 @@
 {"/rva":499856,"/size":48,"/vaddr":6442950800,"@id":"?UM48@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501488,"/size":48,"/vaddr":6442952432,"@id":"?UM51@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525200,"/size":48,"/vaddr":6442976144,"@id":"?UM965@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":301,"/rva":60880,"/size":301,"/vaddr":6442511824,"@id":"CTypeInfo2::GetRefTypeInfo"}
 {"/rva":655992,"/size":0,"/vaddr":6443106936,"@id":"IID_GENCPCONTAINER"}
 {"/rva":356288,"/size":16,"/vaddr":6442807232,"@id":"VarBoolFromDate"}
 {"/rva":610232,"/size":0,"/vaddr":6443061176,"@id":"__imp_SetThreadToken"}
 {"/rva":611552,"/size":0,"/vaddr":6443062496,"@id":"__imp_WdtpInterfacePointer_UserUnmarshal64"}
 {"/rva":611816,"/size":0,"/vaddr":6443062760,"@id":"__xi_a"}
-{"/procedure_size":7,"/rva":544595,"/size":7,"/vaddr":6442995539,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$0"}
-{"/procedure_size":7,"/rva":545037,"/size":7,"/vaddr":6442995981,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$12"}
 {"/rva":598416,"/size":0,"/vaddr":6443049360,"@id":"g_rgpfnDisp"}
 {"/rva":611168,"/size":0,"/vaddr":6443062112,"@id":"api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA"}

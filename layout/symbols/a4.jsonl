@@ -15,7 +15,3 @@
 {"/rva":416928,"/size":208,"/vaddr":6442867872,"@id":"VarMonthName"}
 {"/rva":362864,"/size":80,"/vaddr":6442813808,"@id":"VarUI8FromDisp"}
 {"/rva":566896,"/size":0,"/vaddr":6443017840,"@id":"_dcomoa_StubVtblList"}
-{"/procedure_size":7,"/rva":544749,"/size":7,"/vaddr":6442995693,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$22"}
-{"/procedure_size":7,"/rva":545009,"/size":7,"/vaddr":6442995953,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8"}
-{"/procedure_size":7,"/rva":545086,"/size":7,"/vaddr":6442996030,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$19"}
-{"/procedure_size":7,"/rva":540319,"/size":7,"/vaddr":6442991263,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$6"}

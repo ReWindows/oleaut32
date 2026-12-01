@@ -10,7 +10,6 @@
 {"/rva":512480,"/size":48,"/vaddr":6442963424,"@id":"?UM726@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":512816,"/size":48,"/vaddr":6442963760,"@id":"?UM732@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":516704,"/size":48,"/vaddr":6442967648,"@id":"?UM805@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":317,"/rva":342664,"/size":317,"/vaddr":6442793608,"@id":"GetInteger"}
 {"/rva":625984,"/size":0,"/vaddr":6443076928,"@id":"IID_ICreateTypeLib"}
 {"/rva":550768,"/size":48,"/vaddr":6443001712,"@id":"ITypeInfo_RemoteGetFuncDesc_Thunk"}
 {"/rva":394320,"/size":80,"/vaddr":6442845264,"@id":"OleIconToCursor"}

@@ -11,7 +11,4 @@
 {"/rva":362976,"/size":32,"/vaddr":6442813920,"@id":"VarUI8FromI2"}
 {"/rva":610536,"/size":0,"/vaddr":6443061480,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":611152,"/size":0,"/vaddr":6443062096,"@id":"__imp_wcsncmp"}
-{"/procedure_size":7,"/rva":544602,"/size":7,"/vaddr":6442995546,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1"}
-{"/procedure_size":7,"/rva":545149,"/size":7,"/vaddr":6442996093,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$28"}
 {"/rva":662208,"/size":0,"/vaddr":6443113152,"@id":"g_szNumMethods"}
-{"/procedure_size":29,"/rva":127904,"/size":29,"/vaddr":6442578848,"@id":"initialize_legacy_wide_specifiers"}

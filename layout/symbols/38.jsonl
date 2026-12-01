@@ -10,12 +10,9 @@
 {"/rva":520016,"/size":48,"/vaddr":6442970960,"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":389872,"/size":484,"/vaddr":6442840816,"@id":"?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":535076,"/size":628,"/vaddr":6442986020,"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/procedure_size":424,"/rva":15500,"/size":424,"/vaddr":6442466444,"@id":"CNumInfo::Create"}
-{"/procedure_size":174,"/rva":210660,"/size":174,"/vaddr":6442661604,"@id":"RegisterInterface"}
 {"/rva":413040,"/size":128,"/vaddr":6442863984,"@id":"VarI4FromCy"}
 {"/rva":609616,"/size":0,"/vaddr":6443060560,"@id":"__imp_NdrGetUserMarshalInfo"}
 {"/rva":611480,"/size":0,"/vaddr":6443062424,"@id":"__imp_ObjectStublessClient21"}
 {"/rva":610448,"/size":0,"/vaddr":6443061392,"@id":"__imp_RegQueryValueExW"}
 {"/rva":611096,"/size":0,"/vaddr":6443062040,"@id":"__imp__cexit"}
 {"/rva":134016,"/size":32,"/vaddr":6442584960,"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary"}
-{"/procedure_size":7,"/rva":545100,"/size":7,"/vaddr":6442996044,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$21"}

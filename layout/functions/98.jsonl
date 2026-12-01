@@ -14,4 +14,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70752,"/size":240,"@id":"SysAllocString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356544,"/size":976,"@id":"VarBstrFromCy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130188,"/size":80,"@id":"__scrt_initialize_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":25,"@id":"`dynamic initializer for 'BstrRefCounts''"}

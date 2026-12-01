@@ -10,8 +10,6 @@
 {"/rva":488336,"/size":48,"/vaddr":6442939280,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":505280,"/size":48,"/vaddr":6442956224,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":519632,"/size":48,"/vaddr":6442970576,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":445,"/rva":530512,"/size":445,"/vaddr":6442981456,"@id":"SafeArrayReadData"}
-{"/procedure_size":104,"/rva":82996,"/size":104,"/vaddr":6442533940,"@id":"SafeBuffer::SafeBuffer"}
 {"/rva":70992,"/size":16,"/vaddr":6442521936,"@id":"SysFreeString"}
 {"/rva":362592,"/size":32,"/vaddr":6442813536,"@id":"VarUI4FromI2"}
 {"/rva":713248,"/size":0,"/vaddr":6443164192,"@id":"_IOleInPlaceObjectWindowlessStubVtbl"}
@@ -19,4 +17,3 @@
 {"/rva":609896,"/size":0,"/vaddr":6443060840,"@id":"__imp_CreateFileA"}
 {"/rva":761968,"/size":0,"/vaddr":6443212912,"@id":"__imp_OleCreateFontIndirectExt"}
 {"/rva":129304,"/size":28,"/vaddr":6442580248,"@id":"__report_rangecheckfailure"}
-{"/procedure_size":25,"/rva":4976,"/size":25,"/vaddr":6442455920,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}

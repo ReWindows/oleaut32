@@ -1,5 +1,5 @@
 {"/rva":99456,"/size":0,"/vaddr":6442550400,"@id":"?AddRef@CStubRecordInfo@@UEAAKXZ"}
-{"/rva":98460,"/size":0,"/vaddr":6442549404,"@id":"?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z"}
+{"/rva":98460,"/size":156,"/vaddr":6442549404,"@id":"?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z"}
 {"/rva":240480,"/size":56,"/vaddr":6442691424,"@id":"?GetDynTypeMembers@GEN_DTINFO@@UEAAJPEAPEAVDYN_TYPEMEMBERS@@@Z"}
 {"/rva":450800,"/size":48,"/vaddr":6442901744,"@id":"?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ"}
 {"/rva":261900,"/size":44,"/vaddr":6442712844,"@id":"?HdefnOfIndex@DYN_BINDNAME_TABLE@@QEBAII@Z"}
@@ -12,4 +12,3 @@
 {"/rva":545784,"/size":0,"/vaddr":6442996728,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z"}
 {"/rva":361568,"/size":48,"/vaddr":6442812512,"@id":"VarR8FromUI8"}
 {"/rva":609696,"/size":0,"/vaddr":6443060640,"@id":"__imp_CoGetClassObject"}
-{"/procedure_size":7,"/rva":545114,"/size":7,"/vaddr":6442996058,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$23"}
