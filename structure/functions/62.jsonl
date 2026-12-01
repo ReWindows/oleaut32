@@ -12,3 +12,4 @@
 {"@id":"SafeArrayGetUBound","symbol_ids":["SafeArrayGetUBound"]}
 {"@id":"`ATL::CCritSecLock::Lock'::`1'::filt$0","symbol_ids":["`ATL::CCritSecLock::Lock'::`1'::filt$0"]}
 {"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$1"]}
+{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeDesktopFamily''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeDesktopFamily''"]}

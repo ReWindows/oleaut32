@@ -1,14 +1,14 @@
-{"/rva":553656,"/size":60,"/vaddr":6443004600,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAA@PEBD@Z"}
-{"/rva":205852,"/size":340,"/vaddr":6442656796,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":515568,"/size":48,"/vaddr":6442966512,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530496,"/size":48,"/vaddr":6442981440,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":560888,"/size":0,"/vaddr":6443011832,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@AEBQEAG@Z"}
-{"/rva":670112,"/size":0,"/vaddr":6443121056,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
-{"/rva":560952,"/size":228,"/vaddr":6443011896,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAXH@2@@Z"}
-{"/rva":115484,"/size":0,"/vaddr":6442566428,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
-{"/rva":115484,"/size":0,"/vaddr":6442566428,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
-{"/rva":117472,"/size":16,"/vaddr":6442568416,"@id":"ObjectStublessClient3"}
-{"/rva":46512,"/size":192,"/vaddr":6442497456,"@id":"SafeArrayCreate"}
-{"/rva":626336,"/size":0,"/vaddr":6443077280,"@id":"_IPersistMemoryProxyVtbl"}
-{"/procedure_size":12,"/rva":556933,"/size":12,"/vaddr":6443007877,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
-{"/rva":118222,"/size":12,"/vaddr":6442569166,"@id":"floorf"}
+{"/rva":555704,"/size":60,"/vaddr":6443006648,"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAA@PEBD@Z"}
+{"/rva":206556,"/size":340,"/vaddr":6442657500,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/rva":517616,"/size":48,"/vaddr":6442968560,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":532544,"/size":48,"/vaddr":6442983488,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":562908,"/size":0,"/vaddr":6443013852,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@AEBQEAG@Z"}
+{"/rva":671024,"/size":0,"/vaddr":6443121968,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
+{"/rva":563432,"/size":228,"/vaddr":6443014376,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAXH@2@@Z"}
+{"/rva":117676,"/size":0,"/vaddr":6442568620,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
+{"/rva":117676,"/size":0,"/vaddr":6442568620,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
+{"/rva":119664,"/size":16,"/vaddr":6442570608,"@id":"ObjectStublessClient3"}
+{"/rva":48704,"/size":192,"/vaddr":6442499648,"@id":"SafeArrayCreate"}
+{"/rva":626896,"/size":0,"/vaddr":6443077840,"@id":"_IPersistMemoryProxyVtbl"}
+{"/procedure_size":12,"/rva":558981,"/size":12,"/vaddr":6443009925,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
+{"/rva":120414,"/size":12,"/vaddr":6442571358,"@id":"floorf"}
