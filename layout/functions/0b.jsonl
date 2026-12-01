@@ -1,22 +1,23 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":279280,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123424,"/size":16,"@id":"?AddImplType@STL_TYPEINFO@@UEAAJIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154304,"/size":265,"@id":"?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376772,"/size":132,"@id":"?AddVarDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541828,"/size":368,"@id":"?GetFuncCustData@CStubTypeInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187568,"/size":28,"@id":"?GetSize@CRecordInfo@@UEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545600,"/size":152,"@id":"?GetTypeKind@CStubTypeInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440240,"/size":108,"@id":"?IsMatchingType@CRecordInfo@@UEAAHPEAUIRecordInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122912,"/size":16,"@id":"?LockRegion@GTLibStream@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330248,"/size":64,"@id":"?UHelpContextOfEncoding@TYPE_DATA@@QEAAKG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566448,"/size":64,"@id":"?UM202@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568944,"/size":64,"@id":"?UM238@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574000,"/size":64,"@id":"?UM30@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587312,"/size":64,"@id":"?UM498@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588016,"/size":64,"@id":"?UM507@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315156,"/size":300,"@id":"?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641008,"/size":80,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470448,"/size":336,"@id":"GetImperialEra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168128,"/size":16,"@id":"NdrProxyForwardingFunction13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175593,"/size":30,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::catch$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176112,"/size":12,"@id":"`dynamic atexit destructor for 'BstrRefCounts''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165728,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388348,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123040,"/size":16,"@id":"?AddImplType@STL_TYPEINFO@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153920,"/size":265,"@id":"?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358932,"/size":132,"@id":"?AddVarDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536308,"/size":368,"@id":"?GetFuncCustData@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183168,"/size":28,"@id":"?GetSize@CRecordInfo@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540080,"/size":152,"@id":"?GetTypeKind@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434720,"/size":108,"@id":"?IsMatchingType@CRecordInfo@@UEAAHPEAUIRecordInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122528,"/size":16,"@id":"?LockRegion@GTLibStream@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312408,"/size":64,"@id":"?UHelpContextOfEncoding@TYPE_DATA@@QEAAKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560928,"/size":64,"@id":"?UM202@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563424,"/size":64,"@id":"?UM238@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568480,"/size":64,"@id":"?UM30@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581792,"/size":64,"@id":"?UM498@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582496,"/size":64,"@id":"?UM507@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297316,"/size":300,"@id":"?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635488,"/size":80,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398348,"/size":120,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464928,"/size":336,"@id":"GetImperialEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167744,"/size":16,"@id":"NdrProxyForwardingFunction13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171209,"/size":30,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171696,"/size":12,"@id":"`dynamic atexit destructor for 'BstrRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165344,"/size":12,"@id":"memset"}

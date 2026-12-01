@@ -15,4 +15,3 @@
 {"@id":"ITypeInfo_RemoteGetFuncDesc_Thunk","symbol_ids":["ITypeInfo_RemoteGetFuncDesc_Thunk"]}
 {"@id":"OleIconToCursor","symbol_ids":["OleIconToCursor"]}
 {"@id":"VarI4FromUI2","symbol_ids":["VarI4FromUI2"]}
-{"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

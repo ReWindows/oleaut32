@@ -13,4 +13,3 @@
 {"@id":"IAdviseSinkEx_OnSave_Proxy","symbol_ids":["IAdviseSinkEx_OnSave_Proxy"]}
 {"@id":"SysReAllocString","symbol_ids":["SysReAllocString"]}
 {"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$0"]}
-{"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}

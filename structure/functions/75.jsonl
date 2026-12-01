@@ -1,4 +1,3 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"?AddRef@CPriv@CProxUniv@@W7EAAKXZ","symbol_ids":["?AddRef@CPriv@CProxUniv@@W7EAAKXZ"]}
 {"@id":"?AddRefTypeInfo@STL_TYPEINFO@@UEAAJPEAUITypeInfo@@PEAK@Z","symbol_ids":["?AddRefTypeInfo@STL_TYPEINFO@@UEAAJPEAUITypeInfo@@PEAK@Z"]}
 {"@id":"?Release@CDateInfo@@QEAAKXZ","symbol_ids":["?Release@CDateInfo@@QEAAKXZ"]}
@@ -9,6 +8,5 @@
 {"@id":"?UM296@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM296@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM54@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM54@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM623@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM623@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"VarBstrFromDate","symbol_ids":["VarBstrFromDate"]}
 {"@id":"__std_terminate","symbol_ids":["__std_terminate"]}
