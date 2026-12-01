@@ -1,12 +1,14 @@
 {"@id":"#ordinal501","symbol_ids":["#ordinal501","GetHelpDir"]}
 {"@id":"??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z","symbol_ids":["??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z"]}
 {"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z","symbol_ids":["?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ","symbol_ids":["?Release@GenericTypeLibOLE@@W7EAAKXZ"]}
 {"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM153@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM301@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM334@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM473@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","symbol_ids":["?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
 {"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
 {"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}

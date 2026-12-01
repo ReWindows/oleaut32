@@ -2,6 +2,7 @@
 {"@id":"??1GTLibStream@@IEAA@XZ","symbol_ids":["??1GTLibStream@@IEAA@XZ"]}
 {"@id":"?AddQgpbinddesc@GENPROJ_BINDNAME_TABLE@@IEAAXPEAUGENPROJ_BIND_DESC@@@Z","symbol_ids":["?AddQgpbinddesc@GENPROJ_BINDNAME_TABLE@@IEAAXPEAUGENPROJ_BIND_DESC@@@Z"]}
 {"@id":"?FastRegCreateKey@@YAJPEAUHKEY__@@PEBGPEAPEAU1@K@Z","symbol_ids":["?FastRegCreateKey@@YAJPEAUHKEY__@@PEBGPEAPEAU1@K@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"]}
 {"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?UM330@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM330@@YAJPEAVCProxUniv@@ZZ"]}

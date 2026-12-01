@@ -1,7 +1,9 @@
 {"@id":"??1CNumInfo@@QEAA@XZ","symbol_ids":["??1CNumInfo@@QEAA@XZ"]}
 {"@id":"?AddRef@CProxyWrapper@@UEAAKXZ","symbol_ids":["?AddRef@CProxyWrapper@@UEAAKXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetVarIndexOfMemId@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetVarIndexOfMemId@CStubTypeInfo@@QEAAJXZ"]}
 {"@id":"?HnameOfBucket@CTypeLib2@@AEBAKPEADII@Z","symbol_ids":["?HnameOfBucket@CTypeLib2@@AEBAKPEADII@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?SetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?SetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
 {"@id":"?SzLibIdOfIID@@YAJAEBU_GUID@@PEAGJ11PEAH@Z","symbol_ids":["?SzLibIdOfIID@@YAJAEBU_GUID@@PEAGJ11PEAH@Z"]}
 {"@id":"?UM550@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM550@@YAJPEAVCProxUniv@@ZZ"]}

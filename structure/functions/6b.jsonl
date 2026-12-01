@@ -1,6 +1,7 @@
 {"@id":"??0CCriticalSection@ATL@@QEAA@XZ","symbol_ids":["??0CCriticalSection@ATL@@QEAA@XZ"]}
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAGP6AXPEAG@Z$1?SysFreeString@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAGP6AXPEAG@Z$1?SysFreeString@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
 {"@id":"?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z","symbol_ids":["?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?ProxyInvoke@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@JAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","symbol_ids":["?ProxyInvoke@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@JAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"]}
 {"@id":"?UM464@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM464@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM46@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM46@@YAJPEAVCProxUniv@@ZZ"]}
