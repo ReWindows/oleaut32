@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28120,"/size":104,"@id":"??0SafeBuffer@@QEAA@PEAKPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76056,"/size":317,"@id":"?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115328,"/size":16,"@id":"?Release@CTypeInfo2@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492816,"/size":48,"@id":"?UM200@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498624,"/size":48,"@id":"?UM310@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512064,"/size":48,"@id":"?UM563@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512976,"/size":48,"@id":"?UM580@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454976,"/size":48,"@id":"TypedescReadOrWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111706,"/size":6,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109336,"/size":60,"@id":"__scrt_acquire_startup_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548318,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75864,"/size":317,"@id":"?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115136,"/size":16,"@id":"?Release@CTypeInfo2@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492848,"/size":48,"@id":"?UM200@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498656,"/size":48,"@id":"?UM310@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512096,"/size":48,"@id":"?UM563@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513008,"/size":48,"@id":"?UM580@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454992,"/size":48,"@id":"TypedescReadOrWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111514,"/size":6,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109144,"/size":60,"@id":"__scrt_acquire_startup_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548350,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$25"}
