@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271612,"/size":424,"@id":"?AdjustElemDescrs@ElemInfoTable@@QEAAXKIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406756,"/size":92,"@id":"?PdfntbindSemiDeclared@DYN_TYPEROOT@@QEAAJPEAPEAVDEFN_TYPEBIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518028,"/size":460,"@id":"?ProxyGetTypeInfo@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@IKPEAPEAUITypeInfo@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520192,"/size":292,"@id":"?SysKind@CPDDispImpl@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571664,"/size":64,"@id":"?UM156@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590608,"/size":64,"@id":"?UM424@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604368,"/size":64,"@id":"?UM618@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618384,"/size":64,"@id":"?UM815@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406772,"/size":92,"@id":"?PdfntbindSemiDeclared@DYN_TYPEROOT@@QEAAJPEAPEAVDEFN_TYPEBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518060,"/size":460,"@id":"?ProxyGetTypeInfo@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@IKPEAPEAUITypeInfo@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520224,"/size":292,"@id":"?SysKind@CPDDispImpl@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571696,"/size":64,"@id":"?UM156@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590640,"/size":64,"@id":"?UM424@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604400,"/size":64,"@id":"?UM618@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618416,"/size":64,"@id":"?UM815@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56944,"/size":9312,"@id":"VariantChangeTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325697,"/size":18,"@id":"__imp_load_OleSavePictureFileExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6032,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}
