@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118716,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260496,"/size":332,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591536,"/size":64,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611440,"/size":64,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261296,"/size":332,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592352,"/size":64,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612256,"/size":64,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167936,"/size":16,"@id":"ObjectStublessClient3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30560,"/size":680,"@id":"SafeArrayCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163196,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}

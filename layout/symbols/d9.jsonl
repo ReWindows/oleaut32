@@ -1,16 +1,16 @@
-{"/rva":733784,"/size":0,"/vaddr":6443184728,"@id":"??_C@_13CACJPPAP@?$AAh@"}
+{"/rva":737880,"/size":0,"/vaddr":6443188824,"@id":"??_C@_13CACJPPAP@?$AAh@"}
 {"/rva":124800,"/size":16,"/vaddr":6442575744,"@id":"?GetImplTypeFlags@CDispTypeInfo@@UEAAJIPEAH@Z"}
-{"/rva":346336,"/size":96,"/vaddr":6442797280,"@id":"?HfdefnOfHmember@TYPE_DATA@@QEBAIKI@Z"}
+{"/rva":347152,"/size":96,"/vaddr":6442798096,"@id":"?HfdefnOfHmember@TYPE_DATA@@QEBAIKI@Z"}
 {"/rva":85280,"/size":680,"/vaddr":6442536224,"@id":"?Invoke@CUnivStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/rva":370256,"/size":320,"/vaddr":6442821200,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
-{"/rva":580720,"/size":64,"/vaddr":6443031664,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":611120,"/size":64,"/vaddr":6443062064,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":647904,"/size":112,"/vaddr":6443098848,"@id":"IEnumConnections_Next_Proxy"}
+{"/rva":371072,"/size":320,"/vaddr":6442822016,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/rva":581536,"/size":64,"/vaddr":6443032480,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":611936,"/size":64,"/vaddr":6443062880,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":648720,"/size":112,"/vaddr":6443099664,"@id":"IEnumConnections_Next_Proxy"}
 {"/procedure_size":56,"/rva":107568,"/size":56,"/vaddr":6442558512,"@id":"RefCountMap<void *>::Decrement"}
-{"/procedure_size":247,"/rva":627340,"/size":247,"/vaddr":6443078284,"@id":"SafeArrayReadDataAndRelease"}
-{"/rva":416144,"/size":48,"/vaddr":6442867088,"@id":"VarBoolFromR4"}
-{"/rva":423584,"/size":16,"/vaddr":6442874528,"@id":"VarUI8FromDate"}
+{"/procedure_size":247,"/rva":628156,"/size":247,"/vaddr":6443079100,"@id":"SafeArrayReadDataAndRelease"}
+{"/rva":416960,"/size":48,"/vaddr":6442867904,"@id":"VarBoolFromR4"}
+{"/rva":424400,"/size":16,"/vaddr":6442875344,"@id":"VarUI8FromDate"}
 {"/rva":167085,"/size":18,"/vaddr":6442618029,"@id":"__imp_load_HPALETTE_UserFreeExt"}
 {"/rva":167193,"/size":18,"/vaddr":6442618137,"@id":"__imp_load_OleTranslateColorExt"}
-{"/rva":705576,"/size":0,"/vaddr":6443156520,"@id":"__imp_memcmp"}
+{"/rva":709672,"/size":0,"/vaddr":6443160616,"@id":"__imp_memcmp"}
 {"/rva":165558,"/size":0,"/vaddr":6442616502,"@id":"_crt_atexit"}
