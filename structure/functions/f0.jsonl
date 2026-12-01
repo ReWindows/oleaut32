@@ -7,8 +7,7 @@
 {"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM585@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM875@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM982@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z","symbol_ids":["?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z"]}
+{"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z","symbol_ids":["?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z","_SafeArrayDestroyData"]}
 {"@id":"LPSAFEARRAY_UserMarshal","symbol_ids":["LPSAFEARRAY_UserMarshal"]}
 {"@id":"VarBstrFromI2","symbol_ids":["VarBstrFromI2"]}
 {"@id":"_mbsrchr","symbol_ids":["_mbsrchr"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$24","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$24","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$24","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$24"]}

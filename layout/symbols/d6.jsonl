@@ -1,21 +1,18 @@
-{"/rva":23408,"/size":100,"/vaddr":6442474352,"@id":"??2@YAPEAX_K@Z"}
-{"/rva":597776,"/size":0,"/vaddr":6443048720,"@id":"??_7CPTITypeInfoImpl@@6B@"}
-{"/rva":670208,"/size":0,"/vaddr":6443121152,"@id":"??_C@_0IF@BKKNFNFE@Buffer?5inconsistency?3?5sfDiscr?5?$DN?$DN@"}
-{"/rva":147632,"/size":0,"/vaddr":6442598576,"@id":"?GetFuncDesc@STL_TYPEINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
-{"/rva":482640,"/size":320,"/vaddr":6442933584,"@id":"?Invoke@CDispStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/rva":509408,"/size":48,"/vaddr":6442960352,"@id":"?UM574@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":517904,"/size":48,"/vaddr":6442968848,"@id":"?UM733@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524048,"/size":48,"/vaddr":6442974992,"@id":"?UM849@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":526640,"/size":48,"/vaddr":6442977584,"@id":"?UM898@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":73680,"/size":1380,"/vaddr":6442524624,"@id":"BSTR_UserUnmarshal"}
-{"/procedure_size":112,"/rva":123024,"/size":112,"/vaddr":6442573968,"@id":"CTypeLib2::SetLcid"}
-{"/procedure_size":127,"/rva":107132,"/size":127,"/vaddr":6442558076,"@id":"ExtractValueProperty"}
-{"/rva":116220,"/size":60,"/vaddr":6442567164,"@id":"IsJapan"}
-{"/rva":588400,"/size":0,"/vaddr":6443039344,"@id":"_IObjectWithSiteStubVtbl"}
-{"/rva":619728,"/size":0,"/vaddr":6443070672,"@id":"__imp_EqualSid"}
-{"/rva":619832,"/size":0,"/vaddr":6443070776,"@id":"__imp_ObjectStublessClient23"}
-{"/rva":145616,"/size":32,"/vaddr":6442596560,"@id":"__imp_load_HPALETTE_UserSizeExt"}
-{"/rva":674248,"/size":0,"/vaddr":6443125192,"@id":"__rtc_iaa"}
-{"/procedure_size":7,"/rva":550113,"/size":7,"/vaddr":6443001057,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$14"}
-{"/procedure_size":7,"/rva":550211,"/size":7,"/vaddr":6443001155,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$28"}
-{"/procedure_size":7,"/rva":545949,"/size":7,"/vaddr":6442996893,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$24"}
+{"/rva":70400,"/size":96,"/vaddr":6442521344,"@id":"??2@YAPEAX_K@Z"}
+{"/rva":585312,"/size":0,"/vaddr":6443036256,"@id":"??_7CPTITypeInfoImpl@@6B@"}
+{"/rva":659584,"/size":0,"/vaddr":6443110528,"@id":"??_C@_0IF@BKKNFNFE@Buffer?5inconsistency?3?5sfDiscr?5?$DN?$DN@"}
+{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"?GetFuncDesc@STL_TYPEINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/rva":479712,"/size":320,"/vaddr":6442930656,"@id":"?Invoke@CDispStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/rva":506464,"/size":48,"/vaddr":6442957408,"@id":"?UM574@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":514960,"/size":48,"/vaddr":6442965904,"@id":"?UM733@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521104,"/size":48,"/vaddr":6442972048,"@id":"?UM849@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":523696,"/size":48,"/vaddr":6442974640,"@id":"?UM898@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":51904,"/size":620,"/vaddr":6442502848,"@id":"BSTR_UserUnmarshal"}
+{"/procedure_size":112,"/rva":107504,"/size":112,"/vaddr":6442558448,"@id":"CTypeLib2::SetLcid"}
+{"/procedure_size":127,"/rva":76620,"/size":127,"/vaddr":6442527564,"@id":"ExtractValueProperty"}
+{"/rva":101532,"/size":56,"/vaddr":6442552476,"@id":"IsJapan"}
+{"/rva":576064,"/size":0,"/vaddr":6443027008,"@id":"_IObjectWithSiteStubVtbl"}
+{"/rva":607232,"/size":0,"/vaddr":6443058176,"@id":"__imp_EqualSid"}
+{"/rva":607424,"/size":0,"/vaddr":6443058368,"@id":"__imp_ObjectStublessClient23"}
+{"/rva":128695,"/size":12,"/vaddr":6442579639,"@id":"__imp_load_HPALETTE_UserSizeExt"}
+{"/rva":663912,"/size":0,"/vaddr":6443114856,"@id":"__rtc_iaa"}

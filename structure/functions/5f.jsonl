@@ -14,5 +14,4 @@
 {"@id":"__scrt_is_nonwritable_in_current_image","symbol_ids":["__scrt_is_nonwritable_in_current_image"]}
 {"@id":"_mbslen","symbol_ids":["_mbslen"]}
 {"@id":"_o__register_onexit_function","symbol_ids":["_o__register_onexit_function","_register_onexit_function"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$3","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$3","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$3","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$3"]}
 {"@id":"ddlex","symbol_ids":["ddlex"]}

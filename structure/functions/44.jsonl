@@ -7,7 +7,7 @@
 {"@id":"?GetNlsFormat@@YAXKAEAPEAEK@Z","symbol_ids":["?GetNlsFormat@@YAXKAEAPEAEK@Z"]}
 {"@id":"?IsFunkyDispinterface@@YAJPEAVGEN_DTINFO@@PEAH@Z","symbol_ids":["?IsFunkyDispinterface@@YAJPEAVGEN_DTINFO@@PEAH@Z"]}
 {"@id":"?IsSub@FUNC_DEFN@@QEBAHXZ","symbol_ids":["?IsSub@FUNC_DEFN@@QEBAHXZ"]}
-{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"]}
+{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","wil::details::LogFailure"]}
 {"@id":"?Release@CPSupErrProxImpl@@UEAAKXZ","symbol_ids":["?Release@CPSupErrProxImpl@@UEAAKXZ"]}
 {"@id":"?SetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?SetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
 {"@id":"?UM182@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM182@@YAJPEAVCProxUniv@@ZZ"]}

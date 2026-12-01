@@ -1,4 +1,4 @@
-{"@id":"??A?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAAEAHAEBQEAG@Z","symbol_ids":["??A?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAAEAHAEBQEAG@Z","??A?$map@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@@std@@QEAAAEAHAEBQEAUtagSAFEARRAY@@@Z","??A?$map@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@@std@@QEAAAEAHAEBQEAX@Z"]}
+{"@id":"#ordinal501","symbol_ids":["#ordinal501","GetHelpDir"]}
 {"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ","symbol_ids":["?Release@GenericTypeLibOLE@@W7EAAKXZ"]}
 {"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM153@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM301@@YAJPEAVCProxUniv@@ZZ"]}
@@ -8,6 +8,4 @@
 {"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
 {"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
 {"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
-{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17"]}
 {"@id":"sscanf_s","symbol_ids":["sscanf_s"]}

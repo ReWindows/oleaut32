@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":547772,"/size":44,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46208,"/size":200,"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254660,"/size":168,"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454752,"/size":416,"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369568,"/size":32,"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491168,"/size":48,"@id":"?UM230@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497552,"/size":48,"@id":"?UM351@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517760,"/size":48,"@id":"?UM730@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465440,"/size":134,"@id":"DispatchClone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147536,"/size":16,"@id":"NdrOleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360368,"/size":144,"@id":"VarCyFromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550380,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544116,"/size":36,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26376,"/size":203,"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259796,"/size":160,"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452096,"/size":416,"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370832,"/size":16,"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93380,"/size":40,"@id":"?InternalRelease@?$ComPtr@UITypeLibCatalogInternal@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488224,"/size":48,"@id":"?UM230@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494608,"/size":48,"@id":"?UM351@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514816,"/size":48,"@id":"?UM730@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462384,"/size":142,"@id":"DispatchClone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130048,"/size":16,"@id":"NdrOleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5584,"/size":144,"@id":"VarCyFromStr"}

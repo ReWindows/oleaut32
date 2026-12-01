@@ -1,17 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":321388,"/size":484,"@id":"?FindAllNamesSlowly@CTypeLib2@@QEAAJPEAGKKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462144,"/size":96,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368736,"/size":48,"@id":"?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429404,"/size":100,"@id":"?ReleasePSFunctionOutArgs@@YAJPEAUIStream@@HW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348672,"/size":464,"@id":"?ScaleResult@@YAHPEAKHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200652,"/size":300,"@id":"?TypeInfoFromCompressedTypeId@GenericTypeLibOLE@@QEAAJPEAGPEAPEAUITypeInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491504,"/size":48,"@id":"?UM237@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503648,"/size":48,"@id":"?UM466@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506672,"/size":48,"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518480,"/size":48,"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80832,"/size":80,"@id":"ErrStringCopy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555920,"/size":64,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91392,"/size":1092,"@id":"LPSAFEARRAY_Marshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330560,"/size":128,"@id":"VarCyRound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146688,"/size":32,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550492,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550597,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542012,"/size":89,"@id":"??$_Buynode@AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAUtagSAFEARRAY@@@2@V?$tuple@$$V@2@@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAUtagSAFEARRAY@@@1@$$QEAV?$tuple@$$V@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325304,"/size":488,"@id":"?FindAllNamesSlowly@CTypeLib2@@QEAAJPEAGKKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477936,"/size":80,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370080,"/size":44,"@id":"?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426816,"/size":92,"@id":"?ReleasePSFunctionOutArgs@@YAJPEAUIStream@@HW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351916,"/size":456,"@id":"?ScaleResult@@YAHPEAKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207364,"/size":304,"@id":"?TypeInfoFromCompressedTypeId@GenericTypeLibOLE@@QEAAJPEAGPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488560,"/size":48,"@id":"?UM237@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500704,"/size":48,"@id":"?UM466@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503728,"/size":48,"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515536,"/size":48,"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79624,"/size":72,"@id":"ErrStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550048,"/size":64,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81888,"/size":504,"@id":"LPSAFEARRAY_Marshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333952,"/size":128,"@id":"VarCyRound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129219,"/size":13,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}

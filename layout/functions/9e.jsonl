@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190868,"/size":188,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436512,"/size":32,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80688,"/size":144,"@id":"SafeArrayAllocDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363872,"/size":48,"@id":"VarUI1FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364048,"/size":32,"@id":"VarUI1FromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146160,"/size":32,"@id":"__imp_load_HWND_UserUnmarshalExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550667,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545921,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141832,"/size":109,"@id":"capture_current_context"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197772,"/size":184,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433520,"/size":32,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79696,"/size":144,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365232,"/size":48,"@id":"VarUI1FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365408,"/size":32,"@id":"VarUI1FromI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128899,"/size":12,"@id":"__imp_load_HWND_UserUnmarshalExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125012,"/size":109,"@id":"capture_current_context"}

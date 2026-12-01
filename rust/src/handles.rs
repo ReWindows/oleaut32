@@ -8,9 +8,6 @@ pub struct APP_DATA { _opaque: [u8; 0] }
 pub struct ATL { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CAtlException { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CCritSecLock { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -21,9 +18,6 @@ pub struct BLK_DESC { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct BLK_MGR { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CAllowedOutOfProcIIDList { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CDateInfo { _opaque: [u8; 0] }
@@ -287,7 +281,7 @@ pub struct MBR_VAR_DEFN { _opaque: [u8; 0] }
 pub struct Map64To32 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IServerSecurityInternal { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_ComPtr_struct_ITypeLibCatalogInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NAMMGR { _opaque: [u8; 0] }
@@ -318,6 +312,9 @@ pub struct STREAM { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SafeBuffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct TLIBKEY { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TYPE_DATA { _opaque: [u8; 0] }

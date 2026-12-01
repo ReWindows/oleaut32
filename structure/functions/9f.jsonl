@@ -1,4 +1,5 @@
 {"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z","symbol_ids":["?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"]}
+{"@id":"?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z","symbol_ids":["?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z","GetTypeLibPathFromRegistry"]}
 {"@id":"?Release@CStubTypeInfo@@UEAAKXZ","symbol_ids":["?Release@CStubTypeInfo@@UEAAKXZ"]}
 {"@id":"?UM234@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM234@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM265@@YAJPEAVCProxUniv@@ZZ"]}

@@ -4,7 +4,6 @@
 {"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM766@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM866@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"ITypeComp_RemoteBindType_Thunk","symbol_ids":["ITypeComp_RemoteBindType_Thunk"]}
-{"@id":"IsProcessorFeaturePresent","symbol_ids":["IsProcessorFeaturePresent"]}
 {"@id":"VarDecFromUI1","symbol_ids":["VarDecFromUI1"]}
 {"@id":"VarUI8FromI2","symbol_ids":["VarUI8FromI2"]}
 {"@id":"initialize_legacy_wide_specifiers","symbol_ids":["initialize_legacy_wide_specifiers"]}

@@ -9,9 +9,8 @@
 {"@id":"?UM75@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM75@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?VariantWrite@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z","symbol_ids":["?VariantWrite@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"]}
 {"@id":"?VerifyTwoProperties@@YAJPEAVDYN_TYPEROOT@@PEAVTYPE_DATA@@IW4PROPKIND@@I2@Z","symbol_ids":["?VerifyTwoProperties@@YAJPEAVDYN_TYPEROOT@@PEAVTYPE_DATA@@IW4PROPKIND@@I2@Z"]}
-{"@id":"?_SafeArrayDestroy@@YAJPEAUtagSAFEARRAY@@H@Z","symbol_ids":["?_SafeArrayDestroy@@YAJPEAUtagSAFEARRAY@@H@Z"]}
+{"@id":"?_SafeArrayDestroy@@YAJPEAUtagSAFEARRAY@@H@Z","symbol_ids":["?_SafeArrayDestroy@@YAJPEAUtagSAFEARRAY@@H@Z","_SafeArrayDestroy"]}
 {"@id":"VarFormatPercent","symbol_ids":["VarFormatPercent"]}
 {"@id":"VarI4FromDisp","symbol_ids":["VarI4FromDisp"]}
 {"@id":"VectorFromBstr","symbol_ids":["VectorFromBstr"]}
 {"@id":"__imp_load_GetActiveObjectExt","symbol_ids":["__imp_load_GetActiveObjectExt"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$13","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$13","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$13","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$13"]}

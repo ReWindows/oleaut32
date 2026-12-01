@@ -7,7 +7,6 @@
 {"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM801@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"DispCallFunc","symbol_ids":["DispCallFunc"]}
 {"@id":"GetValuePropOfDispatch","symbol_ids":["GetValuePropOfDispatch"]}
-{"@id":"GetWrapperPSFactory_Imp","symbol_ids":["GetWrapperPSFactory_Imp"]}
 {"@id":"MemZalloc","symbol_ids":["MemZalloc"]}
 {"@id":"VarUI2FromI2","symbol_ids":["VarUI2FromI2"]}
 {"@id":"__imp_load_OleCreateFontIndirectExt","symbol_ids":["__imp_load_OleCreateFontIndirectExt"]}

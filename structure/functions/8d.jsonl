@@ -3,7 +3,7 @@
 {"@id":"?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
 {"@id":"?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z","symbol_ids":["?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z"]}
 {"@id":"?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z","symbol_ids":["?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z","CTypeLib2::ReadExisting"]}
-{"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","symbol_ids":["?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"]}
+{"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","symbol_ids":["?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","wil::details::ReportFailure"]}
 {"@id":"?UM378@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM378@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM432@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM432@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM44@@YAJPEAVCProxUniv@@ZZ"]}
@@ -12,4 +12,3 @@
 {"@id":"HWND_UserMarshal","symbol_ids":["HWND_UserMarshal"]}
 {"@id":"ObjectStublessClient7","symbol_ids":["ObjectStublessClient7"]}
 {"@id":"VarI2FromDec","symbol_ids":["VarI2FromDec"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15"]}

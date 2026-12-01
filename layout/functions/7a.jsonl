@@ -1,14 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":260352,"/size":60,"@id":"??_EDYN_TYPEBIND@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267848,"/size":700,"@id":"?AllocTypeDescOfTypeDefn@TYPE_DATA@@QEAAJIHPEAUtagTYPEDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548164,"/size":156,"@id":"?Decrement@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387888,"/size":180,"@id":"?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501488,"/size":48,"@id":"?UM425@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505808,"/size":48,"@id":"?UM506@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83024,"/size":16,"@id":"BSTR_UserFree64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481556,"/size":828,"@id":"OcxDllRegisterServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90720,"/size":64,"@id":"SafeArrayAccessData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361392,"/size":16,"@id":"VarI1FromDate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362144,"/size":32,"@id":"VarI2FromUI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363104,"/size":48,"@id":"VarI8FromUI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564256,"/size":96,"@id":"VariantClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551188,"/size":7,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::erase'::`1'::dtor$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265264,"/size":56,"@id":"??_EDYN_TYPEBIND@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272764,"/size":672,"@id":"?AllocTypeDescOfTypeDefn@TYPE_DATA@@QEAAJIHPEAUtagTYPEDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85520,"/size":49,"@id":"?Decrement@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388796,"/size":176,"@id":"?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498544,"/size":48,"@id":"?UM425@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502864,"/size":48,"@id":"?UM506@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94640,"/size":8,"@id":"BSTR_UserFree64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478648,"/size":824,"@id":"OcxDllRegisterServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80784,"/size":48,"@id":"SafeArrayAccessData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362416,"/size":16,"@id":"VarI1FromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363168,"/size":32,"@id":"VarI2FromUI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364192,"/size":48,"@id":"VarI8FromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128320,"/size":16,"@id":"VariantClear"}

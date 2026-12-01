@@ -6,4 +6,5 @@
 {"@id":"FFullyQualified","symbol_ids":["FFullyQualified"]}
 {"@id":"IAdviseSinkEx_OnViewStatusChange_Proxy","symbol_ids":["IAdviseSinkEx_OnViewStatusChange_Proxy"]}
 {"@id":"VerifyLcid","symbol_ids":["VerifyLcid"]}
+{"@id":"__guard_ss_verify_failure","symbol_ids":["__guard_ss_verify_failure"]}
 {"@id":"__imp_load_STGMEDIUM_UserMarshalExt","symbol_ids":["__imp_load_STGMEDIUM_UserMarshalExt"]}

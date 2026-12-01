@@ -1,6 +1,5 @@
 {"@id":"?AddRef@CPDDispImpl@@UEAAKXZ","symbol_ids":["?AddRef@CPDDispImpl@@UEAAKXZ"]}
 {"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z","symbol_ids":["?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"]}
-{"@id":"?CbSysStringSize@@YAJKHW4tagSYSKIND@@PEAK@Z","symbol_ids":["?CbSysStringSize@@YAJKHW4tagSYSKIND@@PEAK@Z","CbSysStringSize"]}
 {"@id":"?Release@CStdDisp@@UEAAKXZ","symbol_ids":["?Release@CStdDisp@@UEAAKXZ"]}
 {"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z","symbol_ids":["?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"]}
 {"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM150@@YAJPEAVCProxUniv@@ZZ"]}
@@ -9,4 +8,3 @@
 {"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z","symbol_ids":["?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"]}
 {"@id":"IsDBCS","symbol_ids":["IsDBCS"]}
 {"@id":"OleLoadPictureFileEx","symbol_ids":["OleLoadPictureFileEx"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$14","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$14","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$14","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$14"]}

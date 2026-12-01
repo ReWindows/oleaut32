@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 4 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 3 member(s).
 class FUNC_DEFN {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,7 +13,4 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSub@FUNC_DEFN@@QEBAHXZ
     int IsSub() const;
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetInvokeKind@FUNC_DEFN@@QEAAXW4tagINVOKEKIND@@@Z
-    void SetInvokeKind(int);
 };

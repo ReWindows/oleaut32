@@ -2,7 +2,6 @@
 {"@id":"?GetTypeFlags@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetTypeFlags@CStubTypeInfo@@QEAAJXZ"]}
 {"@id":"?LookupFuncDescr@ElemInfoTable@@QEAAJIPEAK@Z","symbol_ids":["?LookupFuncDescr@ElemInfoTable@@QEAAJIPEAK@Z"]}
 {"@id":"?Release@CPEVProxImpl@@UEAAKXZ","symbol_ids":["?Release@CPEVProxImpl@@UEAAKXZ"]}
-{"@id":"?SetInvokeKind@FUNC_DEFN@@QEAAXW4tagINVOKEKIND@@@Z","symbol_ids":["?SetInvokeKind@FUNC_DEFN@@QEAAXW4tagINVOKEKIND@@@Z"]}
 {"@id":"?UM413@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM413@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM544@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM544@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM632@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM632@@YAJPEAVCProxUniv@@ZZ"]}

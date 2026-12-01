@@ -1,12 +1,12 @@
-{"/rva":615056,"/size":0,"/vaddr":6443066000,"@id":"??_7CStreamOnBuffer@@6B@"}
-{"/rva":461524,"/size":156,"/vaddr":6442912468,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/rva":148944,"/size":16,"/vaddr":6442599888,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":552292,"/size":48,"/vaddr":6443003236,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
-{"/rva":483488,"/size":48,"/vaddr":6442934432,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":506816,"/size":48,"/vaddr":6442957760,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":79440,"/size":44,"/vaddr":6442530384,"@id":"BSTR_UserFree"}
-{"/rva":364016,"/size":32,"/vaddr":6442814960,"@id":"VarUI1FromI1"}
-{"/rva":148064,"/size":12,"/vaddr":6442599008,"@id":"__CxxFrameHandler3"}
-{"/rva":617944,"/size":0,"/vaddr":6443068888,"@id":"__imp_lstrcmpiA"}
-{"/rva":619408,"/size":0,"/vaddr":6443070352,"@id":"__imp_modf"}
-{"/procedure_size":7,"/rva":545816,"/size":7,"/vaddr":6442996760,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$5"}
+{"/rva":602624,"/size":0,"/vaddr":6443053568,"@id":"??_7CStreamOnBuffer@@6B@"}
+{"/rva":458656,"/size":144,"/vaddr":6442909600,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":131360,"/size":16,"/vaddr":6442582304,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":546612,"/size":40,"/vaddr":6442997556,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
+{"/rva":480544,"/size":48,"/vaddr":6442931488,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503872,"/size":48,"/vaddr":6442954816,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":51376,"/size":80,"/vaddr":6442502320,"@id":"BSTR_UserFree"}
+{"/rva":365376,"/size":32,"/vaddr":6442816320,"@id":"VarUI1FromI1"}
+{"/rva":127990,"/size":6,"/vaddr":6442578934,"@id":"__CxxFrameHandler3"}
+{"/rva":131184,"/size":16,"/vaddr":6442582128,"@id":"__guard_ss_verify_sp"}
+{"/rva":605472,"/size":0,"/vaddr":6443056416,"@id":"__imp_lstrcmpiA"}
+{"/rva":606920,"/size":0,"/vaddr":6443057864,"@id":"__imp_modf"}

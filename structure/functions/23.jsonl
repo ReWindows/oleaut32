@@ -2,7 +2,6 @@
 {"@id":"?HchunkOfString@TYPE_DATA@@AEAAJPEADPEAI@Z","symbol_ids":["?HchunkOfString@TYPE_DATA@@AEAAJPEADPEAI@Z"]}
 {"@id":"?Read@IMPMGR@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@IMPMGR@@QEAAJPEAVSTREAM@@@Z"]}
 {"@id":"?SaveAllChanges@CTypeLib2@@UEAAJXZ","symbol_ids":["?SaveAllChanges@CTypeLib2@@UEAAJXZ"]}
-{"@id":"?ULongAdd@@YAJKKPEAK@Z","symbol_ids":["?ULongAdd@@YAJKKPEAK@Z","ULongAdd"]}
 {"@id":"?UM125@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM125@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM42@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM42@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM447@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM447@@YAJPEAVCProxUniv@@ZZ"]}
@@ -13,5 +12,5 @@
 {"@id":"IsImperialEra","symbol_ids":["IsImperialEra"]}
 {"@id":"SafeArrayPtrOfIndex","symbol_ids":["SafeArrayPtrOfIndex"]}
 {"@id":"VarR4FromDate","symbol_ids":["VarR4FromDate"]}
+{"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}
 {"@id":"__local_stdio_scanf_options","symbol_ids":["__local_stdio_scanf_options"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$8"]}

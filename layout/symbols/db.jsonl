@@ -1,30 +1,25 @@
-{"/rva":666472,"/size":0,"/vaddr":6443117416,"@id":"??_C@_1CA@CEHAACHN@?$AAM?$AAS?$AA?9?$AAD?$AAY?$AAN?$AA_?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD?$AA?$AA@"}
-{"/rva":237552,"/size":316,"/vaddr":6442688496,"@id":"?AddressOfMember@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
-{"/rva":237868,"/size":148,"/vaddr":6442688812,"@id":"?AllocDllentrydefnByName@ENTRYMGR@@QEAAJIPEADPEAI@Z"}
-{"/rva":189116,"/size":132,"/vaddr":6442640060,"@id":"?CreateHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"}
-{"/rva":288944,"/size":96,"/vaddr":6442739888,"@id":"?DefnSize@TYPE_DEFN@@QEAAIXZ"}
-{"/rva":231756,"/size":112,"/vaddr":6442682700,"@id":"?GetNthBit@DOCSTR_MGR@@AEAA?AW4_HCODE@@IPEAE@Z"}
-{"/rva":148352,"/size":16,"/vaddr":6442599296,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
-{"/rva":148464,"/size":0,"/vaddr":6442599408,"@id":"?LockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
-{"/rva":436816,"/size":64,"/vaddr":6442887760,"@id":"?Release@CPDUnkImpl@@UEAAKXZ"}
-{"/rva":117684,"/size":96,"/vaddr":6442568628,"@id":"?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z"}
-{"/rva":463772,"/size":120,"/vaddr":6442914716,"@id":"?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
-{"/rva":485648,"/size":48,"/vaddr":6442936592,"@id":"?UM126@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":487376,"/size":48,"/vaddr":6442938320,"@id":"?UM159@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":488288,"/size":48,"/vaddr":6442939232,"@id":"?UM176@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":491840,"/size":48,"/vaddr":6442942784,"@id":"?UM243@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":499760,"/size":48,"/vaddr":6442950704,"@id":"?UM393@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":506000,"/size":48,"/vaddr":6442956944,"@id":"?UM50@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515312,"/size":48,"/vaddr":6442966256,"@id":"?UM685@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524432,"/size":48,"/vaddr":6442975376,"@id":"?UM856@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524576,"/size":48,"/vaddr":6442975520,"@id":"?UM859@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":104032,"/size":96,"/vaddr":6442554976,"@id":"SafeArrayGetVartype"}
-{"/rva":363088,"/size":16,"/vaddr":6442814032,"@id":"VarUI8FromUI2"}
-{"/rva":770256,"/size":0,"/vaddr":6443221200,"@id":"__imp_CLIPFORMAT_UserSizeExt"}
-{"/rva":618048,"/size":0,"/vaddr":6443068992,"@id":"__imp_NdrGetDcomProtocolVersion"}
-{"/rva":147612,"/size":0,"/vaddr":6442598556,"@id":"__vcrt_uninitialize"}
-{"/procedure_size":12,"/rva":150304,"/size":12,"/vaddr":6442601248,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''"}
-{"/procedure_size":7,"/rva":545844,"/size":7,"/vaddr":6442996788,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$9"}
-{"/procedure_size":7,"/rva":545928,"/size":7,"/vaddr":6442996872,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$21"}
-{"/procedure_size":7,"/rva":550204,"/size":7,"/vaddr":6443001148,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$27"}
-{"/procedure_size":7,"/rva":550520,"/size":7,"/vaddr":6443001464,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$21"}
+{"/rva":655456,"/size":0,"/vaddr":6443106400,"@id":"??_C@_1CA@CEHAACHN@?$AAM?$AAS?$AA?9?$AAD?$AAY?$AAN?$AA_?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD?$AA?$AA@"}
+{"/rva":245472,"/size":308,"/vaddr":6442696416,"@id":"?AddressOfMember@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
+{"/rva":245780,"/size":140,"/vaddr":6442696724,"@id":"?AllocDllentrydefnByName@ENTRYMGR@@QEAAJIPEADPEAI@Z"}
+{"/rva":196048,"/size":128,"/vaddr":6442646992,"@id":"?CreateHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"}
+{"/rva":293336,"/size":88,"/vaddr":6442744280,"@id":"?DefnSize@TYPE_DEFN@@QEAAIXZ"}
+{"/rva":239740,"/size":116,"/vaddr":6442690684,"@id":"?GetNthBit@DOCSTR_MGR@@AEAA?AW4_HCODE@@IPEAE@Z"}
+{"/rva":96896,"/size":16,"/vaddr":6442547840,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
+{"/rva":96912,"/size":0,"/vaddr":6442547856,"@id":"?LockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":433824,"/size":48,"/vaddr":6442884768,"@id":"?Release@CPDUnkImpl@@UEAAKXZ"}
+{"/rva":110764,"/size":88,"/vaddr":6442561708,"@id":"?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z"}
+{"/rva":460700,"/size":124,"/vaddr":6442911644,"@id":"?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
+{"/rva":482704,"/size":48,"/vaddr":6442933648,"@id":"?UM126@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":484432,"/size":48,"/vaddr":6442935376,"@id":"?UM159@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":485344,"/size":48,"/vaddr":6442936288,"@id":"?UM176@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":488896,"/size":48,"/vaddr":6442939840,"@id":"?UM243@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":496816,"/size":48,"/vaddr":6442947760,"@id":"?UM393@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503056,"/size":48,"/vaddr":6442954000,"@id":"?UM50@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512368,"/size":48,"/vaddr":6442963312,"@id":"?UM685@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521488,"/size":48,"/vaddr":6442972432,"@id":"?UM856@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521632,"/size":48,"/vaddr":6442972576,"@id":"?UM859@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":91152,"/size":80,"/vaddr":6442542096,"@id":"SafeArrayGetVartype"}
+{"/rva":366768,"/size":16,"/vaddr":6442817712,"@id":"VarUI8FromUI2"}
+{"/rva":762064,"/size":0,"/vaddr":6443213008,"@id":"__imp_CLIPFORMAT_UserSizeExt"}
+{"/rva":605488,"/size":0,"/vaddr":6443056432,"@id":"__imp_NdrGetDcomProtocolVersion"}
+{"/rva":130120,"/size":0,"/vaddr":6442581064,"@id":"__vcrt_uninitialize"}

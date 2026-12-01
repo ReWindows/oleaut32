@@ -1,12 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":321872,"/size":544,"@id":"?FindName@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381964,"/size":132,"@id":"?IsEnum@@YAHPEAUITypeInfo@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485456,"/size":48,"@id":"?UM122@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490928,"/size":48,"@id":"?UM226@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509360,"/size":48,"@id":"?UM573@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147328,"/size":16,"@id":"ObjectStublessClient10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147008,"/size":16,"@id":"ObjectStublessClient27"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362176,"/size":32,"@id":"VarI2FromUI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338064,"/size":2272,"@id":"VarMul"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144676,"/size":12,"@id":"_o_ceil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550183,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545858,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325792,"/size":544,"@id":"?FindName@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382992,"/size":144,"@id":"?IsEnum@@YAHPEAUITypeInfo@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482512,"/size":48,"@id":"?UM122@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487984,"/size":48,"@id":"?UM226@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506416,"/size":48,"@id":"?UM573@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129840,"/size":16,"@id":"ObjectStublessClient10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129520,"/size":16,"@id":"ObjectStublessClient27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363200,"/size":32,"@id":"VarI2FromUI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341488,"/size":2288,"@id":"VarMul"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127954,"/size":6,"@id":"_o_ceil"}

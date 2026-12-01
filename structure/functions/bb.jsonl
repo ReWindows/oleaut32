@@ -3,7 +3,6 @@
 {"@id":"?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z","symbol_ids":["?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z"]}
 {"@id":"?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ","symbol_ids":["?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ"]}
 {"@id":"?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","symbol_ids":["?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"]}
-{"@id":"?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z","symbol_ids":["?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z"]}
 {"@id":"?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z","symbol_ids":["?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z"]}
 {"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM185@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM455@@YAJPEAVCProxUniv@@ZZ"]}
@@ -12,5 +11,4 @@
 {"@id":"VarCyFromUI2","symbol_ids":["VarCyFromUI2"]}
 {"@id":"VarDateFromUI1","symbol_ids":["VarDateFromUI1","VarR8FromUI1"]}
 {"@id":"__crt_debugger_hook","symbol_ids":["__crt_debugger_hook"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1"]}
 {"@id":"nDays2HD","symbol_ids":["nDays2HD"]}

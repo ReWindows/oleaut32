@@ -1,8 +1,7 @@
-{"@id":"??$IID_PPV_ARGS_Helper@V?$ComPtr@UIServerSecurityInternal@@@WRL@Microsoft@@@@YAPEAPEAXV?$ComPtrRef@V?$ComPtr@UIServerSecurityInternal@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z","symbol_ids":["??$IID_PPV_ARGS_Helper@V?$ComPtr@UIServerSecurityInternal@@@WRL@Microsoft@@@@YAPEAPEAXV?$ComPtrRef@V?$ComPtr@UIServerSecurityInternal@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"]}
-{"@id":"??1BLK_DESC@@QEAA@XZ","symbol_ids":["??1BLK_DESC@@QEAA@XZ"]}
 {"@id":"?BindIdDefn@DYN_TYPEBIND@@QEAAJHKIW4ACCESS@@PEAVEXBIND@@@Z","symbol_ids":["?BindIdDefn@DYN_TYPEBIND@@QEAAJHKIW4ACCESS@@PEAVEXBIND@@@Z"]}
 {"@id":"?BuildHuffmanTree@DOCSTR_MGR@@AEAAJPEAPEAUWORD_ENTRY@@PEAJPEAI@Z","symbol_ids":["?BuildHuffmanTree@DOCSTR_MGR@@AEAAJPEAPEAUWORD_ENTRY@@PEAJPEAI@Z"]}
 {"@id":"?OpenStream@GTLibStorage@@UEAAJPEBGPEAXKKPEAPEAUIStream@@@Z","symbol_ids":["?OpenStream@GTLibStorage@@UEAAJPEBGPEAXKKPEAPEAUIStream@@@Z"]}
+{"@id":"?OpenTypeLibKey@@YAJPEBGGGHPEAUTLIBKEY@@PEAG2@Z","symbol_ids":["?OpenTypeLibKey@@YAJPEBGGGHPEAUTLIBKEY@@PEAG2@Z","OpenTypeLibKey"]}
 {"@id":"?UM249@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM249@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM252@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM252@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM320@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM320@@YAJPEAVCProxUniv@@ZZ"]}

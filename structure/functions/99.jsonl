@@ -1,4 +1,3 @@
-{"@id":"?GetLibIdOfTypeLib@@YAJPEAUITypeLib@@PEAPEAG@Z","symbol_ids":["?GetLibIdOfTypeLib@@YAJPEAUITypeLib@@PEAPEAG@Z"]}
 {"@id":"?Release@CDispTypeInfo@@UEAAKXZ","symbol_ids":["?Release@CDispTypeInfo@@UEAAKXZ"]}
 {"@id":"?Release@CPTIUnkImpl@@UEAAKXZ","symbol_ids":["?Release@CPTIUnkImpl@@UEAAKXZ"]}
 {"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z","symbol_ids":["?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"]}
@@ -7,4 +6,3 @@
 {"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM702@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"NdrProxyForwardingFunction12","symbol_ids":["NdrProxyForwardingFunction12"]}
 {"@id":"__scrt_dllmain_after_initialize_c","symbol_ids":["__scrt_dllmain_after_initialize_c"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 17 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 18 member(s).
 class NAMMGR {
 public:
     // Category: Method | Source: PDB Internal
@@ -43,6 +43,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@NAMMGR@@QEAAJPEAVSTREAM@@@Z
     long Read(STREAM *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?StrOfHlnam@NAMMGR@@QEBAJIPEADI@Z
+    long StrOfHlnam(unsigned int, char *, unsigned int) const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?StriEq@NAMMGR@@QEAAHPEBD0@Z
     int StriEq(char const *, char const *);

@@ -3,6 +3,7 @@
 {"@id":"?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z"]}
 {"@id":"?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ","symbol_ids":["?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ"]}
 {"@id":"?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z","symbol_ids":["?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z"]}
+{"@id":"?StrOfHlnam@NAMMGR@@QEBAJIPEADI@Z","symbol_ids":["?StrOfHlnam@NAMMGR@@QEBAJIPEADI@Z"]}
 {"@id":"?UM120@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM120@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM251@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM251@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM468@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM468@@YAJPEAVCProxUniv@@ZZ"]}
@@ -12,4 +13,3 @@
 {"@id":"UInt64x64To128","symbol_ids":["UInt64x64To128"]}
 {"@id":"UnRegisterTypeLib_Impl","symbol_ids":["UnRegisterTypeLib_Impl"]}
 {"@id":"VarI4FromDate","symbol_ids":["VarI4FromDate"]}
-{"@id":"__tailMerge_ext_ms_win_sxs_oleautomation_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_sxs_oleautomation_l1_1_0_dll"]}

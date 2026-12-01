@@ -12,6 +12,7 @@
 {"@id":"?UM604@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM604@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM686@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM686@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z"]}
+{"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z","symbol_ids":["?_Erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z","?_Erase@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"]}
 {"@id":"ITypeLib_ReleaseTLibAttr_Proxy","symbol_ids":["ITypeLib_ReleaseTLibAttr_Proxy"]}
 {"@id":"SetErrorInfo","symbol_ids":["SetErrorInfo"]}
 {"@id":"VarDateFromI8","symbol_ids":["VarDateFromI8"]}

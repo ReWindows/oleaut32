@@ -1,18 +1,14 @@
-{"/rva":630160,"/size":0,"/vaddr":6443081104,"@id":"??_C@_1CE@FPICHNDO@?$AA?2?$AAP?$AAr?$AAo?$AAx?$AAy?$AAS?$AAt?$AAu?$AAb?$AAC?$AAl?$AAs?$AAi?$AAd?$AA3?$AA2?$AA?$AA@"}
-{"/rva":629248,"/size":0,"/vaddr":6443080192,"@id":"??_C@_1DE@JGIELEOI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAO?$AAl?$AAe?$AAA?$AAu?$AAt?$AA?$AA@"}
-{"/rva":641872,"/size":0,"/vaddr":6443092816,"@id":"??_C@_1HA@IENKLJNI@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":239552,"/size":640,"/vaddr":6442690496,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
-{"/rva":69920,"/size":96,"/vaddr":6442520864,"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"}
-{"/rva":277268,"/size":100,"/vaddr":6442728212,"@id":"?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z"}
-{"/rva":197680,"/size":268,"/vaddr":6442648624,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
-{"/rva":457648,"/size":32,"/vaddr":6442908592,"@id":"?Release@CPTLibTypeLibImpl@@UEAAKXZ"}
-{"/rva":147632,"/size":0,"/vaddr":6442598576,"@id":"?SetTypeFlags@STL_TYPEINFO@@UEAAJI@Z"}
-{"/rva":498032,"/size":48,"/vaddr":6442948976,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500576,"/size":48,"/vaddr":6442951520,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520448,"/size":48,"/vaddr":6442971392,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":236,"/rva":480432,"/size":236,"/vaddr":6442931376,"@id":"DispatchInterfaceSupportsErrorInfo"}
-{"/rva":9584,"/size":96,"/vaddr":6442460528,"@id":"OleCreatePictureIndirect"}
-{"/rva":620040,"/size":0,"/vaddr":6443070984,"@id":"__imp_CoGetCallContextOfObject"}
-{"/procedure_size":7,"/rva":550204,"/size":7,"/vaddr":6443001148,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$27"}
-{"/procedure_size":7,"/rva":550415,"/size":7,"/vaddr":6443001359,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$6"}
-{"/procedure_size":7,"/rva":545921,"/size":7,"/vaddr":6442996865,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$20"}
+{"/rva":623680,"/size":0,"/vaddr":6443074624,"@id":"??_C@_1CE@FPICHNDO@?$AA?2?$AAP?$AAr?$AAo?$AAx?$AAy?$AAS?$AAt?$AAu?$AAb?$AAC?$AAl?$AAs?$AAi?$AAd?$AA3?$AA2?$AA?$AA@"}
+{"/rva":622752,"/size":0,"/vaddr":6443073696,"@id":"??_C@_1DE@JGIELEOI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAO?$AAl?$AAe?$AAA?$AAu?$AAt?$AA?$AA@"}
+{"/rva":247424,"/size":640,"/vaddr":6442698368,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/rva":73916,"/size":84,"/vaddr":6442524860,"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"}
+{"/rva":281796,"/size":96,"/vaddr":6442732740,"@id":"?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z"}
+{"/rva":204476,"/size":264,"/vaddr":6442655420,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
+{"/rva":457392,"/size":32,"/vaddr":6442908336,"@id":"?Release@CPTLibTypeLibImpl@@UEAAKXZ"}
+{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"?SetTypeFlags@STL_TYPEINFO@@UEAAJI@Z"}
+{"/rva":495088,"/size":48,"/vaddr":6442946032,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497632,"/size":48,"/vaddr":6442948576,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517504,"/size":48,"/vaddr":6442968448,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":244,"/rva":477472,"/size":244,"/vaddr":6442928416,"@id":"DispatchInterfaceSupportsErrorInfo"}
+{"/rva":7168,"/size":96,"/vaddr":6442458112,"@id":"OleCreatePictureIndirect"}
+{"/rva":721368,"/size":0,"/vaddr":6443172312,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmxlivUxlnUlovzfgDCUezinzgsUlyquivUznwGEUhgwrmxOlyq@varmath"}

@@ -1,14 +1,12 @@
-{"/rva":327704,"/size":312,"/vaddr":6442778648,"@id":"?ComputeSysSpecificOinsts@ElemInfoTable@@QEAAJPEAVInfoDef@@PEAK1W4tagSYSKIND@@@Z"}
-{"/rva":440752,"/size":384,"/vaddr":6442891696,"@id":"?GetContainingTypeLib@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
-{"/rva":8648,"/size":88,"/vaddr":6442459592,"@id":"?GetFuncIndexOfMemidInvkind@ElemInfoTable@@QEAAJJIPEAI@Z"}
-{"/rva":509312,"/size":48,"/vaddr":6442960256,"@id":"?UM572@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":512720,"/size":48,"/vaddr":6442963664,"@id":"?UM636@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530480,"/size":48,"/vaddr":6442981424,"@id":"?UM96@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":401120,"/size":80,"/vaddr":6442852064,"@id":"VarR4FromDec"}
-{"/rva":711316,"/size":0,"/vaddr":6443162260,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":618200,"/size":0,"/vaddr":6443069144,"@id":"__imp_CoMarshalInterface"}
-{"/rva":619632,"/size":0,"/vaddr":6443070576,"@id":"__imp__CxxThrowException"}
-{"/rva":619400,"/size":0,"/vaddr":6443070344,"@id":"__imp__o_memset"}
-{"/rva":144590,"/size":12,"/vaddr":6442595534,"@id":"_o__execute_onexit_table"}
-{"/procedure_size":35,"/rva":546908,"/size":35,"/vaddr":6442997852,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
-{"/procedure_size":7,"/rva":550436,"/size":7,"/vaddr":6443001380,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$9"}
+{"/rva":331052,"/size":304,"/vaddr":6442781996,"@id":"?ComputeSysSpecificOinsts@ElemInfoTable@@QEAAJPEAVInfoDef@@PEAK1W4tagSYSKIND@@@Z"}
+{"/rva":437968,"/size":368,"/vaddr":6442888912,"@id":"?GetContainingTypeLib@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
+{"/rva":193348,"/size":84,"/vaddr":6442644292,"@id":"?GetFuncIndexOfMemidInvkind@ElemInfoTable@@QEAAJJIPEAI@Z"}
+{"/rva":506368,"/size":48,"/vaddr":6442957312,"@id":"?UM572@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":509776,"/size":48,"/vaddr":6442960720,"@id":"?UM636@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527536,"/size":48,"/vaddr":6442978480,"@id":"?UM96@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":401520,"/size":80,"/vaddr":6442852464,"@id":"VarR4FromDec"}
+{"/rva":703280,"/size":0,"/vaddr":6443154224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":605624,"/size":0,"/vaddr":6443056568,"@id":"__imp_CoMarshalInterface"}
+{"/rva":607152,"/size":0,"/vaddr":6443058096,"@id":"__imp__CxxThrowException"}
+{"/rva":606912,"/size":0,"/vaddr":6443057856,"@id":"__imp__o_memset"}
+{"/rva":127914,"/size":6,"/vaddr":6442578858,"@id":"_o__execute_onexit_table"}

@@ -5,7 +5,6 @@
 {"@id":"?UM172@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM172@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM211@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM211@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM463@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM463@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"GetHelpDir","symbol_ids":["GetHelpDir"]}
 {"@id":"SafeArrayLock","symbol_ids":["SafeArrayLock"]}
 {"@id":"SafeArrayUnlock","symbol_ids":["SafeArrayUnlock"]}
 {"@id":"VarDecRound","symbol_ids":["VarDecRound"]}
