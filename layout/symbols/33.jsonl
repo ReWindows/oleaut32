@@ -1,14 +1,14 @@
-{"/rva":286612,"/size":56,"/vaddr":6442737556,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
-{"/rva":458480,"/size":368,"/vaddr":6442909424,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
-{"/rva":444712,"/size":40,"/vaddr":6442895656,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
-{"/rva":75644,"/size":56,"/vaddr":6442526588,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
-{"/rva":123744,"/size":16,"/vaddr":6442574688,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
-{"/rva":184176,"/size":480,"/vaddr":6442635120,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
-{"/rva":542192,"/size":48,"/vaddr":6442993136,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":737440,"/size":0,"/vaddr":6443188384,"@id":"?pCache@CVtableSizeCache@@0PEAUVtableSize@1@EA"}
-{"/rva":105424,"/size":0,"/vaddr":6442556368,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
-{"/rva":349632,"/size":112,"/vaddr":6442800576,"@id":"VarCyInt"}
-{"/rva":404368,"/size":128,"/vaddr":6442855312,"@id":"VarUI8FromDec"}
-{"/rva":102960,"/size":60,"/vaddr":6442553904,"@id":"__delayLoadHelper2"}
-{"/rva":682928,"/size":0,"/vaddr":6443133872,"@id":"__real@bed845c8a0ce5129"}
+{"/rva":287684,"/size":56,"/vaddr":6442738628,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
+{"/rva":459712,"/size":368,"/vaddr":6442910656,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
+{"/rva":445944,"/size":40,"/vaddr":6442896888,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
+{"/rva":78908,"/size":56,"/vaddr":6442529852,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
+{"/rva":127248,"/size":16,"/vaddr":6442578192,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
+{"/rva":185248,"/size":480,"/vaddr":6442636192,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
+{"/rva":543424,"/size":48,"/vaddr":6442994368,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":741536,"/size":0,"/vaddr":6443192480,"@id":"?pCache@CVtableSizeCache@@0PEAUVtableSize@1@EA"}
+{"/rva":108768,"/size":0,"/vaddr":6442559712,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
+{"/rva":350704,"/size":112,"/vaddr":6442801648,"@id":"VarCyInt"}
+{"/rva":405600,"/size":128,"/vaddr":6442856544,"@id":"VarUI8FromDec"}
+{"/rva":106320,"/size":60,"/vaddr":6442557264,"@id":"__delayLoadHelper2"}
+{"/rva":687024,"/size":0,"/vaddr":6443137968,"@id":"__real@bed845c8a0ce5129"}
 {"/procedure_size":28,"/rva":8156,"/size":28,"/vaddr":6442459100,"@id":"throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> >::allocate"}
