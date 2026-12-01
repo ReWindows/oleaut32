@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476664,"/size":144,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267520,"/size":64,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509808,"/size":48,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510864,"/size":48,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520752,"/size":48,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521760,"/size":48,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531600,"/size":48,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533520,"/size":48,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187524,"/size":284,"@id":"LoadTypeLib1LockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115520,"/size":16,"@id":"NdrOleFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117745,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476696,"/size":144,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267552,"/size":64,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509840,"/size":48,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510896,"/size":48,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520784,"/size":48,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521792,"/size":48,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531632,"/size":48,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533552,"/size":48,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187556,"/size":284,"@id":"LoadTypeLib1LockBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115344,"/size":16,"@id":"NdrOleFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117569,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20"}
