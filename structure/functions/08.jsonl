@@ -13,3 +13,4 @@
 {"@id":"IEnumConnectionPoints_Next_Proxy","symbol_ids":["IEnumConnectionPoints_Next_Proxy"]}
 {"@id":"OleSavePictureFile","symbol_ids":["OleSavePictureFile"]}
 {"@id":"VarDateFromStr","symbol_ids":["VarDateFromStr"]}
+{"@id":"_vsnwprintf","symbol_ids":["_vsnwprintf"]}
