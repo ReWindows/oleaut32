@@ -1,16 +1,16 @@
 {"/rva":635496,"/size":0,"/vaddr":6443086440,"@id":"??_C@_0BG@KDDIDCFI@ReleaseMarshalBuffers?$AA@"}
 {"/rva":627640,"/size":0,"/vaddr":6443078584,"@id":"??_C@_1BC@IFJOCMDA@?$AA?2?$AAF?$AAo?$AAr?$AAw?$AAa?$AAr?$AAd?$AA?$AA@"}
-{"/rva":438328,"/size":148,"/vaddr":6442889272,"@id":"?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
-{"/rva":383792,"/size":56,"/vaddr":6442834736,"@id":"?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z"}
-{"/rva":473344,"/size":80,"/vaddr":6442924288,"@id":"?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":502512,"/size":48,"/vaddr":6442953456,"@id":"?UM462@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":521088,"/size":48,"/vaddr":6442972032,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":521376,"/size":48,"/vaddr":6442972320,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":438376,"/size":148,"/vaddr":6442889320,"@id":"?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
+{"/rva":383840,"/size":56,"/vaddr":6442834784,"@id":"?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z"}
+{"/rva":473424,"/size":80,"/vaddr":6442924368,"@id":"?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":502576,"/size":48,"/vaddr":6442953520,"@id":"?UM462@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521152,"/size":48,"/vaddr":6442972096,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521440,"/size":48,"/vaddr":6442972384,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":725340,"/size":0,"/vaddr":6443176284,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":133080,"/size":0,"/vaddr":6442584024,"@id":"IsHWND_UserUnmarshalExtPresent"}
-{"/rva":134640,"/size":16,"/vaddr":6442585584,"@id":"NdrProxyForwardingFunction3"}
+{"/rva":132968,"/size":0,"/vaddr":6442583912,"@id":"IsHWND_UserUnmarshalExtPresent"}
+{"/rva":134528,"/size":16,"/vaddr":6442585472,"@id":"NdrProxyForwardingFunction3"}
 {"/procedure_size":42,"/rva":59084,"/size":42,"/vaddr":6442510028,"@id":"SafeBuffer::Read<unsigned __int64>"}
-{"/rva":136327,"/size":0,"/vaddr":6442587271,"@id":"__guard_ss_verify_failure_r8"}
+{"/rva":136215,"/size":0,"/vaddr":6442587159,"@id":"__guard_ss_verify_failure_r8"}
 {"/rva":610664,"/size":0,"/vaddr":6443061608,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":611640,"/size":0,"/vaddr":6443062584,"@id":"__imp_ObjectStublessClient26"}
 {"/rva":638168,"/size":0,"/vaddr":6443089112,"@id":"__real@4146924100000000"}
