@@ -6,11 +6,11 @@
 {"/rva":219868,"/size":412,"/vaddr":6442670812,"@id":"?ParseString@DOCSTR_MGR@@AEAAJPEBDPEAPEAPEADPEAI@Z"}
 {"/rva":120816,"/size":16,"/vaddr":6442571760,"@id":"?QueryInterface@CTypeInfo2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":415032,"/size":272,"/vaddr":6442865976,"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"}
-{"/rva":493600,"/size":48,"/vaddr":6442944544,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518896,"/size":48,"/vaddr":6442969840,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":493632,"/size":48,"/vaddr":6442944576,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518928,"/size":48,"/vaddr":6442969872,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":385552,"/size":384,"/vaddr":6442836496,"@id":"GetRecordInfoFromGuids"}
-{"/rva":565680,"/size":144,"/vaddr":6443016624,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
-{"/rva":569680,"/size":284,"/vaddr":6443020624,"@id":"ITypeComp_Bind_Proxy"}
+{"/rva":565712,"/size":144,"/vaddr":6443016656,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
+{"/rva":569712,"/size":284,"/vaddr":6443020656,"@id":"ITypeComp_Bind_Proxy"}
 {"/rva":118960,"/size":16,"/vaddr":6442569904,"@id":"ObjectStublessClient21"}
 {"/rva":578800,"/size":0,"/vaddr":6443029744,"@id":"__imp_CreateErrorInfo"}
 {"/rva":101884,"/size":20,"/vaddr":6442552828,"@id":"disp_itoa"}

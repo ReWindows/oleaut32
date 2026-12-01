@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76060,"/size":104,"@id":"??0SafeBuffer@@QEAA@PEAKPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67620,"/size":317,"@id":"?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120848,"/size":16,"@id":"?Release@CTypeInfo2@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497872,"/size":48,"@id":"?UM200@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503680,"/size":48,"@id":"?UM310@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517120,"/size":48,"@id":"?UM563@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518032,"/size":48,"@id":"?UM580@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457456,"/size":100,"@id":"TypedescReadOrWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497904,"/size":48,"@id":"?UM200@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503712,"/size":48,"@id":"?UM310@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517152,"/size":48,"@id":"?UM563@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518064,"/size":48,"@id":"?UM580@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457488,"/size":100,"@id":"TypedescReadOrWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116822,"/size":12,"@id":"__C_specific_handler"}

@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373744,"/size":316,"@id":"?Insert64BitPtr@?$LinearCookieSegManager@$0BN@@@QEAAHAEAK_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402104,"/size":32,"@id":"?IsSameUser@@YAHPEAD0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274088,"/size":360,"@id":"?LayoutVarOfHvdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAGPEAIHIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514864,"/size":48,"@id":"?UM520@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515920,"/size":48,"@id":"?UM540@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519616,"/size":48,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514896,"/size":48,"@id":"?UM520@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515952,"/size":48,"@id":"?UM540@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519648,"/size":48,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410176,"/size":64,"@id":"VarCyFromI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356080,"/size":64,"@id":"VarUI2FromR8"}

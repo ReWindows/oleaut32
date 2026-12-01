@@ -1,9 +1,9 @@
 {"/rva":625008,"/size":0,"/vaddr":6443075952,"@id":"??_C@_0BG@HONLDILG@_IPerPropertyBrowsing?$AA@"}
 {"/rva":242832,"/size":48,"/vaddr":6442693776,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
 {"/rva":120512,"/size":0,"/vaddr":6442571456,"@id":"?LockServer@CStubRecordInfoCF@@UEAAJH@Z"}
-{"/rva":507568,"/size":48,"/vaddr":6442958512,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":535552,"/size":48,"/vaddr":6442986496,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":536368,"/size":48,"/vaddr":6442987312,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507600,"/size":48,"/vaddr":6442958544,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":535584,"/size":48,"/vaddr":6442986528,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":536400,"/size":48,"/vaddr":6442987344,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":344536,"/size":432,"/vaddr":6442795480,"@id":"BRECORD_UserSize"}
 {"/rva":118736,"/size":16,"/vaddr":6442569680,"@id":"ObjectStublessClient15"}
 {"/rva":349712,"/size":0,"/vaddr":6442800656,"@id":"VarBoolFromI2"}

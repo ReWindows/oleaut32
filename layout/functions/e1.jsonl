@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":219868,"/size":412,"@id":"?ParseString@DOCSTR_MGR@@AEAAJPEBDPEAPEAPEADPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120816,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415032,"/size":272,"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493600,"/size":48,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518896,"/size":48,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493632,"/size":48,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518928,"/size":48,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385552,"/size":384,"@id":"GetRecordInfoFromGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565680,"/size":144,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569680,"/size":284,"@id":"ITypeComp_Bind_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565712,"/size":144,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569712,"/size":284,"@id":"ITypeComp_Bind_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118960,"/size":16,"@id":"ObjectStublessClient21"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101884,"/size":20,"@id":"disp_itoa"}

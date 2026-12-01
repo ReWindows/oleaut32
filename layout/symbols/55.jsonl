@@ -4,9 +4,9 @@
 {"/rva":54124,"/size":0,"/vaddr":6442505068,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
 {"/rva":49632,"/size":0,"/vaddr":6442500576,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
 {"/rva":71080,"/size":0,"/vaddr":6442522024,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
-{"/rva":496192,"/size":48,"/vaddr":6442947136,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":512800,"/size":48,"/vaddr":6442963744,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":537904,"/size":48,"/vaddr":6442988848,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":496224,"/size":48,"/vaddr":6442947168,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512832,"/size":48,"/vaddr":6442963776,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":537936,"/size":48,"/vaddr":6442988880,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":572752,"/size":80,"/vaddr":6443023696,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
 {"/rva":354272,"/size":352,"/vaddr":6442805216,"@id":"VarI8FromStr"}
 {"/rva":666288,"/size":0,"/vaddr":6443117232,"@id":"g_rgfdescElemdesc"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227072,"/size":356,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120880,"/size":16,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526672,"/size":48,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526704,"/size":48,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345400,"/size":1297,"@id":"BRECORD_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338320,"/size":64,"@id":"VarCyFix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416256,"/size":128,"@id":"VarFormatDateTime"}
