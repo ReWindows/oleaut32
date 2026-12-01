@@ -1,20 +1,20 @@
-{"/rva":638260,"/size":80,"/vaddr":6443089204,"@id":"??$_Find_lower_bound@PEAX@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@1@AEBQEAX@Z"}
+{"/rva":639076,"/size":80,"/vaddr":6443090020,"@id":"??$_Find_lower_bound@PEAX@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@1@AEBQEAX@Z"}
 {"/rva":125264,"/size":32,"/vaddr":6442576208,"@id":"?AddRef@CPTIProxImpl@@UEAAKXZ"}
-{"/rva":174688,"/size":32,"/vaddr":6442625632,"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ"}
-{"/rva":187328,"/size":112,"/vaddr":6442638272,"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"}
+{"/rva":175440,"/size":32,"/vaddr":6442626384,"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ"}
+{"/rva":188080,"/size":112,"/vaddr":6442639024,"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"}
 {"/rva":123696,"/size":16,"/vaddr":6442574640,"@id":"?GetMops@STL_TYPEINFO@@UEAAJJPEAPEAG@Z"}
-{"/rva":368432,"/size":224,"/vaddr":6442819376,"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/rva":568624,"/size":64,"/vaddr":6443019568,"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":579184,"/size":64,"/vaddr":6443030128,"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":598768,"/size":64,"/vaddr":6443049712,"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":620208,"/size":64,"/vaddr":6443071152,"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":820432,"/size":0,"/vaddr":6443271376,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
-{"/rva":719136,"/size":0,"/vaddr":6443170080,"@id":"IID_IProvideClassInfo"}
+{"/rva":369248,"/size":224,"/vaddr":6442820192,"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":569440,"/size":64,"/vaddr":6443020384,"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580000,"/size":64,"/vaddr":6443030944,"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":599584,"/size":64,"/vaddr":6443050528,"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":621024,"/size":64,"/vaddr":6443071968,"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":824544,"/size":0,"/vaddr":6443275488,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":723232,"/size":0,"/vaddr":6443174176,"@id":"IID_IProvideClassInfo"}
 {"/rva":168432,"/size":16,"/vaddr":6442619376,"@id":"IUnknown_AddRef_Proxy"}
 {"/rva":168512,"/size":16,"/vaddr":6442619456,"@id":"NdrStubForwardingFunction"}
 {"/procedure_size":142,"/rva":76808,"/size":142,"/vaddr":6442527752,"@id":"ReleaseProcessData"}
-{"/rva":457504,"/size":96,"/vaddr":6442908448,"@id":"VarDecFromDisp"}
-{"/rva":799720,"/size":0,"/vaddr":6443250664,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
-{"/rva":705136,"/size":0,"/vaddr":6443156080,"@id":"__imp__gcvt"}
-{"/procedure_size":12,"/rva":638068,"/size":12,"/vaddr":6443089012,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<void * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<void * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$1"}
-{"/procedure_size":31,"/rva":556528,"/size":31,"/vaddr":6443007472,"@id":"wil::details::lambda_call<<lambda_c1dc2a126ce71fa52c1533331d2aecb8> >::~lambda_call<<lambda_c1dc2a126ce71fa52c1533331d2aecb8> >"}
+{"/rva":458320,"/size":96,"/vaddr":6442909264,"@id":"VarDecFromDisp"}
+{"/rva":803832,"/size":0,"/vaddr":6443254776,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":709232,"/size":0,"/vaddr":6443160176,"@id":"__imp__gcvt"}
+{"/procedure_size":12,"/rva":638884,"/size":12,"/vaddr":6443089828,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<void * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<void * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/procedure_size":31,"/rva":557344,"/size":31,"/vaddr":6443008288,"@id":"wil::details::lambda_call<<lambda_c1dc2a126ce71fa52c1533331d2aecb8> >::~lambda_call<<lambda_c1dc2a126ce71fa52c1533331d2aecb8> >"}
