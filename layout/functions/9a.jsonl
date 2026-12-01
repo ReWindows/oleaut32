@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61680,"/size":108,"@id":"??1TLIBKEY@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395536,"/size":64,"@id":"??_ESTL_TYPEINFO@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523792,"/size":32,"@id":"?AddRef@CPEVProxImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538496,"/size":32,"@id":"?AddRef@CPTCompProxImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470900,"/size":140,"@id":"?DeleteAllNames@ElemInfoTable@@QEAAXPEAVCTypeLib2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429960,"/size":164,"@id":"?GetEncodedHelpContext@TYPE_DATA@@QEAAJKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131648,"/size":116,"@id":"?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202928,"/size":144,"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598464,"/size":64,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245736,"/size":68,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@AEBQEAUtagSAFEARRAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395168,"/size":64,"@id":"??_ESTL_TYPEINFO@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524144,"/size":32,"@id":"?AddRef@CPEVProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538848,"/size":32,"@id":"?AddRef@CPTCompProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470532,"/size":140,"@id":"?DeleteAllNames@ElemInfoTable@@QEAAXPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429592,"/size":164,"@id":"?GetEncodedHelpContext@TYPE_DATA@@QEAAJKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132048,"/size":116,"@id":"?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202800,"/size":144,"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598816,"/size":64,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245832,"/size":68,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@AEBQEAUtagSAFEARRAY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52512,"/size":1268,"@id":"LoadTypeLibEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64720,"/size":288,"@id":"SystemTimeToVariantTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282960,"/size":32,"@id":"VarR8FromI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569776,"/size":15,"@id":"wil::scope_exit<`CDispStubWrapper::Invoke'::`30'::<lambda_2> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283424,"/size":32,"@id":"VarR8FromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570128,"/size":15,"@id":"wil::scope_exit<`CDispStubWrapper::Invoke'::`30'::<lambda_2> >"}

@@ -7,6 +7,7 @@
 {"@id":"?UM1012@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1012@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM281@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM281@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_MSRC106852RegressionFix@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_MSRC106852RegressionFix@@@details@wil@@QEAA_NXZ"]}
 {"@id":"MakeAbsolutePath","symbol_ids":["MakeAbsolutePath"]}
 {"@id":"ObjectStublessClient20","symbol_ids":["ObjectStublessClient20"]}
 {"@id":"SysStringByteLen","symbol_ids":["SysStringByteLen"]}
