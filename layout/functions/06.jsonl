@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309872,"/size":96,"@id":"?AddConnectionPoint@GEN_CPCONTAINER@@QEAAJPEAVGEN_CONNECTIONPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446988,"/size":140,"@id":"?AllocTypeDefn@TYPE_DATA@@AEAAJIQEAW4TYPEDESCKIND@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446972,"/size":140,"@id":"?AllocTypeDefn@TYPE_DATA@@AEAAJIQEAW4TYPEDESCKIND@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331068,"/size":272,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76524,"/size":80,"@id":"?GETOADIGIT@@YAHKG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283824,"/size":320,"@id":"?GetIDsOfNames@CDispTypeInfo@@UEAAJPEAPEAGIPEAJ@Z"}
@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286704,"/size":128,"@id":"?QueryInterface@CStdDispUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310124,"/size":52,"@id":"?ReadInfoRefs@CTypeLib2@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281988,"/size":348,"@id":"?RegDeleteEntireKey@@YAJPEAUHKEY__@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411600,"/size":160,"@id":"?SetVarName@GEN_DTINFO@@UEAAJIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582912,"/size":64,"@id":"?UM266@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585792,"/size":64,"@id":"?UM307@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587136,"/size":64,"@id":"?UM326@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481344,"/size":48,"@id":"VarDateFromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411584,"/size":160,"@id":"?SetVarName@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582896,"/size":64,"@id":"?UM266@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585776,"/size":64,"@id":"?UM307@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587120,"/size":64,"@id":"?UM326@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481328,"/size":48,"@id":"VarDateFromR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315584,"/size":32,"@id":"VarI1FromUI4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305888,"/size":64,"@id":"VarUI2FromCy"}

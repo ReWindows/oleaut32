@@ -1,21 +1,21 @@
 {"/rva":273512,"/size":200,"/vaddr":6442724456,"@id":"?ConvertStringToA@@YAJPEBGPEAPEAD@Z"}
-{"/rva":458244,"/size":336,"/vaddr":6442909188,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FixBadDerefInTypelibConstData@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":460384,"/size":24,"/vaddr":6442911328,"@id":"?IsInfoDef@@YAEK@Z"}
-{"/rva":514464,"/size":192,"/vaddr":6442965408,"@id":"?QueryInterface@CStubUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":458228,"/size":336,"/vaddr":6442909172,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FixBadDerefInTypelibConstData@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":460368,"/size":24,"/vaddr":6442911312,"@id":"?IsInfoDef@@YAEK@Z"}
+{"/rva":514448,"/size":192,"/vaddr":6442965392,"@id":"?QueryInterface@CStubUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":121904,"/size":60,"/vaddr":6442572848,"@id":"?Release@FileLockBytesMemory@@UEAAKXZ"}
-{"/rva":594048,"/size":64,"/vaddr":6443044992,"@id":"?UM423@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":602432,"/size":64,"/vaddr":6443053376,"@id":"?UM541@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":603840,"/size":64,"/vaddr":6443054784,"@id":"?UM561@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":614464,"/size":64,"/vaddr":6443065408,"@id":"?UM710@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":626048,"/size":64,"/vaddr":6443076992,"@id":"?UM874@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":359228,"/size":304,"/vaddr":6442810172,"@id":"?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z"}
+{"/rva":594032,"/size":64,"/vaddr":6443044976,"@id":"?UM423@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":602416,"/size":64,"/vaddr":6443053360,"@id":"?UM541@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":603824,"/size":64,"/vaddr":6443054768,"@id":"?UM561@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":614448,"/size":64,"/vaddr":6443065392,"@id":"?UM710@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":626032,"/size":64,"/vaddr":6443076976,"@id":"?UM874@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":359212,"/size":304,"/vaddr":6442810156,"@id":"?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z"}
 {"/rva":828872,"/size":0,"/vaddr":6443279816,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":741968,"/size":0,"/vaddr":6443192912,"@id":"IID_IOleInPlaceSiteEx"}
-{"/rva":656336,"/size":80,"/vaddr":6443107280,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
+{"/rva":656320,"/size":80,"/vaddr":6443107264,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
 {"/rva":322380,"/size":0,"/vaddr":6442773324,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
 {"/rva":144496,"/size":256,"/vaddr":6442595440,"@id":"SafeArrayAllocDescriptorEx"}
-{"/rva":434620,"/size":180,"/vaddr":6442885564,"@id":"TraceTypeLibLoad"}
-{"/rva":482080,"/size":0,"/vaddr":6442933024,"@id":"VarI8FromBool"}
+{"/rva":434604,"/size":180,"/vaddr":6442885548,"@id":"TraceTypeLibLoad"}
+{"/rva":482064,"/size":0,"/vaddr":6442933008,"@id":"VarI8FromBool"}
 {"/rva":676576,"/size":0,"/vaddr":6443127520,"@id":"_IConnectionPointContainerStubVtbl"}
 {"/rva":680880,"/size":0,"/vaddr":6443131824,"@id":"_IFontEventsDispProxyVtbl"}
 {"/rva":680960,"/size":0,"/vaddr":6443131904,"@id":"_IOleParentUndoUnitProxyVtbl"}
@@ -25,4 +25,4 @@
 {"/rva":322306,"/size":18,"/vaddr":6442773250,"@id":"__imp_load_CoUnmarshalHresult"}
 {"/rva":324412,"/size":0,"/vaddr":6442775356,"@id":"__scrt_stub_for_acrt_thread_attach"}
 {"/rva":321290,"/size":0,"/vaddr":6442772234,"@id":"__stdio_common_vsscanf"}
-{"/procedure_size":12,"/rva":658313,"/size":12,"/vaddr":6443109257,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":658297,"/size":12,"/vaddr":6443109241,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$1"}
