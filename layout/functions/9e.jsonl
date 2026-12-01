@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":412476,"/size":36,"@id":"??1CDefnTypeComp@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412460,"/size":36,"@id":"??1CDefnTypeComp@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336044,"/size":200,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520464,"/size":32,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351936,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FixNonAtomicAccessInCombaseAndRpcss@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520448,"/size":32,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351920,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FixNonAtomicAccessInCombaseAndRpcss@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236128,"/size":144,"@id":"SafeArrayAllocDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309056,"/size":80,"@id":"VarUI1FromCy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258976,"/size":32,"@id":"VarUI1FromI2"}
