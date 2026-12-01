@@ -8,3 +8,4 @@
 {"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM949@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ","symbol_ids":["?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ","?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@XZ"]}
 {"@id":"__scrt_uninitialize_crt","symbol_ids":["__scrt_uninitialize_crt"]}
+{"@id":"capture_previous_context","symbol_ids":["capture_previous_context"]}
