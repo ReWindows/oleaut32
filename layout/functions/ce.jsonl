@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":558944,"/size":220,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466912,"/size":736,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267456,"/size":412,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280788,"/size":288,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254464,"/size":160,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528480,"/size":48,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41920,"/size":528,"@id":"SafeArrayPutElement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123346,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557488,"/size":220,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465440,"/size":736,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266144,"/size":412,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279476,"/size":288,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253152,"/size":160,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527024,"/size":48,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39968,"/size":528,"@id":"SafeArrayPutElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128326,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$40"}
