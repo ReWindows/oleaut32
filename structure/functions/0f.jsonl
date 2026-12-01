@@ -12,4 +12,3 @@
 {"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
 {"@id":"VarBoolFromI8","symbol_ids":["VarBoolFromI8","VarBoolFromUI8"]}
 {"@id":"VarDecMul","symbol_ids":["VarDecMul"]}
-{"@id":"ddsep","symbol_ids":["ddsep"]}

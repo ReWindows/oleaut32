@@ -1,14 +1,13 @@
-{"/rva":227032,"/size":340,"/vaddr":6442677976,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":505712,"/size":48,"/vaddr":6442956656,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520640,"/size":48,"/vaddr":6442971584,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":655168,"/size":0,"/vaddr":6443106112,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
-{"/rva":129000,"/size":0,"/vaddr":6442579944,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
-{"/rva":129000,"/size":0,"/vaddr":6442579944,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
-{"/rva":130128,"/size":16,"/vaddr":6442581072,"@id":"ObjectStublessClient3"}
-{"/rva":78576,"/size":640,"/vaddr":6442529520,"@id":"SafeArrayCreate"}
-{"/rva":570336,"/size":0,"/vaddr":6443021280,"@id":"_IPersistMemoryProxyVtbl"}
-{"/rva":606808,"/size":0,"/vaddr":6443057752,"@id":"__imp__o__ultow_s"}
-{"/rva":606840,"/size":0,"/vaddr":6443057784,"@id":"__imp__o__wmakepath_s"}
-{"/rva":126608,"/size":20,"/vaddr":6442577552,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/rva":128584,"/size":0,"/vaddr":6442579528,"@id":"_o_floor"}
-{"/procedure_size":29,"/rva":544961,"/size":29,"/vaddr":6442995905,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
+{"/rva":227784,"/size":340,"/vaddr":6442678728,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/rva":506496,"/size":48,"/vaddr":6442957440,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521424,"/size":48,"/vaddr":6442972368,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":659296,"/size":0,"/vaddr":6443110240,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
+{"/rva":129752,"/size":0,"/vaddr":6442580696,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
+{"/rva":129752,"/size":0,"/vaddr":6442580696,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
+{"/rva":130880,"/size":16,"/vaddr":6442581824,"@id":"ObjectStublessClient3"}
+{"/rva":10672,"/size":640,"/vaddr":6442461616,"@id":"SafeArrayCreate"}
+{"/rva":574432,"/size":0,"/vaddr":6443025376,"@id":"_IPersistMemoryProxyVtbl"}
+{"/rva":610904,"/size":0,"/vaddr":6443061848,"@id":"__imp__o__ultow_s"}
+{"/rva":610936,"/size":0,"/vaddr":6443061880,"@id":"__imp__o__wmakepath_s"}
+{"/rva":127360,"/size":20,"/vaddr":6442578304,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/rva":129336,"/size":0,"/vaddr":6442580280,"@id":"_o_floor"}

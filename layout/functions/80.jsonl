@@ -1,12 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":540688,"/size":176,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433744,"/size":16,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228736,"/size":160,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228896,"/size":80,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320800,"/size":112,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488192,"/size":48,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519200,"/size":48,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521936,"/size":48,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522128,"/size":48,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228120,"/size":280,"@id":"IsDispatchType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408388,"/size":801,"@id":"MonthNumOfMonthName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133072,"/size":5,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541472,"/size":176,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434464,"/size":16,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229488,"/size":160,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229648,"/size":80,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321520,"/size":112,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488976,"/size":48,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519984,"/size":48,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522720,"/size":48,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522912,"/size":48,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}

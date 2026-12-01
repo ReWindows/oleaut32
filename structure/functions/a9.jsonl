@@ -9,7 +9,7 @@
 {"@id":"?UM759@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM759@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM7@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM7@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UpdateADocString@TYPE_DATA@@QEAAJPEAVDOCSTR_MGR@@IPEAI@Z","symbol_ids":["?UpdateADocString@TYPE_DATA@@QEAAJPEAVDOCSTR_MGR@@IPEAI@Z"]}
-{"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z","symbol_ids":["?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z","CTypeLib2::VariantFromConstData"]}
+{"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z","symbol_ids":["?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z"]}
 {"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z","symbol_ids":["?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"]}
 {"@id":"DllRegisterServer","symbol_ids":["DllRegisterServer"]}
 {"@id":"SysReleaseString","symbol_ids":["SysReleaseString"]}

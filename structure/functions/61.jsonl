@@ -13,4 +13,3 @@
 {"@id":"AllocInvokeArgs","symbol_ids":["AllocInvokeArgs"]}
 {"@id":"UnivQueryInterface","symbol_ids":["UnivQueryInterface"]}
 {"@id":"_initialize_onexit_table","symbol_ids":["_initialize_onexit_table","_o__initialize_onexit_table"]}
-{"@id":"`dllmain_crt_process_detach'::`1'::fin$0","symbol_ids":["`dllmain_crt_process_detach'::`1'::fin$0"]}

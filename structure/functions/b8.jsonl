@@ -1,7 +1,7 @@
-{"@id":"??$Read@_K@SafeBuffer@@QEAA_KXZ","symbol_ids":["??$Read@_K@SafeBuffer@@QEAA_KXZ","SafeBuffer::Read<unsigned __int64>"]}
+{"@id":"??$Read@_K@SafeBuffer@@QEAA_KXZ","symbol_ids":["??$Read@_K@SafeBuffer@@QEAA_KXZ"]}
 {"@id":"??_EDYN_BINDNAME_TABLE@@UEAAPEAXI@Z","symbol_ids":["??_EDYN_BINDNAME_TABLE@@UEAAPEAXI@Z","??_GDYN_BINDNAME_TABLE@@UEAAPEAXI@Z"]}
 {"@id":"?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z","symbol_ids":["?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z","?DebugServerRelease@CStubEnumVARIANT@@UEAAXPEAX@Z","?DebugServerRelease@CStubSupportErrorInfo@@UEAAXPEAX@Z","?DebugServerRelease@CStubTypeComp@@UEAAXPEAX@Z","?DebugServerRelease@CStubTypeInfo@@UEAAXPEAX@Z","?DebugServerRelease@CStubTypeLib@@UEAAXPEAX@Z","?DebugServerRelease@CStubUniv@@UEAAXPEAX@Z","?PrepareForDestruction@GEN_DTINFO@@UEAAXXZ","?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ","?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z","?ReleaseTypeAttr@STL_TYPEINFO@@UEAAXPEAUtagTYPEATTR@@@Z","?ReleaseVarDesc@CDispTypeInfo@@UEAAXPEAUtagVARDESC@@@Z","?ReleaseVarDesc@STL_TYPEINFO@@UEAAXPEAUtagVARDESC@@@Z","?__empty_global_delete@@YAXPEAX_K@Z","?__global_delete@@YAXPEAX_K@Z","CLEANLOCALSTORAGE_UserFree","_guard_check_icall_nop"]}
-{"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","wil::details::GetModuleInformation"]}
+{"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"?HlnamOfStrW@NAMMGR@@QEAAJPEBGPEAIHPEAHHH@Z","symbol_ids":["?HlnamOfStrW@NAMMGR@@QEAAJPEBGPEAIHPEAHHH@Z"]}
 {"@id":"?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z","symbol_ids":["?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z"]}
 {"@id":"?RaiseShieldException@SafeBuffer@@QEAAXKPEBDZZ","symbol_ids":["?RaiseShieldException@SafeBuffer@@QEAAXKPEBDZZ"]}

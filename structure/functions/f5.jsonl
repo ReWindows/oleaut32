@@ -4,7 +4,7 @@
 {"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ","symbol_ids":["?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"]}
 {"@id":"?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEAG1HK@Z","symbol_ids":["?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEAG1HK@Z"]}
 {"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ","symbol_ids":["?GetLibStatistics@CStubTypeLib@@QEAAJXZ"]}
-{"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z","CTypeLib2::GetTypeInfoOfInfoRef"]}
+{"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"]}
 {"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z","symbol_ids":["?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"]}
 {"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM344@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM882@@YAJPEAVCProxUniv@@ZZ"]}
@@ -14,5 +14,3 @@
 {"@id":"ObjectStublessClient6","symbol_ids":["ObjectStublessClient6"]}
 {"@id":"VarI2FromBool","symbol_ids":["VarI2FromBool","VarUI2FromBool"]}
 {"@id":"VarUI2FromI1","symbol_ids":["VarUI2FromI1"]}
-{"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''","symbol_ids":["`dynamic initializer for 'SafeArrayDataRefCounts''"]}
-{"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}

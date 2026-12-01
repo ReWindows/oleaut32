@@ -12,4 +12,3 @@
 {"@id":"SafeArrayCreateVector","symbol_ids":["SafeArrayCreateVector"]}
 {"@id":"SafeArrayDestroyData","symbol_ids":["SafeArrayDestroyData","Thunk_SafeArrayDestroyData"]}
 {"@id":"VarUI1FromDec","symbol_ids":["VarUI1FromDec"]}
-{"@id":"__scrt_uninitialize_thread_safe_statics","symbol_ids":["__scrt_uninitialize_thread_safe_statics"]}
