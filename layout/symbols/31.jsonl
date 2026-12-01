@@ -1,12 +1,12 @@
 {"/rva":680200,"/size":0,"/vaddr":6443131144,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserE@"}
-{"/rva":513632,"/size":64,"/vaddr":6442964576,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":324992,"/size":144,"/vaddr":6442775936,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
-{"/rva":525488,"/size":64,"/vaddr":6442976432,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":564208,"/size":64,"/vaddr":6443015152,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":578864,"/size":64,"/vaddr":6443029808,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":513584,"/size":64,"/vaddr":6442964528,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":324912,"/size":144,"/vaddr":6442775856,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":525440,"/size":64,"/vaddr":6442976384,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":564160,"/size":64,"/vaddr":6443015104,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":578816,"/size":64,"/vaddr":6443029760,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":774336,"/size":0,"/vaddr":6443225280,"@id":"HotPatchSpareGlobal6"}
-{"/rva":106996,"/size":60,"/vaddr":6442557940,"@id":"OaDeleteCriticalSection"}
-{"/rva":609760,"/size":528,"/vaddr":6443060704,"@id":"VariantCopy"}
+{"/rva":104612,"/size":60,"/vaddr":6442555556,"@id":"OaDeleteCriticalSection"}
+{"/rva":609712,"/size":528,"/vaddr":6443060656,"@id":"VariantCopy"}
 {"/rva":630048,"/size":0,"/vaddr":6443080992,"@id":"_IPersistStreamInitProxyVtbl"}
 {"/rva":630144,"/size":0,"/vaddr":6443081088,"@id":"_IPictureProxyVtbl"}
-{"/procedure_size":12,"/rva":594396,"/size":12,"/vaddr":6443045340,"@id":"`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":594348,"/size":12,"/vaddr":6443045292,"@id":"`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$4"}
