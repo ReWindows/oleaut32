@@ -1,14 +1,14 @@
-{"/rva":115232,"/size":16,"/vaddr":6442566176,"@id":"?QueryInterface@CRecordInfo@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":488192,"/size":48,"/vaddr":6442939136,"@id":"?UM112@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":497312,"/size":48,"/vaddr":6442948256,"@id":"?UM285@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":498800,"/size":48,"/vaddr":6442949744,"@id":"?UM313@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":526784,"/size":48,"/vaddr":6442977728,"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":120224,"/size":16,"/vaddr":6442571168,"@id":"?QueryInterface@CRecordInfo@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":489296,"/size":48,"/vaddr":6442940240,"@id":"?UM112@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":498416,"/size":48,"/vaddr":6442949360,"@id":"?UM285@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499904,"/size":48,"/vaddr":6442950848,"@id":"?UM313@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527888,"/size":48,"/vaddr":6442978832,"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":643176,"/size":0,"/vaddr":6443094120,"@id":"IID_IRpcChannelBuffer"}
-{"/rva":113592,"/size":0,"/vaddr":6442564536,"@id":"__acrt_thread_detach"}
+{"/rva":118456,"/size":0,"/vaddr":6442569400,"@id":"__acrt_thread_detach"}
 {"/rva":774208,"/size":0,"/vaddr":6443225152,"@id":"__imp_GetActiveObjectExt"}
-{"/rva":617904,"/size":0,"/vaddr":6443068848,"@id":"__imp_RpcRaiseException"}
+{"/rva":617808,"/size":0,"/vaddr":6443068752,"@id":"__imp_RpcRaiseException"}
 {"/rva":774392,"/size":0,"/vaddr":6443225336,"@id":"__imp_STGMEDIUM_UserSizeExt"}
-{"/procedure_size":24,"/rva":115932,"/size":24,"/vaddr":6442566876,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
-{"/procedure_size":29,"/rva":550825,"/size":29,"/vaddr":6443001769,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"}
-{"/procedure_size":27,"/rva":551226,"/size":27,"/vaddr":6443002170,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$16"}
-{"/procedure_size":26,"/rva":432764,"/size":26,"/vaddr":6442883708,"@id":"`TryInvokeCall'::`1'::fin$0"}
+{"/procedure_size":24,"/rva":120924,"/size":24,"/vaddr":6442571868,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/procedure_size":29,"/rva":551929,"/size":29,"/vaddr":6443002873,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"}
+{"/procedure_size":27,"/rva":552330,"/size":27,"/vaddr":6443003274,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$16"}
+{"/procedure_size":26,"/rva":433820,"/size":26,"/vaddr":6442884764,"@id":"`TryInvokeCall'::`1'::fin$0"}
