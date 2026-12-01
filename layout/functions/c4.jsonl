@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":304976,"/size":176,"@id":"?GetImplTypeCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242612,"/size":176,"@id":"?GetTypeInfoOfTypeId@@YAJPEAGPEAPEAUITypeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361040,"/size":96,"@id":"?QueryInterface@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490960,"/size":48,"@id":"?UM1020@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492016,"/size":48,"@id":"?UM119@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522832,"/size":48,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537520,"/size":48,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567088,"/size":48,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490976,"/size":48,"@id":"?UM1020@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492032,"/size":48,"@id":"?UM119@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522848,"/size":48,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537536,"/size":48,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567056,"/size":48,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116656,"/size":16,"@id":"NdrProxyForwardingFunction4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391424,"/size":48,"@id":"SafeArrayGetIID"}

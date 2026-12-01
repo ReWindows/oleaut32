@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248064,"/size":56,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248156,"/size":136,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185024,"/size":144,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533152,"/size":48,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565056,"/size":128,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533168,"/size":48,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565024,"/size":128,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91636,"/size":376,"@id":"OpenClassesRootKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337968,"/size":80,"@id":"VarR4CmpR8"}
