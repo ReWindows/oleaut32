@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":253720,"/size":176,"@id":"?CompareHimptypes@@YAJQEAVTYPE_DATA@@I0IPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263796,"/size":128,"@id":"?GenerateSortKey@NAMMGR@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642320,"/size":32,"@id":"?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512992,"/size":64,"@id":"?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124944,"/size":32,"@id":"?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505904,"/size":224,"@id":"?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428320,"/size":144,"@id":"?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239048,"/size":52,"@id":"?SetLibId@GenericTypeLibOLE@@QEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562208,"/size":64,"@id":"?UM130@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567200,"/size":64,"@id":"?UM201@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619424,"/size":64,"@id":"?UM938@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621856,"/size":64,"@id":"?UM972@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164352,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117892,"/size":92,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418160,"/size":96,"@id":"VarBstrFromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420784,"/size":32,"@id":"VarI2FromUI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5216,"/size":72,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254488,"/size":176,"@id":"?CompareHimptypes@@YAJQEAVTYPE_DATA@@I0IPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264564,"/size":128,"@id":"?GenerateSortKey@NAMMGR@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643104,"/size":32,"@id":"?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513776,"/size":64,"@id":"?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125712,"/size":32,"@id":"?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506688,"/size":224,"@id":"?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428528,"/size":144,"@id":"?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239816,"/size":52,"@id":"?SetLibId@GenericTypeLibOLE@@QEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562992,"/size":64,"@id":"?UM130@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567984,"/size":64,"@id":"?UM201@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620208,"/size":64,"@id":"?UM938@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622640,"/size":64,"@id":"?UM972@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165120,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11992,"/size":92,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418368,"/size":96,"@id":"VarBstrFromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420992,"/size":32,"@id":"VarI2FromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":72,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

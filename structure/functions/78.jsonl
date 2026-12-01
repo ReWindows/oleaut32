@@ -1,6 +1,7 @@
 {"@id":"??$_Find_lower_bound@PEAG@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@1@AEBQEAG@Z","symbol_ids":["??$_Find_lower_bound@PEAG@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@@1@AEBQEAG@Z"]}
 {"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","symbol_ids":["??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z","??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"]}
 {"@id":"?ConvertStringAlloc@@YAJKPEAPEAX@Z","symbol_ids":["?ConvertStringAlloc@@YAJKPEAPEAX@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ITypeInfo_CreateInstance_Telemetry@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ITypeInfo_CreateInstance_Telemetry@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetDocumentation@CTypeLib2@@UEAAJHPEAPEAG0PEAK0@Z","symbol_ids":["?GetDocumentation@CTypeLib2@@UEAAJHPEAPEAG0PEAK0@Z","CTypeLib2::GetDocumentation"]}
 {"@id":"?RecordClear@CRecordInfo@@UEAAJPEAX@Z","symbol_ids":["?RecordClear@CRecordInfo@@UEAAJPEAX@Z"]}
 {"@id":"?SetHelpFileName@CTypeLib2@@UEAAJPEAG@Z","symbol_ids":["?SetHelpFileName@CTypeLib2@@UEAAJPEAG@Z"]}

@@ -15,3 +15,4 @@
 {"@id":"RevokeActiveObject","symbol_ids":["RevokeActiveObject"]}
 {"@id":"VarUI4FromBool","symbol_ids":["VarUI4FromBool"]}
 {"@id":"__imp_load_CoUnmarshalInterface","symbol_ids":["__imp_load_CoUnmarshalInterface"]}
+{"@id":"_tlgWriteTransfer_EventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EventWriteTransfer"]}

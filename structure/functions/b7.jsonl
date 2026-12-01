@@ -1,6 +1,7 @@
 {"@id":"?FIsLCID@@YAHPEBG@Z","symbol_ids":["?FIsLCID@@YAHPEBG@Z"]}
 {"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z","symbol_ids":["?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"]}
 {"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z","symbol_ids":["?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"]}
+{"@id":"?InternalRelease@?$ComPtr@UICallLocalityInfo@@@WRL@Microsoft@@IEAAKXZ","symbol_ids":["?InternalRelease@?$ComPtr@UICallLocalityInfo@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UITypeInfo@@@WRL@Microsoft@@IEAAKXZ","?InternalRelease@?$ComPtr@UITypeLibCatalogInternal@@@WRL@Microsoft@@IEAAKXZ"]}
 {"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z","symbol_ids":["?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"]}
 {"@id":"?UM180@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM180@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM184@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM184@@YAJPEAVCProxUniv@@ZZ"]}
