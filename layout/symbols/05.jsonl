@@ -1,12 +1,12 @@
 {"/rva":437276,"/size":236,"/vaddr":6442888220,"@id":"?GetSizeAlignmentOfHtdefnNonUdt@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
 {"/rva":355996,"/size":72,"/vaddr":6442806940,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":572800,"/size":64,"/vaddr":6443023744,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":604864,"/size":64,"/vaddr":6443055808,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":571488,"/size":64,"/vaddr":6443022432,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":603552,"/size":64,"/vaddr":6443054496,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":361548,"/size":48,"/vaddr":6442812492,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":361676,"/size":308,"/vaddr":6442812620,"@id":"?VerifyTrust@@YAJPEAULoadInfo@@@Z"}
-{"/rva":514384,"/size":356,"/vaddr":6442965328,"@id":"DllMain"}
+{"/rva":513072,"/size":356,"/vaddr":6442964016,"@id":"DllMain"}
 {"/rva":221744,"/size":336,"/vaddr":6442672688,"@id":"VarBstrFromI4"}
 {"/rva":708912,"/size":0,"/vaddr":6443159856,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":709680,"/size":0,"/vaddr":6443160624,"@id":"__imp_Wow64SetThreadDefaultGuestMachine"}
-{"/rva":765560,"/size":0,"/vaddr":6443216504,"@id":"__real@41f0000000000000"}
+{"/rva":765544,"/size":0,"/vaddr":6443216488,"@id":"__real@41f0000000000000"}
 {"/rva":366948,"/size":140,"/vaddr":6442817892,"@id":"wil_details_NtUpdateWnfStateData"}

@@ -1,5 +1,5 @@
 {"/rva":346328,"/size":68,"/vaddr":6442797272,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":642160,"/size":64,"/vaddr":6443093104,"@id":"??1CStreamOnBuffer@@QEAA@XZ"}
+{"/rva":640848,"/size":64,"/vaddr":6443091792,"@id":"??1CStreamOnBuffer@@QEAA@XZ"}
 {"/rva":681328,"/size":0,"/vaddr":6443132272,"@id":"??_7CStubEnumVARIANT@@6B@"}
 {"/rva":211092,"/size":268,"/vaddr":6442662036,"@id":"?AllocInvokeArgs@CDispTypeInfo@@AEAAJIPEAPEAUtagINVOKEARGS@@@Z"}
 {"/rva":458080,"/size":48,"/vaddr":6442909024,"@id":"?GetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
@@ -8,13 +8,13 @@
 {"/rva":375872,"/size":0,"/vaddr":6442826816,"@id":"?QueryInterface@FileLockBytes@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":388008,"/size":340,"/vaddr":6442838952,"@id":"?Read@DOCSTR_MGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":369668,"/size":320,"/vaddr":6442820612,"@id":"?SplitGuidLibId@@YAJPEAGPEAPEAG100PEAK11@Z"}
-{"/rva":532928,"/size":364,"/vaddr":6442983872,"@id":"?TypedescWrite@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
-{"/rva":589184,"/size":64,"/vaddr":6443040128,"@id":"?UM421@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":598848,"/size":64,"/vaddr":6443049792,"@id":"?UM558@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531616,"/size":364,"/vaddr":6442982560,"@id":"?TypedescWrite@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":587872,"/size":64,"/vaddr":6443038816,"@id":"?UM421@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":597536,"/size":64,"/vaddr":6443048480,"@id":"?UM558@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":417924,"/size":180,"/vaddr":6442868868,"@id":"?Write@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":207184,"/size":112,"/vaddr":6442658128,"@id":"SafeArrayGetUBound"}
-{"/rva":801800,"/size":0,"/vaddr":6443252744,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":801752,"/size":0,"/vaddr":6443252696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":708848,"/size":0,"/vaddr":6443159792,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":710816,"/size":0,"/vaddr":6443161760,"@id":"__imp_NtQueryInformationProcess"}
 {"/rva":710080,"/size":0,"/vaddr":6443161024,"@id":"__imp___std_exception_destroy"}
-{"/procedure_size":32,"/rva":650603,"/size":32,"/vaddr":6443101547,"@id":"`ATL::CCritSecLock::Lock'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":649291,"/size":32,"/vaddr":6443100235,"@id":"`ATL::CCritSecLock::Lock'::`1'::filt$0"}

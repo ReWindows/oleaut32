@@ -1,15 +1,15 @@
-{"/rva":515008,"/size":32,"/vaddr":6442965952,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
-{"/rva":541744,"/size":496,"/vaddr":6442992688,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
+{"/rva":513696,"/size":32,"/vaddr":6442964640,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
+{"/rva":540432,"/size":496,"/vaddr":6442991376,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
 {"/rva":357408,"/size":56,"/vaddr":6442808352,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
 {"/rva":314640,"/size":24,"/vaddr":6442765584,"@id":"?Release@CStdDisp@@UEAAKXZ"}
 {"/rva":406000,"/size":240,"/vaddr":6442856944,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
-{"/rva":570048,"/size":64,"/vaddr":6443020992,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":594432,"/size":64,"/vaddr":6443045376,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":625536,"/size":64,"/vaddr":6443076480,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":568736,"/size":64,"/vaddr":6443019680,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":593120,"/size":64,"/vaddr":6443044064,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":624224,"/size":64,"/vaddr":6443075168,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":282512,"/size":212,"/vaddr":6442733456,"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"}
 {"/rva":748600,"/size":0,"/vaddr":6443199544,"@id":"CLSID_GenericTypeLibOLE"}
 {"/rva":56256,"/size":112,"/vaddr":6442507200,"@id":"IsDBCS"}
-{"/rva":498320,"/size":144,"/vaddr":6442949264,"@id":"OleLoadPictureFileEx"}
+{"/rva":497008,"/size":144,"/vaddr":6442947952,"@id":"OleLoadPictureFileEx"}
 {"/rva":665536,"/size":0,"/vaddr":6443116480,"@id":"__IErrorLogStubVtbl"}
 {"/rva":710560,"/size":0,"/vaddr":6443161504,"@id":"__imp_ObjectStublessClient7"}
-{"/procedure_size":12,"/rva":650960,"/size":12,"/vaddr":6443101904,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":649648,"/size":12,"/vaddr":6443100592,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}

@@ -4,13 +4,13 @@
 {"/rva":328640,"/size":16,"/vaddr":6442779584,"@id":"?AddRef@GenericTypeLibOLE@@W7EAAKXZ"}
 {"/rva":272724,"/size":252,"/vaddr":6442723668,"@id":"?DpMul@@YAXAEAUDBLPREC@@0@Z"}
 {"/rva":406416,"/size":64,"/vaddr":6442857360,"@id":"?SetGuid@GEN_DTINFO@@UEAAJAEBU_GUID@@@Z"}
-{"/rva":574144,"/size":64,"/vaddr":6443025088,"@id":"?UM209@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":588352,"/size":64,"/vaddr":6443039296,"@id":"?UM40@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":609536,"/size":64,"/vaddr":6443060480,"@id":"?UM708@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":613440,"/size":64,"/vaddr":6443064384,"@id":"?UM763@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":620864,"/size":64,"/vaddr":6443071808,"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":572832,"/size":64,"/vaddr":6443023776,"@id":"?UM209@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":587040,"/size":64,"/vaddr":6443037984,"@id":"?UM40@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":608224,"/size":64,"/vaddr":6443059168,"@id":"?UM708@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":612128,"/size":64,"/vaddr":6443063072,"@id":"?UM763@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":619552,"/size":64,"/vaddr":6443070496,"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":309760,"/size":480,"/vaddr":6442760704,"@id":"?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":638360,"/size":676,"/vaddr":6443089304,"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/rva":637048,"/size":676,"/vaddr":6443087992,"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
 {"/rva":742208,"/size":0,"/vaddr":6443193152,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/procedure_size":192,"/rva":255536,"/size":192,"/vaddr":6442706480,"@id":"RegisterInterface"}
 {"/rva":309440,"/size":132,"/vaddr":6442760384,"@id":"VarI4FromCy"}
@@ -20,4 +20,4 @@
 {"/rva":710112,"/size":0,"/vaddr":6443161056,"@id":"__imp__cexit"}
 {"/rva":326141,"/size":18,"/vaddr":6442777085,"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary"}
 {"/rva":860280,"/size":0,"/vaddr":6443311224,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":789192,"/size":0,"/vaddr":6443240136,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":789152,"/size":0,"/vaddr":6443240096,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}
