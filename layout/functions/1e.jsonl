@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":492064,"/size":64,"@id":"?Disconnect@CPDProxImpl@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498488,"/size":148,"@id":"?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493888,"/size":64,"@id":"?Disconnect@CPDProxImpl@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500312,"/size":148,"@id":"?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83136,"/size":83,"@id":"?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553280,"/size":64,"@id":"?UM212@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556416,"/size":64,"@id":"?UM257@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567680,"/size":64,"@id":"?UM416@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599360,"/size":64,"@id":"?UM862@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272496,"/size":272,"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626148,"/size":712,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404064,"/size":64,"@id":"CLEANLOCALSTORAGE_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555104,"/size":64,"@id":"?UM212@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558240,"/size":64,"@id":"?UM257@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569504,"/size":64,"@id":"?UM416@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601184,"/size":64,"@id":"?UM862@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274320,"/size":272,"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628340,"/size":712,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405888,"/size":64,"@id":"CLEANLOCALSTORAGE_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65120,"/size":140,"@id":"MemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137424,"/size":16,"@id":"NdrProxyForwardingFunction6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137472,"/size":16,"@id":"NdrProxyForwardingFunction6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11488,"/size":144,"@id":"VarR4FromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374208,"/size":2328,"@id":"VarSub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136583,"/size":18,"@id":"__imp_load_OleIconToCursorExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132576,"/size":88,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623530,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$25"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141300,"/size":348,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376032,"/size":2328,"@id":"VarSub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136631,"/size":18,"@id":"__imp_load_OleIconToCursorExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132624,"/size":88,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625722,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141944,"/size":348,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
