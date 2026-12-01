@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 4238246103U || rva >= image_size) return nullptr;
+if (live_timestamp != 1814092376U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "38749211e14d16d90a20f38db8f171df057f2d147b9721f682b7c35e885e71e0"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1260698f1168f6d30deeac17ffa2fdaca17f5d949dbbcb2be949ebcb1275d4ec"; }
 
 // RVA 0x139C; ?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_unsigned_short____Get(void* self, void* p0) {
