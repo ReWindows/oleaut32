@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":278000,"/size":24,"@id":"?AddRef@DYN_TYPEMEMBERS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463784,"/size":252,"@id":"?CreateInstance@CStubTypeInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444208,"/size":336,"@id":"?GetTypeFlags@CPTITypeInfoImpl@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463832,"/size":252,"@id":"?CreateInstance@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444144,"/size":336,"@id":"?GetTypeFlags@CPTITypeInfoImpl@@UEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261240,"/size":52,"@id":"?IndexFirstOfHlnam@DYN_BINDNAME_TABLE@@QEBAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94832,"/size":29,"@id":"?IsDBCS@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139024,"/size":16,"@id":"?QueryInterface@CRecordInfo@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198672,"/size":240,"@id":"?SetHelpFileName@GenericTypeLibOLE@@UEAAJPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232432,"/size":224,"@id":"?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4_HCODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223712,"/size":224,"@id":"?Trim@BLK_MGR@@AEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498832,"/size":48,"@id":"?UM431@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508048,"/size":48,"@id":"?UM604@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512368,"/size":48,"@id":"?UM686@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498800,"/size":48,"@id":"?UM431@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508016,"/size":48,"@id":"?UM604@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512336,"/size":48,"@id":"?UM686@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218420,"/size":104,"@id":"?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559600,"/size":80,"@id":"ITypeLib_ReleaseTLibAttr_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134736,"/size":12,"@id":"SetErrorInfo"}

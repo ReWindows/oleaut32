@@ -3,8 +3,8 @@
 {"/rva":300444,"/size":520,"/vaddr":6442751388,"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ"}
 {"/rva":115224,"/size":0,"/vaddr":6442566168,"@id":"?Realloc@HEAP@@QEAAJK@Z"}
 {"/rva":131776,"/size":0,"/vaddr":6442582720,"@id":"?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z"}
-{"/rva":488464,"/size":48,"/vaddr":6442939408,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511936,"/size":48,"/vaddr":6442962880,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":488432,"/size":48,"/vaddr":6442939376,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511904,"/size":48,"/vaddr":6442962848,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":200116,"/size":1548,"/vaddr":6442651060,"@id":"?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
 {"/rva":625240,"/size":0,"/vaddr":6443076184,"@id":"CLSID_PSDispatch"}
 {"/rva":82992,"/size":48,"/vaddr":6442533936,"@id":"SafeArraySetIID"}

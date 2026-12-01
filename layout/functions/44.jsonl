@@ -8,15 +8,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":245052,"/size":88,"@id":"?IsFunkyDispinterface@@YAJPEAVGEN_DTINFO@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272048,"/size":64,"@id":"?IsSub@FUNC_DEFN@@QEBAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419032,"/size":680,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458336,"/size":16,"@id":"?Release@CPSupErrProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458304,"/size":16,"@id":"?Release@CPSupErrProxImpl@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317152,"/size":208,"@id":"?SetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485632,"/size":48,"@id":"?UM182@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493312,"/size":48,"@id":"?UM328@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509440,"/size":48,"@id":"?UM630@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526816,"/size":48,"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485600,"/size":48,"@id":"?UM182@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493280,"/size":48,"@id":"?UM328@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509408,"/size":48,"@id":"?UM630@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526784,"/size":48,"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94416,"/size":160,"@id":"LHashValOfNameSys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90560,"/size":416,"@id":"VARIANT_UserMarshal64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357280,"/size":16,"@id":"VarBstrFromUI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358064,"/size":48,"@id":"VarDateFromR4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343088,"/size":448,"@id":"VarIdiv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545478,"/size":12,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545446,"/size":12,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"}

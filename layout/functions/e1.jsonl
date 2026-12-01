@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":230944,"/size":360,"@id":"?ParseString@DOCSTR_MGR@@AEAAJPEBDPEAPEAPEADPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138752,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415224,"/size":272,"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482320,"/size":48,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507616,"/size":48,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482288,"/size":48,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507584,"/size":48,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390096,"/size":368,"@id":"GetRecordInfoFromGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551680,"/size":96,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556480,"/size":284,"@id":"ITypeComp_Bind_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551648,"/size":96,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556448,"/size":284,"@id":"ITypeComp_Bind_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137088,"/size":16,"@id":"ObjectStublessClient21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546994,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546962,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$11"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105644,"/size":20,"@id":"disp_itoa"}

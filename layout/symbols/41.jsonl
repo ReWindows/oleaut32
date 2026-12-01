@@ -5,8 +5,8 @@
 {"/rva":257616,"/size":56,"/vaddr":6442708560,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
 {"/rva":257708,"/size":136,"/vaddr":6442708652,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
 {"/rva":197408,"/size":144,"/vaddr":6442648352,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
-{"/rva":523408,"/size":48,"/vaddr":6442974352,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":551616,"/size":64,"/vaddr":6443002560,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
+{"/rva":523376,"/size":48,"/vaddr":6442974320,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":551584,"/size":64,"/vaddr":6443002528,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
 {"/rva":134760,"/size":0,"/vaddr":6442585704,"@id":"IsHPALETTE_UserMarshalExtPresent"}
 {"/rva":134760,"/size":0,"/vaddr":6442585704,"@id":"IsMonikerLoadTypeLibPresent"}
 {"/rva":92864,"/size":460,"/vaddr":6442543808,"@id":"OpenClassesRootKeyExW"}
@@ -15,6 +15,6 @@
 {"/rva":614512,"/size":0,"/vaddr":6443065456,"@id":"__imp_RegSetValueExA"}
 {"/rva":669504,"/size":0,"/vaddr":6443120448,"@id":"__rtc_izz"}
 {"/rva":718624,"/size":0,"/vaddr":6443169568,"@id":"__security_cookie_complement"}
-{"/procedure_size":7,"/rva":547043,"/size":7,"/vaddr":6442997987,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}
+{"/procedure_size":7,"/rva":547011,"/size":7,"/vaddr":6442997955,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}
 {"/rva":613216,"/size":0,"/vaddr":6443064160,"@id":"g_rgfdescTypeattr"}
 {"/rva":612848,"/size":0,"/vaddr":6443063792,"@id":"g_rgfdescVardesc"}

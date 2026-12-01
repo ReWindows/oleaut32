@@ -1,6 +1,6 @@
 {"/rva":280844,"/size":208,"/vaddr":6442731788,"@id":"?GetSizeAlignmentOfHtdefnNonUdt@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
-{"/rva":486016,"/size":48,"/vaddr":6442936960,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":510064,"/size":48,"/vaddr":6442961008,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":485984,"/size":48,"/vaddr":6442936928,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":510032,"/size":48,"/vaddr":6442960976,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":428936,"/size":272,"/vaddr":6442879880,"@id":"DllMain"}
 {"/rva":92384,"/size":160,"/vaddr":6442543328,"@id":"VarBstrFromI4"}
 {"/rva":614232,"/size":0,"/vaddr":6443065176,"@id":"__imp_IsDBCSLeadByte"}

@@ -5,9 +5,9 @@
 {"/rva":317568,"/size":192,"/vaddr":6442768512,"@id":"?SetVarHelpContext@CTypeInfo2@@UEAAJIK@Z"}
 {"/rva":273292,"/size":180,"/vaddr":6442724236,"@id":"?SetVarName@TYPE_DATA@@QEAAJIPEAD@Z"}
 {"/rva":395676,"/size":128,"/vaddr":6442846620,"@id":"?SysFreeStringImpl@@YAXPEAG@Z"}
-{"/rva":489808,"/size":48,"/vaddr":6442940752,"@id":"?UM261@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500320,"/size":48,"/vaddr":6442951264,"@id":"?UM45@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518608,"/size":48,"/vaddr":6442969552,"@id":"?UM802@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":489776,"/size":48,"/vaddr":6442940720,"@id":"?UM261@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500288,"/size":48,"/vaddr":6442951232,"@id":"?UM45@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518576,"/size":48,"/vaddr":6442969520,"@id":"?UM802@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":725248,"/size":0,"/vaddr":6443176192,"@id":"?g_fDebNoCache@@3HA"}
 {"/rva":636728,"/size":0,"/vaddr":6443087672,"@id":"GUID_NULL"}
 {"/procedure_size":74,"/rva":22848,"/size":74,"/vaddr":6442473792,"@id":"GetRealClassFactory"}
@@ -19,4 +19,4 @@
 {"/rva":8512,"/size":96,"/vaddr":6442459456,"@id":"VarUI4FromDec"}
 {"/rva":572112,"/size":0,"/vaddr":6443023056,"@id":"_ITypeInfoProxyVtbl"}
 {"/rva":131912,"/size":28,"/vaddr":6442582856,"@id":"__scrt_dllmain_before_initialize_c"}
-{"/procedure_size":7,"/rva":542423,"/size":7,"/vaddr":6442993367,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$14"}
+{"/procedure_size":7,"/rva":542391,"/size":7,"/vaddr":6442993335,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$14"}

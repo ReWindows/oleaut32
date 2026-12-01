@@ -1,10 +1,10 @@
 {"/rva":657528,"/size":0,"/vaddr":6443108472,"@id":"??_C@_1BA@KFOBIOMM@?$AAT?$AAY?$AAP?$AAE?$AAL?$AAI?$AAB?$AA?$AA@"}
-{"/rva":458560,"/size":0,"/vaddr":6442909504,"@id":"?CountRefs@CStubTypeComp@@UEAAKXZ"}
+{"/rva":458528,"/size":0,"/vaddr":6442909472,"@id":"?CountRefs@CStubTypeComp@@UEAAKXZ"}
 {"/rva":248384,"/size":112,"/vaddr":6442699328,"@id":"?SetFuncHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
-{"/rva":481456,"/size":48,"/vaddr":6442932400,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":503872,"/size":48,"/vaddr":6442954816,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":521200,"/size":48,"/vaddr":6442972144,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524608,"/size":48,"/vaddr":6442975552,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":481424,"/size":48,"/vaddr":6442932368,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503840,"/size":48,"/vaddr":6442954784,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521168,"/size":48,"/vaddr":6442972112,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":524576,"/size":48,"/vaddr":6442975520,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":249872,"/size":192,"/vaddr":6442700816,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
 {"/procedure_size":102,"/rva":110732,"/size":102,"/vaddr":6442561676,"@id":"CTypeLib2::LookupGuidEntry"}
 {"/rva":700614,"/size":0,"/vaddr":6443151558,"@id":"HWND_UserUnmarshal64"}
@@ -17,5 +17,5 @@
 {"/rva":211552,"/size":256,"/vaddr":6442662496,"@id":"QueryPathOfRegTypeLib"}
 {"/rva":8240,"/size":172,"/vaddr":6442459184,"@id":"VarBstrFromR4"}
 {"/rva":614448,"/size":0,"/vaddr":6443065392,"@id":"__imp_GetCurrentThread"}
-{"/procedure_size":7,"/rva":546924,"/size":7,"/vaddr":6442997868,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$1"}
+{"/procedure_size":7,"/rva":546892,"/size":7,"/vaddr":6442997836,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$1"}
 {"/rva":611760,"/size":0,"/vaddr":6443062704,"@id":"g_rgszPolishMonth2"}

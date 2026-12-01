@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":252588,"/size":48,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496288,"/size":48,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524272,"/size":48,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525088,"/size":48,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496256,"/size":48,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524240,"/size":48,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525056,"/size":48,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351320,"/size":372,"@id":"BRECORD_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136752,"/size":16,"@id":"ObjectStublessClient15"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355808,"/size":32,"@id":"VarBoolFromI2"}

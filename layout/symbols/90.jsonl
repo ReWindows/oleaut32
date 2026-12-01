@@ -1,11 +1,11 @@
 {"/rva":138240,"/size":0,"/vaddr":6442589184,"@id":"?AddRef@GEN_CPCONTAINER@@UEAAKXZ"}
 {"/rva":319760,"/size":380,"/vaddr":6442770704,"@id":"?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z"}
-{"/rva":435184,"/size":16,"/vaddr":6442886128,"@id":"?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":435248,"/size":16,"/vaddr":6442886192,"@id":"?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":384320,"/size":448,"/vaddr":6442835264,"@id":"?Release@CRecordInfo@@UEAAKXZ"}
 {"/rva":138688,"/size":0,"/vaddr":6442589632,"@id":"?SetMops@GEN_DTINFO@@UEAAJIPEAG@Z"}
-{"/rva":503200,"/size":48,"/vaddr":6442954144,"@id":"?UM513@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":512560,"/size":48,"/vaddr":6442963504,"@id":"?UM68@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515296,"/size":48,"/vaddr":6442966240,"@id":"?UM740@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503168,"/size":48,"/vaddr":6442954112,"@id":"?UM513@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512528,"/size":48,"/vaddr":6442963472,"@id":"?UM68@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515264,"/size":48,"/vaddr":6442966208,"@id":"?UM740@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":34376,"/size":152,"/vaddr":6442485320,"@id":"?Unload@HEAP@@QEAAXXZ"}
 {"/rva":136896,"/size":16,"/vaddr":6442587840,"@id":"NdrProxyForwardingFunction5"}
 {"/rva":204432,"/size":168,"/vaddr":6442655376,"@id":"UnRegisterTypeLibForUser"}
