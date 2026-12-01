@@ -4,15 +4,15 @@
 {"/rva":124512,"/size":16,"/vaddr":6442575456,"@id":"?AddRef@CStubRecordInfoCF@@UEAAKXZ"}
 {"/rva":80624,"/size":0,"/vaddr":6442531568,"@id":"?CreateStub@CPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
 {"/rva":183196,"/size":310,"/vaddr":6442634140,"@id":"?Insert64BitPtr@?$LinearCookieSegManager@$0BN@@@QEAAHAEAK_J@Z"}
-{"/rva":460200,"/size":40,"/vaddr":6442911144,"@id":"?IsSameUser@@YAHPEAD0@Z"}
-{"/rva":322020,"/size":348,"/vaddr":6442772964,"@id":"?LayoutVarOfHvdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAGPEAIHIH@Z"}
-{"/rva":501792,"/size":48,"/vaddr":6442952736,"@id":"?Release@CPTITypeInfoImpl@@UEAAKXZ"}
-{"/rva":583456,"/size":64,"/vaddr":6443034400,"@id":"?UM520@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":584864,"/size":64,"/vaddr":6443035808,"@id":"?UM540@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":589792,"/size":64,"/vaddr":6443040736,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":460360,"/size":40,"/vaddr":6442911304,"@id":"?IsSameUser@@YAHPEAD0@Z"}
+{"/rva":322068,"/size":348,"/vaddr":6442773012,"@id":"?LayoutVarOfHvdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAGPEAIHIH@Z"}
+{"/rva":501952,"/size":48,"/vaddr":6442952896,"@id":"?Release@CPTITypeInfoImpl@@UEAAKXZ"}
+{"/rva":583616,"/size":64,"/vaddr":6443034560,"@id":"?UM520@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":585024,"/size":64,"/vaddr":6443035968,"@id":"?UM540@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":589952,"/size":64,"/vaddr":6443040896,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":714608,"/size":0,"/vaddr":6443165552,"@id":"IID_ITypeComp"}
-{"/rva":468208,"/size":64,"/vaddr":6442919152,"@id":"VarCyFromI8"}
-{"/rva":417392,"/size":64,"/vaddr":6442868336,"@id":"VarUI2FromR8"}
+{"/rva":468368,"/size":64,"/vaddr":6442919312,"@id":"VarCyFromI8"}
+{"/rva":417552,"/size":64,"/vaddr":6442868496,"@id":"VarUI2FromR8"}
 {"/rva":164416,"/size":76,"/vaddr":6442615360,"@id":"_RTC_Initialize"}
 {"/rva":702160,"/size":0,"/vaddr":6443153104,"@id":"__imp_RtlReleasePath"}
 {"/procedure_size":196,"/rva":7780,"/size":196,"/vaddr":6442458724,"@id":"std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned short * const,int> > >::_Extract"}

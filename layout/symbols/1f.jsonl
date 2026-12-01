@@ -1,16 +1,16 @@
 {"/rva":118788,"/size":0,"/vaddr":6442569732,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
-{"/rva":243476,"/size":44,"/vaddr":6442694420,"@id":"??1last_error_context@wil@@QEAA@XZ"}
+{"/rva":243520,"/size":48,"/vaddr":6442694464,"@id":"??1last_error_context@wil@@QEAA@XZ"}
 {"/rva":123968,"/size":0,"/vaddr":6442574912,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
 {"/rva":120896,"/size":116,"/vaddr":6442571840,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
-{"/rva":281424,"/size":0,"/vaddr":6442732368,"@id":"?GetMops@CTypeInfo2@@UEAAJJPEAPEAG@Z"}
+{"/rva":281472,"/size":0,"/vaddr":6442732416,"@id":"?GetMops@CTypeInfo2@@UEAAJJPEAPEAG@Z"}
 {"/rva":72240,"/size":0,"/vaddr":6442523184,"@id":"?InitProcessData@@YAJXZ"}
 {"/rva":170816,"/size":32,"/vaddr":6442621760,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":331180,"/size":212,"/vaddr":6442782124,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":423152,"/size":112,"/vaddr":6442874096,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
-{"/rva":557152,"/size":64,"/vaddr":6443008096,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":562144,"/size":64,"/vaddr":6443013088,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":612320,"/size":64,"/vaddr":6443063264,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":639008,"/size":80,"/vaddr":6443089952,"@id":"CLEANLOCALSTORAGE_UserSize_XFG"}
+{"/rva":331228,"/size":212,"/vaddr":6442782172,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":423312,"/size":112,"/vaddr":6442874256,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
+{"/rva":557312,"/size":64,"/vaddr":6443008256,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":562304,"/size":64,"/vaddr":6443013248,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":612480,"/size":64,"/vaddr":6443063424,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":639168,"/size":80,"/vaddr":6443090112,"@id":"CLEANLOCALSTORAGE_UserSize_XFG"}
 {"/rva":167952,"/size":16,"/vaddr":6442618896,"@id":"ObjectStublessClient29"}
 {"/procedure_size":43,"/rva":29840,"/size":43,"/vaddr":6442480784,"@id":"SafeBuffer::Read<unsigned short>"}
 {"/rva":700488,"/size":0,"/vaddr":6443151432,"@id":"__imp_GetCurrentProcessId"}

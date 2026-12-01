@@ -1,12 +1,12 @@
 {"/rva":736688,"/size":0,"/vaddr":6443187632,"@id":"??_C@_0O@BHCFKGCI@IPropertyPage@"}
-{"/rva":502508,"/size":132,"/vaddr":6442953452,"@id":"?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z"}
-{"/rva":441872,"/size":1200,"/vaddr":6442892816,"@id":"?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
-{"/rva":558048,"/size":64,"/vaddr":6443008992,"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":569888,"/size":64,"/vaddr":6443020832,"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":590944,"/size":64,"/vaddr":6443041888,"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":605088,"/size":64,"/vaddr":6443056032,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":331392,"/size":192,"/vaddr":6442782336,"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":425856,"/size":16,"/vaddr":6442876800,"@id":"DllUnregisterServer"}
+{"/rva":502668,"/size":132,"/vaddr":6442953612,"@id":"?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z"}
+{"/rva":442032,"/size":1200,"/vaddr":6442892976,"@id":"?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
+{"/rva":558208,"/size":64,"/vaddr":6443009152,"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":570048,"/size":64,"/vaddr":6443020992,"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":591104,"/size":64,"/vaddr":6443042048,"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":605248,"/size":64,"/vaddr":6443056192,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":331440,"/size":192,"/vaddr":6442782384,"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":426016,"/size":16,"/vaddr":6442876960,"@id":"DllUnregisterServer"}
 {"/procedure_size":362,"/rva":66432,"/size":362,"/vaddr":6442517376,"@id":"HEAP::FixInfoDef"}
 {"/rva":737248,"/size":0,"/vaddr":6443188192,"@id":"IID_IProvideMultipleClassInfo"}
 {"/rva":98184,"/size":168,"/vaddr":6442549128,"@id":"IsCharType"}
@@ -14,5 +14,5 @@
 {"/rva":667056,"/size":0,"/vaddr":6443118000,"@id":"_ITypeInfoStubVtbl"}
 {"/rva":169460,"/size":156,"/vaddr":6442620404,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":163456,"/size":16,"/vaddr":6442614400,"@id":"_guard_check_icall_nop"}
-{"/rva":338756,"/size":160,"/vaddr":6442789700,"@id":"_mbscmp"}
+{"/rva":338804,"/size":160,"/vaddr":6442789748,"@id":"_mbscmp"}
 {"/procedure_size":78,"/rva":10592,"/size":78,"/vaddr":6442461536,"@id":"wil::details_abi::GetThreadLocalDataCache"}
