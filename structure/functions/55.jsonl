@@ -10,4 +10,5 @@
 {"@id":"ITypeLib2_GetLibStatistics_Proxy","symbol_ids":["ITypeLib2_GetLibStatistics_Proxy"]}
 {"@id":"VarI8FromStr","symbol_ids":["VarI8FromStr"]}
 {"@id":"__scrt_initialize_default_local_stdio_options","symbol_ids":["__scrt_initialize_default_local_stdio_options"]}
+{"@id":"memcpy_s","symbol_ids":["memcpy_s"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"]}

@@ -4,3 +4,4 @@
 {"@id":"?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z","symbol_ids":["?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z"]}
 {"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z","symbol_ids":["?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}
+{"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}

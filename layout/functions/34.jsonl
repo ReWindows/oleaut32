@@ -1,10 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":311356,"/size":164,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541488,"/size":64,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459072,"/size":372,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388016,"/size":16,"@id":"CreateStdDispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609100,"/size":148,"@id":"ITypeLib_GetLibAttr_Stub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131392,"/size":16,"@id":"IUnknown_Release_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379024,"/size":64,"@id":"VarI1FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15552,"/size":64,"@id":"VarR4FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382480,"/size":80,"@id":"VarUI4FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126260,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82720,"/size":160,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621156,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325580,"/size":164,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629112,"/size":176,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555744,"/size":64,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473328,"/size":372,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402288,"/size":16,"@id":"CreateStdDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637164,"/size":148,"@id":"ITypeLib_GetLibAttr_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137184,"/size":16,"@id":"IUnknown_Release_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393296,"/size":64,"@id":"VarI1FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5376,"/size":56,"@id":"VarR4FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396752,"/size":80,"@id":"VarUI4FromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132036,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5136,"/size":25,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

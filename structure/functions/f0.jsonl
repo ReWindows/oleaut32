@@ -11,3 +11,4 @@
 {"@id":"LPSAFEARRAY_UserMarshal","symbol_ids":["LPSAFEARRAY_UserMarshal"]}
 {"@id":"VarBstrFromI2","symbol_ids":["VarBstrFromI2"]}
 {"@id":"_mbsrchr","symbol_ids":["_mbsrchr"]}
+{"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_featureStateManager''"]}

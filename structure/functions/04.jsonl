@@ -4,11 +4,13 @@
 {"@id":"?GetTypeInfoOfIID@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfoOfIID@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"]}
 {"@id":"?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z","symbol_ids":["?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z"]}
 {"@id":"?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z","symbol_ids":["?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z"]}
+{"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?UM177@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM177@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM582@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM582@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM646@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM646@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM834@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM834@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM900@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM900@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"VarDateFromDisp","symbol_ids":["VarDateFromDisp"]}
 {"@id":"VarI1FromUI2","symbol_ids":["VarI1FromUI2"]}
 {"@id":"VarI2FromDate","symbol_ids":["VarI2FromDate"]}
