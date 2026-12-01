@@ -1,16 +1,16 @@
 {"/rva":610736,"/size":0,"/vaddr":6443061680,"@id":"??_7CPSupErrProxImpl@@6B@"}
 {"/rva":583472,"/size":0,"/vaddr":6443034416,"@id":"??_7CStubWrapper@@6B@"}
-{"/rva":108608,"/size":32,"/vaddr":6442559552,"@id":"?AddRef@CPTIUnkImpl@@UEAAKXZ"}
-{"/rva":372048,"/size":48,"/vaddr":6442822992,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
-{"/rva":463728,"/size":112,"/vaddr":6442914672,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
-{"/rva":240672,"/size":64,"/vaddr":6442691616,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
-{"/rva":186908,"/size":128,"/vaddr":6442637852,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
-{"/rva":512704,"/size":48,"/vaddr":6442963648,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530848,"/size":48,"/vaddr":6442981792,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":720632,"/size":0,"/vaddr":6443171576,"@id":"HWND_UserMarshal#1"}
-{"/rva":125584,"/size":16,"/vaddr":6442576528,"@id":"NdrProxyForwardingFunction12"}
+{"/rva":109536,"/size":32,"/vaddr":6442560480,"@id":"?AddRef@CPTIUnkImpl@@UEAAKXZ"}
+{"/rva":372032,"/size":48,"/vaddr":6442822976,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
+{"/rva":463712,"/size":112,"/vaddr":6442914656,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
+{"/rva":240656,"/size":64,"/vaddr":6442691600,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
+{"/rva":186892,"/size":128,"/vaddr":6442637836,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
+{"/rva":512688,"/size":48,"/vaddr":6442963632,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530832,"/size":48,"/vaddr":6442981776,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":720616,"/size":0,"/vaddr":6443171560,"@id":"HWND_UserMarshal#1"}
+{"/rva":126512,"/size":16,"/vaddr":6442577456,"@id":"NdrProxyForwardingFunction12"}
 {"/procedure_size":51,"/rva":8348,"/size":51,"/vaddr":6442459292,"@id":"RefCountMap<unsigned short *>::Get"}
-{"/rva":367296,"/size":32,"/vaddr":6442818240,"@id":"VarUI1FromUI2"}
+{"/rva":367280,"/size":32,"/vaddr":6442818224,"@id":"VarUI1FromUI2"}
 {"/rva":737632,"/size":0,"/vaddr":6443188576,"@id":"_IPersistPropertyBag2StubVtbl"}
 {"/rva":630432,"/size":0,"/vaddr":6443081376,"@id":"__imp_SetErrorMode"}
-{"/rva":120864,"/size":60,"/vaddr":6442571808,"@id":"__scrt_dllmain_after_initialize_c"}
+{"/rva":121792,"/size":60,"/vaddr":6442572736,"@id":"__scrt_dllmain_after_initialize_c"}
