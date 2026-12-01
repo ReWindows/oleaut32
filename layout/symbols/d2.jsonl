@@ -1,16 +1,16 @@
-{"/rva":205192,"/size":348,"/vaddr":6442656136,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":512848,"/size":48,"/vaddr":6442963792,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":527776,"/size":48,"/vaddr":6442978720,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":205160,"/size":348,"/vaddr":6442656104,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/rva":512800,"/size":48,"/vaddr":6442963744,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527728,"/size":48,"/vaddr":6442978672,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":668144,"/size":0,"/vaddr":6443119088,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
-{"/procedure_size":129,"/rva":80228,"/size":129,"/vaddr":6442531172,"@id":"ErrOpen"}
-{"/rva":117704,"/size":0,"/vaddr":6442568648,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
-{"/rva":117704,"/size":0,"/vaddr":6442568648,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
-{"/rva":118832,"/size":16,"/vaddr":6442569776,"@id":"ObjectStublessClient3"}
+{"/procedure_size":129,"/rva":80244,"/size":129,"/vaddr":6442531188,"@id":"ErrOpen"}
+{"/rva":117720,"/size":0,"/vaddr":6442568664,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
+{"/rva":117720,"/size":0,"/vaddr":6442568664,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
+{"/rva":118848,"/size":16,"/vaddr":6442569792,"@id":"ObjectStublessClient3"}
 {"/rva":14368,"/size":656,"/vaddr":6442465312,"@id":"SafeArrayCreate"}
 {"/rva":582736,"/size":0,"/vaddr":6443033680,"@id":"_IPersistMemoryProxyVtbl"}
 {"/rva":619192,"/size":0,"/vaddr":6443070136,"@id":"__imp__o__ultow_s"}
 {"/rva":619224,"/size":0,"/vaddr":6443070168,"@id":"__imp__o__wmakepath_s"}
-{"/rva":115360,"/size":20,"/vaddr":6442566304,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/rva":117368,"/size":0,"/vaddr":6442568312,"@id":"_o_floor"}
-{"/procedure_size":29,"/rva":552273,"/size":29,"/vaddr":6443003217,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
+{"/rva":115376,"/size":20,"/vaddr":6442566320,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/rva":117384,"/size":0,"/vaddr":6442568328,"@id":"_o_floor"}
+{"/procedure_size":29,"/rva":552225,"/size":29,"/vaddr":6443003169,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
 {"/rva":618232,"/size":0,"/vaddr":6443069176,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}
