@@ -1,19 +1,20 @@
-{"/rva":229340,"/size":224,"/vaddr":6442680284,"@id":"?AddNewWord@DOCSTR_MGR@@AEAAJPEADPEAPEAUWORD_ENTRY@@@Z"}
-{"/rva":251984,"/size":64,"/vaddr":6442702928,"@id":"?ClearTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
-{"/rva":439680,"/size":80,"/vaddr":6442890624,"@id":"?GetAllCustData@CPTITypeInfoImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
-{"/rva":116864,"/size":0,"/vaddr":6442567808,"@id":"?GetDateWindow@@YAJKPEAUtagDATEINFO@@K@Z"}
-{"/rva":467984,"/size":668,"/vaddr":6442918928,"@id":"?GetDocumentation@CStubTypeInfo@@QEAAJK@Z"}
-{"/rva":368880,"/size":64,"/vaddr":6442819824,"@id":"?GetTypeInfo@CStdDisp@@UEAAJIKPEAPEAUITypeInfo@@@Z"}
-{"/rva":196292,"/size":1180,"/vaddr":6442647236,"@id":"?Read@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
-{"/rva":437968,"/size":256,"/vaddr":6442888912,"@id":"?Skip@CPEVEnumVARIANTImpl@@UEAAJK@Z"}
+{"/rva":229388,"/size":224,"/vaddr":6442680332,"@id":"?AddNewWord@DOCSTR_MGR@@AEAAJPEADPEAPEAUWORD_ENTRY@@@Z"}
+{"/rva":252032,"/size":64,"/vaddr":6442702976,"@id":"?ClearTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
+{"/rva":439792,"/size":80,"/vaddr":6442890736,"@id":"?GetAllCustData@CPTITypeInfoImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
+{"/rva":116912,"/size":0,"/vaddr":6442567856,"@id":"?GetDateWindow@@YAJKPEAUtagDATEINFO@@K@Z"}
+{"/rva":468000,"/size":668,"/vaddr":6442918944,"@id":"?GetDocumentation@CStubTypeInfo@@QEAAJK@Z"}
+{"/rva":368928,"/size":64,"/vaddr":6442819872,"@id":"?GetTypeInfo@CStdDisp@@UEAAJIKPEAPEAUITypeInfo@@@Z"}
+{"/rva":196340,"/size":1180,"/vaddr":6442647284,"@id":"?Read@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
+{"/rva":438016,"/size":256,"/vaddr":6442888960,"@id":"?Skip@CPEVEnumVARIANTImpl@@UEAAJK@Z"}
 {"/rva":80496,"/size":24,"/vaddr":6442531440,"@id":"OACleanup"}
 {"/procedure_size":410,"/rva":32516,"/size":410,"/vaddr":6442483460,"@id":"OLE_TYPEMGR::TypeLibLoaded"}
-{"/rva":363888,"/size":16,"/vaddr":6442814832,"@id":"VarUI2FromR4"}
-{"/rva":706948,"/size":0,"/vaddr":6443157892,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
-{"/rva":614288,"/size":0,"/vaddr":6443065232,"@id":"__imp_FreeLibrary"}
-{"/rva":614272,"/size":0,"/vaddr":6443065216,"@id":"__imp_LoadLibraryExA"}
-{"/rva":614600,"/size":0,"/vaddr":6443065544,"@id":"__imp_RegCreateKeyExW"}
-{"/rva":144466,"/size":0,"/vaddr":6442595410,"@id":"__stdio_common_vswprintf"}
-{"/procedure_size":7,"/rva":549000,"/size":7,"/vaddr":6442999944,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$15"}
-{"/procedure_size":7,"/rva":549007,"/size":7,"/vaddr":6442999951,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$16"}
-{"/rva":695224,"/size":0,"/vaddr":6443146168,"@id":"ext-ms-win-sxs-oleautomation-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":363936,"/size":16,"/vaddr":6442814880,"@id":"VarUI2FromR4"}
+{"/rva":711156,"/size":0,"/vaddr":6443162100,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
+{"/rva":618496,"/size":0,"/vaddr":6443069440,"@id":"__imp_FreeLibrary"}
+{"/rva":618480,"/size":0,"/vaddr":6443069424,"@id":"__imp_LoadLibraryExA"}
+{"/rva":618808,"/size":0,"/vaddr":6443069752,"@id":"__imp_RegCreateKeyExW"}
+{"/rva":144514,"/size":0,"/vaddr":6442595458,"@id":"__stdio_common_vswprintf"}
+{"/procedure_size":7,"/rva":549464,"/size":7,"/vaddr":6443000408,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$15"}
+{"/procedure_size":7,"/rva":549471,"/size":7,"/vaddr":6443000415,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$16"}
+{"/rva":723224,"/size":0,"/vaddr":6443174168,"@id":"g_Feature_1675243832_cachedvariant"}
+{"/rva":699440,"/size":0,"/vaddr":6443150384,"@id":"ext-ms-win-sxs-oleautomation-l1-1-0_NULL_THUNK_DATA_DLB"}

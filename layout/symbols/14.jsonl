@@ -1,8 +1,8 @@
-{"/rva":188900,"/size":152,"/vaddr":6442639844,"@id":"?Create@GenericTypeLibOLE@@SAJPEAUIStorage@@PEAPEAV1@@Z"}
-{"/rva":230568,"/size":440,"/vaddr":6442681512,"@id":"?GetDecodedDocStrOfHst@DOCSTR_MGR@@QEAAJPEAEPEAPEAG@Z"}
-{"/rva":317760,"/size":192,"/vaddr":6442768704,"@id":"?SetTypeDescAlias@CTypeInfo2@@UEAAJPEAUtagTYPEDESC@@@Z"}
-{"/rva":254376,"/size":52,"/vaddr":6442705320,"@id":"?SwapElementIndex@@YAXPEAKPEAIII@Z"}
-{"/rva":417832,"/size":424,"/vaddr":6442868776,"@id":"?TokenizeSection@@YA_JPEAEHH@Z"}
+{"/rva":188948,"/size":152,"/vaddr":6442639892,"@id":"?Create@GenericTypeLibOLE@@SAJPEAUIStorage@@PEAPEAV1@@Z"}
+{"/rva":230616,"/size":440,"/vaddr":6442681560,"@id":"?GetDecodedDocStrOfHst@DOCSTR_MGR@@QEAAJPEAEPEAPEAG@Z"}
+{"/rva":317808,"/size":192,"/vaddr":6442768752,"@id":"?SetTypeDescAlias@CTypeInfo2@@UEAAJPEAUtagTYPEDESC@@@Z"}
+{"/rva":254424,"/size":52,"/vaddr":6442705368,"@id":"?SwapElementIndex@@YAXPEAKPEAIII@Z"}
+{"/rva":417880,"/size":424,"/vaddr":6442868824,"@id":"?TokenizeSection@@YA_JPEAEHH@Z"}
 {"/rva":494112,"/size":48,"/vaddr":6442945056,"@id":"?UM299@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":499392,"/size":48,"/vaddr":6442950336,"@id":"?UM399@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":506928,"/size":48,"/vaddr":6442957872,"@id":"?UM53@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,16 +10,16 @@
 {"/rva":519936,"/size":48,"/vaddr":6442970880,"@id":"?UM784@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525504,"/size":48,"/vaddr":6442976448,"@id":"?UM889@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":82752,"/size":144,"/vaddr":6442533696,"@id":"BSTR_UserMarshal64"}
-{"/procedure_size":282,"/rva":127360,"/size":282,"/vaddr":6442578304,"@id":"CTypeLib2::QueryInterface"}
+{"/procedure_size":282,"/rva":127408,"/size":282,"/vaddr":6442578352,"@id":"CTypeLib2::QueryInterface"}
 {"/procedure_size":317,"/rva":30020,"/size":317,"/vaddr":6442480964,"@id":"CreateFileLockBytesOnHFILE"}
-{"/rva":649488,"/size":0,"/vaddr":6443100432,"@id":"IID_IClassFactory2"}
-{"/rva":649400,"/size":0,"/vaddr":6443100344,"@id":"IID_ISpecifyPropertyPages"}
-{"/rva":108816,"/size":16,"/vaddr":6442559760,"@id":"LoadTypeLib"}
+{"/rva":653696,"/size":0,"/vaddr":6443104640,"@id":"IID_IClassFactory2"}
+{"/rva":653608,"/size":0,"/vaddr":6443104552,"@id":"IID_ISpecifyPropertyPages"}
+{"/rva":108864,"/size":16,"/vaddr":6442559808,"@id":"LoadTypeLib"}
 {"/rva":30748,"/size":48,"/vaddr":6442481692,"@id":"OaInitializeCriticalSectionAndSpinCount"}
-{"/rva":399920,"/size":32,"/vaddr":6442850864,"@id":"VarDecFromUI8"}
-{"/rva":586160,"/size":0,"/vaddr":6443037104,"@id":"_ISimpleFrameSiteStubVtbl"}
-{"/rva":615840,"/size":0,"/vaddr":6443066784,"@id":"__imp_NdrCStdStubBuffer2_Release"}
-{"/rva":615632,"/size":0,"/vaddr":6443066576,"@id":"__imp_NdrProxyForwardingFunction4"}
-{"/procedure_size":7,"/rva":544745,"/size":7,"/vaddr":6442995689,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$12"}
-{"/rva":667444,"/size":0,"/vaddr":6443118388,"@id":"g_wszNull"}
-{"/rva":613824,"/size":0,"/vaddr":6443064768,"@id":"RPCRT4_NULL_THUNK_DATA"}
+{"/rva":399968,"/size":32,"/vaddr":6442850912,"@id":"VarDecFromUI8"}
+{"/rva":590368,"/size":0,"/vaddr":6443041312,"@id":"_ISimpleFrameSiteStubVtbl"}
+{"/rva":620048,"/size":0,"/vaddr":6443070992,"@id":"__imp_NdrCStdStubBuffer2_Release"}
+{"/rva":619840,"/size":0,"/vaddr":6443070784,"@id":"__imp_NdrProxyForwardingFunction4"}
+{"/procedure_size":7,"/rva":545209,"/size":7,"/vaddr":6442996153,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$12"}
+{"/rva":671684,"/size":0,"/vaddr":6443122628,"@id":"g_wszNull"}
+{"/rva":618032,"/size":0,"/vaddr":6443068976,"@id":"RPCRT4_NULL_THUNK_DATA"}

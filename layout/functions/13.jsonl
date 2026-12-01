@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223648,"/size":280,"@id":"?AddChunkToFreeList@BLK_MGR@@AEAAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223696,"/size":280,"@id":"?AddChunkToFreeList@BLK_MGR@@AEAAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20832,"/size":192,"@id":"?FExistsRegisteredTypelib@@YAHPEAUHKEY__@@PEBGPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191504,"/size":784,"@id":"?GetDocumentation@GenericTypeLibOLE@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191552,"/size":784,"@id":"?GetDocumentation@GenericTypeLibOLE@@UEAAJHPEAPEAG0PEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25252,"/size":316,"@id":"?ProxyStubCLSIDOfInterface@@YAJAEBU_GUID@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273792,"/size":108,"@id":"?SetFuncDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273840,"/size":108,"@id":"?SetFuncDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494304,"/size":48,"@id":"?UM302@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494832,"/size":48,"@id":"?UM312@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505440,"/size":48,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118644,"/size":125,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401520,"/size":54,"@id":"AdjustUDSTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559120,"/size":48,"@id":"IPersistMemory_Load_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560144,"/size":144,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561492,"/size":172,"@id":"ITypeInfo_GetTypeAttr_Stub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360944,"/size":16,"@id":"VarI1FromR4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363120,"/size":32,"@id":"VarR8FromUI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544787,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544815,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118692,"/size":125,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401568,"/size":54,"@id":"AdjustUDSTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559680,"/size":48,"@id":"IPersistMemory_Load_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560704,"/size":144,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562052,"/size":172,"@id":"ITypeInfo_GetTypeAttr_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360992,"/size":16,"@id":"VarI1FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363168,"/size":32,"@id":"VarR8FromUI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545251,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545279,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$22"}

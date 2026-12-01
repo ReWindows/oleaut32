@@ -1,11 +1,11 @@
-{"/rva":658104,"/size":0,"/vaddr":6443109048,"@id":"??_C@_0M@DJBECLOA@BreakOnLoad?$AA@"}
-{"/rva":308772,"/size":140,"/vaddr":6442759716,"@id":"?AllocVardescPredeclared@CTypeInfo2@@QEAAJPEAPEAUtagVARDESC@@@Z"}
-{"/rva":256304,"/size":848,"/vaddr":6442707248,"@id":"?Bind@CDefnTypeComp@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
-{"/rva":451248,"/size":84,"/vaddr":6442902192,"@id":"?Connect@CPTLibProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/rva":117780,"/size":164,"/vaddr":6442568724,"@id":"?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z"}
-{"/rva":262320,"/size":44,"/vaddr":6442713264,"@id":"?GetTypeInfo@DYN_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z"}
-{"/rva":459312,"/size":16,"/vaddr":6442910256,"@id":"?QueryInterface@CPTCompProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":148416,"/size":16,"/vaddr":6442599360,"@id":"?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z"}
+{"/rva":662344,"/size":0,"/vaddr":6443113288,"@id":"??_C@_0M@DJBECLOA@BreakOnLoad?$AA@"}
+{"/rva":308820,"/size":140,"/vaddr":6442759764,"@id":"?AllocVardescPredeclared@CTypeInfo2@@QEAAJPEAPEAUtagVARDESC@@@Z"}
+{"/rva":256352,"/size":848,"/vaddr":6442707296,"@id":"?Bind@CDefnTypeComp@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/rva":451328,"/size":84,"/vaddr":6442902272,"@id":"?Connect@CPTLibProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/rva":117828,"/size":164,"/vaddr":6442568772,"@id":"?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z"}
+{"/rva":262368,"/size":44,"/vaddr":6442713312,"@id":"?GetTypeInfo@DYN_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z"}
+{"/rva":459392,"/size":16,"/vaddr":6442910336,"@id":"?QueryInterface@CPTCompProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":148464,"/size":16,"/vaddr":6442599408,"@id":"?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z"}
 {"/rva":488400,"/size":48,"/vaddr":6442939344,"@id":"?UM190@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":488496,"/size":48,"/vaddr":6442939440,"@id":"?UM192@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":489216,"/size":48,"/vaddr":6442940160,"@id":"?UM206@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,13 +13,13 @@
 {"/rva":512880,"/size":48,"/vaddr":6442963824,"@id":"?UM651@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":516240,"/size":48,"/vaddr":6442967184,"@id":"?UM714@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":68928,"/size":240,"/vaddr":6442519872,"@id":"SysAllocString"}
-{"/rva":358176,"/size":976,"/vaddr":6442809120,"@id":"VarBstrFromCy"}
-{"/rva":585824,"/size":0,"/vaddr":6443036768,"@id":"_IOleParentUndoUnitStubVtbl"}
-{"/rva":707008,"/size":0,"/vaddr":6443157952,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
-{"/rva":615640,"/size":0,"/vaddr":6443066584,"@id":"__imp_ObjectStublessClient12"}
-{"/rva":615296,"/size":0,"/vaddr":6443066240,"@id":"__imp__errno"}
-{"/rva":614968,"/size":0,"/vaddr":6443065912,"@id":"__imp__o__itoa_s"}
-{"/rva":142460,"/size":80,"/vaddr":6442593404,"@id":"__scrt_initialize_crt"}
+{"/rva":358224,"/size":976,"/vaddr":6442809168,"@id":"VarBstrFromCy"}
+{"/rva":590032,"/size":0,"/vaddr":6443040976,"@id":"_IOleParentUndoUnitStubVtbl"}
+{"/rva":711216,"/size":0,"/vaddr":6443162160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":619848,"/size":0,"/vaddr":6443070792,"@id":"__imp_ObjectStublessClient12"}
+{"/rva":619504,"/size":0,"/vaddr":6443070448,"@id":"__imp__errno"}
+{"/rva":619176,"/size":0,"/vaddr":6443070120,"@id":"__imp__o__itoa_s"}
+{"/rva":142508,"/size":80,"/vaddr":6442593452,"@id":"__scrt_initialize_crt"}
 {"/procedure_size":25,"/rva":4960,"/size":25,"/vaddr":6442455904,"@id":"`dynamic initializer for 'BstrRefCounts''"}
-{"/procedure_size":7,"/rva":548972,"/size":7,"/vaddr":6442999916,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$11"}
-{"/rva":693888,"/size":0,"/vaddr":6443144832,"@id":"ext-ms-win-ole32-oleautomation-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":7,"/rva":549436,"/size":7,"/vaddr":6443000380,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$11"}
+{"/rva":698104,"/size":0,"/vaddr":6443149048,"@id":"ext-ms-win-ole32-oleautomation-l1-1-0_NULL_THUNK_DATA_DLN"}

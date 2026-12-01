@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188900,"/size":152,"@id":"?Create@GenericTypeLibOLE@@SAJPEAUIStorage@@PEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230568,"/size":440,"@id":"?GetDecodedDocStrOfHst@DOCSTR_MGR@@QEAAJPEAEPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317760,"/size":192,"@id":"?SetTypeDescAlias@CTypeInfo2@@UEAAJPEAUtagTYPEDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254376,"/size":52,"@id":"?SwapElementIndex@@YAXPEAKPEAIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417832,"/size":424,"@id":"?TokenizeSection@@YA_JPEAEHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188948,"/size":152,"@id":"?Create@GenericTypeLibOLE@@SAJPEAUIStorage@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230616,"/size":440,"@id":"?GetDecodedDocStrOfHst@DOCSTR_MGR@@QEAAJPEAEPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317808,"/size":192,"@id":"?SetTypeDescAlias@CTypeInfo2@@UEAAJPEAUtagTYPEDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254424,"/size":52,"@id":"?SwapElementIndex@@YAXPEAKPEAIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417880,"/size":424,"@id":"?TokenizeSection@@YA_JPEAEHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494112,"/size":48,"@id":"?UM299@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499392,"/size":48,"@id":"?UM399@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506928,"/size":48,"@id":"?UM53@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519936,"/size":48,"@id":"?UM784@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525504,"/size":48,"@id":"?UM889@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82752,"/size":144,"@id":"BSTR_UserMarshal64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108816,"/size":16,"@id":"LoadTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108864,"/size":16,"@id":"LoadTypeLib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30748,"/size":48,"@id":"OaInitializeCriticalSectionAndSpinCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399920,"/size":32,"@id":"VarDecFromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399968,"/size":32,"@id":"VarDecFromUI8"}
