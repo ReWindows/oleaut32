@@ -1,0 +1,26 @@
+{"/rva":756576,"/size":0,"/vaddr":6443207520,"@id":"??_C@_1BG@JJLDIMLB@?$AAI?$AAT?$AAy?$AAp?$AAe?$AAI?$AAn?$AAf?$AAo?$AA2@"}
+{"/rva":744512,"/size":0,"/vaddr":6443195456,"@id":"??_C@_1EC@JIJBPKFM@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
+{"/rva":399328,"/size":580,"/vaddr":6442850272,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/rva":531328,"/size":352,"/vaddr":6442982272,"@id":"?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z"}
+{"/rva":298096,"/size":32,"/vaddr":6442749040,"@id":"?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
+{"/rva":404332,"/size":188,"/vaddr":6442855276,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/rva":644848,"/size":96,"/vaddr":6443095792,"@id":"?QueryInterface@CStreamOnBuffer@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":380176,"/size":308,"/vaddr":6442831120,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
+{"/rva":567936,"/size":64,"/vaddr":6443018880,"@id":"?UM100@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":583488,"/size":64,"/vaddr":6443034432,"@id":"?UM309@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":599168,"/size":64,"/vaddr":6443050112,"@id":"?UM52@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":607872,"/size":64,"/vaddr":6443058816,"@id":"?UM652@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":618624,"/size":64,"/vaddr":6443069568,"@id":"?UM803@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":624512,"/size":64,"/vaddr":6443075456,"@id":"?UM887@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":625024,"/size":64,"/vaddr":6443075968,"@id":"?UM894@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":625792,"/size":64,"/vaddr":6443076736,"@id":"?UM904@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":627264,"/size":64,"/vaddr":6443078208,"@id":"?UM925@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":631424,"/size":64,"/vaddr":6443082368,"@id":"?UM984@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":632384,"/size":64,"/vaddr":6443083328,"@id":"?UM998@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":746432,"/size":0,"/vaddr":6443197376,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_4@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/procedure_size":512,"/rva":549592,"/size":512,"/vaddr":6443000536,"@id":"DispatchNext"}
+{"/rva":480336,"/size":32,"/vaddr":6442931280,"@id":"VarR8FromUI4"}
+{"/rva":731024,"/size":0,"/vaddr":6443181968,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
+{"/rva":713672,"/size":0,"/vaddr":6443164616,"@id":"__imp_ResetEvent"}
+{"/rva":820096,"/size":0,"/vaddr":6443271040,"@id":"g_wil_details_apiSubscribeFeatureStateChangeNotification"}
+{"/procedure_size":39,"/rva":566952,"/size":39,"/vaddr":6443017896,"@id":"wil::details::lambda_call<`CDispStubWrapper::Invoke'::`8'::<lambda_1> >::~lambda_call<`CDispStubWrapper::Invoke'::`8'::<lambda_1> >"}

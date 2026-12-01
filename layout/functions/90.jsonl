@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":343348,"/size":8,"@id":"??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445160,"/size":40,"@id":"??1TYPE_DATA@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465664,"/size":436,"@id":"?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522032,"/size":16,"@id":"?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89008,"/size":464,"@id":"?Release@CRecordInfo@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274684,"/size":348,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598016,"/size":64,"@id":"?UM513@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610496,"/size":64,"@id":"?UM68@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614144,"/size":64,"@id":"?UM740@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86848,"/size":180,"@id":"?Unload@HEAP@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324032,"/size":16,"@id":"NdrProxyForwardingFunction5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342800,"/size":192,"@id":"UnRegisterTypeLibForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313360,"/size":176,"@id":"VarUI2FromDec"}

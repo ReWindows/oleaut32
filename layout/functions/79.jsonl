@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":89472,"/size":620,"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327968,"/size":436,"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315224,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523968,"/size":80,"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400540,"/size":20,"@id":"?GetNamMgr@DYN_TYPEROOT@@QEAAJPEAPEAVNAMMGR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370192,"/size":224,"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439196,"/size":388,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358816,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464192,"/size":288,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591040,"/size":64,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604992,"/size":64,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609152,"/size":64,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617792,"/size":64,"@id":"?UM792@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42236,"/size":100,"@id":"DispAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250084,"/size":49,"@id":"RegisterPathAndAlias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65200,"/size":672,"@id":"SafeArrayGetElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478160,"/size":64,"@id":"VarBoolFromDisp"}

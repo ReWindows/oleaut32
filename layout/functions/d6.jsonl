@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":101428,"/size":28,"@id":"??2@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248160,"/size":560,"@id":"?Invoke@CDispStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602304,"/size":64,"@id":"?UM574@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613632,"/size":64,"@id":"?UM733@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621824,"/size":64,"@id":"?UM849@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625280,"/size":64,"@id":"?UM898@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74416,"/size":1328,"@id":"BSTR_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25204,"/size":92,"@id":"IsJapan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322813,"/size":18,"@id":"__imp_load_HPALETTE_UserSizeExt"}

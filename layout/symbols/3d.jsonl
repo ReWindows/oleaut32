@@ -1,0 +1,23 @@
+{"/rva":646588,"/size":44,"/vaddr":6443097532,"@id":"??1?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA@XZ"}
+{"/rva":270432,"/size":0,"/vaddr":6442721376,"@id":"?AddRef@CStubSupportErrorInfo@@UEAAKXZ"}
+{"/rva":524144,"/size":80,"/vaddr":6442975088,"@id":"?GetAllVarCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
+{"/rva":306484,"/size":124,"/vaddr":6442757428,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":305928,"/size":120,"/vaddr":6442756872,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/rva":458148,"/size":284,"/vaddr":6442909092,"@id":"?SetItemCustomData@CTypeLib2@@QEAAJAEBU_GUID@@PEAUtagVARIANT@@PEAK@Z"}
+{"/rva":573568,"/size":64,"/vaddr":6443024512,"@id":"?UM168@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":579200,"/size":64,"/vaddr":6443030144,"@id":"?UM248@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":586240,"/size":64,"/vaddr":6443037184,"@id":"?UM348@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":616576,"/size":64,"/vaddr":6443067520,"@id":"?UM775@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":617280,"/size":64,"/vaddr":6443068224,"@id":"?UM785@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":513472,"/size":60,"/vaddr":6442964416,"@id":"?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z"}
+{"/procedure_size":195,"/rva":485220,"/size":195,"/vaddr":6442936164,"@id":"GDMY2nDays"}
+{"/rva":270864,"/size":96,"/vaddr":6442721808,"@id":"IEnumOleUndoUnits_Next_Proxy"}
+{"/rva":737680,"/size":0,"/vaddr":6443188624,"@id":"IID_IEnumOleUndoUnits"}
+{"/rva":733000,"/size":0,"/vaddr":6443183944,"@id":"IID_IViewObject2"}
+{"/rva":752872,"/size":0,"/vaddr":6443203816,"@id":"IID_TYPEINFO"}
+{"/rva":651008,"/size":96,"/vaddr":6443101952,"@id":"ITypeInfo_CreateInstance_Proxy"}
+{"/rva":806160,"/size":0,"/vaddr":6443257104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":773552,"/size":0,"/vaddr":6443224496,"@id":"_tls_end"}
+{"/procedure_size":12,"/rva":653170,"/size":12,"/vaddr":6443104114,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$2"}
+{"/rva":820112,"/size":0,"/vaddr":6443271056,"@id":"g_wil_details_RecordSRUMFeatureUsage"}
+{"/rva":726520,"/size":0,"/vaddr":6443177464,"@id":"mpmmdd"}

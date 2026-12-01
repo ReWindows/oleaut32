@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":190368,"/size":228,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542720,"/size":832,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349036,"/size":48,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426752,"/size":432,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440756,"/size":296,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413184,"/size":168,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299552,"/size":68,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616640,"/size":64,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501068,"/size":101,"@id":"ChinaUnit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66416,"/size":704,"@id":"SafeArrayPutElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653747,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}

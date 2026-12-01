@@ -1,0 +1,10 @@
+{"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z","symbol_ids":["?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"]}
+{"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z","symbol_ids":["?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"]}
+{"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ","symbol_ids":["?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"]}
+{"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM360@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM408@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM781@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z","symbol_ids":["?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"]}
+{"@id":"DispatchInterfaceSupportsErrorInfo","symbol_ids":["DispatchInterfaceSupportsErrorInfo"]}
+{"@id":"LoadTypeLib2LockBytes","symbol_ids":["LoadTypeLib2LockBytes"]}
+{"@id":"OleCreatePictureIndirect","symbol_ids":["OleCreatePictureIndirect"]}

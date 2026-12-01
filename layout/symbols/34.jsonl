@@ -1,0 +1,21 @@
+{"/rva":732720,"/size":0,"/vaddr":6443183664,"@id":"??_C@_0O@KHELPEPG@IViewObjectEx@"}
+{"/rva":745304,"/size":0,"/vaddr":6443196248,"@id":"??_C@_1M@CGANLPKN@?$AAw?$AAi?$AAn?$AA1?$AA6@"}
+{"/rva":353592,"/size":52,"/vaddr":6442804536,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":108224,"/size":272,"/vaddr":6442559168,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/rva":373632,"/size":0,"/vaddr":6442824576,"@id":"?SetVarName@STL_TYPEINFO@@UEAAJIPEAD@Z"}
+{"/rva":362388,"/size":172,"/vaddr":6442813332,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/rva":594944,"/size":64,"/vaddr":6443045888,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":514008,"/size":380,"/vaddr":6442964952,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
+{"/rva":313040,"/size":12,"/vaddr":6442763984,"@id":"CreateStdDispatch"}
+{"/rva":752856,"/size":0,"/vaddr":6443203800,"@id":"IID_IGenericTypeLibOLE"}
+{"/rva":651876,"/size":156,"/vaddr":6443102820,"@id":"ITypeLib_GetLibAttr_Stub"}
+{"/rva":324336,"/size":16,"/vaddr":6442775280,"@id":"IUnknown_Release_Proxy"}
+{"/rva":477960,"/size":80,"/vaddr":6442928904,"@id":"IsArabic"}
+{"/procedure_size":26,"/rva":653901,"/size":26,"/vaddr":6443104845,"@id":"LPSAFEARRAY_UserMarshal64$fin$1"}
+{"/rva":315824,"/size":64,"/vaddr":6442766768,"@id":"VarI1FromR8"}
+{"/rva":288784,"/size":64,"/vaddr":6442739728,"@id":"VarR4FromR8"}
+{"/rva":480736,"/size":64,"/vaddr":6442931680,"@id":"VarUI4FromDisp"}
+{"/rva":671920,"/size":0,"/vaddr":6443122864,"@id":"_IPropertyPage2StubVtbl"}
+{"/rva":744192,"/size":0,"/vaddr":6443195136,"@id":"__real@43e0000000000000"}
+{"/rva":317464,"/size":28,"/vaddr":6442768408,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/procedure_size":12,"/rva":5776,"/size":12,"/vaddr":6442456720,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

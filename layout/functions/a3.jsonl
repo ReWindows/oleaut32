@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":460896,"/size":128,"@id":"?DeleteFuncDesc@CTypeInfo2@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127448,"/size":216,"@id":"?MakeDual@CTypeInfo2@@QEAAJPEAVInfoDef@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310744,"/size":56,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612672,"/size":64,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616832,"/size":64,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621248,"/size":64,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323552,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247344,"/size":216,"@id":"VarBstrFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479904,"/size":80,"@id":"VarR4FromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321302,"/size":12,"@id":"__std_exception_copy"}

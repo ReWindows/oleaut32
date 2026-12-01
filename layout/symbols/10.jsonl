@@ -1,0 +1,23 @@
+{"/rva":760664,"/size":0,"/vaddr":6443211608,"@id":"??_C@_0CO@ODOAIHGG@Callee?5cannot?5change?5the?5alloca@"}
+{"/rva":139124,"/size":48,"/vaddr":6442590068,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/rva":545808,"/size":0,"/vaddr":6442996752,"@id":"?DebugServerQueryInterface@CStubDisp@@UEAAJPEAPEAX@Z"}
+{"/rva":348872,"/size":32,"/vaddr":6442799816,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@3@PEAX@Z"}
+{"/rva":332840,"/size":44,"/vaddr":6442783784,"@id":"?InvalidateNameCache@GenericTypeLibOLE@@QEAAXI@Z"}
+{"/rva":357768,"/size":236,"/vaddr":6442808712,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/rva":271808,"/size":48,"/vaddr":6442722752,"@id":"?Release@GEN_CPCONTAINER@@UEAAKXZ"}
+{"/rva":568128,"/size":64,"/vaddr":6443019072,"@id":"?UM1012@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":581568,"/size":64,"/vaddr":6443032512,"@id":"?UM281@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":363600,"/size":112,"/vaddr":6442814544,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/rva":822424,"/size":0,"/vaddr":6443273368,"@id":"?cSize@CVtableSizeCache@@0KA"}
+{"/rva":201716,"/size":348,"/vaddr":6442652660,"@id":"MakeAbsolutePath"}
+{"/rva":323872,"/size":16,"/vaddr":6442774816,"@id":"ObjectStublessClient20"}
+{"/rva":197632,"/size":32,"/vaddr":6442648576,"@id":"SysStringByteLen"}
+{"/rva":324424,"/size":0,"/vaddr":6442775368,"@id":"__acrt_initialize"}
+{"/rva":819960,"/size":0,"/vaddr":6443270904,"@id":"__avx10_version"}
+{"/rva":714600,"/size":0,"/vaddr":6443165544,"@id":"__imp_CStdStubBuffer_QueryInterface"}
+{"/rva":713848,"/size":0,"/vaddr":6443164792,"@id":"__imp_IsWow64Process"}
+{"/rva":714832,"/size":0,"/vaddr":6443165776,"@id":"__imp_NdrProxyForwardingFunction10"}
+{"/rva":323191,"/size":18,"/vaddr":6442774135,"@id":"__imp_load_HPALETTE_UserMarshalExt"}
+{"/rva":769728,"/size":0,"/vaddr":6443220672,"@id":"__pfnDliFailureHook2"}
+{"/procedure_size":15,"/rva":566896,"/size":15,"/vaddr":6443017840,"@id":"wil::scope_exit<`CUnivStubWrapper::Invoke'::`30'::<lambda_2> >"}
+{"/rva":712768,"/size":0,"/vaddr":6443163712,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

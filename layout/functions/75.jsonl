@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":507168,"/size":16,"@id":"?AddRef@CPriv@CProxUniv@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192972,"/size":100,"@id":"?Release@CDateInfo@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568000,"/size":64,"@id":"?UM1010@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577408,"/size":64,"@id":"?UM222@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578816,"/size":64,"@id":"?UM242@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582592,"/size":64,"@id":"?UM296@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600576,"/size":64,"@id":"?UM54@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605824,"/size":64,"@id":"?UM623@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234064,"/size":160,"@id":"IDispatch_RemoteInvoke_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25328,"/size":912,"@id":"VarBstrFromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321290,"/size":12,"@id":"__std_terminate"}

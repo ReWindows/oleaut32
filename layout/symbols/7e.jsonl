@@ -1,0 +1,12 @@
+{"/rva":385724,"/size":340,"/vaddr":6442836668,"@id":"??1DOCSTR_MGR@@QEAA@XZ"}
+{"/rva":683728,"/size":0,"/vaddr":6443134672,"@id":"??_7DYN_TYPEBIND@@6B@"}
+{"/rva":746200,"/size":0,"/vaddr":6443197144,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
+{"/rva":549360,"/size":88,"/vaddr":6443000304,"@id":"?Connect@CStubEnumVARIANT@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":430872,"/size":52,"/vaddr":6442881816,"@id":"?HvdefnOfHlnam@TYPE_DATA@@QEAAII@Z"}
+{"/rva":588288,"/size":64,"/vaddr":6443039232,"@id":"?UM377@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":597952,"/size":64,"/vaddr":6443048896,"@id":"?UM512@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":600320,"/size":64,"/vaddr":6443051264,"@id":"?UM546@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":260168,"/size":736,"/vaddr":6442711112,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"}
+{"/rva":712744,"/size":0,"/vaddr":6443163688,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":864272,"/size":0,"/vaddr":6443315216,"@id":"__imp_StringFromGUID2"}
+{"/procedure_size":131,"/rva":316688,"/size":131,"/vaddr":6442767632,"@id":"dllmain_crt_process_detach"}

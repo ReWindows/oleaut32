@@ -1,0 +1,17 @@
+{"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
+{"@id":"?AddRef@CRecordInfo@@W7EAAKXZ","symbol_ids":["?AddRef@CRecordInfo@@W7EAAKXZ"]}
+{"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z","symbol_ids":["?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"]}
+{"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"]}
+{"@id":"?Div96By32@@YAKPEAKK@Z","symbol_ids":["?Div96By32@@YAKPEAKK@Z"]}
+{"@id":"?InitializeUserCalendars@@YAXXZ","symbol_ids":["?InitializeUserCalendars@@YAXXZ"]}
+{"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","symbol_ids":["?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z","symbol_ids":["?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"]}
+{"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM223@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM379@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM516@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM516@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"CStdStubBuffer2_Release","symbol_ids":["CStdStubBuffer2_Release"]}
+{"@id":"ConvUI8FromR8","symbol_ids":["ConvUI8FromR8"]}
+{"@id":"HACCEL_UserFree","symbol_ids":["HACCEL_UserFree","HDC_UserFree","HFONT_UserFree","HRGN_UserFree"]}
+{"@id":"VarFormatCurrency","symbol_ids":["VarFormatCurrency"]}
+{"@id":"VarR4FromCy","symbol_ids":["VarR4FromCy"]}
+{"@id":"`dllmain_dispatch'::`1'::filt$0","symbol_ids":["`dllmain_dispatch'::`1'::filt$0"]}

@@ -1,0 +1,21 @@
+{"/rva":745320,"/size":0,"/vaddr":6443196264,"@id":"??_C@_17OICDFBKN@?$AA?$CK?$AA?2?$AAR@"}
+{"/rva":752960,"/size":0,"/vaddr":6443203904,"@id":"??_C@_1CI@HADMLGLA@?$AAM?$AAS?$AA?9?$AAG?$AAE?$AAN?$AAP?$AAR?$AAO?$AAJ?$AA_?$AAT?$AAY?$AAP?$AAE@"}
+{"/rva":417824,"/size":20,"/vaddr":6442868768,"@id":"?AddRef@DYN_TYPEBIND@@UEAAXXZ"}
+{"/rva":559976,"/size":280,"/vaddr":6443010920,"@id":"?GetCustData@CStubTypeLib@@QEAAJXZ"}
+{"/rva":296768,"/size":416,"/vaddr":6442747712,"@id":"?GetFuncDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/rva":462000,"/size":48,"/vaddr":6442912944,"@id":"?GetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":400352,"/size":188,"/vaddr":6442851296,"@id":"?GetImplTypeFlags@GEN_DTINFO@@UEAAJIPEAH@Z"}
+{"/rva":420144,"/size":76,"/vaddr":6442871088,"@id":"?QueryProtocol@DYN_TYPEBIND@@UEAAPEAXPEBG@Z"}
+{"/rva":407376,"/size":16,"/vaddr":6442858320,"@id":"?Read@GEN_DTINFO@@UEAAJXZ"}
+{"/rva":589184,"/size":64,"/vaddr":6443040128,"@id":"?UM38@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":611392,"/size":64,"/vaddr":6443062336,"@id":"?UM701@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":622208,"/size":64,"/vaddr":6443073152,"@id":"?UM854@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":628864,"/size":64,"/vaddr":6443079808,"@id":"?UM948@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":753228,"/size":0,"/vaddr":6443204172,"@id":"?rcbELEMDESC@CTypeLib2@@2QBEB"}
+{"/procedure_size":316,"/rva":29204,"/size":316,"/vaddr":6442480148,"@id":"IsDBCSAmPm"}
+{"/rva":713568,"/size":0,"/vaddr":6443164512,"@id":"__imp_AcquireSRWLockExclusive"}
+{"/rva":712656,"/size":0,"/vaddr":6443163600,"@id":"__imp_CreateStubFromTypeInfo"}
+{"/rva":713128,"/size":0,"/vaddr":6443164072,"@id":"__imp_GetLocaleInfoA"}
+{"/rva":770064,"/size":0,"/vaddr":6443221008,"@id":"__xmm@0000ffff0000ffff0000ffff0000ffff"}
+{"/procedure_size":12,"/rva":654009,"/size":12,"/vaddr":6443104953,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<tagSAFEARRAY * const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/rva":713224,"/size":0,"/vaddr":6443164168,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}

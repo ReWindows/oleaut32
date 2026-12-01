@@ -1,0 +1,20 @@
+{"/rva":344104,"/size":100,"/vaddr":6442795048,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
+{"/rva":247628,"/size":84,"/vaddr":6442698572,"@id":"??$_Find_lower_bound@PEAX@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@1@AEBQEAX@Z"}
+{"/rva":520912,"/size":32,"/vaddr":6442971856,"@id":"?AddRef@CPTIProxImpl@@UEAAKXZ"}
+{"/rva":458672,"/size":16,"/vaddr":6442909616,"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ"}
+{"/rva":190256,"/size":112,"/vaddr":6442641200,"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"}
+{"/rva":373632,"/size":0,"/vaddr":6442824576,"@id":"?GetMops@STL_TYPEINFO@@UEAAJJPEAPEAG@Z"}
+{"/rva":463968,"/size":224,"/vaddr":6442914912,"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":578176,"/size":64,"/vaddr":6443029120,"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":588736,"/size":64,"/vaddr":6443039680,"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":608320,"/size":64,"/vaddr":6443059264,"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":629760,"/size":64,"/vaddr":6443080704,"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":314932,"/size":60,"/vaddr":6442765876,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
+{"/rva":820384,"/size":0,"/vaddr":6443271328,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":731856,"/size":0,"/vaddr":6443182800,"@id":"IID_IProvideClassInfo"}
+{"/rva":324304,"/size":16,"/vaddr":6442775248,"@id":"IUnknown_AddRef_Proxy"}
+{"/rva":324384,"/size":16,"/vaddr":6442775328,"@id":"NdrStubForwardingFunction"}
+{"/rva":500720,"/size":76,"/vaddr":6442951664,"@id":"VarDecFromDisp"}
+{"/rva":805880,"/size":0,"/vaddr":6443256824,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":713888,"/size":0,"/vaddr":6443164832,"@id":"__imp__gcvt"}
+{"/procedure_size":12,"/rva":654009,"/size":12,"/vaddr":6443104953,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<void * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<void * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$1"}

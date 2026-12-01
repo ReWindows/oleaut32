@@ -1,0 +1,18 @@
+{"@id":"??0<lambda_1>@?3??RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@23@@Z@QEAA@AEA_K3AEAV523@@Z","symbol_ids":["??0<lambda_1>@?3??RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@23@@Z@QEAA@AEA_K3AEAV523@@Z"]}
+{"@id":"?CompareHimptypes@@YAJQEAVTYPE_DATA@@I0IPEAH@Z","symbol_ids":["?CompareHimptypes@@YAJQEAVTYPE_DATA@@I0IPEAH@Z"]}
+{"@id":"?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z"]}
+{"@id":"?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z","symbol_ids":["?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z"]}
+{"@id":"?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z","symbol_ids":["?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"]}
+{"@id":"?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z","symbol_ids":["?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z"]}
+{"@id":"?SetLibId@GenericTypeLibOLE@@QEAAJPEAG@Z","symbol_ids":["?SetLibId@GenericTypeLibOLE@@QEAAJPEAG@Z"]}
+{"@id":"?UM130@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM130@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM201@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM201@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM938@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM938@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM972@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM972@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?__scrt_initialize_type_info@@YAXXZ","symbol_ids":["?__scrt_initialize_type_info@@YAXXZ"]}
+{"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z","symbol_ids":["?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"]}
+{"@id":"ITypeLib_GetDocumentation_Stub","symbol_ids":["ITypeLib_GetDocumentation_Stub"]}
+{"@id":"VarBstrFromDisp","symbol_ids":["VarBstrFromDisp"]}
+{"@id":"VarI2FromUI8","symbol_ids":["VarI2FromUI8"]}
+{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"]}

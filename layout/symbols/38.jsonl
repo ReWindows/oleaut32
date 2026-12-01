@@ -1,0 +1,25 @@
+{"/rva":223760,"/size":88,"/vaddr":6442674704,"@id":"??0CProxyWrapper@@QEAA@PEAUIUnknown@@AEBU_GUID@@K@Z"}
+{"/rva":745264,"/size":0,"/vaddr":6443196208,"@id":"??_C@_1CC@HAPJLFNK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAc?$AAl?$AAa?$AAs?$AAs?$AAe@"}
+{"/rva":90736,"/size":0,"/vaddr":6442541680,"@id":"??_ECStubWrapper@@UEAAPEAXI@Z"}
+{"/rva":325952,"/size":16,"/vaddr":6442776896,"@id":"?AddRef@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/rva":270604,"/size":260,"/vaddr":6442721548,"@id":"?DpMul@@YAXAEAUDBLPREC@@0@Z"}
+{"/rva":430832,"/size":40,"/vaddr":6442881776,"@id":"?HtdefnFoundation@TYPE_DEFN@@QEBAII@Z"}
+{"/rva":408784,"/size":64,"/vaddr":6442859728,"@id":"?SetGuid@GEN_DTINFO@@UEAAJAEBU_GUID@@@Z"}
+{"/rva":576448,"/size":64,"/vaddr":6443027392,"@id":"?UM209@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":590656,"/size":64,"/vaddr":6443041600,"@id":"?UM40@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":611840,"/size":64,"/vaddr":6443062784,"@id":"?UM708@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":615744,"/size":64,"/vaddr":6443066688,"@id":"?UM763@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":623168,"/size":64,"/vaddr":6443074112,"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":306688,"/size":496,"/vaddr":6442757632,"@id":"?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":640760,"/size":676,"/vaddr":6443091704,"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/rva":746448,"/size":0,"/vaddr":6443197392,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/procedure_size":195,"/rva":249880,"/size":195,"/vaddr":6442700824,"@id":"RegisterInterface"}
+{"/rva":306352,"/size":132,"/vaddr":6442757296,"@id":"VarI4FromCy"}
+{"/rva":712688,"/size":0,"/vaddr":6443163632,"@id":"__imp_NdrGetUserMarshalInfo"}
+{"/rva":714904,"/size":0,"/vaddr":6443165848,"@id":"__imp_ObjectStublessClient21"}
+{"/rva":713408,"/size":0,"/vaddr":6443164352,"@id":"__imp_RegQueryValueExW"}
+{"/rva":714304,"/size":0,"/vaddr":6443165248,"@id":"__imp__cexit"}
+{"/rva":323453,"/size":18,"/vaddr":6442774397,"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary"}
+{"/procedure_size":15,"/rva":566896,"/size":15,"/vaddr":6443017840,"@id":"wil::scope_exit<`CUnivStubWrapper::Invoke'::`8'::<lambda_1> >"}
+{"/rva":864376,"/size":0,"/vaddr":6443315320,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":793672,"/size":0,"/vaddr":6443244616,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}

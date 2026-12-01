@@ -1,0 +1,16 @@
+{"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?7???$EnsureCoalescedTimer@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@AEA_NPEAVFeatureStateManager@23@@Z@SA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1>@?7???$EnsureCoalescedTimer@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@AEA_NPEAVFeatureStateManager@23@@Z@SA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
+{"@id":"?CanWeRemoteIt@@YAJPEAUITypeInfo@@PEAPEAU1@PEAGPEAH@Z","symbol_ids":["?CanWeRemoteIt@@YAJPEAUITypeInfo@@PEAPEAU1@PEAGPEAH@Z"]}
+{"@id":"?GetVarIndexOfMemId@CTypeInfo2@@UEAAJJPEAI@Z","symbol_ids":["?GetVarIndexOfMemId@CTypeInfo2@@UEAAJJPEAI@Z"]}
+{"@id":"?Release@CPDDispImpl@@UEAAKXZ","symbol_ids":["?Release@CPDDispImpl@@UEAAKXZ"]}
+{"@id":"?Release@CStubUniv@@W7EAAKXZ","symbol_ids":["?Release@CStubUniv@@W7EAAKXZ"]}
+{"@id":"?UM1003@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1003@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM108@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM108@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM208@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM208@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM324@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM324@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM579@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM579@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM738@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM738@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"VarDecFromStr","symbol_ids":["VarDecFromStr"]}
+{"@id":"VariantChangeType","symbol_ids":["VariantChangeType"]}
+{"@id":"__imp_load_CLIPFORMAT_UserMarshalExt","symbol_ids":["__imp_load_CLIPFORMAT_UserMarshalExt"]}
+{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
+{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"]}

@@ -1,0 +1,17 @@
+{"@id":"??1DYN_TYPEROOT@@IEAA@XZ","symbol_ids":["??1DYN_TYPEROOT@@IEAA@XZ"]}
+{"@id":"?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z","symbol_ids":["?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z"]}
+{"@id":"?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z"]}
+{"@id":"?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z","symbol_ids":["?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z"]}
+{"@id":"?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","symbol_ids":["?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"]}
+{"@id":"?Read@DYN_TYPEROOT@@MEAAJXZ","symbol_ids":["?Read@DYN_TYPEROOT@@MEAAJXZ"]}
+{"@id":"?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z","symbol_ids":["?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z"]}
+{"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM564@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM590@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM689@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"IPersistMemory_Save_Proxy","symbol_ids":["IPersistMemory_Save_Proxy"]}
+{"@id":"LoadRegTypeLibIsolated","symbol_ids":["LoadRegTypeLibIsolated"]}
+{"@id":"VarDecCmp","symbol_ids":["VarDecCmp"]}
+{"@id":"VarR8FromI4","symbol_ids":["VarR8FromI4"]}
+{"@id":"__scrt_dllmain_uninitialize_c","symbol_ids":["__scrt_dllmain_uninitialize_c"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}

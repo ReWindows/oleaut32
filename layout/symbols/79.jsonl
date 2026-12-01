@@ -1,0 +1,26 @@
+{"/rva":684080,"/size":0,"/vaddr":6443135024,"@id":"??_7COleAutomationPSFactory@@6B@"}
+{"/rva":646672,"/size":0,"/vaddr":6443097616,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":89472,"/size":620,"/vaddr":6442540416,"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z"}
+{"/rva":327968,"/size":436,"/vaddr":6442778912,"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/rva":315224,"/size":52,"/vaddr":6442766168,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":523968,"/size":80,"/vaddr":6442974912,"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
+{"/rva":400540,"/size":20,"/vaddr":6442851484,"@id":"?GetNamMgr@DYN_TYPEROOT@@QEAAJPEAPEAVNAMMGR@@@Z"}
+{"/rva":370192,"/size":224,"/vaddr":6442821136,"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"}
+{"/rva":439196,"/size":388,"/vaddr":6442890140,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
+{"/rva":358816,"/size":108,"/vaddr":6442809760,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":464192,"/size":288,"/vaddr":6442915136,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":373120,"/size":0,"/vaddr":6442824064,"@id":"?SetSize@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@@Z"}
+{"/rva":728000,"/size":0,"/vaddr":6443178944,"@id":"?TypeLib@Constants@Catalog@Com@@3QBGB"}
+{"/rva":591040,"/size":64,"/vaddr":6443041984,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":604992,"/size":64,"/vaddr":6443055936,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":609152,"/size":64,"/vaddr":6443060096,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":617792,"/size":64,"/vaddr":6443068736,"@id":"?UM792@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":744320,"/size":0,"/vaddr":6443195264,"@id":"?g_rgcb32BitAlignment@@3QBDB"}
+{"/rva":42236,"/size":100,"/vaddr":6442493180,"@id":"DispAlloc"}
+{"/rva":745096,"/size":0,"/vaddr":6443196040,"@id":"IID_IStream"}
+{"/procedure_size":49,"/rva":250084,"/size":49,"/vaddr":6442701028,"@id":"RegisterPathAndAlias"}
+{"/rva":65200,"/size":672,"/vaddr":6442516144,"@id":"SafeArrayGetElement"}
+{"/rva":478160,"/size":64,"/vaddr":6442929104,"@id":"VarBoolFromDisp"}
+{"/rva":864384,"/size":0,"/vaddr":6443315328,"@id":"__imp_ReadStorageProperties"}
+{"/rva":714664,"/size":0,"/vaddr":6443165608,"@id":"__imp_WdtpInterfacePointer_UserSize64"}
+{"/procedure_size":15,"/rva":566896,"/size":15,"/vaddr":6443017840,"@id":"wil::scope_exit<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >"}
