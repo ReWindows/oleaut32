@@ -13,7 +13,7 @@
 {"/procedure_size":114,"/rva":370360,"/size":114,"/vaddr":6442821304,"@id":"StripDirsFromEnd"}
 {"/rva":362720,"/size":160,"/vaddr":6442813664,"@id":"UnRegisterTypeLib"}
 {"/rva":165440,"/size":8612,"/vaddr":6442616384,"@id":"VarFormatFromTokens"}
-{"/rva":810772,"/size":0,"/vaddr":6443261716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":810724,"/size":0,"/vaddr":6443261668,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":719528,"/size":0,"/vaddr":6443170472,"@id":"__guard_fids_table"}
 {"/rva":718792,"/size":0,"/vaddr":6443169736,"@id":"__imp_ObjectStublessClient11"}
 {"/rva":717496,"/size":0,"/vaddr":6443168440,"@id":"__imp_RegOpenKeyExW"}

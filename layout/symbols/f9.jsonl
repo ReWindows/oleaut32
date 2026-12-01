@@ -19,4 +19,4 @@
 {"/rva":717648,"/size":0,"/vaddr":6443168592,"@id":"__imp_WideCharToMultiByte"}
 {"/rva":323441,"/size":18,"/vaddr":6442774385,"@id":"__imp_load_SxsOleAut32MapIIDToProxyStubCLSID"}
 {"/rva":322603,"/size":18,"/vaddr":6442773547,"@id":"__imp_load_WriteStorageProperties"}
-{"/rva":657392,"/size":12,"/vaddr":6443108336,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":656608,"/size":12,"/vaddr":6443107552,"@id":"_guard_xfg_dispatch_icall_nop"}

@@ -22,4 +22,4 @@
 {"/rva":482192,"/size":16,"/vaddr":6442933136,"@id":"VarUI8FromUI2"}
 {"/rva":872792,"/size":0,"/vaddr":6443323736,"@id":"__imp_CLIPFORMAT_UserSizeExt"}
 {"/rva":324412,"/size":0,"/vaddr":6442775356,"@id":"__vcrt_uninitialize"}
-{"/procedure_size":12,"/rva":658704,"/size":12,"/vaddr":6443109648,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''"}
+{"/procedure_size":12,"/rva":657920,"/size":12,"/vaddr":6443108864,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''"}

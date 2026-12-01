@@ -19,5 +19,5 @@
 {"/rva":872880,"/size":0,"/vaddr":6443323824,"@id":"__imp_SxsOleAut32MapIIDToTLBPath"}
 {"/rva":718200,"/size":0,"/vaddr":6443169144,"@id":"__imp_ceil"}
 {"/rva":235788,"/size":108,"/vaddr":6442686732,"@id":"disp_gcvt"}
-{"/rva":657076,"/size":28,"/vaddr":6443108020,"@id":"memmove"}
+{"/rva":656292,"/size":28,"/vaddr":6443107236,"@id":"memmove"}
 {"/rva":88368,"/size":208,"/vaddr":6442539312,"@id":"x64toa"}

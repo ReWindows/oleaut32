@@ -13,4 +13,4 @@
 {"/rva":737208,"/size":0,"/vaddr":6443188152,"@id":"IID_IOleInPlaceObject"}
 {"/rva":567712,"/size":620,"/vaddr":6443018656,"@id":"NdrpRegisterInterface"}
 {"/rva":158208,"/size":428,"/vaddr":6442609152,"@id":"VarOr"}
-{"/rva":778212,"/size":0,"/vaddr":6443229156,"@id":"_Init_thread_epoch"}
+{"/rva":778180,"/size":0,"/vaddr":6443229124,"@id":"_Init_thread_epoch"}

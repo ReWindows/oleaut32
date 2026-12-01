@@ -10,7 +10,7 @@
 {"/rva":109664,"/size":16,"/vaddr":6442560608,"@id":"?ReleaseTypeAttr@CTypeInfo2@@UEAAXPEAUtagTYPEATTR@@@Z"}
 {"/rva":599664,"/size":64,"/vaddr":6443050608,"@id":"?UM502@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":359760,"/size":36,"/vaddr":6442810704,"@id":"?__move@?$__func@V<lambda_1>@?3??RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@34@@Z@$$A6A_NPEAX131I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
-{"/procedure_size":93,"/rva":657550,"/size":93,"/vaddr":6443108494,"@id":"BRECORD_UserUnmarshal$fin$0"}
+{"/procedure_size":93,"/rva":656766,"/size":93,"/vaddr":6443107710,"@id":"BRECORD_UserUnmarshal$fin$0"}
 {"/rva":309968,"/size":0,"/vaddr":6442760912,"@id":"CLEANLOCALSTORAGE_UserFree"}
 {"/rva":737176,"/size":0,"/vaddr":6443188120,"@id":"IID_IClassFactory"}
 {"/rva":731008,"/size":0,"/vaddr":6443181952,"@id":"IID_ITypeInfo2"}

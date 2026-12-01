@@ -14,7 +14,7 @@
 {"/rva":632688,"/size":64,"/vaddr":6443083632,"@id":"?UM968@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":321840,"/size":16,"/vaddr":6442772784,"@id":"CreateErrorInfo"}
 {"/procedure_size":545,"/rva":160000,"/size":545,"/vaddr":6442610944,"@id":"HardTypeCheck"}
-{"/rva":656400,"/size":176,"/vaddr":6443107344,"@id":"ITypeLib_IsName_Proxy"}
+{"/rva":655616,"/size":176,"/vaddr":6443106560,"@id":"ITypeLib_IsName_Proxy"}
 {"/procedure_size":857,"/rva":217164,"/size":857,"/vaddr":6442668108,"@id":"IsRepublicEra"}
 {"/rva":120400,"/size":400,"/vaddr":6442571344,"@id":"LPSAFEARRAY_UserFree"}
 {"/rva":370864,"/size":52,"/vaddr":6442821808,"@id":"LoadRegTypeLibInternal"}

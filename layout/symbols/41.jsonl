@@ -13,7 +13,7 @@
 {"/rva":731464,"/size":0,"/vaddr":6443182408,"@id":"_GUID_e085ad58_b839_4625_b40b_4cc546e82d75"}
 {"/rva":677472,"/size":0,"/vaddr":6443128416,"@id":"_IPropertyPageStubVtbl"}
 {"/rva":717600,"/size":0,"/vaddr":6443168544,"@id":"__imp_RegSetValueExA"}
-{"/rva":778184,"/size":0,"/vaddr":6443229128,"@id":"__rtc_izz"}
+{"/rva":778152,"/size":0,"/vaddr":6443229096,"@id":"__rtc_izz"}
 {"/rva":825664,"/size":0,"/vaddr":6443276608,"@id":"__security_cookie_complement"}
 {"/rva":709984,"/size":0,"/vaddr":6443160928,"@id":"g_rgfdescTypeattr"}
 {"/rva":709616,"/size":0,"/vaddr":6443160560,"@id":"g_rgfdescVardesc"}

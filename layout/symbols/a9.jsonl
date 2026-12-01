@@ -23,4 +23,4 @@
 {"/rva":717576,"/size":0,"/vaddr":6443168520,"@id":"__imp_RegEnumKeyExA"}
 {"/rva":717928,"/size":0,"/vaddr":6443168872,"@id":"__imp_SetThreadpoolTimer"}
 {"/rva":321374,"/size":12,"/vaddr":6442772318,"@id":"_o__initialize_narrow_environment"}
-{"/procedure_size":30,"/rva":657422,"/size":30,"/vaddr":6443108366,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$1"}
+{"/procedure_size":30,"/rva":656638,"/size":30,"/vaddr":6443107582,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$1"}

@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2637722167U || rva >= image_size) return nullptr;
+if (live_timestamp != 3669254338U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "39a543c5722ff26212b3f96fc3724b93de9db11eb80a22fa4898f4eb6d65814c"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "5e823110b3677f16fcc61cb28be31e0668284acb6be6fb6889cb43ee61e4440e"; }
 
 // RVA 0x1888; ?Create@GDTINFO_CP@@SAPEAV1@XZ; PDB internal.
 [[nodiscard]] inline void* GDTINFO_CP_Create() {
@@ -8933,10 +8933,10 @@ inline void ATL_AtlThrowImpl(void* self, std::int32_t p0) {
     return target(self, p0, p1);
 }
 
-// RVA 0x9F7D8; ?InvokeProxyPostCheck@@YAXPEAUtagDISPPARAMS@@PEAUtagVARIANT@@IPEAUtagEXCEPINFO@@@Z; PDB internal.
+// RVA 0x9F5D8; ?InvokeProxyPostCheck@@YAXPEAUtagDISPPARAMS@@PEAUtagVARIANT@@IPEAUtagEXCEPINFO@@@Z; PDB internal.
 inline void global_InvokeProxyPostCheck(void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = void (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x9F7D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x9F5D8U)));
     target(p0, p1, p2, p3);
 }
 

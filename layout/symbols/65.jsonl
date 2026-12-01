@@ -7,7 +7,7 @@
 {"/rva":608624,"/size":64,"/vaddr":6443059568,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":618352,"/size":64,"/vaddr":6443069296,"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":625456,"/size":64,"/vaddr":6443076400,"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":831016,"/size":0,"/vaddr":6443281960,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_MSRC106852RegressionFix@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_MSRC106852RegressionFix@@@details@3@XZ@4V453@A"}
+{"/rva":831008,"/size":0,"/vaddr":6443281952,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_MSRC106852RegressionFix@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_MSRC106852RegressionFix@@@details@3@XZ@4V453@A"}
 {"/rva":651024,"/size":112,"/vaddr":6443101968,"@id":"ITypeComp_RemoteBindType_Thunk"}
 {"/rva":282464,"/size":32,"/vaddr":6442733408,"@id":"VarDecFromUI1"}
 {"/rva":315392,"/size":32,"/vaddr":6442766336,"@id":"VarUI8FromI2"}

@@ -14,8 +14,8 @@
 {"/rva":501056,"/size":0,"/vaddr":6442952000,"@id":"HDC_UserUnmarshal"}
 {"/rva":322380,"/size":0,"/vaddr":6442773324,"@id":"IsOleSavePictureFileExtPresent"}
 {"/rva":268592,"/size":56,"/vaddr":6442719536,"@id":"VarI4FromR8"}
-{"/rva":796136,"/size":0,"/vaddr":6443247080,"@id":"_CT??_R0?AVCAtlException@ATL@@@84"}
-{"/rva":810892,"/size":0,"/vaddr":6443261836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":796104,"/size":0,"/vaddr":6443247048,"@id":"_CT??_R0?AVCAtlException@ATL@@@84"}
+{"/rva":810844,"/size":0,"/vaddr":6443261788,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":717328,"/size":0,"/vaddr":6443168272,"@id":"__imp_SearchPathW"}
 {"/rva":322927,"/size":18,"/vaddr":6442773871,"@id":"__imp_load_OleLoadPicturePathExt"}
 {"/rva":732544,"/size":0,"/vaddr":6443183488,"@id":"__real@bfe0000000000000"}

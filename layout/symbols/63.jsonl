@@ -19,5 +19,5 @@
 {"/rva":287900,"/size":84,"/vaddr":6442738844,"@id":"?WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z"}
 {"/rva":473920,"/size":224,"/vaddr":6442924864,"@id":"VarCat"}
 {"/rva":824848,"/size":0,"/vaddr":6443275792,"@id":"_IPersistMemoryStubVtbl"}
-{"/rva":656944,"/size":0,"/vaddr":6443107888,"@id":"__chkstk"}
+{"/rva":656160,"/size":0,"/vaddr":6443107104,"@id":"__chkstk"}
 {"/rva":717744,"/size":0,"/vaddr":6443168688,"@id":"__imp_OpenSemaphoreW"}

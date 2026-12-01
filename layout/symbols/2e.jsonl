@@ -13,4 +13,4 @@
 {"/rva":872712,"/size":0,"/vaddr":6443323656,"@id":"__imp_OleCreatePropertyFrameIndirectExt"}
 {"/rva":718312,"/size":0,"/vaddr":6443169256,"@id":"__imp_wcschr"}
 {"/rva":825712,"/size":0,"/vaddr":6443276656,"@id":"__scrt_ucrt_dll_is_in_use"}
-{"/rva":657052,"/size":12,"/vaddr":6443107996,"@id":"memcmp"}
+{"/rva":656268,"/size":12,"/vaddr":6443107212,"@id":"memcmp"}

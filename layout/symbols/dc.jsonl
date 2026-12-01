@@ -11,4 +11,4 @@
 {"/procedure_size":501,"/rva":637560,"/size":501,"/vaddr":6443088504,"@id":"SafeArrayRead"}
 {"/rva":718432,"/size":0,"/vaddr":6443169376,"@id":"__imp__o___std_exception_copy"}
 {"/rva":828528,"/size":0,"/vaddr":6443279472,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":657028,"/size":12,"/vaddr":6443107972,"@id":"wcscmp"}
+{"/rva":656244,"/size":12,"/vaddr":6443107188,"@id":"wcscmp"}

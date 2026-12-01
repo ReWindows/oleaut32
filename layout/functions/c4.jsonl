@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":572528,"/size":64,"@id":"?UM119@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613616,"/size":64,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633200,"/size":64,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653648,"/size":64,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652896,"/size":64,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323968,"/size":16,"@id":"NdrProxyForwardingFunction4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291040,"/size":48,"@id":"SafeArrayGetIID"}

@@ -22,4 +22,4 @@
 {"/rva":323405,"/size":18,"/vaddr":6442774349,"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary"}
 {"/procedure_size":15,"/rva":569312,"/size":15,"/vaddr":6443020256,"@id":"wil::scope_exit<`CUnivStubWrapper::Invoke'::`8'::<lambda_1> >"}
 {"/rva":872584,"/size":0,"/vaddr":6443323528,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":798648,"/size":0,"/vaddr":6443249592,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":798592,"/size":0,"/vaddr":6443249536,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}

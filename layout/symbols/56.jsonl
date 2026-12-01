@@ -15,6 +15,6 @@
 {"/rva":370916,"/size":220,"/vaddr":6442821860,"@id":"LoadRegTypeLibOfSzGuidLookup_WithSyskind"}
 {"/rva":503008,"/size":16,"/vaddr":6442953952,"@id":"SafeArrayReleaseData"}
 {"/rva":246176,"/size":0,"/vaddr":6442697120,"@id":"VarUI2FromI4"}
-{"/rva":810912,"/size":0,"/vaddr":6443261856,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":810864,"/size":0,"/vaddr":6443261808,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":774208,"/size":0,"/vaddr":6443225152,"@id":"__real@4341c37937e08000"}
-{"/rva":657360,"/size":32,"/vaddr":6443108304,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":656576,"/size":32,"/vaddr":6443107520,"@id":"_guard_dispatch_icall_nop"}

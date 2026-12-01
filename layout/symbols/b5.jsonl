@@ -15,4 +15,4 @@
 {"/rva":207344,"/size":672,"/vaddr":6442658288,"@id":"VarDecFromR8"}
 {"/rva":482432,"/size":32,"/vaddr":6442933376,"@id":"VarR4FromUI2"}
 {"/rva":246176,"/size":28,"/vaddr":6442697120,"@id":"VarUI2FromUI4"}
-{"/rva":810712,"/size":0,"/vaddr":6443261656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":810664,"/size":0,"/vaddr":6443261608,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}

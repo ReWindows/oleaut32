@@ -12,6 +12,6 @@
 {"/rva":359680,"/size":16,"/vaddr":6442810624,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/rva":81200,"/size":80,"/vaddr":6442532144,"@id":"IsThai"}
 {"/rva":4904,"/size":188,"/vaddr":6442455848,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
-{"/rva":810932,"/size":0,"/vaddr":6443261876,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":810884,"/size":0,"/vaddr":6443261828,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":872896,"/size":0,"/vaddr":6443323840,"@id":"__imp_SxsOleAut32RedirectTypeLibrary"}
 {"/rva":718296,"/size":0,"/vaddr":6443169240,"@id":"__imp__o_wcsncpy_s"}

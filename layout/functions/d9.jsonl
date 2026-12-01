@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6592,"/size":288,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592688,"/size":64,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623088,"/size":64,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654112,"/size":112,"@id":"IEnumConnections_Next_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653360,"/size":112,"@id":"IEnumConnections_Next_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638928,"/size":216,"@id":"SafeArrayReadDataAndRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480768,"/size":32,"@id":"VarBoolFromR4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483248,"/size":16,"@id":"VarUI8FromDate"}

@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":186512,"/size":1260,"@id":"DecAddSub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324208,"/size":16,"@id":"NdrProxyForwardingFunction7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5092,"/size":76,"@id":"_tlgCreate1Sz_wchar_t"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657785,"/size":38,"@id":"`SafeArray_RetrieveRecordSize'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657001,"/size":38,"@id":"`SafeArray_RetrieveRecordSize'::`1'::fin$0"}

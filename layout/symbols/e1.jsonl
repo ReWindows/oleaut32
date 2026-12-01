@@ -16,4 +16,4 @@
 {"/rva":324176,"/size":16,"/vaddr":6442775120,"@id":"ObjectStublessClient21"}
 {"/rva":718640,"/size":0,"/vaddr":6443169584,"@id":"__imp_CreateErrorInfo"}
 {"/rva":719440,"/size":0,"/vaddr":6443170384,"@id":"__xl_a"}
-{"/rva":796944,"/size":0,"/vaddr":6443247888,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":796888,"/size":0,"/vaddr":6443247832,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}

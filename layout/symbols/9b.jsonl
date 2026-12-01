@@ -9,5 +9,5 @@
 {"/rva":375792,"/size":0,"/vaddr":6442826736,"@id":"?SetVarDocString@STL_TYPEINFO@@UEAAJIPEAG@Z"}
 {"/rva":631600,"/size":64,"/vaddr":6443082544,"@id":"?UM952@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":680496,"/size":0,"/vaddr":6443131440,"@id":"_IPropertyNotifySinkProxyVtbl"}
-{"/rva":778208,"/size":0,"/vaddr":6443229152,"@id":"_tls_start"}
+{"/rva":778176,"/size":0,"/vaddr":6443229120,"@id":"_tls_start"}
 {"/procedure_size":195,"/rva":488372,"/size":195,"/vaddr":6442939316,"@id":"nDays2GY"}

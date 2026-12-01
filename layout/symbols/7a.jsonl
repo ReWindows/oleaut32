@@ -16,7 +16,7 @@
 {"/rva":481616,"/size":16,"/vaddr":6442932560,"@id":"VarI1FromDate"}
 {"/rva":481840,"/size":32,"/vaddr":6442932784,"@id":"VarI2FromUI2"}
 {"/rva":482224,"/size":48,"/vaddr":6442933168,"@id":"VarI8FromUI8"}
-{"/rva":660160,"/size":592,"/vaddr":6443111104,"@id":"VariantClear"}
+{"/rva":659376,"/size":592,"/vaddr":6443110320,"@id":"VariantClear"}
 {"/rva":719408,"/size":0,"/vaddr":6443170352,"@id":"__PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib"}
 {"/rva":719280,"/size":0,"/vaddr":6443170224,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":719048,"/size":0,"/vaddr":6443169992,"@id":"__imp_ObjectStublessClient24"}

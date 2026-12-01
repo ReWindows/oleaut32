@@ -2,7 +2,6 @@
 {"/rva":734368,"/size":0,"/vaddr":6443185312,"@id":"??_C@_0M@DJBECLOA@BreakOnLoad@"}
 {"/rva":418944,"/size":64,"/vaddr":6442869888,"@id":"??_GDYN_TYPEBIND@@UEAAPEAXI@Z"}
 {"/rva":114624,"/size":256,"/vaddr":6442565568,"@id":"?FreeCachedMem@APP_DATA@@QEAAXPEAXK@Z"}
-{"/rva":652760,"/size":332,"/vaddr":6443103704,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_2864392507@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":192720,"/size":680,"/vaddr":6442643664,"@id":"?GetDocumentation2@CTypeInfo2@@UEAAJJKPEAPEAGPEAK0@Z"}
 {"/rva":542704,"/size":384,"/vaddr":6442993648,"@id":"?GetTypeInfoType@CPTLibTypeLibImpl@@UEAAJIPEAW4tagTYPEKIND@@@Z"}
 {"/rva":748576,"/size":0,"/vaddr":6443199520,"@id":"?HELPDIR@Constants@Catalog@Com@@3QBGB"}

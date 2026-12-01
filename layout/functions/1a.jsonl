@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":581552,"/size":64,"@id":"?UM247@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617584,"/size":64,"@id":"?UM755@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323616,"/size":16,"@id":"CStdStubBuffer_IsIIDSupported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653712,"/size":48,"@id":"IAdviseSinkEx_OnRename_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652960,"/size":48,"@id":"IAdviseSinkEx_OnRename_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213856,"/size":880,"@id":"VARIANT_UserSize64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481152,"/size":64,"@id":"VarDateFromI4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321218,"/size":12,"@id":"_initterm_e"}

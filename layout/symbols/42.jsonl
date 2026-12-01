@@ -16,4 +16,4 @@
 {"/rva":616304,"/size":64,"/vaddr":6443067248,"@id":"?UM737@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":315328,"/size":32,"/vaddr":6442766272,"@id":"VarUI4FromI1"}
 {"/rva":824512,"/size":0,"/vaddr":6443275456,"@id":"_IViewObjectExStubVtbl"}
-{"/rva":810592,"/size":0,"/vaddr":6443261536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
+{"/rva":810544,"/size":0,"/vaddr":6443261488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}

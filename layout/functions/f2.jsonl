@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":524416,"/size":32,"@id":"?QueryInterface@CPEVEnumVARIANTImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109664,"/size":16,"@id":"?ReleaseTypeAttr@CTypeInfo2@@UEAAXPEAUtagTYPEATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599664,"/size":64,"@id":"?UM502@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657550,"/size":93,"@id":"BRECORD_UserUnmarshal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656766,"/size":93,"@id":"BRECORD_UserUnmarshal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287408,"/size":32,"@id":"VarI1FromUI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287472,"/size":48,"@id":"VarI2FromI4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323179,"/size":21,"@id":"__imp_load_SetOleautModule"}

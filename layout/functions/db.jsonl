@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":624752,"/size":64,"@id":"?UM856@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624944,"/size":64,"@id":"?UM859@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207136,"/size":80,"@id":"SafeArrayGetVartype"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658704,"/size":12,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657920,"/size":12,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''"}

@@ -10,6 +10,6 @@
 {"/procedure_size":122,"/rva":370232,"/size":122,"/vaddr":6442821176,"@id":"SkipVolumeName"}
 {"/rva":480704,"/size":0,"/vaddr":6442931648,"@id":"VarBoolFromI4"}
 {"/rva":683920,"/size":0,"/vaddr":6443134864,"@id":"_IQuickActivateProxyVtbl"}
-{"/rva":811072,"/size":0,"/vaddr":6443262016,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
+{"/rva":811024,"/size":0,"/vaddr":6443261968,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
 {"/rva":774256,"/size":0,"/vaddr":6443225200,"@id":"__xmm@00000000ffffffff0000000000000000"}
 {"/rva":435648,"/size":12,"/vaddr":6442886592,"@id":"_tlgDefineProvider_annotation__Tlgg_hComOleAut32TraceLoggingProviderProv"}

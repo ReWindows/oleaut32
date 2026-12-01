@@ -14,8 +14,8 @@
 {"/rva":609328,"/size":64,"/vaddr":6443060272,"@id":"?UM639@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":626992,"/size":64,"/vaddr":6443077936,"@id":"?UM888@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":828816,"/size":0,"/vaddr":6443279760,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@_EEA"}
-{"/rva":830968,"/size":0,"/vaddr":6443281912,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_RequireValidatedTypeLibForPp@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_RequireValidatedTypeLibForPp@@@details@3@XZ@4V453@A"}
-{"/rva":653600,"/size":48,"/vaddr":6443104544,"@id":"IAdviseSinkEx_OnClose_Proxy"}
+{"/rva":830960,"/size":0,"/vaddr":6443281904,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_RequireValidatedTypeLibForPp@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_RequireValidatedTypeLibForPp@@@details@3@XZ@4V453@A"}
+{"/rva":652848,"/size":48,"/vaddr":6443103792,"@id":"IAdviseSinkEx_OnClose_Proxy"}
 {"/rva":678800,"/size":0,"/vaddr":6443129744,"@id":"IPersistMemory_table"}
 {"/rva":324320,"/size":16,"/vaddr":6442775264,"@id":"IUnknown_QueryInterface_Proxy"}
 {"/rva":88768,"/size":688,"/vaddr":6442539712,"@id":"VarBoolFromStr"}

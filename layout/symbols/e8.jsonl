@@ -16,7 +16,7 @@
 {"/procedure_size":141,"/rva":215944,"/size":141,"/vaddr":6442666888,"@id":"CreateRealStub"}
 {"/rva":64628,"/size":92,"/vaddr":6442515572,"@id":"ErrPackDate"}
 {"/rva":741856,"/size":0,"/vaddr":6443192800,"@id":"IID_IFontEventsDisp"}
-{"/rva":654608,"/size":112,"/vaddr":6443105552,"@id":"ITypeComp_BindType_Proxy"}
+{"/rva":653856,"/size":112,"/vaddr":6443104800,"@id":"ITypeComp_BindType_Proxy"}
 {"/rva":282608,"/size":144,"/vaddr":6442733552,"@id":"OleLoadPictureEx"}
 {"/rva":310752,"/size":908,"/vaddr":6442761696,"@id":"VarCyFromDec"}
 {"/rva":719120,"/size":0,"/vaddr":6443170064,"@id":"__imp_NdrProxyForwardingFunction8"}

@@ -10,7 +10,7 @@
 {"/rva":628976,"/size":64,"/vaddr":6443079920,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":411840,"/size":208,"/vaddr":6442862784,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
 {"/rva":828848,"/size":0,"/vaddr":6443279792,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
-{"/rva":804838,"/size":0,"/vaddr":6443255782,"@id":"HWND_UserUnmarshal64"}
+{"/rva":804790,"/size":0,"/vaddr":6443255734,"@id":"HWND_UserUnmarshal64"}
 {"/rva":730912,"/size":0,"/vaddr":6443181856,"@id":"IID_IEnumVARIANT"}
 {"/rva":749384,"/size":0,"/vaddr":6443200328,"@id":"IID_ILockBytes"}
 {"/rva":206156,"/size":44,"/vaddr":6442657100,"@id":"IsolateFilename"}
@@ -19,6 +19,6 @@
 {"/rva":516804,"/size":1444,"/vaddr":6442967748,"@id":"ProxyMethod"}
 {"/rva":289760,"/size":48,"/vaddr":6442740704,"@id":"QueryPathOfRegTypeLib"}
 {"/rva":235184,"/size":304,"/vaddr":6442686128,"@id":"VarBstrFromR4"}
-{"/rva":811032,"/size":0,"/vaddr":6443261976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":810984,"/size":0,"/vaddr":6443261928,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":717368,"/size":0,"/vaddr":6443168312,"@id":"__imp_GetCurrentThread"}
 {"/rva":709056,"/size":0,"/vaddr":6443160000,"@id":"g_rgszPolishMonth2"}

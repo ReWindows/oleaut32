@@ -17,7 +17,7 @@
 {"/rva":357632,"/size":44,"/vaddr":6442808576,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/rva":154884,"/size":36,"/vaddr":6442605828,"@id":"?_Confirm@SafeBuffer@@QEAAXH@Z"}
 {"/rva":269648,"/size":32,"/vaddr":6442720592,"@id":"CStdStubBuffer_Release"}
-{"/rva":804668,"/size":0,"/vaddr":6443255612,"@id":"HWND_UserMarshal64"}
+{"/rva":804620,"/size":0,"/vaddr":6443255564,"@id":"HWND_UserMarshal64"}
 {"/rva":199104,"/size":864,"/vaddr":6442650048,"@id":"LPSAFEARRAY_Size"}
 {"/rva":734272,"/size":0,"/vaddr":6443185216,"@id":"_GUID_419c4e35_36bc_4780_845d_a05c51d9f770"}
 {"/rva":683984,"/size":0,"/vaddr":6443134928,"@id":"_IAdviseSinkExProxyVtbl"}

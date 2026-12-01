@@ -11,7 +11,7 @@
 {"/rva":382636,"/size":36,"/vaddr":6442833580,"@id":"?SysAllocStringA@@YAPEADPEBD@Z"}
 {"/rva":612144,"/size":64,"/vaddr":6443063088,"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":631344,"/size":64,"/vaddr":6443082288,"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":776040,"/size":0,"/vaddr":6443226984,"@id":"_TraceLoggingMetadata"}
+{"/rva":776008,"/size":0,"/vaddr":6443226952,"@id":"_TraceLoggingMetadata"}
 {"/rva":318048,"/size":48,"/vaddr":6442768992,"@id":"__scrt_uninitialize_crt"}
 {"/rva":321338,"/size":12,"/vaddr":6442772282,"@id":"_o__configure_narrow_argv"}
 {"/procedure_size":143,"/rva":318812,"/size":143,"/vaddr":6442769756,"@id":"capture_previous_context"}

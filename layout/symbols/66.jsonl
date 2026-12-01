@@ -12,9 +12,9 @@
 {"/rva":158992,"/size":296,"/vaddr":6442609936,"@id":"VarFormatNumber"}
 {"/rva":482112,"/size":64,"/vaddr":6442933056,"@id":"VarI8FromDisp"}
 {"/rva":682720,"/size":0,"/vaddr":6443133664,"@id":"_IViewObjectExProxyVtbl"}
-{"/rva":796736,"/size":0,"/vaddr":6443247680,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
-{"/rva":796768,"/size":0,"/vaddr":6443247712,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
+{"/rva":796680,"/size":0,"/vaddr":6443247624,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
+{"/rva":796712,"/size":0,"/vaddr":6443247656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
 {"/rva":322162,"/size":18,"/vaddr":6442773106,"@id":"__imp_load_WindowsDeleteString"}
-{"/rva":778200,"/size":0,"/vaddr":6443229144,"@id":"__rtc_tzz"}
+{"/rva":778168,"/size":0,"/vaddr":6443229112,"@id":"__rtc_tzz"}
 {"/rva":319960,"/size":16,"/vaddr":6442770904,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":748656,"/size":0,"/vaddr":6443199600,"@id":"_pDefaultRawDllMain"}

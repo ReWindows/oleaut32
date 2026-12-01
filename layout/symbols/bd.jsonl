@@ -19,13 +19,13 @@
 {"/rva":632432,"/size":64,"/vaddr":6443083376,"@id":"?UM964@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":214736,"/size":96,"/vaddr":6442665680,"@id":"BSTR_UserSize64"}
 {"/rva":65876,"/size":396,"/vaddr":6442516820,"@id":"GetDateInfo"}
-{"/rva":655632,"/size":240,"/vaddr":6443106576,"@id":"ITypeLib2_GetDocumentation2_Proxy"}
+{"/rva":654848,"/size":240,"/vaddr":6443105792,"@id":"ITypeLib2_GetDocumentation2_Proxy"}
 {"/rva":322380,"/size":0,"/vaddr":6442773324,"@id":"IsOleCreateFontIndirectExtPresent"}
 {"/rva":140896,"/size":172,"/vaddr":6442591840,"@id":"SafeArrayDestroyDescriptor"}
 {"/rva":480640,"/size":32,"/vaddr":6442931584,"@id":"VarBoolFromUI1"}
 {"/rva":478064,"/size":16,"/vaddr":6442929008,"@id":"VarDecAdd"}
 {"/rva":682640,"/size":0,"/vaddr":6443133584,"@id":"_IClassFactory2ProxyVtbl"}
-{"/rva":811112,"/size":0,"/vaddr":6443262056,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":811064,"/size":0,"/vaddr":6443262008,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":672160,"/size":0,"/vaddr":6443123104,"@id":"__IPerPropertyBrowsingProxyVtbl"}
 {"/rva":718712,"/size":0,"/vaddr":6443169656,"@id":"__imp_CStdStubBuffer_CountRefs"}
 {"/rva":717224,"/size":0,"/vaddr":6443168168,"@id":"__imp_LCMapStringW"}

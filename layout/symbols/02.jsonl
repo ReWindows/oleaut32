@@ -11,6 +11,6 @@
 {"/rva":76144,"/size":308,"/vaddr":6442527088,"@id":"IsCharType"}
 {"/rva":323744,"/size":16,"/vaddr":6442774688,"@id":"ObjectStublessClient22"}
 {"/rva":672720,"/size":0,"/vaddr":6443123664,"@id":"_ITypeInfoStubVtbl"}
-{"/rva":656788,"/size":156,"/vaddr":6443107732,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":656004,"/size":156,"/vaddr":6443106948,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":318976,"/size":16,"/vaddr":6442769920,"@id":"_guard_check_icall_nop"}
 {"/rva":457852,"/size":160,"/vaddr":6442908796,"@id":"_mbscmp"}

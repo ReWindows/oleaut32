@@ -7,7 +7,7 @@
 {"/rva":6592,"/size":288,"/vaddr":6442457536,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
 {"/rva":592688,"/size":64,"/vaddr":6443043632,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":623088,"/size":64,"/vaddr":6443074032,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":654112,"/size":112,"/vaddr":6443105056,"@id":"IEnumConnections_Next_Proxy"}
+{"/rva":653360,"/size":112,"/vaddr":6443104304,"@id":"IEnumConnections_Next_Proxy"}
 {"/procedure_size":216,"/rva":638928,"/size":216,"/vaddr":6443089872,"@id":"SafeArrayReadDataAndRelease"}
 {"/rva":480768,"/size":32,"/vaddr":6442931712,"@id":"VarBoolFromR4"}
 {"/rva":483248,"/size":16,"/vaddr":6442934192,"@id":"VarUI8FromDate"}

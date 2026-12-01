@@ -15,7 +15,7 @@
 {"/rva":742016,"/size":0,"/vaddr":6443192960,"@id":"IID_IConnectionPoint"}
 {"/rva":317088,"/size":80,"/vaddr":6442768032,"@id":"_DllMainCRTStartup"}
 {"/rva":682128,"/size":0,"/vaddr":6443133072,"@id":"_IEnumConnectionsProxyVtbl"}
-{"/rva":810872,"/size":0,"/vaddr":6443261816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":810824,"/size":0,"/vaddr":6443261768,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":717888,"/size":0,"/vaddr":6443168832,"@id":"__imp_GetLocalTime"}
 {"/rva":5168,"/size":128,"/vaddr":6442456112,"@id":"_tlgEnableCallback"}
 {"/procedure_size":80,"/rva":316272,"/size":80,"/vaddr":6442767216,"@id":"dllmain_crt_dispatch"}

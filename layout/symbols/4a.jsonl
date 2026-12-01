@@ -16,4 +16,4 @@
 {"/rva":433372,"/size":332,"/vaddr":6442884316,"@id":"?UpdateDocStrings@TYPE_DATA@@QEAAJXZ"}
 {"/rva":128592,"/size":2048,"/vaddr":6442579536,"@id":"GetRecordInfoFromTypeInfo"}
 {"/rva":718368,"/size":0,"/vaddr":6443169312,"@id":"__imp__o__crt_atexit"}
-{"/rva":690080,"/size":0,"/vaddr":6443141024,"@id":"g_rgpfnUnk"}
+{"/rva":698272,"/size":0,"/vaddr":6443149216,"@id":"g_rgpfnUnk"}

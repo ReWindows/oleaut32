@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":582384,"/size":64,"@id":"?UM259@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291376,"/size":272,"@id":"ITypeInfo_GetDocumentation_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503120,"/size":16,"@id":"VarDecFromDate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656648,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655864,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322801,"/size":18,"@id":"__imp_load_HWND_UserMarshalExt"}

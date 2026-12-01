@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":506428,"/size":336,"@id":"GetImperialEra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323952,"/size":16,"@id":"NdrProxyForwardingFunction13"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435136,"/size":232,"@id":"TraceTypeLibRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658432,"/size":12,"@id":"`dynamic atexit destructor for 'BstrRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657648,"/size":12,"@id":"`dynamic atexit destructor for 'BstrRefCounts''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321520,"/size":12,"@id":"memset"}

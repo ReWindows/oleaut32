@@ -13,6 +13,6 @@
 {"/rva":757080,"/size":0,"/vaddr":6443208024,"@id":"IID_GENCONNECTIONPOINT"}
 {"/rva":323680,"/size":16,"/vaddr":6442774624,"@id":"NdrProxyForwardingFunction14"}
 {"/rva":478080,"/size":48,"/vaddr":6442929024,"@id":"VarDecNeg"}
-{"/rva":810792,"/size":0,"/vaddr":6443261736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":810744,"/size":0,"/vaddr":6443261688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":718784,"/size":0,"/vaddr":6443169728,"@id":"__imp_ObjectStublessClient14"}
 {"/rva":323423,"/size":18,"/vaddr":6442774367,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}

@@ -19,4 +19,4 @@
 {"/rva":735232,"/size":0,"/vaddr":6443186176,"@id":"_GUID_21d1ca69_d24a_40fd_892c_5fbe36933b6f"}
 {"/rva":681912,"/size":0,"/vaddr":6443132856,"@id":"_IConnectionPointContainerProxyVtbl"}
 {"/rva":737296,"/size":0,"/vaddr":6443188240,"@id":"__real@47efffffe0000004"}
-{"/procedure_size":12,"/rva":658464,"/size":12,"/vaddr":6443109408,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}
+{"/procedure_size":12,"/rva":657680,"/size":12,"/vaddr":6443108624,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

@@ -11,7 +11,7 @@
 {"/rva":634992,"/size":64,"/vaddr":6443085936,"@id":"?UM9@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":449800,"/size":316,"/vaddr":6442900744,"@id":"?Write@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":828800,"/size":0,"/vaddr":6443279744,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
-{"/rva":833408,"/size":0,"/vaddr":6443284352,"@id":"HotPatchSpareGlobals"}
+{"/rva":833376,"/size":0,"/vaddr":6443284320,"@id":"HotPatchSpareGlobals"}
 {"/rva":230256,"/size":308,"/vaddr":6442681200,"@id":"IDispatch_Invoke_Stub"}
 {"/rva":742032,"/size":0,"/vaddr":6443192976,"@id":"IID_IEnumConnections"}
 {"/rva":651440,"/size":112,"/vaddr":6443102384,"@id":"ITypeLib2_RemoteGetDocumentation2_Thunk"}

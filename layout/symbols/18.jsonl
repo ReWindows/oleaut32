@@ -10,4 +10,4 @@
 {"/rva":614000,"/size":64,"/vaddr":6443064944,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":737432,"/size":0,"/vaddr":6443188376,"@id":"IID_ITypeChangeEvents"}
 {"/rva":718120,"/size":0,"/vaddr":6443169064,"@id":"__imp__ultow_s"}
-{"/procedure_size":4,"/rva":658736,"/size":4,"/vaddr":6443109680,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
+{"/procedure_size":4,"/rva":657952,"/size":4,"/vaddr":6443108896,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}

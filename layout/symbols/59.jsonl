@@ -16,7 +16,7 @@
 {"/rva":288208,"/size":20,"/vaddr":6442739152,"@id":"VarI8FromI1"}
 {"/rva":673056,"/size":0,"/vaddr":6443124000,"@id":"_IEnumVARIANTStubVtbl"}
 {"/rva":675264,"/size":0,"/vaddr":6443126208,"@id":"_IOleUndoManagerStubVtbl"}
-{"/rva":811132,"/size":0,"/vaddr":6443262076,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":811084,"/size":0,"/vaddr":6443262028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":716816,"/size":0,"/vaddr":6443167760,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":717608,"/size":0,"/vaddr":6443168552,"@id":"__imp_RegEnumValueW"}
 {"/rva":317696,"/size":148,"/vaddr":6442768640,"@id":"__scrt_initialize_onexit_tables"}

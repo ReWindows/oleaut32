@@ -10,7 +10,7 @@
 {"/rva":633968,"/size":64,"/vaddr":6443084912,"@id":"?UM986@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":119344,"/size":608,"/vaddr":6442570288,"@id":"?Unload@ElemInfoTable@@QEAAXXZ"}
 {"/rva":500816,"/size":96,"/vaddr":6442951760,"@id":"CLIPFORMAT_UserSize"}
-{"/rva":655392,"/size":240,"/vaddr":6443106336,"@id":"ITypeInfo_GetDllEntry_Proxy"}
+{"/rva":654608,"/size":240,"/vaddr":6443105552,"@id":"ITypeInfo_GetDllEntry_Proxy"}
 {"/rva":287136,"/size":272,"/vaddr":6442738080,"@id":"VarCyFromR8"}
 {"/rva":19808,"/size":1168,"/vaddr":6442470752,"@id":"VariantVtOfTypedesc"}
 {"/rva":671280,"/size":0,"/vaddr":6443122224,"@id":"_ITypeLibProxyVtbl"}

@@ -12,7 +12,7 @@
 {"/rva":830344,"/size":0,"/vaddr":6443281288,"@id":"Feature_Servicing_MSRC106852RegressionFix__private_cppFeatureState"}
 {"/rva":245616,"/size":216,"/vaddr":6442696560,"@id":"VarBstrFromBool"}
 {"/rva":482320,"/size":80,"/vaddr":6442933264,"@id":"VarR4FromDisp"}
-{"/rva":810812,"/size":0,"/vaddr":6443261756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":810764,"/size":0,"/vaddr":6443261708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":717848,"/size":0,"/vaddr":6443168792,"@id":"__imp_InitOnceInitialize"}
 {"/rva":718168,"/size":0,"/vaddr":6443169112,"@id":"__imp__wtoi"}
 {"/rva":321254,"/size":0,"/vaddr":6442772198,"@id":"__std_exception_copy"}

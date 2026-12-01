@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":487344,"/size":16,"@id":"DllUnregisterServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76144,"/size":308,"@id":"IsCharType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323744,"/size":16,"@id":"ObjectStublessClient22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656788,"/size":156,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656004,"/size":156,"@id":"__GSHandlerCheck_SEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318976,"/size":16,"@id":"_guard_check_icall_nop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457852,"/size":160,"@id":"_mbscmp"}

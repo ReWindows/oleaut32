@@ -11,7 +11,7 @@
 {"/rva":618288,"/size":64,"/vaddr":6443069232,"@id":"?UM765@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515948,"/size":476,"/vaddr":6442966892,"@id":"?VarVtOfTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
 {"/procedure_size":638,"/rva":235896,"/size":638,"/vaddr":6442686840,"@id":"EditStrFromReal"}
-{"/rva":654000,"/size":112,"/vaddr":6443104944,"@id":"IEnumConnectionPoints_Next_Proxy"}
+{"/rva":653248,"/size":112,"/vaddr":6443104192,"@id":"IEnumConnectionPoints_Next_Proxy"}
 {"/rva":502416,"/size":80,"/vaddr":6442953360,"@id":"OleSavePictureFile"}
 {"/rva":67440,"/size":2624,"/vaddr":6442518384,"@id":"VarDateFromStr"}
 {"/rva":678176,"/size":0,"/vaddr":6443129120,"@id":"_IPerPropertyBrowsingStubVtbl"}

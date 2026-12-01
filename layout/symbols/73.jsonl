@@ -19,7 +19,7 @@
 {"/rva":323856,"/size":16,"/vaddr":6442774800,"@id":"ObjectStublessClient23"}
 {"/rva":501920,"/size":64,"/vaddr":6442952864,"@id":"OleCreatePropertyFrameIndirect"}
 {"/rva":482496,"/size":64,"/vaddr":6442933440,"@id":"VarR4FromUI8"}
-{"/rva":810552,"/size":0,"/vaddr":6443261496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
+{"/rva":810504,"/size":0,"/vaddr":6443261448,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
 {"/rva":717072,"/size":0,"/vaddr":6443168016,"@id":"__imp_InitializeSListHead"}
 {"/rva":718112,"/size":0,"/vaddr":6443169056,"@id":"__imp__o__ui64tow_s"}
 {"/rva":774160,"/size":0,"/vaddr":6443225104,"@id":"__real@40dfffe000000000"}
