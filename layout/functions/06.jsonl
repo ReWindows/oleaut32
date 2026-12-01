@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":278828,"/size":128,"@id":"?AllocTypeDefn@TYPE_DATA@@AEAAJIQEAW4TYPEDESCKIND@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18432,"/size":41,"@id":"?GETOADIGIT@@YAHKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19360,"/size":41,"@id":"?GETOADIGIT@@YAHKG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358384,"/size":368,"@id":"?GetIDsOfNames@CDispTypeInfo@@UEAAJPEAPEAGIPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305616,"/size":64,"@id":"?GetTypeComp@CTypeInfo2@@UEAAJPEAPEAUITypeComp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361760,"/size":160,"@id":"?QueryInterface@CStdDispUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

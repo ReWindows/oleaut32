@@ -14,5 +14,5 @@
 {"/rva":774288,"/size":0,"/vaddr":6443225232,"@id":"__imp_CLIPFORMAT_UserFreeExt"}
 {"/rva":578288,"/size":0,"/vaddr":6443029232,"@id":"__imp_TlsFree"}
 {"/rva":644344,"/size":0,"/vaddr":6443095288,"@id":"__real@3ff0000000000000"}
-{"/rva":125138,"/size":14,"/vaddr":6442576082,"@id":"_amsg_exit"}
+{"/rva":126066,"/size":14,"/vaddr":6442577010,"@id":"_amsg_exit"}
 {"/rva":591808,"/size":0,"/vaddr":6443042752,"@id":"aProxyFileList"}

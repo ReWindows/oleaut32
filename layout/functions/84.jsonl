@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209548,"/size":128,"@id":"?GenerateSortKey@NAMMGR@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564912,"/size":32,"@id":"?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448320,"/size":64,"@id":"?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129840,"/size":16,"@id":"?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130768,"/size":16,"@id":"?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441840,"/size":224,"@id":"?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360728,"/size":116,"@id":"?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187096,"/size":48,"@id":"?SetLibId@GenericTypeLibOLE@@QEAAJPEAG@Z"}

@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":528816,"/size":48,"@id":"?UM771@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293288,"/size":128,"@id":"?WriteBytes@CTypeLib2@@QEAAJPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566560,"/size":112,"@id":"IPersistMemory_RemoteLoad_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131824,"/size":22,"@id":"ITypeInfo_LocalAddressOfMember_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132752,"/size":22,"@id":"ITypeInfo_LocalAddressOfMember_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400844,"/size":900,"@id":"IsImperialEra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102384,"/size":160,"@id":"SafeArrayPtrOfIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103312,"/size":160,"@id":"SafeArrayPtrOfIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355328,"/size":16,"@id":"VarR4FromDate"}

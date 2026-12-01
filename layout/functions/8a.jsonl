@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442880,"/size":88,"@id":"?Connect@CPEVProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184704,"/size":352,"@id":"?ReadString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415464,"/size":176,"@id":"?RenderInt@@YA_JHHHPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118928,"/size":92,"@id":"?SetLcidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119856,"/size":92,"@id":"?SetLcidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499440,"/size":48,"@id":"?UM219@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502080,"/size":48,"@id":"?UM269@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506880,"/size":48,"@id":"?UM35@@YAJPEAVCProxUniv@@ZZ"}

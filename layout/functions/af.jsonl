@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":98932,"/size":42,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99860,"/size":42,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489968,"/size":176,"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493680,"/size":48,"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500496,"/size":48,"@id":"?UM239@@YAJPEAVCProxUniv@@ZZ"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512304,"/size":48,"@id":"?UM461@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336160,"/size":240,"@id":"VarImp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356512,"/size":80,"@id":"VarUI2FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126848,"/size":32,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127776,"/size":32,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}

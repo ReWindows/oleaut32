@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512832,"/size":48,"@id":"?UM471@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514608,"/size":48,"@id":"?UM504@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389088,"/size":80,"@id":"HPALETTE_UserFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20816,"/size":48,"@id":"VarUI2FromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126048,"/size":32,"@id":"__imp_load_StdTypesRegisterServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21744,"/size":48,"@id":"VarUI2FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126976,"/size":32,"@id":"__imp_load_StdTypesRegisterServer"}

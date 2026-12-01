@@ -1,5 +1,5 @@
-{"/rva":172948,"/size":604,"/vaddr":6442623892,"@id":"??0GenericTypeLibOLE@@IEAA@XZ"}
-{"/rva":482880,"/size":140,"/vaddr":6442933824,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":172952,"/size":604,"/vaddr":6442623896,"@id":"??0GenericTypeLibOLE@@IEAA@XZ"}
+{"/rva":482976,"/size":140,"/vaddr":6442933920,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":372912,"/size":64,"/vaddr":6442823856,"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"}
 {"/rva":283776,"/size":1252,"/vaddr":6442734720,"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"}
 {"/rva":497136,"/size":48,"/vaddr":6442948080,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,7 +9,7 @@
 {"/rva":562776,"/size":0,"/vaddr":6443013720,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z"}
 {"/rva":630648,"/size":0,"/vaddr":6443081592,"@id":"IID_IOleUndoManager"}
 {"/rva":573984,"/size":68,"/vaddr":6443024928,"@id":"ITypeLib_GetLibAttr_Proxy"}
-{"/rva":108928,"/size":80,"/vaddr":6442559872,"@id":"OleCreateFontIndirect"}
+{"/rva":109856,"/size":80,"/vaddr":6442560800,"@id":"OleCreateFontIndirect"}
 {"/rva":350352,"/size":16,"/vaddr":6442801296,"@id":"VarBoolFromUI4"}
 {"/rva":338416,"/size":64,"/vaddr":6442789360,"@id":"VarCyAbs"}
 {"/rva":339216,"/size":128,"/vaddr":6442790160,"@id":"VarCyMulI4"}
@@ -18,5 +18,5 @@
 {"/rva":579456,"/size":0,"/vaddr":6443030400,"@id":"__imp___C_specific_handler"}
 {"/rva":578032,"/size":0,"/vaddr":6443028976,"@id":"__imp__lwrite"}
 {"/rva":606952,"/size":0,"/vaddr":6443057896,"@id":"__real@41dfffffffe00000"}
-{"/procedure_size":12,"/rva":132002,"/size":12,"/vaddr":6442582946,"@id":"`std::_String_base::_Xlen'::`1'::dtor$0"}
-{"/rva":128458,"/size":12,"/vaddr":6442579402,"@id":"fmod"}
+{"/procedure_size":12,"/rva":132930,"/size":12,"/vaddr":6442583874,"@id":"`std::_String_base::_Xlen'::`1'::dtor$0"}
+{"/rva":129386,"/size":12,"/vaddr":6442580330,"@id":"fmod"}

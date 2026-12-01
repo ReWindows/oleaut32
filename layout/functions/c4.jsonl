@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":524976,"/size":48,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539664,"/size":48,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569296,"/size":48,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127376,"/size":16,"@id":"NdrProxyForwardingFunction4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128304,"/size":16,"@id":"NdrProxyForwardingFunction4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392048,"/size":48,"@id":"SafeArrayGetIID"}

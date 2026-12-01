@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80660,"/size":160,"@id":"?FIsLCID@@YAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81588,"/size":160,"@id":"?FIsLCID@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206772,"/size":132,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238288,"/size":80,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497424,"/size":48,"@id":"?UM180@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540960,"/size":48,"@id":"?UM99@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572264,"/size":168,"@id":"ITypeInfo_GetFuncDesc_Stub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353408,"/size":64,"@id":"VarDateFromUI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132848,"/size":5,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133776,"/size":5,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

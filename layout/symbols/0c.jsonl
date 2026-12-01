@@ -1,8 +1,8 @@
-{"/rva":129552,"/size":16,"/vaddr":6442580496,"@id":"?AddRef@CTypeInfo2@@W7EAAKXZ"}
+{"/rva":130480,"/size":16,"/vaddr":6442581424,"@id":"?AddRef@CTypeInfo2@@W7EAAKXZ"}
 {"/rva":248356,"/size":76,"/vaddr":6442699300,"@id":"?FreeCaches@GENPROJ_BINDNAME_TABLE@@IEAAXXZ"}
 {"/rva":459776,"/size":64,"/vaddr":6442910720,"@id":"?GetDocumentation2@CPTLibTypeLibImpl@@UEAAJHKPEAPEAGPEAK0@Z"}
-{"/rva":479928,"/size":232,"/vaddr":6442930872,"@id":"?GetRefTypeInfo@CStubTypeInfo@@QEAAJXZ"}
-{"/rva":129280,"/size":0,"/vaddr":6442580224,"@id":"?GetTypeFixups@GEN_DTINFO@@UEAAJPEAPEAVTYPEFIXUPS@@@Z"}
+{"/rva":480024,"/size":232,"/vaddr":6442930968,"@id":"?GetRefTypeInfo@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":130208,"/size":0,"/vaddr":6442581152,"@id":"?GetTypeFixups@GEN_DTINFO@@UEAAJPEAPEAVTYPEFIXUPS@@@Z"}
 {"/rva":280656,"/size":112,"/vaddr":6442731600,"@id":"?HdefnOfHmember@TYPE_DATA@@QEAAIKPEAI@Z"}
 {"/rva":442128,"/size":16,"/vaddr":6442893072,"@id":"?Release@CPDProxImpl@@UEAAKXZ"}
 {"/rva":495168,"/size":48,"/vaddr":6442946112,"@id":"?UM138@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,11 +11,11 @@
 {"/rva":522960,"/size":48,"/vaddr":6442973904,"@id":"?UM661@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530688,"/size":48,"/vaddr":6442981632,"@id":"?UM806@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":536928,"/size":48,"/vaddr":6442987872,"@id":"?UM923@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":128048,"/size":16,"/vaddr":6442578992,"@id":"CStdStubBuffer_Invoke"}
+{"/rva":128976,"/size":16,"/vaddr":6442579920,"@id":"CStdStubBuffer_Invoke"}
 {"/rva":603416,"/size":0,"/vaddr":6443054360,"@id":"IID_StdOle"}
-{"/rva":103728,"/size":16,"/vaddr":6442554672,"@id":"VARIANT_UserFree64"}
+{"/rva":104656,"/size":16,"/vaddr":6442555600,"@id":"VARIANT_UserFree64"}
 {"/rva":576028,"/size":348,"/vaddr":6443026972,"@id":"VariantClearWorker"}
 {"/rva":592208,"/size":0,"/vaddr":6443043152,"@id":"_GUID_0000015b_0000_0000_c000_000000000046"}
 {"/rva":629808,"/size":0,"/vaddr":6443080752,"@id":"_IEnumOleUndoUnitsProxyVtbl"}
-{"/rva":120064,"/size":160,"/vaddr":6442571008,"@id":"_IPropertyBag_RemoteRead_Thunk"}
+{"/rva":120992,"/size":160,"/vaddr":6442571936,"@id":"_IPropertyBag_RemoteRead_Thunk"}
 {"/rva":603200,"/size":0,"/vaddr":6443054144,"@id":"__sz_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}

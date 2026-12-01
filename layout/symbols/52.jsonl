@@ -1,7 +1,7 @@
-{"/rva":131760,"/size":0,"/vaddr":6442582704,"@id":"?AddRef@CStubWrapper@@UEAAKXZ"}
+{"/rva":132688,"/size":0,"/vaddr":6442583632,"@id":"?AddRef@CStubWrapper@@UEAAKXZ"}
 {"/rva":279580,"/size":124,"/vaddr":6442730524,"@id":"?AppendMbrVarDefn@TYPE_DATA@@AEAAXI@Z"}
-{"/rva":131792,"/size":0,"/vaddr":6442582736,"@id":"?LockRegion@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
-{"/rva":61696,"/size":160,"/vaddr":6442512640,"@id":"?MarkAllForReLayout@CTypeLib2@@AEAAXXZ"}
+{"/rva":132720,"/size":0,"/vaddr":6442583664,"@id":"?LockRegion@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":62624,"/size":160,"/vaddr":6442513568,"@id":"?MarkAllForReLayout@CTypeLib2@@AEAAXXZ"}
 {"/rva":378272,"/size":224,"/vaddr":6442829216,"@id":"?Marshal@CRecordInfo@@UEAAJPEAXK0KPEAEPEAK@Z"}
 {"/rva":729792,"/size":0,"/vaddr":6443180736,"@id":"?NumInfo_csCacheLock@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":378784,"/size":176,"/vaddr":6442829728,"@id":"?PutField@CRecordInfo@@UEAAJKPEAXPEBGPEAUtagVARIANT@@@Z"}

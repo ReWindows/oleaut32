@@ -9,7 +9,7 @@
 {"/rva":591928,"/size":0,"/vaddr":6443042872,"@id":"CLSID_PSEnumVARIANT"}
 {"/rva":591240,"/size":0,"/vaddr":6443042184,"@id":"IID_ITypeLib2"}
 {"/rva":566672,"/size":112,"/vaddr":6443017616,"@id":"IPersistMemory_RemoteSave_Thunk"}
-{"/rva":106224,"/size":864,"/vaddr":6442557168,"@id":"SafeArrayRedim"}
+{"/rva":107152,"/size":864,"/vaddr":6442558096,"@id":"SafeArrayRedim"}
 {"/procedure_size":111,"/rva":198816,"/size":111,"/vaddr":6442649760,"@id":"StripDirsFromEnd"}
 {"/rva":192656,"/size":144,"/vaddr":6442643600,"@id":"UnRegisterTypeLib"}
 {"/rva":416992,"/size":8304,"/vaddr":6442867936,"@id":"VarFormatFromTokens"}

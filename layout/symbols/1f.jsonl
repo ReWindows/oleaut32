@@ -1,16 +1,16 @@
-{"/rva":121692,"/size":108,"/vaddr":6442572636,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
+{"/rva":122620,"/size":108,"/vaddr":6442573564,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
 {"/rva":640128,"/size":0,"/vaddr":6443091072,"@id":"??_C@_09DHGOCOJ@IFontDisp?$AA@"}
-{"/rva":129296,"/size":0,"/vaddr":6442580240,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
+{"/rva":130224,"/size":0,"/vaddr":6442581168,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
 {"/rva":231376,"/size":0,"/vaddr":6442682320,"@id":"?GetMops@CTypeInfo2@@UEAAJJPEAPEAG@Z"}
-{"/rva":82352,"/size":0,"/vaddr":6442533296,"@id":"?InitProcessData@@YAJXZ"}
-{"/rva":129920,"/size":16,"/vaddr":6442580864,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":83280,"/size":0,"/vaddr":6442534224,"@id":"?InitProcessData@@YAJXZ"}
+{"/rva":130848,"/size":16,"/vaddr":6442581792,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":283384,"/size":208,"/vaddr":6442734328,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":361984,"/size":128,"/vaddr":6442812928,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
 {"/rva":495744,"/size":48,"/vaddr":6442946688,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":499488,"/size":48,"/vaddr":6442950432,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":537120,"/size":48,"/vaddr":6442988064,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":127920,"/size":16,"/vaddr":6442578864,"@id":"ObjectStublessClient29"}
-{"/procedure_size":42,"/rva":98932,"/size":42,"/vaddr":6442549876,"@id":"SafeBuffer::Read<unsigned short>"}
-{"/rva":702872,"/size":0,"/vaddr":6443153816,"@id":"_CTA2?AVlogic_error@std@@"}
+{"/rva":128848,"/size":16,"/vaddr":6442579792,"@id":"ObjectStublessClient29"}
+{"/procedure_size":42,"/rva":99860,"/size":42,"/vaddr":6442550804,"@id":"SafeBuffer::Read<unsigned short>"}
+{"/rva":702824,"/size":0,"/vaddr":6443153768,"@id":"_CTA2?AVlogic_error@std@@"}
 {"/rva":578360,"/size":0,"/vaddr":6443029304,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":579392,"/size":0,"/vaddr":6443030336,"@id":"__imp_memcpy_s"}

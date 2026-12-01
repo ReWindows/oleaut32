@@ -3,15 +3,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":313728,"/size":64,"@id":"?GetAllCustData@CTypeLib2@@UEAAJPEAUtagCUSTDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303632,"/size":432,"@id":"?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372736,"/size":176,"@id":"?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32856,"/size":931,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33784,"/size":931,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563580,"/size":136,"@id":"?IsUserHiveOK@@YAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431708,"/size":140,"@id":"?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8656,"/size":112,"@id":"?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544392,"/size":476,"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525696,"/size":48,"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535872,"/size":48,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108544,"/size":76,"@id":"OleTranslateColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103632,"/size":32,"@id":"SysStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109472,"/size":76,"@id":"OleTranslateColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104560,"/size":32,"@id":"SysStringLen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574544,"/size":32,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132710,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133638,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560583,"/size":12,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert'::`1'::dtor$0"}

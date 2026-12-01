@@ -9,7 +9,7 @@
 {"/rva":729096,"/size":0,"/vaddr":6443180040,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/procedure_size":279,"/rva":7920,"/size":279,"/vaddr":6442458864,"@id":"CDispStubWrapper::Invoke"}
 {"/rva":632280,"/size":0,"/vaddr":6443083224,"@id":"IID_IPropertyPage"}
-{"/rva":53184,"/size":420,"/vaddr":6442504128,"@id":"SafeArrayPutElement"}
+{"/rva":54112,"/size":420,"/vaddr":6442505056,"@id":"SafeArrayPutElement"}
 {"/rva":619536,"/size":0,"/vaddr":6443070480,"@id":"_IErrorInfoProxyVtbl"}
 {"/rva":627648,"/size":0,"/vaddr":6443078592,"@id":"_IPerPropertyBrowsingProxyVtbl"}
 {"/rva":577752,"/size":0,"/vaddr":6443028696,"@id":"__imp_CoMarshalHresult"}

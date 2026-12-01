@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271744,"/size":24,"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99244,"/size":99,"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128928,"/size":16,"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115872,"/size":112,"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100172,"/size":99,"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129856,"/size":16,"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116800,"/size":112,"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547580,"/size":404,"@id":"?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494448,"/size":48,"@id":"?UM124@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500544,"/size":48,"@id":"?UM23@@YAJPEAVCProxUniv@@ZZ"}

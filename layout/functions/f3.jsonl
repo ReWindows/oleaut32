@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":180028,"/size":292,"@id":"?GetTypeBind@GenericTypeLibOLE@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375360,"/size":1760,"@id":"?MakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554016,"/size":112,"@id":"?Release@CStreamOnBuffer@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97280,"/size":56,"@id":"?RequiredDcomProtocolVersion@@YAHPEAKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98208,"/size":56,"@id":"?RequiredDcomProtocolVersion@@YAHPEAKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503616,"/size":48,"@id":"?UM298@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512688,"/size":48,"@id":"?UM469@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522864,"/size":48,"@id":"?UM65@@YAJPEAVCProxUniv@@ZZ"}

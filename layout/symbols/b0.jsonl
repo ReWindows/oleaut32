@@ -1,8 +1,8 @@
 {"/rva":676128,"/size":0,"/vaddr":6443127072,"@id":"??_C@_0DP@GFOPFOE@Input?5value?$CIs?$CJ?5too?5large?3?5causes@"}
 {"/rva":727232,"/size":0,"/vaddr":6443178176,"@id":"??_R0?AVbad_alloc@std@@@8"}
-{"/rva":72736,"/size":96,"/vaddr":6442523680,"@id":"?Disconnect@CProxyWrapper@@UEAAXXZ"}
+{"/rva":73664,"/size":96,"/vaddr":6442524608,"@id":"?Disconnect@CProxyWrapper@@UEAAXXZ"}
 {"/rva":462336,"/size":336,"/vaddr":6442913280,"@id":"?GetTypeInfoOfGuid@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
-{"/rva":129280,"/size":0,"/vaddr":6442580224,"@id":"?IsProtocol@GENPROJ_TYPEBIND@@UEAAHXZ"}
+{"/rva":130208,"/size":0,"/vaddr":6442581152,"@id":"?IsProtocol@GENPROJ_TYPEBIND@@UEAAHXZ"}
 {"/rva":553888,"/size":128,"/vaddr":6443004832,"@id":"?Read@CStreamOnBuffer@@UEAAJPEAXKPEAK@Z"}
 {"/rva":318048,"/size":24,"/vaddr":6442768992,"@id":"?SetHelpStringDll@CTypeLib2@@UEAAJPEAG@Z"}
 {"/rva":496320,"/size":48,"/vaddr":6442947264,"@id":"?UM15@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,12 +11,12 @@
 {"/rva":521712,"/size":48,"/vaddr":6442972656,"@id":"?UM638@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":536736,"/size":48,"/vaddr":6442987680,"@id":"?UM91@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":539280,"/size":48,"/vaddr":6442990224,"@id":"?UM968@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":125664,"/size":16,"/vaddr":6442576608,"@id":"CreateErrorInfo"}
-{"/procedure_size":700,"/rva":76992,"/size":700,"/vaddr":6442527936,"@id":"GetRsrcDirEntry"}
+{"/rva":126592,"/size":16,"/vaddr":6442577536,"@id":"CreateErrorInfo"}
+{"/procedure_size":700,"/rva":77920,"/size":700,"/vaddr":6442528864,"@id":"GetRsrcDirEntry"}
 {"/procedure_size":554,"/rva":337656,"/size":554,"/vaddr":6442788600,"@id":"HardTypeCheck"}
 {"/rva":574272,"/size":160,"/vaddr":6443025216,"@id":"ITypeLib_IsName_Proxy"}
 {"/procedure_size":815,"/rva":401888,"/size":815,"/vaddr":6442852832,"@id":"IsRepublicEra"}
-{"/rva":103984,"/size":240,"/vaddr":6442554928,"@id":"LPSAFEARRAY_UserFree"}
+{"/rva":104912,"/size":240,"/vaddr":6442555856,"@id":"LPSAFEARRAY_UserFree"}
 {"/rva":352672,"/size":32,"/vaddr":6442803616,"@id":"VarCyFromUI1"}
 {"/rva":339392,"/size":60,"/vaddr":6442790336,"@id":"VarCySub"}
 {"/rva":726144,"/size":0,"/vaddr":6443177088,"@id":"_IOleInPlaceSiteExStubVtbl"}

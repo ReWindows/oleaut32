@@ -1,16 +1,16 @@
-{"/rva":128912,"/size":16,"/vaddr":6442579856,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/rva":129840,"/size":16,"/vaddr":6442580784,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
 {"/rva":495984,"/size":48,"/vaddr":6442946928,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":503808,"/size":48,"/vaddr":6442954752,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":505536,"/size":48,"/vaddr":6442956480,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":512928,"/size":48,"/vaddr":6442963872,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":120820,"/size":0,"/vaddr":6442571764,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/rva":128544,"/size":32,"/vaddr":6442579488,"@id":"DispCheckICall"}
+{"/rva":121748,"/size":0,"/vaddr":6442572692,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
+{"/rva":129472,"/size":32,"/vaddr":6442580416,"@id":"DispCheckICall"}
 {"/rva":566432,"/size":0,"/vaddr":6443017376,"@id":"IEnumConnections_RemoteNext_Thunk"}
 {"/rva":456256,"/size":16,"/vaddr":6442907200,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
-{"/rva":131824,"/size":22,"/vaddr":6442582768,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
-{"/rva":107716,"/size":44,"/vaddr":6442558660,"@id":"TlbIndexOfParam"}
+{"/rva":132752,"/size":22,"/vaddr":6442583696,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
+{"/rva":108644,"/size":44,"/vaddr":6442559588,"@id":"TlbIndexOfParam"}
 {"/rva":622240,"/size":0,"/vaddr":6443073184,"@id":"_IErrorInfoStubVtbl"}
-{"/procedure_size":84,"/rva":132020,"/size":84,"/vaddr":6442582964,"@id":"__DllMainCRTStartup$filt$0"}
+{"/procedure_size":84,"/rva":132948,"/size":84,"/vaddr":6442583892,"@id":"__DllMainCRTStartup$filt$0"}
 {"/rva":578768,"/size":0,"/vaddr":6443029712,"@id":"__imp_CStdStubBuffer_Invoke"}
 {"/procedure_size":27,"/rva":558005,"/size":27,"/vaddr":6443008949,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}

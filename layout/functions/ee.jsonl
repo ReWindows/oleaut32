@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":426904,"/size":140,"@id":"UInt64x64To128"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192968,"/size":1416,"@id":"UnRegisterTypeLib_Impl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354368,"/size":16,"@id":"VarI4FromDate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127120,"/size":128,"@id":"__tailMerge_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124504,"/size":216,"@id":"_invoke_watson"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128048,"/size":128,"@id":"__tailMerge_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125432,"/size":216,"@id":"_invoke_watson"}

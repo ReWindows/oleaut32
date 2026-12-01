@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":531696,"/size":48,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283592,"/size":184,"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364576,"/size":16,"@id":"DllUnregisterServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16236,"/size":144,"@id":"IsCharType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127792,"/size":16,"@id":"ObjectStublessClient22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128252,"/size":170,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17164,"/size":144,"@id":"IsCharType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128720,"/size":16,"@id":"ObjectStublessClient22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129180,"/size":170,"@id":"__GSHandlerCheck_SEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265856,"/size":156,"@id":"_mbscmp"}

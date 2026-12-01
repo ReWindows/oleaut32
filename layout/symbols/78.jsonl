@@ -1,4 +1,4 @@
-{"/rva":118704,"/size":120,"/vaddr":6442569648,"@id":"?ConvertStringAlloc@@YAJKPEAPEAX@Z"}
+{"/rva":119632,"/size":120,"/vaddr":6442570576,"@id":"?ConvertStringAlloc@@YAJKPEAPEAX@Z"}
 {"/rva":314976,"/size":464,"/vaddr":6442765920,"@id":"?GetDocumentation@CTypeLib2@@UEAAJHPEAPEAG0PEAK0@Z"}
 {"/rva":379440,"/size":144,"/vaddr":6442830384,"@id":"?RecordClear@CRecordInfo@@UEAAJPEAX@Z"}
 {"/rva":318016,"/size":32,"/vaddr":6442768960,"@id":"?SetHelpFileName@CTypeLib2@@UEAAJPEAG@Z"}
@@ -14,13 +14,13 @@
 {"/rva":392624,"/size":64,"/vaddr":6442843568,"@id":"ErrStringCopyNoNull"}
 {"/rva":190608,"/size":1068,"/vaddr":6442641552,"@id":"FilterReferencedTypeInfos"}
 {"/rva":365952,"/size":212,"/vaddr":6442816896,"@id":"GetCurrentYear"}
-{"/procedure_size":542,"/rva":84120,"/size":542,"/vaddr":6442535064,"@id":"OpenTypeLibKey"}
+{"/procedure_size":542,"/rva":85048,"/size":542,"/vaddr":6442535992,"@id":"OpenTypeLibKey"}
 {"/rva":391328,"/size":320,"/vaddr":6442842272,"@id":"SafeArrayCreateEx"}
 {"/rva":194464,"/size":32,"/vaddr":6442645408,"@id":"SetOaNoCache"}
 {"/rva":574656,"/size":320,"/vaddr":6443025600,"@id":"VariantCopyInd"}
-{"/rva":716068,"/size":0,"/vaddr":6443167012,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":716020,"/size":0,"/vaddr":6443166964,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":578088,"/size":0,"/vaddr":6443029032,"@id":"__imp_GetModuleHandleW"}
 {"/rva":578464,"/size":0,"/vaddr":6443029408,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":579560,"/size":0,"/vaddr":6443030504,"@id":"__imp_strchr"}
-{"/rva":125380,"/size":214,"/vaddr":6442576324,"@id":"__security_init_cookie"}
+{"/rva":126308,"/size":214,"/vaddr":6442577252,"@id":"__security_init_cookie"}
 {"/rva":578528,"/size":0,"/vaddr":6443029472,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129792,"/size":16,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130720,"/size":16,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217648,"/size":212,"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438144,"/size":100,"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6292,"/size":80,"@id":"?Div96By32@@YAKPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10312,"/size":124,"@id":"?InitializeUserCalendars@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11240,"/size":124,"@id":"?InitializeUserCalendars@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294712,"/size":228,"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499680,"/size":48,"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507888,"/size":48,"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ"}

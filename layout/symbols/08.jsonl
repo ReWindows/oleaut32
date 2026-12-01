@@ -1,6 +1,6 @@
 {"/rva":542732,"/size":132,"/vaddr":6442993676,"@id":"?DispUnmarshalInterfaceAndRelease@@YAJPEAUIStream@@@Z"}
 {"/rva":280520,"/size":136,"/vaddr":6442731464,"@id":"?FreeTypeDefnResources@TYPE_DATA@@QEAAXI@Z"}
-{"/rva":485792,"/size":176,"/vaddr":6442936736,"@id":"?GetTypeComp@CStubTypeLib@@QEAAJXZ"}
+{"/rva":485888,"/size":176,"/vaddr":6442936832,"@id":"?GetTypeComp@CStubTypeLib@@QEAAJXZ"}
 {"/rva":197728,"/size":460,"/vaddr":6442648672,"@id":"?GetTypeLibResIdList@@YAJPEBGPEAK1@Z"}
 {"/rva":248488,"/size":36,"/vaddr":6442699432,"@id":"?Hlnam@GENPROJ_BIND_DESC@@QEAAIXZ"}
 {"/rva":433104,"/size":352,"/vaddr":6442884048,"@id":"?ReleaseMarshalBuffer@CProxUniv@@QEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
@@ -10,7 +10,7 @@
 {"/rva":528480,"/size":48,"/vaddr":6442979424,"@id":"?UM765@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":434252,"/size":472,"/vaddr":6442885196,"@id":"?VarVtOfTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
 {"/rva":562712,"/size":64,"/vaddr":6443013656,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@AEBQEAX@Z"}
-{"/procedure_size":441,"/rva":21544,"/size":441,"/vaddr":6442472488,"@id":"EditStrFromReal"}
+{"/procedure_size":441,"/rva":22472,"/size":441,"/vaddr":6442473416,"@id":"EditStrFromReal"}
 {"/rva":569600,"/size":96,"/vaddr":6443020544,"@id":"IEnumConnectionPoints_Next_Proxy"}
 {"/rva":390544,"/size":64,"/vaddr":6442841488,"@id":"OleSavePictureFile"}
 {"/rva":407952,"/size":2208,"/vaddr":6442858896,"@id":"VarDateFromStr"}

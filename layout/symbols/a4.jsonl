@@ -1,6 +1,6 @@
 {"/rva":671656,"/size":0,"/vaddr":6443122600,"@id":"??_C@_1BI@JNADLDAM@?$AAs?$AAt?$AAd?$AAo?$AAl?$AAe?$AA2?$AA?4?$AAt?$AAl?$AAb?$AA?$AA@"}
 {"/rva":671360,"/size":0,"/vaddr":6443122304,"@id":"??_C@_1CI@HADMLGLA@?$AAM?$AAS?$AA?9?$AAG?$AAE?$AAN?$AAP?$AAR?$AAO?$AAJ?$AA_?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD?$AA?$AA@"}
-{"/rva":60800,"/size":24,"/vaddr":6442511744,"@id":"?AddRef@CTypeLib2@@UEAAKXZ"}
+{"/rva":61728,"/size":24,"/vaddr":6442512672,"@id":"?AddRef@CTypeLib2@@UEAAKXZ"}
 {"/rva":244480,"/size":156,"/vaddr":6442695424,"@id":"?ConvertStringToW@@YAJPEBDPEAPEAG@Z"}
 {"/rva":302560,"/size":144,"/vaddr":6442753504,"@id":"?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z"}
 {"/rva":196308,"/size":280,"/vaddr":6442647252,"@id":"?ErrOpenFile@@YAJPEBGPEAHPEAG@Z"}
@@ -8,7 +8,7 @@
 {"/rva":501312,"/size":48,"/vaddr":6442952256,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":502512,"/size":48,"/vaddr":6442953456,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":522384,"/size":48,"/vaddr":6442973328,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":18976,"/size":40,"/vaddr":6442469920,"@id":"LoadRegTypeLib"}
+{"/rva":19904,"/size":40,"/vaddr":6442470848,"@id":"LoadRegTypeLib"}
 {"/rva":349848,"/size":328,"/vaddr":6442800792,"@id":"MapHalfWidth"}
 {"/rva":338848,"/size":368,"/vaddr":6442789792,"@id":"VarCyMul"}
 {"/rva":425808,"/size":208,"/vaddr":6442876752,"@id":"VarMonthName"}

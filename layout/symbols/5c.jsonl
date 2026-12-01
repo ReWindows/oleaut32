@@ -1,9 +1,9 @@
 {"/rva":224440,"/size":80,"/vaddr":6442675384,"@id":"??1GEN_DTINFO@@MEAA@XZ"}
 {"/rva":224520,"/size":56,"/vaddr":6442675464,"@id":"??_GDYN_TYPEROOT@@IEAAPEAXI@Z"}
-{"/rva":84068,"/size":52,"/vaddr":6442535012,"@id":"?CloseTypeLibKey@@YAXPEAUTLIBKEY@@@Z"}
-{"/rva":33968,"/size":0,"/vaddr":6442484912,"@id":"?GetTypeAttr@CTypeInfo2@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/rva":84996,"/size":52,"/vaddr":6442535940,"@id":"?CloseTypeLibKey@@YAXPEAUTLIBKEY@@@Z"}
+{"/rva":34896,"/size":0,"/vaddr":6442485840,"@id":"?GetTypeAttr@CTypeInfo2@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
 {"/rva":204536,"/size":744,"/vaddr":6442655480,"@id":"?OpenForReadOnly@GTLibStorage@@SAJPEAUILockBytes@@PEAPEAUIStorage@@@Z"}
-{"/rva":15444,"/size":0,"/vaddr":6442466388,"@id":"?SafeGetLocaleInfo@@YAJKKPEAGH@Z"}
+{"/rva":16372,"/size":0,"/vaddr":6442467316,"@id":"?SafeGetLocaleInfo@@YAJKKPEAGH@Z"}
 {"/rva":263904,"/size":108,"/vaddr":6442714848,"@id":"?SetFuncHelpContext@TYPE_DATA@@QEAAJIK@Z"}
 {"/rva":502224,"/size":48,"/vaddr":6442953168,"@id":"?UM271@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":511008,"/size":48,"/vaddr":6442961952,"@id":"?UM437@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,9 +15,9 @@
 {"/rva":534528,"/size":48,"/vaddr":6442985472,"@id":"?UM879@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":729132,"/size":0,"/vaddr":6443180076,"@id":"?g_bDllMain@@3HA"}
 {"/procedure_size":508,"/rva":396736,"/size":508,"/vaddr":6442847680,"@id":"DayOfNN"}
-{"/rva":125680,"/size":16,"/vaddr":6442576624,"@id":"GetErrorInfo"}
-{"/rva":95296,"/size":1984,"/vaddr":6442546240,"@id":"VARIANT_UserUnmarshal"}
+{"/rva":126608,"/size":16,"/vaddr":6442577552,"@id":"GetErrorInfo"}
+{"/rva":96224,"/size":1984,"/vaddr":6442547168,"@id":"VARIANT_UserUnmarshal"}
 {"/rva":354144,"/size":48,"/vaddr":6442805088,"@id":"VarI2FromI8"}
 {"/rva":356496,"/size":16,"/vaddr":6442807440,"@id":"VarUI2FromDate"}
 {"/rva":577648,"/size":0,"/vaddr":6443028592,"@id":"__imp_NdrDllGetClassObject"}
-{"/procedure_size":27,"/rva":132751,"/size":27,"/vaddr":6442583695,"@id":"_onexit$fin$0"}
+{"/procedure_size":27,"/rva":133679,"/size":27,"/vaddr":6442584623,"@id":"_onexit$fin$0"}

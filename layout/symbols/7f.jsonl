@@ -1,5 +1,5 @@
-{"/rva":108512,"/size":0,"/vaddr":6442559456,"@id":"?AddRef@CStubRecordInfoCF@@UEAAKXZ"}
-{"/rva":73744,"/size":0,"/vaddr":6442524688,"@id":"?CreateStub@CPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":109440,"/size":0,"/vaddr":6442560384,"@id":"?AddRef@CStubRecordInfoCF@@UEAAKXZ"}
+{"/rva":74672,"/size":0,"/vaddr":6442525616,"@id":"?CreateStub@CPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
 {"/rva":374352,"/size":316,"/vaddr":6442825296,"@id":"?Insert64BitPtr@?$LinearCookieSegManager@$0BN@@@QEAAHAEAK_J@Z"}
 {"/rva":402712,"/size":32,"/vaddr":6442853656,"@id":"?IsSameUser@@YAHPEAD0@Z"}
 {"/rva":274472,"/size":360,"/vaddr":6442725416,"@id":"?LayoutVarOfHvdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAGPEAIHIH@Z"}
