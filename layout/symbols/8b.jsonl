@@ -1,12 +1,12 @@
 {"/rva":736768,"/size":0,"/vaddr":6443187712,"@id":"??_C@_0M@BOMKGIEL@IOleControl@"}
-{"/rva":388576,"/size":204,"/vaddr":6442839520,"@id":"?AddNewWord@DOCSTR_MGR@@AEAAJPEADPEAPEAUWORD_ENTRY@@@Z"}
-{"/rva":371680,"/size":64,"/vaddr":6442822624,"@id":"?ClearTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
-{"/rva":526640,"/size":80,"/vaddr":6442977584,"@id":"?GetAllCustData@CPTITypeInfoImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
+{"/rva":388608,"/size":204,"/vaddr":6442839552,"@id":"?AddNewWord@DOCSTR_MGR@@AEAAJPEADPEAPEAUWORD_ENTRY@@@Z"}
+{"/rva":371712,"/size":64,"/vaddr":6442822656,"@id":"?ClearTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
+{"/rva":526688,"/size":80,"/vaddr":6442977632,"@id":"?GetAllCustData@CPTITypeInfoImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
 {"/rva":183604,"/size":464,"/vaddr":6442634548,"@id":"?GetDateWindow@@YAJKPEAUtagDATEINFO@@K@Z"}
-{"/rva":555692,"/size":684,"/vaddr":6443006636,"@id":"?GetDocumentation@CStubTypeInfo@@QEAAJK@Z"}
+{"/rva":555740,"/size":684,"/vaddr":6443006684,"@id":"?GetDocumentation@CStubTypeInfo@@QEAAJK@Z"}
 {"/rva":297808,"/size":64,"/vaddr":6442748752,"@id":"?GetTypeInfo@CStdDisp@@UEAAJIKPEAPEAUITypeInfo@@@Z"}
-{"/rva":346628,"/size":1156,"/vaddr":6442797572,"@id":"?Read@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
-{"/rva":525408,"/size":268,"/vaddr":6442976352,"@id":"?Skip@CPEVEnumVARIANTImpl@@UEAAJK@Z"}
+{"/rva":346644,"/size":1156,"/vaddr":6442797588,"@id":"?Read@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
+{"/rva":525456,"/size":268,"/vaddr":6442976400,"@id":"?Skip@CPEVEnumVARIANTImpl@@UEAAJK@Z"}
 {"/rva":828568,"/size":0,"/vaddr":6443279512,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
 {"/rva":124976,"/size":176,"/vaddr":6442575920,"@id":"OACleanup"}
 {"/rva":290832,"/size":16,"/vaddr":6442741776,"@id":"VarUI2FromR4"}
@@ -16,5 +16,5 @@
 {"/rva":717568,"/size":0,"/vaddr":6443168512,"@id":"__imp_RegCreateKeyExW"}
 {"/rva":321730,"/size":0,"/vaddr":6442772674,"@id":"__std_exception_destroy"}
 {"/rva":321766,"/size":0,"/vaddr":6442772710,"@id":"__stdio_common_vswprintf"}
-{"/procedure_size":39,"/rva":569784,"/size":39,"/vaddr":6443020728,"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`30'::<lambda_2> >::~lambda_call<`CUnivStubWrapper::Invoke'::`30'::<lambda_2> >"}
+{"/procedure_size":39,"/rva":569832,"/size":39,"/vaddr":6443020776,"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`30'::<lambda_2> >::~lambda_call<`CUnivStubWrapper::Invoke'::`30'::<lambda_2> >"}
 {"/rva":798624,"/size":0,"/vaddr":6443249568,"@id":"ext-ms-win-sxs-oleautomation-l1-1-0_NULL_THUNK_DATA_DLB"}
