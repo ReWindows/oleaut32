@@ -1,13 +1,13 @@
 {"/rva":706464,"/size":0,"/vaddr":6443157408,"@id":"??_7CStreamOnBuffer@@6B@"}
-{"/rva":548092,"/size":132,"/vaddr":6442999036,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/rva":459488,"/size":16,"/vaddr":6442910432,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":548956,"/size":132,"/vaddr":6442999900,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":459616,"/size":16,"/vaddr":6442910560,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":50764,"/size":60,"/vaddr":6442501708,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
-{"/rva":570160,"/size":64,"/vaddr":6443021104,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":601264,"/size":64,"/vaddr":6443052208,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":359760,"/size":0,"/vaddr":6442810704,"@id":"?__clone@?$__func@V<lambda_1>@?3??RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@34@@Z@$$A6A_NPEAX131I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/rva":571024,"/size":64,"/vaddr":6443021968,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":602128,"/size":64,"/vaddr":6443053072,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":359888,"/size":0,"/vaddr":6442810832,"@id":"?__clone@?$__func@V<lambda_1>@?3??RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@34@@Z@$$A6A_NPEAX131I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
 {"/rva":116416,"/size":0,"/vaddr":6442567360,"@id":"BSTR_UserFree"}
-{"/rva":482928,"/size":32,"/vaddr":6442933872,"@id":"VarUI1FromI1"}
+{"/rva":483792,"/size":32,"/vaddr":6442934736,"@id":"VarUI1FromI1"}
 {"/rva":716688,"/size":0,"/vaddr":6443167632,"@id":"__imp_lstrcmpiA"}
 {"/rva":718232,"/size":0,"/vaddr":6443169176,"@id":"__imp_modf"}
-{"/rva":322035,"/size":0,"/vaddr":6442772979,"@id":"__tailMerge_api_ms_win_core_winrt_string_l1_1_0_dll"}
-{"/procedure_size":39,"/rva":569368,"/size":39,"/vaddr":6443020312,"@id":"wil::details::lambda_call<`CStubWrapper::Invoke'::`30'::<lambda_2> >::~lambda_call<`CStubWrapper::Invoke'::`30'::<lambda_2> >"}
+{"/rva":322163,"/size":0,"/vaddr":6442773107,"@id":"__tailMerge_api_ms_win_core_winrt_string_l1_1_0_dll"}
+{"/procedure_size":39,"/rva":570232,"/size":39,"/vaddr":6443021176,"@id":"wil::details::lambda_call<`CStubWrapper::Invoke'::`30'::<lambda_2> >::~lambda_call<`CStubWrapper::Invoke'::`30'::<lambda_2> >"}

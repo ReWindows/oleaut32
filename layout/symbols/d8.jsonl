@@ -1,19 +1,20 @@
-{"/rva":324560,"/size":16,"/vaddr":6442775504,"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?7???$EnsureCoalescedTimer@VEnabledStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@AEA_NPEAVEnabledStateManager@23@@Z@SA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/rva":384188,"/size":52,"/vaddr":6442835132,"@id":"??1GENPROJ_TYPEBIND@@UEAA@XZ"}
+{"/rva":324688,"/size":16,"/vaddr":6442775632,"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?7???$EnsureCoalescedTimer@VEnabledStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@AEA_NPEAVEnabledStateManager@23@@Z@SA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/rva":384316,"/size":52,"/vaddr":6442835260,"@id":"??1GENPROJ_TYPEBIND@@UEAA@XZ"}
 {"/rva":750216,"/size":0,"/vaddr":6443201160,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
-{"/rva":387408,"/size":16,"/vaddr":6442838352,"@id":"?GetCbSize@GENPROJ_TYPEBIND@@UEAAGXZ"}
-{"/rva":337640,"/size":212,"/vaddr":6442788584,"@id":"?GetDstrMgr@GenericTypeLibOLE@@QEAAJPEAPEAVDOCSTR_MGR@@@Z"}
-{"/rva":469072,"/size":16,"/vaddr":6442920016,"@id":"?QueryInterface@CTypeInfo2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":449652,"/size":148,"/vaddr":6442900596,"@id":"?ReleaseDllentrydefn@TYPE_DATA@@QEAAXI@Z"}
-{"/rva":375280,"/size":0,"/vaddr":6442826224,"@id":"?Revert@GTLibStream@@UEAAJXZ"}
-{"/rva":575600,"/size":64,"/vaddr":6443026544,"@id":"?UM162@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":594928,"/size":64,"/vaddr":6443045872,"@id":"?UM436@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":600816,"/size":64,"/vaddr":6443051760,"@id":"?UM519@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":614896,"/size":64,"/vaddr":6443065840,"@id":"?UM717@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":387536,"/size":16,"/vaddr":6442838480,"@id":"?GetCbSize@GENPROJ_TYPEBIND@@UEAAGXZ"}
+{"/rva":638252,"/size":180,"/vaddr":6443089196,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3189663032@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":337768,"/size":212,"/vaddr":6442788712,"@id":"?GetDstrMgr@GenericTypeLibOLE@@QEAAJPEAPEAVDOCSTR_MGR@@@Z"}
+{"/rva":469200,"/size":16,"/vaddr":6442920144,"@id":"?QueryInterface@CTypeInfo2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":449780,"/size":148,"/vaddr":6442900724,"@id":"?ReleaseDllentrydefn@TYPE_DATA@@QEAAXI@Z"}
+{"/rva":375408,"/size":0,"/vaddr":6442826352,"@id":"?Revert@GTLibStream@@UEAAJXZ"}
+{"/rva":576464,"/size":64,"/vaddr":6443027408,"@id":"?UM162@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":595792,"/size":64,"/vaddr":6443046736,"@id":"?UM436@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":601680,"/size":64,"/vaddr":6443052624,"@id":"?UM519@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":615760,"/size":64,"/vaddr":6443066704,"@id":"?UM717@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":828632,"/size":0,"/vaddr":6443279576,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
 {"/rva":678624,"/size":0,"/vaddr":6443129568,"@id":"IOleInPlaceObjectWindowless_table"}
 {"/rva":676256,"/size":0,"/vaddr":6443127200,"@id":"IPersistStreamInit_table"}
-{"/rva":433704,"/size":696,"/vaddr":6442884648,"@id":"OpenLongFileA"}
-{"/rva":310288,"/size":104,"/vaddr":6442761232,"@id":"VarI8FromCy"}
+{"/rva":433832,"/size":696,"/vaddr":6442884776,"@id":"OpenLongFileA"}
+{"/rva":310416,"/size":104,"/vaddr":6442761360,"@id":"VarI8FromCy"}
 {"/rva":718568,"/size":0,"/vaddr":6443169512,"@id":"__imp_EventSetInformation"}
-{"/procedure_size":30,"/rva":656692,"/size":30,"/vaddr":6443107636,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::catch$5"}
+{"/procedure_size":30,"/rva":659444,"/size":30,"/vaddr":6443110388,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::catch$5"}
