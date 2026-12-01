@@ -15,4 +15,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":263104,"/size":16,"@id":"LoadTypeLib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105176,"/size":100,"@id":"OaInitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287872,"/size":32,"@id":"VarDecFromUI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809318,"/size":7514,"@id":"_guard_check_icall_$fo_default$"}
