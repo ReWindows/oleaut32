@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":466752,"/size":32,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493664,"/size":480,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368128,"/size":52,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393760,"/size":32,"@id":"?Release@CStdDisp@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247200,"/size":176,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522064,"/size":48,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540352,"/size":48,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563680,"/size":48,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416640,"/size":208,"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113116,"/size":84,"@id":"IsDBCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421648,"/size":128,"@id":"OleLoadPictureFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446624,"/size":32,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473408,"/size":480,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373312,"/size":32,"@id":"?Release@CStdDisp@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241120,"/size":176,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501696,"/size":48,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519984,"/size":48,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543312,"/size":48,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396144,"/size":208,"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91636,"/size":92,"@id":"IsDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401152,"/size":128,"@id":"OleLoadPictureFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563089,"/size":12,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}

@@ -9,4 +9,3 @@
 {"@id":"StripDirsFromEnd","symbol_ids":["StripDirsFromEnd"]}
 {"@id":"UnRegisterTypeLib","symbol_ids":["UnRegisterTypeLib"]}
 {"@id":"VarFormatFromTokens","symbol_ids":["VarFormatFromTokens"]}
-{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0"]}

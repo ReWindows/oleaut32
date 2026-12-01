@@ -8,4 +8,3 @@
 {"@id":"VarI2FromUI4","symbol_ids":["VarI2FromUI4"]}
 {"@id":"VarMul","symbol_ids":["VarMul"]}
 {"@id":"_o_ceil","symbol_ids":["_o_ceil","ceil"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11"]}

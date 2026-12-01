@@ -7,3 +7,4 @@
 {"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM458@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"IAdviseSinkEx_RemoteOnSave_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnSave_Thunk"]}
 {"@id":"VarR8FromDec","symbol_ids":["VarR8FromDec"]}
+{"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2"]}

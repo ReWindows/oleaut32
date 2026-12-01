@@ -10,3 +10,4 @@
 {"@id":"VarI2FromCy","symbol_ids":["VarI2FromCy"]}
 {"@id":"VarI8FromUI1","symbol_ids":["VarI8FromUI1","VarUI8FromUI1"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buynode0'::`1'::catch$13","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buynode0'::`1'::catch$13"]}

@@ -1,6 +1,5 @@
 {"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z","symbol_ids":["?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"]}
 {"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ","symbol_ids":["?IsHresultSub@FUNC_DEFN@@QEBAHXZ"]}
-{"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM382@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM401@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM588@@YAJPEAVCProxUniv@@ZZ"]}
@@ -9,4 +8,3 @@
 {"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM827@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"LoadTypeLib1LockBytes","symbol_ids":["LoadTypeLib1LockBytes"]}
 {"@id":"NdrOleFree","symbol_ids":["NdrOleFree"]}
-{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20"]}

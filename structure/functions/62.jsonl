@@ -10,4 +10,3 @@
 {"@id":"?Write@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"]}
 {"@id":"SafeArrayGetUBound","symbol_ids":["SafeArrayGetUBound"]}
 {"@id":"`ATL::CCritSecLock::Lock'::`1'::filt$0","symbol_ids":["`ATL::CCritSecLock::Lock'::`1'::filt$0"]}
-{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$1"]}

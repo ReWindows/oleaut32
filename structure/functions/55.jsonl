@@ -1,4 +1,3 @@
-{"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"]}
 {"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z","symbol_ids":["?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"]}
 {"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z","symbol_ids":["?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"]}
 {"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z","symbol_ids":["?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"]}
@@ -10,5 +9,4 @@
 {"@id":"ITypeLib2_GetLibStatistics_Proxy","symbol_ids":["ITypeLib2_GetLibStatistics_Proxy"]}
 {"@id":"VarI8FromStr","symbol_ids":["VarI8FromStr"]}
 {"@id":"__scrt_initialize_default_local_stdio_options","symbol_ids":["__scrt_initialize_default_local_stdio_options"]}
-{"@id":"memcpy_s","symbol_ids":["memcpy_s"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"]}

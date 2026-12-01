@@ -5,9 +5,7 @@
 {"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM83@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM990@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM996@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z","wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"]}
-{"@id":"GetAllowedList","symbol_ids":["GetAllowedList"]}
 {"@id":"GetAltMonthNames","symbol_ids":["GetAltMonthNames"]}
 {"@id":"VarUI4FromR4","symbol_ids":["VarUI4FromR4"]}
 {"@id":"__imp_load_ReadStorageProperties","symbol_ids":["__imp_load_ReadStorageProperties"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}
+{"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"]}

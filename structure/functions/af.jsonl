@@ -9,5 +9,5 @@
 {"@id":"?UM461@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM461@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"VarImp","symbol_ids":["VarImp"]}
 {"@id":"VarUI2FromDisp","symbol_ids":["VarUI2FromDisp"]}
-{"@id":"_Init_thread_footer","symbol_ids":["_Init_thread_footer"]}
 {"@id":"__imp_load_CLIPFORMAT_UserSizeExt","symbol_ids":["__imp_load_CLIPFORMAT_UserSizeExt"]}
+{"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$12","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$12"]}

@@ -5,7 +5,6 @@
 {"@id":"?IsUIAccessToken@@YAJPEAXPEAH@Z","symbol_ids":["?IsUIAccessToken@@YAJPEAXPEAH@Z","IsUIAccessToken"]}
 {"@id":"?QueryInterface@CPSFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPSFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@CTypeInfo2@@UEAAKXZ","symbol_ids":["?Release@CTypeInfo2@@UEAAKXZ","CTypeInfo2::Release"]}
-{"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","symbol_ids":["?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z","wil::details_abi::ThreadLocalData::SetLastError"]}
 {"@id":"?SetVarHelpStringContext@CTypeInfo2@@UEAAJIK@Z","symbol_ids":["?SetVarHelpStringContext@CTypeInfo2@@UEAAJIK@Z"]}
 {"@id":"?UM203@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM203@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM390@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM390@@YAJPEAVCProxUniv@@ZZ"]}
@@ -17,4 +16,3 @@
 {"@id":"VarUI8FromI8","symbol_ids":["VarUI8FromI8"]}
 {"@id":"__imp_load_HWND_UserSizeExt","symbol_ids":["__imp_load_HWND_UserSizeExt"]}
 {"@id":"_o__seh_filter_dll","symbol_ids":["_o__seh_filter_dll","_seh_filter_dll"]}
-{"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this","symbol_ids":["wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this"]}

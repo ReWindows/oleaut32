@@ -8,4 +8,5 @@
 {"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
 {"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
 {"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
+{"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"]}
 {"@id":"sscanf_s","symbol_ids":["sscanf_s"]}

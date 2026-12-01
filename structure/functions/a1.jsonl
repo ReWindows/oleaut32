@@ -3,5 +3,6 @@
 {"@id":"?UM275@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM275@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM534@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM534@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM653@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM653@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@@Z","symbol_ids":["?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@@Z","std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned short * const,int> > >::_Extract"]}
 {"@id":"LPSAFEARRAY_UserFree64","symbol_ids":["LPSAFEARRAY_UserFree64"]}
 {"@id":"MemRealloc","symbol_ids":["MemRealloc"]}

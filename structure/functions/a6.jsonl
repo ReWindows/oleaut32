@@ -16,3 +16,4 @@
 {"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM81@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"VarRound","symbol_ids":["VarRound"]}
 {"@id":"__local_stdio_printf_options","symbol_ids":["__local_stdio_printf_options"]}
+{"@id":"`RefCountMap<void *>::Increment'::`1'::catch$12","symbol_ids":["`RefCountMap<void *>::Increment'::`1'::catch$12"]}

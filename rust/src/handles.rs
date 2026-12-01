@@ -278,9 +278,6 @@ pub struct MBR_VAR_DEFN { _opaque: [u8; 0] }
 pub struct Map64To32 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_ICallLocalityInfo { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IPackagedComProxyStubCatalogInternal { _opaque: [u8; 0] }
 
 #[repr(C)]

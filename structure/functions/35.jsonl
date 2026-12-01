@@ -6,7 +6,6 @@
 {"@id":"?IsLaidOut@DYN_TYPEMEMBERS@@UEAAHXZ","symbol_ids":["?IsLaidOut@DYN_TYPEMEMBERS@@UEAAHXZ"]}
 {"@id":"?IsName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAH@Z","symbol_ids":["?IsName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAH@Z"]}
 {"@id":"?ReadAt@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z","symbol_ids":["?ReadAt@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z","FileLockBytesMemory::ReadAt"]}
-{"@id":"?Safe_Length_Align@@YAXAEAKH@Z","symbol_ids":["?Safe_Length_Align@@YAXAEAKH@Z"]}
 {"@id":"?UM114@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM114@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM246@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM246@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM459@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM459@@YAJPEAVCProxUniv@@ZZ"]}

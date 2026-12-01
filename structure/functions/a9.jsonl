@@ -13,3 +13,4 @@
 {"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z","symbol_ids":["?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"]}
 {"@id":"DllRegisterServer","symbol_ids":["DllRegisterServer"]}
 {"@id":"SysReleaseString","symbol_ids":["SysReleaseString"]}
+{"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<unsigned short *>::Increment'::`1'::dtor$1"]}
