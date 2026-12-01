@@ -1,9 +1,9 @@
-{"/rva":454176,"/size":0,"/vaddr":6442905120,"@id":"?Release@CPEVEnumVARIANTImpl@@UEAAKXZ"}
+{"/rva":441808,"/size":0,"/vaddr":6442892752,"@id":"?Release@CPEVEnumVARIANTImpl@@UEAAKXZ"}
 {"/rva":383536,"/size":112,"/vaddr":6442834480,"@id":"?TakeVarNoCopyRef@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
-{"/rva":500272,"/size":48,"/vaddr":6442951216,"@id":"?UM275@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":514048,"/size":48,"/vaddr":6442964992,"@id":"?UM534@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520384,"/size":48,"/vaddr":6442971328,"@id":"?UM653@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500288,"/size":48,"/vaddr":6442951232,"@id":"?UM275@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":514064,"/size":48,"/vaddr":6442965008,"@id":"?UM534@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520400,"/size":48,"/vaddr":6442971344,"@id":"?UM653@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":348240,"/size":12,"/vaddr":6442799184,"@id":"LPSAFEARRAY_UserFree64"}
 {"/rva":97116,"/size":108,"/vaddr":6442548060,"@id":"MemRealloc"}
-{"/rva":629136,"/size":0,"/vaddr":6443080080,"@id":"_IFontDispProxyVtbl"}
-{"/rva":579096,"/size":0,"/vaddr":6443030040,"@id":"__imp_ObjectStublessClient8"}
+{"/rva":629152,"/size":0,"/vaddr":6443080096,"@id":"_IFontDispProxyVtbl"}
+{"/rva":578704,"/size":0,"/vaddr":6443029648,"@id":"__imp_ObjectStublessClient8"}

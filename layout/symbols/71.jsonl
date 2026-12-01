@@ -1,13 +1,13 @@
-{"/rva":638896,"/size":0,"/vaddr":6443089840,"@id":"??_C@_0BB@FEIMFBPD@IConnectionPoint?$AA@"}
-{"/rva":472060,"/size":144,"/vaddr":6442923004,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
+{"/rva":638912,"/size":0,"/vaddr":6443089856,"@id":"??_C@_0BB@FEIMFBPD@IConnectionPoint?$AA@"}
+{"/rva":472092,"/size":144,"/vaddr":6442923036,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
 {"/rva":272928,"/size":68,"/vaddr":6442723872,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
-{"/rva":505936,"/size":48,"/vaddr":6442956880,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":506992,"/size":48,"/vaddr":6442957936,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":516880,"/size":48,"/vaddr":6442967824,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":517888,"/size":48,"/vaddr":6442968832,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":527728,"/size":48,"/vaddr":6442978672,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":529648,"/size":48,"/vaddr":6442980592,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":505952,"/size":48,"/vaddr":6442956896,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507008,"/size":48,"/vaddr":6442957952,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516896,"/size":48,"/vaddr":6442967840,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517904,"/size":48,"/vaddr":6442968848,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527744,"/size":48,"/vaddr":6442978688,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529664,"/size":48,"/vaddr":6442980608,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":114988,"/size":0,"/vaddr":6442565932,"@id":"IsOleLoadPictureExtPresent"}
 {"/rva":192008,"/size":312,"/vaddr":6442642952,"@id":"LoadTypeLib1LockBytes"}
 {"/rva":117408,"/size":16,"/vaddr":6442568352,"@id":"NdrOleFree"}
-{"/procedure_size":12,"/rva":554903,"/size":12,"/vaddr":6443005847,"@id":"`RefCountMap<unsigned short * __ptr64>::Decrement'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":554895,"/size":12,"/vaddr":6443005839,"@id":"`RefCountMap<unsigned short * __ptr64>::Decrement'::`1'::dtor$0"}

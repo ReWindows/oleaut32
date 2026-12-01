@@ -1,25 +1,25 @@
-{"/rva":121056,"/size":0,"/vaddr":6442572000,"@id":"?AddressOfMember@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
+{"/rva":118416,"/size":0,"/vaddr":6442569360,"@id":"?AddressOfMember@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
 {"/rva":427076,"/size":220,"/vaddr":6442878020,"@id":"?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
 {"/rva":113568,"/size":0,"/vaddr":6442564512,"@id":"?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ"}
 {"/rva":244592,"/size":168,"/vaddr":6442695536,"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":402188,"/size":52,"/vaddr":6442853132,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
-{"/rva":121056,"/size":0,"/vaddr":6442572000,"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":118416,"/size":0,"/vaddr":6442569360,"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z"}
 {"/rva":239600,"/size":112,"/vaddr":6442690544,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
-{"/rva":544940,"/size":496,"/vaddr":6442995884,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
-{"/rva":491584,"/size":48,"/vaddr":6442942528,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500128,"/size":48,"/vaddr":6442951072,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":517072,"/size":48,"/vaddr":6442968016,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":531424,"/size":48,"/vaddr":6442982368,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":476,"/rva":542724,"/size":476,"/vaddr":6442993668,"@id":"SafeArrayReadData"}
+{"/rva":544956,"/size":496,"/vaddr":6442995900,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/rva":491600,"/size":48,"/vaddr":6442942544,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500144,"/size":48,"/vaddr":6442951088,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517088,"/size":48,"/vaddr":6442968032,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531440,"/size":48,"/vaddr":6442982384,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":476,"/rva":542740,"/size":476,"/vaddr":6442993684,"@id":"SafeArrayReadData"}
 {"/procedure_size":104,"/rva":74588,"/size":104,"/vaddr":6442525532,"@id":"SafeBuffer::SafeBuffer"}
 {"/rva":42848,"/size":16,"/vaddr":6442493792,"@id":"SysFreeString"}
-{"/rva":356368,"/size":32,"/vaddr":6442807312,"@id":"VarUI4FromI2"}
-{"/rva":703320,"/size":0,"/vaddr":6443154264,"@id":"_CT??_R0?AVlength_error@std@@@8??0length_error@std@@QEAA@AEBV01@@Z64"}
+{"/rva":356320,"/size":32,"/vaddr":6442807264,"@id":"VarUI4FromI2"}
+{"/rva":703336,"/size":0,"/vaddr":6443154280,"@id":"_CT??_R0?AVlength_error@std@@@8??0length_error@std@@QEAA@AEBV01@@Z64"}
 {"/rva":725584,"/size":0,"/vaddr":6443176528,"@id":"_IOleInPlaceObjectWindowlessStubVtbl"}
-{"/rva":626624,"/size":0,"/vaddr":6443077568,"@id":"_IOleUndoUnitProxyVtbl"}
+{"/rva":626640,"/size":0,"/vaddr":6443077584,"@id":"_IOleUndoUnitProxyVtbl"}
 {"/rva":114926,"/size":18,"/vaddr":6442565870,"@id":"__dllonexit"}
 {"/rva":577952,"/size":0,"/vaddr":6443028896,"@id":"__imp_CreateFileA"}
 {"/rva":774312,"/size":0,"/vaddr":6443225256,"@id":"__imp_OleCreateFontIndirectExt"}
 {"/rva":113288,"/size":264,"/vaddr":6442564232,"@id":"__report_rangecheckfailure"}
 {"/procedure_size":25,"/rva":5008,"/size":25,"/vaddr":6442455952,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}
-{"/procedure_size":12,"/rva":560453,"/size":12,"/vaddr":6443011397,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::erase'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":560389,"/size":12,"/vaddr":6443011333,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::erase'::`1'::dtor$0"}

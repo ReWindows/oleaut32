@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":482316,"/size":856,"@id":"?GetDocumentation@CStubTypeLib@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482540,"/size":856,"@id":"?GetDocumentation@CStubTypeLib@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100400,"/size":398,"@id":"?SetFuncAndParamNames@CTypeInfo2@@UEAAJIPEAPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511216,"/size":48,"@id":"?UM481@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532960,"/size":48,"@id":"?UM88@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511232,"/size":48,"@id":"?UM481@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532976,"/size":48,"@id":"?UM88@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121186,"/size":26,"@id":"LPSAFEARRAY_UserUnmarshal64$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115264,"/size":32,"@id":"__imp_load_MonikerLoadTypeLib"}
