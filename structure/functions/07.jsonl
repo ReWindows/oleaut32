@@ -1,6 +1,7 @@
 {"@id":"??_GCProxyWrapper@@QEAAPEAXI@Z","symbol_ids":["??_GCProxyWrapper@@QEAAPEAXI@Z"]}
 {"@id":"?Connect@CStubDisp@@UEAAJPEAUIUnknown@@@Z","symbol_ids":["?Connect@CStubDisp@@UEAAJPEAUIUnknown@@@Z"]}
 {"@id":"?GetHelpFile@CTypeLib2@@QEAAJKPEAPEAG@Z","symbol_ids":["?GetHelpFile@CTypeLib2@@QEAAJKPEAPEAG@Z"]}
+{"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z","symbol_ids":["?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"]}
 {"@id":"?UM118@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM118@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM571@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM571@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM624@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM624@@YAJPEAVCProxUniv@@ZZ"]}
@@ -10,5 +11,6 @@
 {"@id":"GetPathEnd","symbol_ids":["GetPathEnd"]}
 {"@id":"IsSxsOleAut32MapConfiguredClsidToReferenceClsidPresent","symbol_ids":["IsSxsOleAut32MapConfiguredClsidToReferenceClsidPresent","IsSxsOleAut32MapIIDToProxyStubCLSIDPresent","IsSxsOleAut32MapIIDToTLBPathPresent","IsSxsOleAut32RedirectTypeLibraryPresent"]}
 {"@id":"VarR4FromI1","symbol_ids":["VarR4FromI1"]}
+{"@id":"_TlgDefineProvider_annotation__Tlgg_hOleAut32TraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hOleAut32TraceLoggingProviderProv"]}
 {"@id":"__imp_load_OleLoadPictureExt","symbol_ids":["__imp_load_OleLoadPictureExt"]}
 {"@id":"__imp_load_OleLoadPictureFileExt","symbol_ids":["__imp_load_OleLoadPictureFileExt"]}

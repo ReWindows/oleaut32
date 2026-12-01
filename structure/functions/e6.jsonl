@@ -5,6 +5,7 @@
 {"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM300@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM657@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM789@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"CStdStubBuffer_DebugServerRelease","symbol_ids":["CStdStubBuffer_DebugServerRelease"]}
 {"@id":"DayOfMN","symbol_ids":["DayOfMN"]}
 {"@id":"GetIntegerI8","symbol_ids":["GetIntegerI8"]}

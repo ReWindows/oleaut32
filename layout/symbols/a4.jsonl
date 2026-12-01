@@ -1,18 +1,19 @@
-{"/rva":677024,"/size":0,"/vaddr":6443127968,"@id":"??_C@_1BI@JNADLDAM@?$AAs?$AAt?$AAd?$AAo?$AAl?$AAe?$AA2?$AA?4?$AAt?$AAl?$AAb?$AA?$AA@"}
-{"/rva":676736,"/size":0,"/vaddr":6443127680,"@id":"??_C@_1CI@HADMLGLA@?$AAM?$AAS?$AA?9?$AAG?$AAE?$AAN?$AAP?$AAR?$AAO?$AAJ?$AA_?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD?$AA?$AA@"}
-{"/rva":109664,"/size":32,"/vaddr":6442560608,"@id":"?AddRef@CTypeLib2@@UEAAKXZ"}
-{"/rva":242328,"/size":156,"/vaddr":6442693272,"@id":"?ConvertStringToW@@YAJPEBDPEAPEAG@Z"}
-{"/rva":304624,"/size":144,"/vaddr":6442755568,"@id":"?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z"}
-{"/rva":192832,"/size":280,"/vaddr":6442643776,"@id":"?ErrOpenFile@@YAJPEBGPEAHPEAG@Z"}
-{"/rva":246880,"/size":392,"/vaddr":6442697824,"@id":"?SetTableSize@GENPROJ_BINDNAME_TABLE@@IEAAJI@Z"}
-{"/rva":505760,"/size":48,"/vaddr":6442956704,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":506960,"/size":48,"/vaddr":6442957904,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":526832,"/size":48,"/vaddr":6442977776,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":561980,"/size":92,"/vaddr":6443012924,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"}
-{"/rva":94208,"/size":40,"/vaddr":6442545152,"@id":"LoadRegTypeLib"}
-{"/rva":359856,"/size":336,"/vaddr":6442810800,"@id":"MapHalfWidth"}
-{"/rva":349280,"/size":368,"/vaddr":6442800224,"@id":"VarCyMul"}
-{"/rva":434016,"/size":208,"/vaddr":6442884960,"@id":"VarMonthName"}
-{"/rva":367216,"/size":80,"/vaddr":6442818160,"@id":"VarUI8FromDisp"}
-{"/rva":583648,"/size":0,"/vaddr":6443034592,"@id":"_dcomoa_StubVtblList"}
-{"/procedure_size":37,"/rva":560486,"/size":37,"/vaddr":6443011430,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$32"}
+{"/rva":698880,"/size":0,"/vaddr":6443149824,"@id":"??_C@_1BI@JNADLDAM@?$AAs?$AAt?$AAd?$AAo?$AAl?$AAe?$AA2?$AA?4?$AAt?$AAl?$AAb?$AA?$AA@"}
+{"/rva":698592,"/size":0,"/vaddr":6443149536,"@id":"??_C@_1CI@HADMLGLA@?$AAM?$AAS?$AA?9?$AAG?$AAE?$AAN?$AAP?$AAR?$AAO?$AAJ?$AA_?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD?$AA?$AA@"}
+{"/rva":113728,"/size":32,"/vaddr":6442564672,"@id":"?AddRef@CTypeLib2@@UEAAKXZ"}
+{"/rva":249160,"/size":156,"/vaddr":6442700104,"@id":"?ConvertStringToW@@YAJPEBDPEAPEAG@Z"}
+{"/rva":311456,"/size":144,"/vaddr":6442762400,"@id":"?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z"}
+{"/rva":199568,"/size":280,"/vaddr":6442650512,"@id":"?ErrOpenFile@@YAJPEBGPEAHPEAG@Z"}
+{"/rva":253712,"/size":392,"/vaddr":6442704656,"@id":"?SetTableSize@GENPROJ_BINDNAME_TABLE@@IEAAJI@Z"}
+{"/rva":525840,"/size":48,"/vaddr":6442976784,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527040,"/size":48,"/vaddr":6442977984,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":546912,"/size":48,"/vaddr":6442997856,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":582060,"/size":92,"/vaddr":6443033004,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"}
+{"/rva":95936,"/size":40,"/vaddr":6442546880,"@id":"LoadRegTypeLib"}
+{"/rva":366688,"/size":336,"/vaddr":6442817632,"@id":"MapHalfWidth"}
+{"/rva":356112,"/size":368,"/vaddr":6442807056,"@id":"VarCyMul"}
+{"/rva":440848,"/size":208,"/vaddr":6442891792,"@id":"VarMonthName"}
+{"/rva":374048,"/size":80,"/vaddr":6442824992,"@id":"VarUI8FromDisp"}
+{"/rva":647752,"/size":0,"/vaddr":6443098696,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":604256,"/size":0,"/vaddr":6443055200,"@id":"_dcomoa_StubVtblList"}
+{"/procedure_size":37,"/rva":580566,"/size":37,"/vaddr":6443031510,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$32"}

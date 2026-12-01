@@ -1,18 +1,18 @@
-{"/rva":578024,"/size":0,"/vaddr":6443028968,"@id":"??_7CTypeLib2@@6BICreateTypeLib2@@@"}
-{"/rva":110064,"/size":0,"/vaddr":6442561008,"@id":"?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z"}
-{"/rva":451812,"/size":88,"/vaddr":6442902756,"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"}
-{"/rva":86192,"/size":0,"/vaddr":6442537136,"@id":"?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z"}
-{"/rva":487200,"/size":80,"/vaddr":6442938144,"@id":"?Release@CStubTypeInfo@@UEAAKXZ"}
-{"/rva":504704,"/size":48,"/vaddr":6442955648,"@id":"?UM234@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":506336,"/size":48,"/vaddr":6442957280,"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520256,"/size":48,"/vaddr":6442971200,"@id":"?UM527@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":68116,"/size":0,"/vaddr":6442519060,"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z"}
-{"/rva":571440,"/size":208,"/vaddr":6443022384,"@id":"IQuickActivate_QuickActivate_Proxy"}
-{"/rva":709624,"/size":0,"/vaddr":6443160568,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
-{"/procedure_size":112,"/rva":45168,"/size":112,"/vaddr":6442496112,"@id":"_SafeArrayReleaseDescriptor"}
-{"/rva":782560,"/size":0,"/vaddr":6443233504,"@id":"__imp_HWND_UserUnmarshalExt"}
-{"/rva":628336,"/size":0,"/vaddr":6443079280,"@id":"__imp_ObjectStublessClient5"}
-{"/rva":627728,"/size":0,"/vaddr":6443078672,"@id":"__imp__crt_atexit"}
-{"/rva":653784,"/size":0,"/vaddr":6443104728,"@id":"__real@3fe0000000000000"}
-{"/rva":590064,"/size":0,"/vaddr":6443041008,"@id":"_dcomoff_BaseIIDList"}
-{"/procedure_size":148,"/rva":7288,"/size":148,"/vaddr":6442458232,"@id":"std::map<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> > >::_Try_emplace<unsigned short * __ptr64 const & __ptr64>"}
+{"/rva":598504,"/size":0,"/vaddr":6443049448,"@id":"??_7CTypeLib2@@6BICreateTypeLib2@@@"}
+{"/rva":114128,"/size":0,"/vaddr":6442565072,"@id":"?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z"}
+{"/rva":471892,"/size":88,"/vaddr":6442922836,"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"}
+{"/rva":87864,"/size":0,"/vaddr":6442538808,"@id":"?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z"}
+{"/rva":507280,"/size":80,"/vaddr":6442958224,"@id":"?Release@CStubTypeInfo@@UEAAKXZ"}
+{"/rva":524784,"/size":48,"/vaddr":6442975728,"@id":"?UM234@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526416,"/size":48,"/vaddr":6442977360,"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":540336,"/size":48,"/vaddr":6442991280,"@id":"?UM527@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":79060,"/size":0,"/vaddr":6442530004,"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z"}
+{"/rva":591488,"/size":208,"/vaddr":6443042432,"@id":"IQuickActivate_QuickActivate_Proxy"}
+{"/rva":732760,"/size":0,"/vaddr":6443183704,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/procedure_size":112,"/rva":47248,"/size":112,"/vaddr":6442498192,"@id":"_SafeArrayReleaseDescriptor"}
+{"/rva":811232,"/size":0,"/vaddr":6443262176,"@id":"__imp_HWND_UserUnmarshalExt"}
+{"/rva":649112,"/size":0,"/vaddr":6443100056,"@id":"__imp_ObjectStublessClient5"}
+{"/rva":648440,"/size":0,"/vaddr":6443099384,"@id":"__imp__crt_atexit"}
+{"/rva":675528,"/size":0,"/vaddr":6443126472,"@id":"__real@3fe0000000000000"}
+{"/rva":610672,"/size":0,"/vaddr":6443061616,"@id":"_dcomoff_BaseIIDList"}
+{"/procedure_size":148,"/rva":8008,"/size":148,"/vaddr":6442458952,"@id":"std::map<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> > >::_Try_emplace<unsigned short * __ptr64 const & __ptr64>"}

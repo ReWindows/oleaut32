@@ -1,3 +1,4 @@
+{"@id":"<lambda_02deec49ef48fa12c9095208f5992a62>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_02deec49ef48fa12c9095208f5992a62>::<lambda_invoker_cdecl>"]}
 {"@id":"?Disconnect@CPDProxImpl@@UEAAXXZ","symbol_ids":["?Disconnect@CPDProxImpl@@UEAAXXZ"]}
 {"@id":"?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z","symbol_ids":["?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"]}
 {"@id":"?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z","CStubWrapper::QueryInterface"]}
