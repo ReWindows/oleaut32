@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":288356,"/size":124,"@id":"?AppendMbrVarDefn@TYPE_DATA@@AEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288644,"/size":124,"@id":"?AppendMbrVarDefn@TYPE_DATA@@AEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41972,"/size":156,"@id":"?MarkAllForReLayout@CTypeLib2@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383392,"/size":208,"@id":"?Marshal@CRecordInfo@@UEAAJPEAXK0KPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383888,"/size":176,"@id":"?PutField@CRecordInfo@@UEAAJKPEAXPEBGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448224,"/size":16,"@id":"?ReleaseFuncDesc@CPTITypeInfoImpl@@UEAAXPEAUtagFUNCDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426608,"/size":16,"@id":"?ReleaseMarshalBuffer@CPriv@CProxUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482032,"/size":48,"@id":"?UM1018@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486016,"/size":48,"@id":"?UM171@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495664,"/size":48,"@id":"?UM354@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502048,"/size":48,"@id":"?UM474@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547673,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383840,"/size":208,"@id":"?Marshal@CRecordInfo@@UEAAJPEAXK0KPEAEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384336,"/size":176,"@id":"?PutField@CRecordInfo@@UEAAJKPEAXPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448640,"/size":16,"@id":"?ReleaseFuncDesc@CPTITypeInfoImpl@@UEAAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427056,"/size":16,"@id":"?ReleaseMarshalBuffer@CPriv@CProxUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482528,"/size":48,"@id":"?UM1018@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486512,"/size":48,"@id":"?UM171@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496160,"/size":48,"@id":"?UM354@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502544,"/size":48,"@id":"?UM474@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548169,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$22"}
