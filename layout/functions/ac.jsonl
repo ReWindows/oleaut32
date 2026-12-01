@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":112020,"/size":298,"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316928,"/size":80,"@id":"?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382464,"/size":80,"@id":"?GetName@CRecordInfo@@UEAAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":2004,"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23040,"/size":155,"@id":"?ReadHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279984,"/size":100,"@id":"?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111960,"/size":298,"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316912,"/size":80,"@id":"?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382448,"/size":80,"@id":"?GetName@CRecordInfo@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34944,"/size":1970,"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20928,"/size":155,"@id":"?ReadHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279968,"/size":100,"@id":"?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484240,"/size":48,"@id":"?UM136@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484480,"/size":48,"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530384,"/size":96,"@id":"UnivInvoke"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75872,"/size":132,"@id":"VarUI4FromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133795,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$42"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73728,"/size":132,"@id":"VarUI4FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133603,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$42"}

@@ -1,7 +1,7 @@
 {"/rva":531184,"/size":424,"/vaddr":6442982128,"@id":"?BstrWrite@@YAJPEAUIStream@@PEAGW4tagSYSKIND@@@Z"}
-{"/rva":373120,"/size":592,"/vaddr":6442824064,"@id":"?CreateStub@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/rva":337420,"/size":272,"/vaddr":6442788364,"@id":"?GetBstr@@YAJAEAPEAG0PEAUtagVARIANT@@@Z"}
-{"/rva":451568,"/size":80,"/vaddr":6442902512,"@id":"?GetCustData@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":373104,"/size":592,"/vaddr":6442824048,"@id":"?CreateStub@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":337404,"/size":272,"/vaddr":6442788348,"@id":"?GetBstr@@YAJAEAPEAG0PEAUtagVARIANT@@@Z"}
+{"/rva":451680,"/size":80,"/vaddr":6442902624,"@id":"?GetCustData@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/rva":492640,"/size":48,"/vaddr":6442943584,"@id":"?UM295@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":493312,"/size":48,"/vaddr":6442944256,"@id":"?UM308@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515296,"/size":48,"/vaddr":6442966240,"@id":"?UM720@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,8 +9,8 @@
 {"/rva":526672,"/size":48,"/vaddr":6442977616,"@id":"?UM934@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":529552,"/size":48,"/vaddr":6442980496,"@id":"?UM989@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":722408,"/size":0,"/vaddr":6443173352,"@id":"?m_pDateInfoCache@CDateInfo@@0PEAV1@EA"}
-{"/rva":665752,"/size":0,"/vaddr":6443116696,"@id":"IID_IPropertyBag"}
-{"/rva":91536,"/size":268,"/vaddr":6442542480,"@id":"LHashValOfNameSysA"}
+{"/rva":635384,"/size":0,"/vaddr":6443086328,"@id":"IID_IPropertyBag"}
+{"/rva":91168,"/size":268,"/vaddr":6442542112,"@id":"LHashValOfNameSysA"}
 {"/rva":611336,"/size":0,"/vaddr":6443062280,"@id":"__imp_GetTokenInformation"}
-{"/rva":637384,"/size":0,"/vaddr":6443088328,"@id":"__real@c124103600000000"}
-{"/rva":665984,"/size":0,"/vaddr":6443116928,"@id":"__real@c1e0000000100000"}
+{"/rva":637592,"/size":0,"/vaddr":6443088536,"@id":"__real@c124103600000000"}
+{"/rva":665976,"/size":0,"/vaddr":6443116920,"@id":"__real@c1e0000000100000"}

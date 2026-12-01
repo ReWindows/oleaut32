@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":294000,"/size":160,"@id":"?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243144,"/size":120,"@id":"?FlushBuffer@DOCFILE_STREAM@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475936,"/size":400,"@id":"?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88800,"/size":36,"@id":"?Lock@CCritSecLock@ATL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293984,"/size":160,"@id":"?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243128,"/size":120,"@id":"?FlushBuffer@DOCFILE_STREAM@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475920,"/size":400,"@id":"?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10288,"/size":36,"@id":"?Lock@CCritSecLock@ATL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541984,"/size":112,"@id":"?ResetBuffer@CStreamOnBuffer@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542096,"/size":144,"@id":"?ResizeBuffer@CStreamOnBuffer@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259344,"/size":128,"@id":"?SetVarDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259328,"/size":128,"@id":"?SetVarDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481600,"/size":48,"@id":"?UM1008@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486208,"/size":48,"@id":"?UM173@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500464,"/size":48,"@id":"?UM442@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":525568,"/size":48,"@id":"?UM913@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526240,"/size":48,"@id":"?UM926@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529744,"/size":48,"@id":"?UM992@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95824,"/size":112,"@id":"VarBstrFromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95760,"/size":112,"@id":"VarBstrFromUI8"}

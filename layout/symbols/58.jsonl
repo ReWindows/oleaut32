@@ -1,6 +1,6 @@
-{"/rva":279088,"/size":72,"/vaddr":6442730032,"@id":"?PbConstVal@@YAPEAEPEAVTYPE_DATA@@PEAVVAR_DEFN@@@Z"}
-{"/rva":96672,"/size":0,"/vaddr":6442547616,"@id":"?Release@CStubRecordInfoCF@@UEAAKXZ"}
-{"/rva":98096,"/size":0,"/vaddr":6442549040,"@id":"?Stat@CStreamOnBuffer@@UEAAJPEAUtagSTATSTG@@K@Z"}
+{"/rva":279072,"/size":72,"/vaddr":6442730016,"@id":"?PbConstVal@@YAPEAEPEAVTYPE_DATA@@PEAVVAR_DEFN@@@Z"}
+{"/rva":96608,"/size":0,"/vaddr":6442547552,"@id":"?Release@CStubRecordInfoCF@@UEAAKXZ"}
+{"/rva":98032,"/size":0,"/vaddr":6442548976,"@id":"?Stat@CStreamOnBuffer@@UEAAJPEAUtagSTATSTG@@K@Z"}
 {"/rva":482224,"/size":48,"/vaddr":6442933168,"@id":"?UM101@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":482704,"/size":48,"/vaddr":6442933648,"@id":"?UM107@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":490240,"/size":48,"/vaddr":6442941184,"@id":"?UM24@@YAJPEAVCProxUniv@@ZZ"}
@@ -8,10 +8,10 @@
 {"/rva":500896,"/size":48,"/vaddr":6442951840,"@id":"?UM450@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":513328,"/size":48,"/vaddr":6442964272,"@id":"?UM684@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":542400,"/size":176,"/vaddr":6442993344,"@id":"?Write@CStreamOnBuffer@@UEAAJPEBXKPEAK@Z"}
-{"/rva":89080,"/size":0,"/vaddr":6442540024,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
-{"/rva":398416,"/size":48,"/vaddr":6442849360,"@id":"OleLoadPicture"}
-{"/rva":416208,"/size":32,"/vaddr":6442867152,"@id":"VarCyFromI4"}
+{"/rva":10568,"/size":0,"/vaddr":6442461512,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
+{"/rva":398400,"/size":48,"/vaddr":6442849344,"@id":"OleLoadPicture"}
+{"/rva":416192,"/size":32,"/vaddr":6442867136,"@id":"VarCyFromI4"}
 {"/rva":611512,"/size":0,"/vaddr":6443062456,"@id":"__imp_ObjectStublessClient15"}
 {"/rva":611032,"/size":0,"/vaddr":6443061976,"@id":"__imp__o_remove"}
 {"/rva":574128,"/size":0,"/vaddr":6443025072,"@id":"_dcomoff_StubVtblList"}
-{"/procedure_size":32,"/rva":133696,"/size":32,"/vaddr":6442584640,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":133504,"/size":32,"/vaddr":6442584448,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}
