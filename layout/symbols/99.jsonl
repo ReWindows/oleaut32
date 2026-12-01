@@ -1,0 +1,15 @@
+{"/rva":648344,"/size":0,"/vaddr":6443099288,"@id":"??_7CPSupErrProxImpl@@6B@"}
+{"/rva":589456,"/size":0,"/vaddr":6443040400,"@id":"??_7CStubWrapper@@6B@"}
+{"/rva":142736,"/size":32,"/vaddr":6442593680,"@id":"?AddRef@CPTIUnkImpl@@UEAAKXZ"}
+{"/rva":265672,"/size":320,"/vaddr":6442716616,"@id":"?GetLibIdOfTypeLib@@YAJPEAUITypeLib@@PEAPEAG@Z"}
+{"/rva":385184,"/size":0,"/vaddr":6442836128,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
+{"/rva":462944,"/size":64,"/vaddr":6442913888,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
+{"/rva":261712,"/size":64,"/vaddr":6442712656,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
+{"/rva":210412,"/size":128,"/vaddr":6442661356,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
+{"/rva":514464,"/size":48,"/vaddr":6442965408,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":532608,"/size":48,"/vaddr":6442983552,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":708818,"/size":0,"/vaddr":6443159762,"@id":"HWND_UserMarshal#1"}
+{"/rva":138896,"/size":16,"/vaddr":6442589840,"@id":"NdrProxyForwardingFunction12"}
+{"/rva":377552,"/size":32,"/vaddr":6442828496,"@id":"VarUI1FromUI2"}
+{"/rva":725360,"/size":0,"/vaddr":6443176304,"@id":"_IPersistPropertyBag2StubVtbl"}
+{"/rva":577888,"/size":0,"/vaddr":6443028832,"@id":"__imp_SetErrorMode"}

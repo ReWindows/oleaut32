@@ -1,0 +1,13 @@
+{"/rva":93476,"/size":0,"/vaddr":6442544420,"@id":"?Create@CNumInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
+{"/rva":219676,"/size":140,"/vaddr":6442670620,"@id":"?FFileExists@@YAHPEBG@Z"}
+{"/rva":54044,"/size":0,"/vaddr":6442504988,"@id":"?GetBaseTypeInfo@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAPEAUITypeInfo@@PEAPEAV1@@Z"}
+{"/rva":286640,"/size":52,"/vaddr":6442737584,"@id":"?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"}
+{"/rva":287444,"/size":88,"/vaddr":6442738388,"@id":"?SetTypeDefnAlias@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@@Z"}
+{"/rva":536208,"/size":48,"/vaddr":6442987152,"@id":"?UM770@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":729948,"/size":0,"/vaddr":6443180892,"@id":"?g_bShutdown@@3HA"}
+{"/rva":86732,"/size":60,"/vaddr":6442537676,"@id":"IsTaiwan"}
+{"/procedure_size":107,"/rva":221912,"/size":107,"/vaddr":6442672856,"@id":"SkipVolumeName"}
+{"/rva":372400,"/size":0,"/vaddr":6442823344,"@id":"VarBoolFromI4"}
+{"/rva":621680,"/size":0,"/vaddr":6443072624,"@id":"_IQuickActivateProxyVtbl"}
+{"/rva":714988,"/size":0,"/vaddr":6443165932,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
+{"/rva":605312,"/size":0,"/vaddr":6443056256,"@id":"__xmm@00000000ffffffff0000000000000000"}

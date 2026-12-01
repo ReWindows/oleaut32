@@ -1,0 +1,24 @@
+{"/rva":647608,"/size":0,"/vaddr":6443098552,"@id":"??_7CPEVUnkImpl@@6B@"}
+{"/rva":236416,"/size":56,"/vaddr":6442687360,"@id":"??_GGENPROJ_TYPEBIND@@UEAAPEAXI@Z"}
+{"/rva":234648,"/size":280,"/vaddr":6442685592,"@id":"?AddChunkToFreeList@BLK_MGR@@AEAAXII@Z"}
+{"/rva":13884,"/size":192,"/vaddr":6442464828,"@id":"?FExistsRegisteredTypelib@@YAHPEAUHKEY__@@PEBGPEAPEBG@Z"}
+{"/rva":201056,"/size":784,"/vaddr":6442652000,"@id":"?GetDocumentation@GenericTypeLibOLE@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/rva":140016,"/size":0,"/vaddr":6442590960,"@id":"?LockRegion@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":22356,"/size":316,"/vaddr":6442473300,"@id":"?ProxyStubCLSIDOfInterface@@YAJAEBU_GUID@@PEAU1@@Z"}
+{"/rva":287076,"/size":108,"/vaddr":6442738020,"@id":"?SetFuncDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/rva":511296,"/size":48,"/vaddr":6442962240,"@id":"?UM302@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511824,"/size":48,"/vaddr":6442962768,"@id":"?UM312@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":522432,"/size":48,"/vaddr":6442973376,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":112532,"/size":0,"/vaddr":6442563476,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
+{"/procedure_size":54,"/rva":415876,"/size":54,"/vaddr":6442866820,"@id":"AdjustUDSTime"}
+{"/procedure_size":125,"/rva":112532,"/size":125,"/vaddr":6442563476,"@id":"CTypeInfo2::UpdateInfoDefOfName"}
+{"/rva":569328,"/size":48,"/vaddr":6443020272,"@id":"IPersistMemory_Load_Proxy"}
+{"/rva":570432,"/size":140,"/vaddr":6443021376,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
+{"/rva":572036,"/size":172,"/vaddr":6443022980,"@id":"ITypeInfo_GetTypeAttr_Stub"}
+{"/rva":572464,"/size":16,"/vaddr":6443023408,"@id":"ITypeInfo_ReleaseVarDesc_Proxy"}
+{"/procedure_size":41,"/rva":79864,"/size":41,"/vaddr":6442530808,"@id":"SafeBuffer::Read<unsigned int>"}
+{"/rva":375104,"/size":16,"/vaddr":6442826048,"@id":"VarI1FromR4"}
+{"/rva":377264,"/size":32,"/vaddr":6442828208,"@id":"VarR8FromUI2"}
+{"/rva":701952,"/size":0,"/vaddr":6443152896,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":579128,"/size":0,"/vaddr":6443030072,"@id":"__imp_ObjectStublessClient13"}
+{"/rva":577792,"/size":0,"/vaddr":6443028736,"@id":"api-ms-win-core-com-l1-1-1_NULL_THUNK_DATA"}

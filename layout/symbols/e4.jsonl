@@ -1,0 +1,14 @@
+{"/rva":636024,"/size":0,"/vaddr":6443086968,"@id":"??_C@_0BB@KBNBOBE@IEnumConnections?$AA@"}
+{"/rva":471936,"/size":64,"/vaddr":6442922880,"@id":"?AddRef@CPTLibTypeLibImpl@@UEAAKXZ"}
+{"/rva":140304,"/size":0,"/vaddr":6442591248,"@id":"?CreateInstance@CDispTypeInfo@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":328000,"/size":64,"/vaddr":6442778944,"@id":"?GetFuncCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":257328,"/size":156,"/vaddr":6442708272,"@id":"?GetTypeComp@GEN_DTINFO@@UEAAJPEAPEAUITypeComp@@@Z"}
+{"/rva":475104,"/size":192,"/vaddr":6442926048,"@id":"?QueryInterface@CPSupErrUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":462592,"/size":96,"/vaddr":6442913536,"@id":"?QueryInterface@CPTITypeInfoImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":401296,"/size":48,"/vaddr":6442852240,"@id":"?RecordInit@CRecordInfo@@UEAAJPEAX@Z"}
+{"/rva":262288,"/size":64,"/vaddr":6442713232,"@id":"?SetHelpContext@GEN_DTINFO@@UEAAJK@Z"}
+{"/rva":463248,"/size":656,"/vaddr":6442914192,"@id":"?TypedescRead@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":502560,"/size":48,"/vaddr":6442953504,"@id":"?UM137@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":464,"/rva":416992,"/size":464,"/vaddr":6442867936,"@id":"DayOfNNN"}
+{"/rva":578704,"/size":0,"/vaddr":6443029648,"@id":"__imp_ObjectStublessClient19"}
+{"/rva":577856,"/size":0,"/vaddr":6443028800,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

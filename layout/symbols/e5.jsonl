@@ -1,0 +1,14 @@
+{"/rva":336464,"/size":544,"/vaddr":6442787408,"@id":"?FindName@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/rva":395772,"/size":196,"/vaddr":6442846716,"@id":"?IsEnum@@YAHPEAUITypeInfo@@K@Z"}
+{"/rva":501792,"/size":48,"/vaddr":6442952736,"@id":"?UM122@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507264,"/size":48,"/vaddr":6442958208,"@id":"?UM226@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525696,"/size":48,"/vaddr":6442976640,"@id":"?UM573@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":136572,"/size":0,"/vaddr":6442587516,"@id":"IsCLIPFORMAT_UserUnmarshalExtPresent"}
+{"/rva":138544,"/size":16,"/vaddr":6442589488,"@id":"ObjectStublessClient10"}
+{"/rva":138752,"/size":16,"/vaddr":6442589696,"@id":"ObjectStublessClient27"}
+{"/rva":375664,"/size":32,"/vaddr":6442826608,"@id":"VarI2FromUI4"}
+{"/rva":352720,"/size":2272,"/vaddr":6442803664,"@id":"VarMul"}
+{"/rva":714968,"/size":0,"/vaddr":6443165912,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":578376,"/size":0,"/vaddr":6443029320,"@id":"__imp_RegCreateKeyExA"}
+{"/rva":579184,"/size":0,"/vaddr":6443030128,"@id":"__imp__ltow_s"}
+{"/rva":579496,"/size":0,"/vaddr":6443030440,"@id":"__imp_remove"}

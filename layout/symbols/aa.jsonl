@@ -1,0 +1,10 @@
+{"/rva":362604,"/size":164,"/vaddr":6442813548,"@id":"?DecFixInt@@YAKPEAUtagDEC@@0@Z"}
+{"/rva":270640,"/size":352,"/vaddr":6442721584,"@id":"?QueryInterface@CDefnTypeComp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":521040,"/size":48,"/vaddr":6442971984,"@id":"?UM486@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":210992,"/size":228,"/vaddr":6442661936,"@id":"?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z"}
+{"/rva":464288,"/size":236,"/vaddr":6442915232,"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
+{"/procedure_size":114,"/rva":23344,"/size":114,"/vaddr":6442474288,"@id":"CStubWrapper::Disconnect"}
+{"/procedure_size":185,"/rva":9640,"/size":185,"/vaddr":6442460584,"@id":"InvokeProxyPreCheck"}
+{"/rva":624880,"/size":0,"/vaddr":6443075824,"@id":"_IOleControlProxyVtbl"}
+{"/rva":728792,"/size":0,"/vaddr":6443179736,"@id":"__hmod__ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
+{"/rva":139490,"/size":12,"/vaddr":6442590434,"@id":"memcpy"}

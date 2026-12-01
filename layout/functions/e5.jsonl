@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":336464,"/size":544,"@id":"?FindName@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395772,"/size":196,"@id":"?IsEnum@@YAHPEAUITypeInfo@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501792,"/size":48,"@id":"?UM122@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507264,"/size":48,"@id":"?UM226@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525696,"/size":48,"@id":"?UM573@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138544,"/size":16,"@id":"ObjectStublessClient10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138752,"/size":16,"@id":"ObjectStublessClient27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375664,"/size":32,"@id":"VarI2FromUI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352720,"/size":2272,"@id":"VarMul"}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":221328,"/size":36,"@id":"?HrRead@@YAJHPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258888,"/size":216,"@id":"?IsInterfaceSupported@@YAJPEAUITypeInfo@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297212,"/size":140,"@id":"?LayoutDataMembers@DYN_TYPEMEMBERS@@IEAAJW4tagTYPEKIND@@PEAI1I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497024,"/size":80,"@id":"?Release@CStubSupportErrorInfo@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568644,"/size":76,"@id":"?SecureFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331648,"/size":176,"@id":"?SetImplTypeFlags@CTypeInfo2@@UEAAJIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565388,"/size":132,"@id":"?TypeHasChanged@GDTINFO_CP@@QEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20824,"/size":435,"@id":"?TypeLibLoaded@OLE_TYPEMGR@@QEAAJPEBGHPEAUITypeLib@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506256,"/size":48,"@id":"?UM207@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508560,"/size":48,"@id":"?UM250@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515376,"/size":48,"@id":"?UM37@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516528,"/size":48,"@id":"?UM400@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371728,"/size":104,"@id":"BstrFromVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570028,"/size":404,"@id":"ITypeComp_Bind_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568384,"/size":96,"@id":"ITypeLib_RemoteGetTypeInfoCount_Thunk"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":278256,"/size":884,"@id":"?AddVarDesc@TYPE_DATA@@QEAAJIPEAUtagVARDESC@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279772,"/size":1252,"@id":"?AllocTypeDefnOfTypeDesc@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@IPEAGHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468432,"/size":288,"@id":"?GetTypeComp@CPTLibTypeLibImpl@@UEAAJPEAPEAUITypeComp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42788,"/size":44,"@id":"?LookupVarDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505728,"/size":48,"@id":"?UM197@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515808,"/size":48,"@id":"?UM388@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531216,"/size":48,"@id":"?UM677@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532752,"/size":48,"@id":"?UM705@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539376,"/size":48,"@id":"?UM82@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305836,"/size":28,"@id":"CbSizeArrayDesc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69440,"/size":464,"@id":"SafeArrayCreateVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412528,"/size":92,"@id":"SafeArrayDestroyData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415136,"/size":128,"@id":"VarUI1FromDec"}

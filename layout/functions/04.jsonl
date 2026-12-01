@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":196648,"/size":520,"@id":"??1GenericTypeLibOLE@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140288,"/size":16,"@id":"?AddFuncDesc@STL_TYPEINFO@@UEAAJIPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293104,"/size":828,"@id":"?AllocHmembers@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400544,"/size":304,"@id":"?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477436,"/size":304,"@id":"?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504672,"/size":48,"@id":"?UM177@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526176,"/size":48,"@id":"?UM582@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529584,"/size":48,"@id":"?UM646@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539616,"/size":48,"@id":"?UM834@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543168,"/size":48,"@id":"?UM900@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374192,"/size":96,"@id":"VarDateFromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375264,"/size":32,"@id":"VarI1FromUI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375360,"/size":16,"@id":"VarI2FromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377056,"/size":16,"@id":"VarR8FromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90192,"/size":896,"@id":"VarUdateFromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143078,"/size":84,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136976,"/size":32,"@id":"__imp_load_RevokeActiveObjectExt"}

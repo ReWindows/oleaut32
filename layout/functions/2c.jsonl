@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":481024,"/size":28,"@id":"?CountRefs@CStubDisp@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452524,"/size":148,"@id":"?FuncdescWrite@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394424,"/size":168,"@id":"?GetRpcTypeMarshal@@YAJPEAUITypeInfo@@PEAPEAUITypeMarshal@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381040,"/size":208,"@id":"?GetTypeAttr@CDispTypeInfo@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298196,"/size":28,"@id":"?PnodeOfHlnam@PROPERTY_NODE@@QEAAPEAU1@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539280,"/size":48,"@id":"?UM828@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292080,"/size":328,"@id":"?Write@IMPMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89672,"/size":64,"@id":"IsThai"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75136,"/size":656,"@id":"?BSTR_ValidateBuffer@@YAXPEAKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142496,"/size":16,"@id":"?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563716,"/size":204,"@id":"?OpenLongFileW@@YAHPEBGPEAU_OFLONGSTRUCTW@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447572,"/size":1020,"@id":"?ProxyInvoke@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@JAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519888,"/size":48,"@id":"?UM464@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520176,"/size":48,"@id":"?UM46@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528048,"/size":48,"@id":"?UM617@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529296,"/size":48,"@id":"?UM640@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537840,"/size":48,"@id":"?UM800@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134560,"/size":68,"@id":"_DllMainCRTStartup"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":196044,"/size":604,"@id":"??0GenericTypeLibOLE@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489824,"/size":140,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394016,"/size":64,"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307056,"/size":1252,"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504576,"/size":48,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513936,"/size":48,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544704,"/size":48,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312572,"/size":132,"@id":"?VariantVtOfHtdefn@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@HPEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573440,"/size":68,"@id":"ITypeLib_GetLibAttr_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106544,"/size":80,"@id":"OleCreateFontIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361696,"/size":64,"@id":"VarCyAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7536,"/size":112,"@id":"VarCyMulI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377744,"/size":32,"@id":"VarUI1FromI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139466,"/size":12,"@id":"fmod"}

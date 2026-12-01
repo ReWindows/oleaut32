@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13184,"/size":447,"@id":"?InitProcessData@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140960,"/size":16,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306664,"/size":208,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383360,"/size":128,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503184,"/size":48,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506928,"/size":48,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544560,"/size":48,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138784,"/size":16,"@id":"ObjectStublessClient29"}

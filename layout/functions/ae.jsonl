@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":293016,"/size":88,"@id":"?AlignmentTdesckind@DYN_TYPEMEMBERS@@QEAAGW4TYPEDESCKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200228,"/size":96,"@id":"?Free@BLK_DESC@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339136,"/size":48,"@id":"?GetTypeComp@CTypeLib2@@UEAAJPEAPEAUITypeComp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385088,"/size":96,"@id":"?QueryInterface@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239772,"/size":116,"@id":"?Read@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120348,"/size":64,"@id":"?RefLibAttrOfLoadedTypeLib@OLE_TYPEMGR@@QEAAPEAUREFLIBATTR@@PEAUITypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239888,"/size":20,"@id":"?Release@GENPROJ_TYPEBIND@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494588,"/size":172,"@id":"?SysKind@CStubTypeComp@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500304,"/size":48,"@id":"?UM1016@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520464,"/size":48,"@id":"?UM475@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546912,"/size":48,"@id":"?UM971@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78896,"/size":224,"@id":"BSTR_UserUnmarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410128,"/size":96,"@id":"HPALETTE_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566992,"/size":112,"@id":"ITypeComp_RemoteBind_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26516,"/size":116,"@id":"QueryClassesRootValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137360,"/size":32,"@id":"__imp_load_CLIPFORMAT_UserFreeExt"}

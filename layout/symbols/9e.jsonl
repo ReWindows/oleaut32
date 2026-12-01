@@ -1,0 +1,11 @@
+{"/rva":603664,"/size":0,"/vaddr":6443054608,"@id":"??_7CDefnTypeComp@@6B@"}
+{"/rva":588888,"/size":0,"/vaddr":6443039832,"@id":"??_7FileLockBytesMemory@@6B@"}
+{"/rva":635992,"/size":0,"/vaddr":6443086936,"@id":"??_C@_0BA@LDCEBFPP@IOleControlSite?$AA@"}
+{"/rva":200324,"/size":188,"/vaddr":6442651268,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
+{"/rva":448592,"/size":96,"/vaddr":6442899536,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/procedure_size":131,"/rva":7876,"/size":131,"/vaddr":6442458820,"@id":"ElemInfoTable::GetFuncIndexOfElemInvkind"}
+{"/rva":628744,"/size":0,"/vaddr":6443079688,"@id":"IID_IPointerInactive"}
+{"/rva":77776,"/size":144,"/vaddr":6442528720,"@id":"SafeArrayAllocDescriptor"}
+{"/rva":377376,"/size":48,"/vaddr":6442828320,"@id":"VarUI1FromCy"}
+{"/rva":377552,"/size":0,"/vaddr":6442828496,"@id":"VarUI1FromI2"}
+{"/rva":137200,"/size":32,"/vaddr":6442588144,"@id":"__imp_load_HWND_UserUnmarshalExt"}

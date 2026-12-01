@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":104480,"/size":16,"@id":"?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329088,"/size":176,"@id":"?GetVarCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420828,"/size":96,"@id":"?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275644,"/size":372,"@id":"?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494512,"/size":76,"@id":"?Release@CStubTypeLib@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286692,"/size":384,"@id":"?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531312,"/size":48,"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545712,"/size":48,"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ"}

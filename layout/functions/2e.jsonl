@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":435584,"/size":128,"@id":"?Connect@CStubUniv@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453564,"/size":660,"@id":"?GetCustDataProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@KPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272412,"/size":204,"@id":"?RemoveNameFromTableOfIbucket@GENPROJ_BINDNAME_TABLE@@IEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504288,"/size":48,"@id":"?UM16@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535056,"/size":48,"@id":"?UM749@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540432,"/size":48,"@id":"?UM84@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540720,"/size":48,"@id":"?UM855@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565888,"/size":128,"@id":"IEnumConnectionPoints_RemoteNext_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374848,"/size":48,"@id":"VarI1FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139478,"/size":12,"@id":"memcmp"}

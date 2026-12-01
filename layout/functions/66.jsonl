@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":383760,"/size":720,"@id":"?CreateProxy@COleAutomationPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401344,"/size":172,"@id":"?ReleaseTdesc@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524976,"/size":48,"@id":"?UM55@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529680,"/size":48,"@id":"?UM648@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464524,"/size":148,"@id":"?VardescWrite@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548496,"/size":64,"@id":"UnivAddRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432368,"/size":272,"@id":"VarFormatNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376064,"/size":80,"@id":"VarI8FromDisp"}

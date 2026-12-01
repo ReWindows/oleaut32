@@ -1,0 +1,17 @@
+{"/rva":648384,"/size":0,"/vaddr":6443099328,"@id":"??_7CPSupErrUnkImpl@@6B@"}
+{"/rva":380160,"/size":528,"/vaddr":6442831104,"@id":"?GetInvokeArgs@CDispTypeInfo@@AEAAJPEAUtagMETHODDATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagINVOKEARGS@@PEAI@Z"}
+{"/rva":438656,"/size":44,"/vaddr":6442889600,"@id":"?IsIIDSupported@CStubUniv@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":502464,"/size":48,"/vaddr":6442953408,"@id":"?UM135@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507360,"/size":48,"/vaddr":6442958304,"@id":"?UM228@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":542064,"/size":48,"/vaddr":6442993008,"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":409776,"/size":96,"/vaddr":6442860720,"@id":"CLIPFORMAT_UserMarshal"}
+{"/rva":588432,"/size":0,"/vaddr":6443039376,"@id":"CLSID_PSEnumVARIANT"}
+{"/rva":589576,"/size":0,"/vaddr":6443040520,"@id":"IID_ITypeLib2"}
+{"/rva":566128,"/size":112,"/vaddr":6443017072,"@id":"IPersistMemory_RemoteSave_Thunk"}
+{"/rva":79120,"/size":592,"/vaddr":6442530064,"@id":"SafeArrayRedim"}
+{"/procedure_size":111,"/rva":222028,"/size":111,"/vaddr":6442672972,"@id":"StripDirsFromEnd"}
+{"/rva":215744,"/size":144,"/vaddr":6442666688,"@id":"UnRegisterTypeLib"}
+{"/rva":122352,"/size":7584,"/vaddr":6442573296,"@id":"VarFormatFromTokens"}
+{"/rva":579672,"/size":0,"/vaddr":6443030616,"@id":"__guard_fids_table"}
+{"/rva":579112,"/size":0,"/vaddr":6443030056,"@id":"__imp_ObjectStublessClient11"}
+{"/rva":578424,"/size":0,"/vaddr":6443029368,"@id":"__imp_RegOpenKeyExW"}

@@ -1,0 +1,15 @@
+{"/rva":648288,"/size":0,"/vaddr":6443099232,"@id":"??_7CPTCompUnkImpl@@6B@"}
+{"/rva":302236,"/size":452,"/vaddr":6442753180,"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"}
+{"/rva":315032,"/size":592,"/vaddr":6442765976,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
+{"/rva":93424,"/size":0,"/vaddr":6442544368,"@id":"?ISOADIGIT@@YAHKG@Z"}
+{"/rva":194304,"/size":56,"/vaddr":6442645248,"@id":"?ReadNames@CTypeLib2@@QEAAJXZ"}
+{"/rva":440448,"/size":352,"/vaddr":6442891392,"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
+{"/rva":501312,"/size":48,"/vaddr":6442952256,"@id":"?UM113@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":505632,"/size":48,"/vaddr":6442956576,"@id":"?UM195@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516864,"/size":48,"/vaddr":6442967808,"@id":"?UM407@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521808,"/size":48,"/vaddr":6442972752,"@id":"?UM4@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526896,"/size":48,"/vaddr":6442977840,"@id":"?UM596@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":557892,"/size":1424,"/vaddr":6443008836,"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"}
+{"/rva":350720,"/size":208,"/vaddr":6442801664,"@id":"VarCat"}
+{"/rva":725472,"/size":0,"/vaddr":6443176416,"@id":"_IPersistMemoryStubVtbl"}
+{"/rva":139792,"/size":0,"/vaddr":6442590736,"@id":"__chkstk"}
