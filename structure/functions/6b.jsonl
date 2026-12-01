@@ -8,4 +8,5 @@
 {"@id":"?UM640@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM640@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM800@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM800@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
+{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
 {"@id":"dllmain_crt_dispatch","symbol_ids":["dllmain_crt_dispatch"]}

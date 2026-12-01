@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":639076,"/size":80,"@id":"??$_Find_lower_bound@PEAX@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@1@AEBQEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175440,"/size":32,"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188080,"/size":112,"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123696,"/size":16,"@id":"?GetMops@STL_TYPEINFO@@UEAAJJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369248,"/size":224,"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569440,"/size":64,"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580000,"/size":64,"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599584,"/size":64,"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621024,"/size":64,"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168432,"/size":16,"@id":"IUnknown_AddRef_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168512,"/size":16,"@id":"NdrStubForwardingFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458320,"/size":96,"@id":"VarDecFromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557344,"/size":31,"@id":"wil::details::lambda_call<<lambda_c1dc2a126ce71fa52c1533331d2aecb8> >::~lambda_call<<lambda_c1dc2a126ce71fa52c1533331d2aecb8> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639860,"/size":80,"@id":"??$_Find_lower_bound@PEAX@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@1@AEBQEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175840,"/size":32,"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188496,"/size":112,"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124464,"/size":16,"@id":"?GetMops@STL_TYPEINFO@@UEAAJJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356464,"/size":224,"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570224,"/size":64,"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580784,"/size":64,"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600368,"/size":64,"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621808,"/size":64,"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169200,"/size":16,"@id":"IUnknown_AddRef_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169280,"/size":16,"@id":"NdrStubForwardingFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458528,"/size":96,"@id":"VarDecFromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558128,"/size":31,"@id":"wil::details::lambda_call<<lambda_c1dc2a126ce71fa52c1533331d2aecb8> >::~lambda_call<<lambda_c1dc2a126ce71fa52c1533331d2aecb8> >"}
