@@ -1,12 +1,12 @@
 {"/rva":671224,"/size":0,"/vaddr":6443122168,"@id":"??_C@_0O@BHCFKGCI@IPropertyPage@"}
-{"/rva":452420,"/size":140,"/vaddr":6442903364,"@id":"?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z"}
-{"/rva":394336,"/size":1088,"/vaddr":6442845280,"@id":"?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
-{"/rva":502112,"/size":48,"/vaddr":6442953056,"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":510992,"/size":48,"/vaddr":6442961936,"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":526784,"/size":48,"/vaddr":6442977728,"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":537392,"/size":48,"/vaddr":6442988336,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":281756,"/size":164,"/vaddr":6442732700,"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":375840,"/size":16,"/vaddr":6442826784,"@id":"DllUnregisterServer"}
+{"/rva":452404,"/size":140,"/vaddr":6442903348,"@id":"?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z"}
+{"/rva":394320,"/size":1088,"/vaddr":6442845264,"@id":"?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
+{"/rva":502096,"/size":48,"/vaddr":6442953040,"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":510976,"/size":48,"/vaddr":6442961920,"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526768,"/size":48,"/vaddr":6442977712,"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":537376,"/size":48,"/vaddr":6442988320,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":281740,"/size":164,"/vaddr":6442732684,"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":375824,"/size":16,"/vaddr":6442826768,"@id":"DllUnregisterServer"}
 {"/procedure_size":279,"/rva":78596,"/size":279,"/vaddr":6442529540,"@id":"HEAP::FixInfoDef"}
 {"/rva":670776,"/size":0,"/vaddr":6443121720,"@id":"IID_IProvideMultipleClassInfo"}
 {"/rva":25452,"/size":144,"/vaddr":6442476396,"@id":"IsCharType"}
@@ -14,4 +14,4 @@
 {"/rva":591248,"/size":0,"/vaddr":6443042192,"@id":"_ITypeInfoStubVtbl"}
 {"/rva":127472,"/size":160,"/vaddr":6442578416,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":108640,"/size":16,"/vaddr":6442559584,"@id":"_guard_check_icall_nop"}
-{"/rva":288836,"/size":160,"/vaddr":6442739780,"@id":"_mbscmp"}
+{"/rva":288820,"/size":160,"/vaddr":6442739764,"@id":"_mbscmp"}

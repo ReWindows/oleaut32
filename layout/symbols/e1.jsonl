@@ -1,16 +1,16 @@
-{"/rva":230532,"/size":124,"/vaddr":6442681476,"@id":"?EnsureInDeclaredState@DYN_TYPEROOT@@QEAAJXZ"}
+{"/rva":230516,"/size":124,"/vaddr":6442681460,"@id":"?EnsureInDeclaredState@DYN_TYPEROOT@@QEAAJXZ"}
 {"/rva":108736,"/size":0,"/vaddr":6442559680,"@id":"?GetRefTypeOfImplType@STL_TYPEINFO@@UEAAJIPEAK@Z"}
-{"/rva":262280,"/size":52,"/vaddr":6442713224,"@id":"?HfdefnOfIndex@TYPE_DATA@@QEAAJIPEAI@Z"}
-{"/rva":181740,"/size":84,"/vaddr":6442632684,"@id":"?MakeLocalTypeId@GenericTypeLibOLE@@IEAAJPEAI@Z"}
-{"/rva":210720,"/size":288,"/vaddr":6442661664,"@id":"?OpenFileLockBytes@@YAJHPEAGPEAPEAUILockBytes@@@Z"}
-{"/rva":223132,"/size":348,"/vaddr":6442674076,"@id":"?ParseString@DOCSTR_MGR@@AEAAJPEBDPEAPEAPEADPEAI@Z"}
+{"/rva":262264,"/size":52,"/vaddr":6442713208,"@id":"?HfdefnOfIndex@TYPE_DATA@@QEAAJIPEAI@Z"}
+{"/rva":181724,"/size":84,"/vaddr":6442632668,"@id":"?MakeLocalTypeId@GenericTypeLibOLE@@IEAAJPEAI@Z"}
+{"/rva":210704,"/size":288,"/vaddr":6442661648,"@id":"?OpenFileLockBytes@@YAJHPEAGPEAPEAUILockBytes@@@Z"}
+{"/rva":223116,"/size":348,"/vaddr":6442674060,"@id":"?ParseString@DOCSTR_MGR@@AEAAJPEBDPEAPEAPEADPEAI@Z"}
 {"/rva":128256,"/size":16,"/vaddr":6442579200,"@id":"?QueryInterface@CTypeInfo2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":425484,"/size":280,"/vaddr":6442876428,"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"}
-{"/rva":499904,"/size":48,"/vaddr":6442950848,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":525200,"/size":48,"/vaddr":6442976144,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":397232,"/size":368,"/vaddr":6442848176,"@id":"GetRecordInfoFromGuids"}
-{"/rva":568112,"/size":96,"/vaddr":6443019056,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
-{"/rva":572960,"/size":284,"/vaddr":6443023904,"@id":"ITypeComp_Bind_Proxy"}
+{"/rva":425468,"/size":280,"/vaddr":6442876412,"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"}
+{"/rva":499888,"/size":48,"/vaddr":6442950832,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525184,"/size":48,"/vaddr":6442976128,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":397216,"/size":368,"/vaddr":6442848160,"@id":"GetRecordInfoFromGuids"}
+{"/rva":568096,"/size":96,"/vaddr":6443019040,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
+{"/rva":572944,"/size":284,"/vaddr":6443023888,"@id":"ITypeComp_Bind_Proxy"}
 {"/rva":126576,"/size":16,"/vaddr":6442577520,"@id":"ObjectStublessClient21"}
 {"/procedure_size":53,"/rva":107400,"/size":53,"/vaddr":6442558344,"@id":"RefCountMap<tagSAFEARRAY *>::~RefCountMap<tagSAFEARRAY *>"}
 {"/rva":632352,"/size":0,"/vaddr":6443083296,"@id":"__imp_CreateErrorInfo"}
