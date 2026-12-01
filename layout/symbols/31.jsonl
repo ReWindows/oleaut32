@@ -1,11 +1,11 @@
-{"/rva":648216,"/size":0,"/vaddr":6443099160,"@id":"??_C@_0BB@CNNKPPFO@ICreateErrorInfo?$AA@"}
-{"/rva":481440,"/size":64,"/vaddr":6442932384,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":120192,"/size":0,"/vaddr":6442571136,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
-{"/rva":490368,"/size":48,"/vaddr":6442941312,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519408,"/size":48,"/vaddr":6442970352,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530400,"/size":48,"/vaddr":6442981344,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":648248,"/size":0,"/vaddr":6443099192,"@id":"??_C@_0BB@CNNKPPFO@ICreateErrorInfo?$AA@"}
+{"/rva":482128,"/size":64,"/vaddr":6442933072,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":120368,"/size":0,"/vaddr":6442571312,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":491056,"/size":48,"/vaddr":6442942000,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520096,"/size":48,"/vaddr":6442971040,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531088,"/size":48,"/vaddr":6442982032,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":22352,"/size":52,"/vaddr":6442473296,"@id":"OaDeleteCriticalSection"}
-{"/rva":562368,"/size":720,"/vaddr":6443013312,"@id":"VariantCopy"}
-{"/rva":580624,"/size":0,"/vaddr":6443031568,"@id":"_IPersistStreamInitProxyVtbl"}
-{"/rva":580720,"/size":0,"/vaddr":6443031664,"@id":"_IPictureProxyVtbl"}
-{"/procedure_size":7,"/rva":548620,"/size":7,"/vaddr":6442999564,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$33"}
+{"/rva":563424,"/size":720,"/vaddr":6443014368,"@id":"VariantCopy"}
+{"/rva":580672,"/size":0,"/vaddr":6443031616,"@id":"_IPersistStreamInitProxyVtbl"}
+{"/rva":580768,"/size":0,"/vaddr":6443031712,"@id":"_IPictureProxyVtbl"}
+{"/procedure_size":7,"/rva":549308,"/size":7,"/vaddr":6443000252,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$33"}

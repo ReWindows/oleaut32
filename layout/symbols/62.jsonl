@@ -1,19 +1,19 @@
 {"/rva":569000,"/size":0,"/vaddr":6443019944,"@id":"??_7CStubEnumVARIANT@@6B@"}
-{"/rva":364072,"/size":272,"/vaddr":6442815016,"@id":"?AllocInvokeArgs@CDispTypeInfo@@AEAAJIPEAPEAUtagINVOKEARGS@@@Z"}
+{"/rva":364760,"/size":272,"/vaddr":6442815704,"@id":"?AllocInvokeArgs@CDispTypeInfo@@AEAAJIPEAPEAUtagINVOKEARGS@@@Z"}
 {"/rva":314288,"/size":48,"/vaddr":6442765232,"@id":"?GetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/rva":45216,"/size":0,"/vaddr":6442496160,"@id":"?InitTYPEDESCFromTypeDescr@CTypeLib2@@QEAAJTHTYPE@@PEAUtagTYPEDESC@@IPEAPEAE@Z"}
 {"/rva":220112,"/size":0,"/vaddr":6442671056,"@id":"?QueryInterface@FileLockBytes@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":232932,"/size":352,"/vaddr":6442683876,"@id":"?Read@DOCSTR_MGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":253964,"/size":284,"/vaddr":6442704908,"@id":"?SplitGuidLibId@@YAJPEAGPEAPEAG100PEAK11@Z"}
-{"/rva":449472,"/size":352,"/vaddr":6442900416,"@id":"?TypedescWrite@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
-{"/rva":499776,"/size":48,"/vaddr":6442950720,"@id":"?UM421@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":507024,"/size":48,"/vaddr":6442957968,"@id":"?UM558@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":450256,"/size":352,"/vaddr":6442901200,"@id":"?TypedescWrite@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":500464,"/size":48,"/vaddr":6442951408,"@id":"?UM421@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507712,"/size":48,"/vaddr":6442958656,"@id":"?UM558@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":262804,"/size":360,"/vaddr":6442713748,"@id":"?Write@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
-{"/procedure_size":225,"/rva":124296,"/size":225,"/vaddr":6442575240,"@id":"CTypeLib2::AllocGuidEntry"}
-{"/rva":101920,"/size":112,"/vaddr":6442552864,"@id":"SafeArrayGetUBound"}
-{"/rva":614208,"/size":0,"/vaddr":6443065152,"@id":"__imp_GetModuleHandleExW"}
-{"/rva":615248,"/size":0,"/vaddr":6443066192,"@id":"__imp___std_exception_destroy"}
-{"/procedure_size":32,"/rva":547681,"/size":32,"/vaddr":6442998625,"@id":"`ATL::CCritSecLock::Lock'::`1'::filt$0"}
-{"/procedure_size":29,"/rva":546962,"/size":29,"/vaddr":6442997906,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$1"}
-{"/procedure_size":7,"/rva":548227,"/size":7,"/vaddr":6442999171,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$28"}
-{"/procedure_size":7,"/rva":543874,"/size":7,"/vaddr":6442994818,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$11"}
+{"/procedure_size":225,"/rva":124472,"/size":225,"/vaddr":6442575416,"@id":"CTypeLib2::AllocGuidEntry"}
+{"/rva":102096,"/size":112,"/vaddr":6442553040,"@id":"SafeArrayGetUBound"}
+{"/rva":614256,"/size":0,"/vaddr":6443065200,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":615296,"/size":0,"/vaddr":6443066240,"@id":"__imp___std_exception_destroy"}
+{"/procedure_size":32,"/rva":548369,"/size":32,"/vaddr":6442999313,"@id":"`ATL::CCritSecLock::Lock'::`1'::filt$0"}
+{"/procedure_size":29,"/rva":547650,"/size":29,"/vaddr":6442998594,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$1"}
+{"/procedure_size":7,"/rva":548915,"/size":7,"/vaddr":6442999859,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$28"}
+{"/procedure_size":7,"/rva":544562,"/size":7,"/vaddr":6442995506,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$11"}

@@ -1,17 +1,17 @@
-{"/rva":649808,"/size":0,"/vaddr":6443100752,"@id":"??_C@_0BK@MDCOIHMI@IOleInPlaceSiteWindowless?$AA@"}
-{"/rva":367728,"/size":24,"/vaddr":6442818672,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
+{"/rva":649840,"/size":0,"/vaddr":6443100784,"@id":"??_C@_0BK@MDCOIHMI@IOleInPlaceSiteWindowless?$AA@"}
+{"/rva":368416,"/size":24,"/vaddr":6442819360,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
 {"/rva":22896,"/size":0,"/vaddr":6442473840,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/rva":466748,"/size":468,"/vaddr":6442917692,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
-{"/rva":547340,"/size":218,"/vaddr":6442998284,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
+{"/rva":467452,"/size":468,"/vaddr":6442918396,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":548028,"/size":218,"/vaddr":6442998972,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
 {"/rva":232312,"/size":620,"/vaddr":6442683256,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
-{"/rva":519216,"/size":48,"/vaddr":6442970160,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":519904,"/size":48,"/vaddr":6442970848,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":306980,"/size":76,"/vaddr":6442757924,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
-{"/rva":144744,"/size":0,"/vaddr":6442595688,"@id":"IsSTGMEDIUM_UserFreeExtPresent"}
+{"/rva":144920,"/size":0,"/vaddr":6442595864,"@id":"IsSTGMEDIUM_UserFreeExtPresent"}
 {"/rva":81696,"/size":340,"/vaddr":6442532640,"@id":"SysReAllocStringLen"}
-{"/rva":363856,"/size":64,"/vaddr":6442814800,"@id":"VarUI8FromR8"}
-{"/rva":574144,"/size":0,"/vaddr":6443025088,"@id":"_ITypeLib2StubVtbl"}
-{"/rva":706324,"/size":0,"/vaddr":6443157268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
-{"/rva":613992,"/size":0,"/vaddr":6443064936,"@id":"__imp_SetLastError"}
-{"/rva":614904,"/size":0,"/vaddr":6443065848,"@id":"__imp__o__purecall"}
-{"/rva":636720,"/size":0,"/vaddr":6443087664,"@id":"__sz_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
-{"/procedure_size":7,"/rva":548529,"/size":7,"/vaddr":6442999473,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$20"}
+{"/rva":364544,"/size":64,"/vaddr":6442815488,"@id":"VarUI8FromR8"}
+{"/rva":574192,"/size":0,"/vaddr":6443025136,"@id":"_ITypeLib2StubVtbl"}
+{"/rva":706340,"/size":0,"/vaddr":6443157284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":614040,"/size":0,"/vaddr":6443064984,"@id":"__imp_SetLastError"}
+{"/rva":614952,"/size":0,"/vaddr":6443065896,"@id":"__imp__o__purecall"}
+{"/rva":636768,"/size":0,"/vaddr":6443087712,"@id":"__sz_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
+{"/procedure_size":7,"/rva":549217,"/size":7,"/vaddr":6443000161,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$20"}

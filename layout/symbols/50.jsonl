@@ -1,22 +1,22 @@
-{"/rva":544968,"/size":0,"/vaddr":6442995912,"@id":"??$_Insert_nohint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
-{"/rva":185324,"/size":120,"/vaddr":6442636268,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
+{"/rva":545656,"/size":0,"/vaddr":6442996600,"@id":"??$_Insert_nohint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
+{"/rva":185336,"/size":120,"/vaddr":6442636280,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
 {"/rva":27728,"/size":0,"/vaddr":6442478672,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
 {"/rva":322336,"/size":168,"/vaddr":6442773280,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
-{"/rva":379776,"/size":432,"/vaddr":6442830720,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
+{"/rva":380464,"/size":432,"/vaddr":6442831408,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
 {"/rva":277548,"/size":100,"/vaddr":6442728492,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
-{"/rva":427780,"/size":184,"/vaddr":6442878724,"@id":"?ReleasePSFunctionInArgs@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/rva":482304,"/size":48,"/vaddr":6442933248,"@id":"?UM1013@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":492720,"/size":48,"/vaddr":6442943664,"@id":"?UM289@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":499392,"/size":48,"/vaddr":6442950336,"@id":"?UM414@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519840,"/size":48,"/vaddr":6442970784,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":528768,"/size":48,"/vaddr":6442979712,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":351652,"/size":20,"/vaddr":6442802596,"@id":"BRECORD_UserFree64"}
+{"/rva":428468,"/size":184,"/vaddr":6442879412,"@id":"?ReleasePSFunctionInArgs@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/rva":482992,"/size":48,"/vaddr":6442933936,"@id":"?UM1013@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":493408,"/size":48,"/vaddr":6442944352,"@id":"?UM289@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500080,"/size":48,"/vaddr":6442951024,"@id":"?UM414@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520528,"/size":48,"/vaddr":6442971472,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529456,"/size":48,"/vaddr":6442980400,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":352336,"/size":20,"/vaddr":6442803280,"@id":"BRECORD_UserFree64"}
 {"/rva":207088,"/size":32,"/vaddr":6442658032,"@id":"OaEnablePerUserTLibRegistration"}
-{"/rva":146816,"/size":16,"/vaddr":6442597760,"@id":"ObjectStublessClient13"}
-{"/rva":577136,"/size":0,"/vaddr":6443028080,"@id":"_IQuickActivateStubVtbl"}
-{"/rva":706424,"/size":0,"/vaddr":6443157368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
-{"/rva":615488,"/size":0,"/vaddr":6443066432,"@id":"__imp_ObjectStublessClient27"}
-{"/rva":615272,"/size":0,"/vaddr":6443066216,"@id":"__imp__configure_narrow_argv"}
-{"/rva":615984,"/size":0,"/vaddr":6443066928,"@id":"__xc_a"}
-{"/procedure_size":7,"/rva":548634,"/size":7,"/vaddr":6442999578,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"}
-{"/procedure_size":7,"/rva":548641,"/size":7,"/vaddr":6442999585,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$36"}
+{"/rva":146992,"/size":16,"/vaddr":6442597936,"@id":"ObjectStublessClient13"}
+{"/rva":577184,"/size":0,"/vaddr":6443028128,"@id":"_IQuickActivateStubVtbl"}
+{"/rva":706440,"/size":0,"/vaddr":6443157384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/rva":615536,"/size":0,"/vaddr":6443066480,"@id":"__imp_ObjectStublessClient27"}
+{"/rva":615320,"/size":0,"/vaddr":6443066264,"@id":"__imp__configure_narrow_argv"}
+{"/rva":616032,"/size":0,"/vaddr":6443066976,"@id":"__xc_a"}
+{"/procedure_size":7,"/rva":549322,"/size":7,"/vaddr":6443000266,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"}
+{"/procedure_size":7,"/rva":549329,"/size":7,"/vaddr":6443000273,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$36"}
