@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455568,"/size":64,"@id":"?Release@CPEVEnumVARIANTImpl@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383552,"/size":112,"@id":"?TakeVarNoCopyRef@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501808,"/size":48,"@id":"?UM275@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515584,"/size":48,"@id":"?UM534@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521920,"/size":48,"@id":"?UM653@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501840,"/size":48,"@id":"?UM275@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515616,"/size":48,"@id":"?UM534@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521952,"/size":48,"@id":"?UM653@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348256,"/size":12,"@id":"LPSAFEARRAY_UserFree64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98972,"/size":108,"@id":"MemRealloc"}

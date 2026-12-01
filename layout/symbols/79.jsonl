@@ -1,5 +1,5 @@
 {"/rva":648120,"/size":0,"/vaddr":6443099064,"@id":"??_7COleAutomationPSFactory@@6B@"}
-{"/rva":555760,"/size":64,"/vaddr":6443006704,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":555792,"/size":64,"/vaddr":6443006736,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
 {"/rva":66980,"/size":0,"/vaddr":6442517924,"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z"}
 {"/rva":176384,"/size":404,"/vaddr":6442627328,"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
 {"/rva":445456,"/size":80,"/vaddr":6442896400,"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
@@ -7,10 +7,10 @@
 {"/rva":271384,"/size":428,"/vaddr":6442722328,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
 {"/rva":308192,"/size":272,"/vaddr":6442759136,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
 {"/rva":120208,"/size":0,"/vaddr":6442571152,"@id":"?SetSize@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@@Z"}
-{"/rva":509248,"/size":48,"/vaddr":6442960192,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519712,"/size":48,"/vaddr":6442970656,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":522832,"/size":48,"/vaddr":6442973776,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":529312,"/size":48,"/vaddr":6442980256,"@id":"?UM792@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":509280,"/size":48,"/vaddr":6442960224,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":519744,"/size":48,"/vaddr":6442970688,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":522864,"/size":48,"/vaddr":6442973808,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529344,"/size":48,"/vaddr":6442980288,"@id":"?UM792@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":671088,"/size":0,"/vaddr":6443122032,"@id":"?g_rgcb32BitAlignment@@3QBDB"}
 {"/procedure_size":38,"/rva":83984,"/size":38,"/vaddr":6442534928,"@id":"CStubRecordInfoCF::QueryInterface"}
 {"/rva":348952,"/size":112,"/vaddr":6442799896,"@id":"DispAlloc"}
@@ -21,4 +21,4 @@
 {"/rva":349616,"/size":80,"/vaddr":6442800560,"@id":"VarBoolFromDisp"}
 {"/rva":774144,"/size":0,"/vaddr":6443225088,"@id":"__imp_ReadStorageProperties"}
 {"/rva":578904,"/size":0,"/vaddr":6443029848,"@id":"__imp_WdtpInterfacePointer_UserSize64"}
-{"/procedure_size":32,"/rva":558504,"/size":32,"/vaddr":6443009448,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":558536,"/size":32,"/vaddr":6443009480,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0"}

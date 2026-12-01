@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":105152,"/size":68,"@id":"?GetTypeInfoType@CTypeLib2@@UEAAJIPEAW4tagTYPEKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252352,"/size":20,"@id":"?Release@DYN_TYPEBIND@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120160,"/size":16,"@id":"?SetHelpContext@GenericTypeLibOLE@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508720,"/size":48,"@id":"?UM405@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510448,"/size":48,"@id":"?UM438@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521056,"/size":48,"@id":"?UM637@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508752,"/size":48,"@id":"?UM405@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510480,"/size":48,"@id":"?UM438@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521088,"/size":48,"@id":"?UM637@@YAJPEAVCProxUniv@@ZZ"}

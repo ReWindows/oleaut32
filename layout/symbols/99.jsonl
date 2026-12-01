@@ -6,8 +6,8 @@
 {"/rva":455632,"/size":64,"/vaddr":6442906576,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
 {"/rva":238048,"/size":64,"/vaddr":6442688992,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
 {"/rva":186972,"/size":128,"/vaddr":6442637916,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
-{"/rva":506416,"/size":48,"/vaddr":6442957360,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524560,"/size":48,"/vaddr":6442975504,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":506448,"/size":48,"/vaddr":6442957392,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":524592,"/size":48,"/vaddr":6442975536,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":729088,"/size":0,"/vaddr":6443180032,"@id":"?s_hmod@?1??GetNTDLLModuleHandle@details@wil@@YAPEAUHINSTANCE__@@XZ@4PEAU4@EA"}
 {"/rva":710656,"/size":0,"/vaddr":6443161600,"@id":"HWND_UserMarshal#1"}
 {"/rva":119248,"/size":16,"/vaddr":6442570192,"@id":"NdrProxyForwardingFunction12"}

@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172608,"/size":604,"@id":"??0GenericTypeLibOLE@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482432,"/size":140,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482464,"/size":140,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372304,"/size":64,"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283392,"/size":1252,"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496528,"/size":48,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505888,"/size":48,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536656,"/size":48,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496560,"/size":48,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505920,"/size":48,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536688,"/size":48,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288908,"/size":132,"@id":"?VariantVtOfHtdefn@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@HPEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562628,"/size":228,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562660,"/size":228,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573392,"/size":68,"@id":"ITypeLib_GetLibAttr_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100144,"/size":80,"@id":"OleCreateFontIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338064,"/size":64,"@id":"VarCyAbs"}

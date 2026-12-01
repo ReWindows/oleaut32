@@ -1,9 +1,9 @@
 {"/rva":443996,"/size":132,"/vaddr":6442894940,"@id":"?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z"}
 {"/rva":382368,"/size":1184,"/vaddr":6442833312,"@id":"?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
-{"/rva":495808,"/size":48,"/vaddr":6442946752,"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":504688,"/size":48,"/vaddr":6442955632,"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520480,"/size":48,"/vaddr":6442971424,"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":531088,"/size":48,"/vaddr":6442982032,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":495840,"/size":48,"/vaddr":6442946784,"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504720,"/size":48,"/vaddr":6442955664,"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520512,"/size":48,"/vaddr":6442971456,"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531120,"/size":48,"/vaddr":6442982064,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":283208,"/size":184,"/vaddr":6442734152,"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":363968,"/size":16,"/vaddr":6442814912,"@id":"DllUnregisterServer"}
 {"/procedure_size":305,"/rva":63508,"/size":305,"/vaddr":6442514452,"@id":"HEAP::FixInfoDef"}

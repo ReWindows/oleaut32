@@ -5,9 +5,9 @@
 {"/rva":302176,"/size":144,"/vaddr":6442753120,"@id":"?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z"}
 {"/rva":195956,"/size":280,"/vaddr":6442646900,"@id":"?ErrOpenFile@@YAJPEBGPEAHPEAG@Z"}
 {"/rva":248952,"/size":404,"/vaddr":6442699896,"@id":"?SetTableSize@GENPROJ_BINDNAME_TABLE@@IEAAJI@Z"}
-{"/rva":500704,"/size":48,"/vaddr":6442951648,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":501904,"/size":48,"/vaddr":6442952848,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":521776,"/size":48,"/vaddr":6442972720,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500736,"/size":48,"/vaddr":6442951680,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501936,"/size":48,"/vaddr":6442952880,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521808,"/size":48,"/vaddr":6442972752,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":18976,"/size":40,"/vaddr":6442469920,"@id":"LoadRegTypeLib"}
 {"/rva":349240,"/size":328,"/vaddr":6442800184,"@id":"MapHalfWidth"}
 {"/rva":338496,"/size":368,"/vaddr":6442789440,"@id":"VarCyMul"}

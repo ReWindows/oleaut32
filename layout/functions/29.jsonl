@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":464548,"/size":108,"@id":"??_GCProxTypeComp@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464580,"/size":108,"@id":"??_GCProxTypeComp@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78848,"/size":655,"@id":"?CreateProxy@CPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194292,"/size":448,"@id":"?GetInsensitiveCompTbl@@YAXKW4tagSYSKIND@@PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262636,"/size":64,"@id":"?HfdefnNextOfHlnam@TYPE_DATA@@QEAAIIIPEAW4tagINVOKEKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122208,"/size":16,"@id":"?Release@CRecordInfo@@WBI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340324,"/size":204,"@id":"?SearchScale@@YAHKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503296,"/size":48,"@id":"?UM303@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505744,"/size":48,"@id":"?UM34@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517408,"/size":48,"@id":"?UM569@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540112,"/size":48,"@id":"?UM995@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503328,"/size":48,"@id":"?UM303@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505776,"/size":48,"@id":"?UM34@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517440,"/size":48,"@id":"?UM569@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540144,"/size":48,"@id":"?UM995@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392080,"/size":48,"@id":"ErrSysAllocStringLen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64080,"/size":464,"@id":"SafeArrayCopyData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109552,"/size":20,"@id":"ValidateMemid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322192,"/size":464,"@id":"VarInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558633,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558665,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0#1"}

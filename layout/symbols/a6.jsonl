@@ -10,12 +10,12 @@
 {"/rva":120480,"/size":16,"/vaddr":6442571424,"@id":"?Release@STL_TYPEINFO@@W7EAAKXZ"}
 {"/rva":245232,"/size":96,"/vaddr":6442696176,"@id":"?SetModified@STL_TYPEINFO@@QEAAJH@Z"}
 {"/rva":120208,"/size":0,"/vaddr":6442571152,"@id":"?SetSize@GTLibStream@@UEAAJT_ULARGE_INTEGER@@@Z"}
-{"/rva":496960,"/size":48,"/vaddr":6442947904,"@id":"?UM183@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":504304,"/size":48,"/vaddr":6442955248,"@id":"?UM322@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511216,"/size":48,"/vaddr":6442962160,"@id":"?UM452@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":514048,"/size":48,"/vaddr":6442964992,"@id":"?UM505@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":521728,"/size":48,"/vaddr":6442972672,"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530800,"/size":48,"/vaddr":6442981744,"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":496992,"/size":48,"/vaddr":6442947936,"@id":"?UM183@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504336,"/size":48,"/vaddr":6442955280,"@id":"?UM322@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511248,"/size":48,"/vaddr":6442962192,"@id":"?UM452@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":514080,"/size":48,"/vaddr":6442965024,"@id":"?UM505@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521760,"/size":48,"/vaddr":6442972704,"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530832,"/size":48,"/vaddr":6442981776,"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":110,"/rva":80168,"/size":110,"/vaddr":6442531112,"@id":"CStubWrapper::~CStubWrapper"}
 {"/procedure_size":265,"/rva":26596,"/size":265,"/vaddr":6442477540,"@id":"MulPower10"}
 {"/procedure_size":161,"/rva":46592,"/size":161,"/vaddr":6442497536,"@id":"SafeArraySize3"}
@@ -24,5 +24,5 @@
 {"/rva":578600,"/size":0,"/vaddr":6443029544,"@id":"__imp_EnterCriticalSection"}
 {"/rva":578752,"/size":0,"/vaddr":6443029696,"@id":"__imp_NdrProxyForwardingFunction9"}
 {"/rva":606960,"/size":0,"/vaddr":6443057904,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
-{"/procedure_size":27,"/rva":557785,"/size":27,"/vaddr":6443008729,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0"}
+{"/procedure_size":27,"/rva":557817,"/size":27,"/vaddr":6443008761,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0"}
 {"/rva":119722,"/size":12,"/vaddr":6442570666,"@id":"pow"}

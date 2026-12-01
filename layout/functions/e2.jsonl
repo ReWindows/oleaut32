@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34992,"/size":198,"@id":"?GetBaseTypeInfo@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAPEAUITypeInfo@@PEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262976,"/size":52,"@id":"?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263780,"/size":88,"@id":"?SetTypeDefnAlias@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528160,"/size":48,"@id":"?UM770@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528192,"/size":48,"@id":"?UM770@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16380,"/size":56,"@id":"IsTaiwan"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198348,"/size":107,"@id":"SkipVolumeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349744,"/size":16,"@id":"VarBoolFromI4"}
