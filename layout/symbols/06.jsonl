@@ -1,5 +1,5 @@
 {"/rva":309872,"/size":96,"/vaddr":6442760816,"@id":"?AddConnectionPoint@GEN_CPCONTAINER@@QEAAJPEAVGEN_CONNECTIONPOINT@@@Z"}
-{"/rva":446988,"/size":140,"/vaddr":6442897932,"@id":"?AllocTypeDefn@TYPE_DATA@@AEAAJIQEAW4TYPEDESCKIND@@PEAG@Z"}
+{"/rva":446972,"/size":140,"/vaddr":6442897916,"@id":"?AllocTypeDefn@TYPE_DATA@@AEAAJIQEAW4TYPEDESCKIND@@PEAG@Z"}
 {"/rva":331068,"/size":272,"/vaddr":6442782012,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/rva":76524,"/size":80,"/vaddr":6442527468,"@id":"?GETOADIGIT@@YAHKG@Z"}
 {"/rva":283824,"/size":320,"/vaddr":6442734768,"@id":"?GetIDsOfNames@CDispTypeInfo@@UEAAJPEAPEAGIPEAJ@Z"}
@@ -8,14 +8,14 @@
 {"/rva":286704,"/size":128,"/vaddr":6442737648,"@id":"?QueryInterface@CStdDispUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":310124,"/size":52,"/vaddr":6442761068,"@id":"?ReadInfoRefs@CTypeLib2@@QEAAJXZ"}
 {"/rva":281988,"/size":348,"/vaddr":6442732932,"@id":"?RegDeleteEntireKey@@YAJPEAUHKEY__@@PEBG@Z"}
-{"/rva":411600,"/size":160,"/vaddr":6442862544,"@id":"?SetVarName@GEN_DTINFO@@UEAAJIPEAG@Z"}
-{"/rva":582912,"/size":64,"/vaddr":6443033856,"@id":"?UM266@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":585792,"/size":64,"/vaddr":6443036736,"@id":"?UM307@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":587136,"/size":64,"/vaddr":6443038080,"@id":"?UM326@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":411584,"/size":160,"/vaddr":6442862528,"@id":"?SetVarName@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/rva":582896,"/size":64,"/vaddr":6443033840,"@id":"?UM266@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":585776,"/size":64,"/vaddr":6443036720,"@id":"?UM307@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":587120,"/size":64,"/vaddr":6443038064,"@id":"?UM326@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":828896,"/size":0,"/vaddr":6443279840,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NX_EEA"}
 {"/rva":676304,"/size":0,"/vaddr":6443127248,"@id":"IOleInPlaceSiteEx_table"}
 {"/rva":322380,"/size":0,"/vaddr":6442773324,"@id":"IsHWND_UserSizeExtPresent"}
-{"/rva":481344,"/size":48,"/vaddr":6442932288,"@id":"VarDateFromR8"}
+{"/rva":481328,"/size":48,"/vaddr":6442932272,"@id":"VarDateFromR8"}
 {"/rva":315584,"/size":32,"/vaddr":6442766528,"@id":"VarI1FromUI4"}
 {"/rva":305888,"/size":64,"/vaddr":6442756832,"@id":"VarUI2FromCy"}
 {"/rva":810652,"/size":0,"/vaddr":6443261596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}

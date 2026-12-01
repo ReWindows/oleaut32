@@ -1,9 +1,9 @@
 {"/rva":324784,"/size":20,"/vaddr":6442775728,"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?BB@??RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z@SA@PEAX@Z"}
-{"/rva":414916,"/size":44,"/vaddr":6442865860,"@id":"??1CDefnTypeComp@@UEAA@XZ"}
+{"/rva":414900,"/size":44,"/vaddr":6442865844,"@id":"??1CDefnTypeComp@@UEAA@XZ"}
 {"/rva":687792,"/size":0,"/vaddr":6443138736,"@id":"??_7CDefnTypeComp@@6B@"}
 {"/rva":670200,"/size":0,"/vaddr":6443121144,"@id":"??_7FileLockBytesMemory@@6B@"}
 {"/rva":334616,"/size":212,"/vaddr":6442785560,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
-{"/rva":522512,"/size":32,"/vaddr":6442973456,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":522496,"/size":32,"/vaddr":6442973440,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":351152,"/size":144,"/vaddr":6442802096,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FixNonAtomicAccessInCombaseAndRpcss@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":263844,"/size":0,"/vaddr":6442714788,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z"}
 {"/rva":742160,"/size":0,"/vaddr":6443193104,"@id":"IID_IPointerInactive"}

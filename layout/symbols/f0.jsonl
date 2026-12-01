@@ -1,16 +1,16 @@
 {"/rva":263680,"/size":0,"/vaddr":6442714624,"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"}
 {"/rva":342168,"/size":68,"/vaddr":6442793112,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
-{"/rva":576832,"/size":64,"/vaddr":6443027776,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":580352,"/size":64,"/vaddr":6443031296,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":586944,"/size":64,"/vaddr":6443037888,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":604416,"/size":64,"/vaddr":6443055360,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":605504,"/size":64,"/vaddr":6443056448,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":626112,"/size":64,"/vaddr":6443077056,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":633728,"/size":64,"/vaddr":6443084672,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":576816,"/size":64,"/vaddr":6443027760,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580336,"/size":64,"/vaddr":6443031280,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":586928,"/size":64,"/vaddr":6443037872,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":604400,"/size":64,"/vaddr":6443055344,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":605488,"/size":64,"/vaddr":6443056432,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":626096,"/size":64,"/vaddr":6443077040,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":633712,"/size":64,"/vaddr":6443084656,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":115056,"/size":804,"/vaddr":6442566000,"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z"}
 {"/rva":270224,"/size":16,"/vaddr":6442721168,"@id":"LPSAFEARRAY_UserMarshal"}
 {"/rva":89872,"/size":344,"/vaddr":6442540816,"@id":"VarBstrFromI2"}
 {"/rva":716872,"/size":0,"/vaddr":6443167816,"@id":"__imp_OutputDebugStringW"}
-{"/rva":458028,"/size":216,"/vaddr":6442908972,"@id":"_mbsrchr"}
+{"/rva":458012,"/size":216,"/vaddr":6442908956,"@id":"_mbsrchr"}
 {"/rva":829216,"/size":0,"/vaddr":6443280160,"@id":"g_rgchLeadByteTable"}
 {"/procedure_size":95,"/rva":5776,"/size":95,"/vaddr":6442456720,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
