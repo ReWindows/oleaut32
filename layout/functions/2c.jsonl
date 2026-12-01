@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474016,"/size":28,"@id":"?CountRefs@CStubDisp@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434672,"/size":160,"@id":"?FuncdescWrite@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377772,"/size":148,"@id":"?GetRpcTypeMarshal@@YAJPEAUITypeInfo@@PEAPEAUITypeMarshal@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364816,"/size":208,"@id":"?GetTypeAttr@CDispTypeInfo@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283220,"/size":28,"@id":"?PnodeOfHlnam@PROPERTY_NODE@@QEAAPEAU1@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517328,"/size":48,"@id":"?UM828@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277228,"/size":292,"@id":"?Write@IMPMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456944,"/size":28,"@id":"?CountRefs@CStubDisp@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435664,"/size":160,"@id":"?FuncdescWrite@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378380,"/size":148,"@id":"?GetRpcTypeMarshal@@YAJPEAUITypeInfo@@PEAPEAUITypeMarshal@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365424,"/size":208,"@id":"?GetTypeAttr@CDispTypeInfo@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283796,"/size":28,"@id":"?PnodeOfHlnam@PROPERTY_NODE@@QEAAPEAU1@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518336,"/size":48,"@id":"?UM828@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277804,"/size":292,"@id":"?Write@IMPMGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15416,"/size":64,"@id":"IsThai"}
