@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":356068,"/size":180,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417612,"/size":292,"@id":"?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418316,"/size":24,"@id":"?ReadUShort@STREAM@@QEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562176,"/size":80,"@id":"?Release@CStubTypeLib@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560848,"/size":80,"@id":"?Release@CStubTypeLib@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428524,"/size":392,"@id":"?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378608,"/size":36,"@id":"?SysAllocStringA@@YAPEADPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608752,"/size":64,"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627952,"/size":64,"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607424,"/size":64,"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626624,"/size":64,"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321072,"/size":48,"@id":"__scrt_uninitialize_crt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321820,"/size":131,"@id":"capture_previous_context"}

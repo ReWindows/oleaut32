@@ -1,4 +1,4 @@
-{"/rva":645488,"/size":76,"/vaddr":6443096432,"@id":"??_Gexception@std@@UEAAPEAXI@Z"}
+{"/rva":644160,"/size":76,"/vaddr":6443095104,"@id":"??_Gexception@std@@UEAAPEAXI@Z"}
 {"/rva":463952,"/size":416,"/vaddr":6442914896,"@id":"?ExpandFuncDescr@ElemInfoTable@@QEAAJKPEAPEAUtagFuncDescr@@@Z"}
 {"/rva":350568,"/size":376,"/vaddr":6442801512,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":367856,"/size":108,"/vaddr":6442818800,"@id":"?FreeFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
@@ -8,14 +8,14 @@
 {"/rva":390176,"/size":128,"/vaddr":6442841120,"@id":"?SetPos@DOCFILE_STREAM@@UEAAJJ@Z"}
 {"/rva":452808,"/size":152,"/vaddr":6442903752,"@id":"?SetTableSize@DYN_BINDNAME_TABLE@@IEAAJI@Z"}
 {"/rva":371952,"/size":0,"/vaddr":6442822896,"@id":"?SetTypeIdldesc@STL_TYPEINFO@@UEAAJPEAUtagIDLDESC@@@Z"}
-{"/rva":580336,"/size":64,"/vaddr":6443031280,"@id":"?UM278@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":581680,"/size":64,"/vaddr":6443032624,"@id":"?UM297@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":583792,"/size":64,"/vaddr":6443034736,"@id":"?UM327@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":622768,"/size":64,"/vaddr":6443073712,"@id":"?UM876@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":630192,"/size":64,"/vaddr":6443081136,"@id":"?UM980@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":579008,"/size":64,"/vaddr":6443029952,"@id":"?UM278@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580352,"/size":64,"/vaddr":6443031296,"@id":"?UM297@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":582464,"/size":64,"/vaddr":6443033408,"@id":"?UM327@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":621440,"/size":64,"/vaddr":6443072384,"@id":"?UM876@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":628864,"/size":64,"/vaddr":6443079808,"@id":"?UM980@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":816128,"/size":0,"/vaddr":6443267072,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEX_EEA"}
 {"/rva":325116,"/size":0,"/vaddr":6442776060,"@id":"IsOleCreatePictureIndirectExtPresent"}
-{"/rva":500080,"/size":96,"/vaddr":6442951024,"@id":"STGMEDIUM_UserMarshal"}
+{"/rva":498752,"/size":96,"/vaddr":6442949696,"@id":"STGMEDIUM_UserMarshal"}
 {"/rva":464704,"/size":624,"/vaddr":6442915648,"@id":"VarAbs"}
 {"/rva":295680,"/size":1720,"/vaddr":6442746624,"@id":"VarDecDiv"}
 {"/rva":673680,"/size":0,"/vaddr":6443124624,"@id":"_IEnumConnectionPointsProxyVtbl"}
