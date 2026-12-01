@@ -4,9 +4,9 @@
 {"@id":"?GetFuncDescOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z","symbol_ids":["?GetFuncDescOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z"]}
 {"@id":"?GetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?GetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
 {"@id":"?IndexOfMemid@ElemInfoTable@@QEAAIJI@Z","symbol_ids":["?IndexOfMemid@ElemInfoTable@@QEAAIJI@Z"]}
-{"@id":"?InitNew@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z","symbol_ids":["?InitNew@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"]}
+{"@id":"?InitNew@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z","symbol_ids":["?InitNew@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z","CTypeLib2::InitNew"]}
 {"@id":"?Read@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"]}
-{"@id":"?SetVersion@CTypeInfo2@@UEAAJGG@Z","symbol_ids":["?SetVersion@CTypeInfo2@@UEAAJGG@Z"]}
+{"@id":"?SetVersion@CTypeInfo2@@UEAAJGG@Z","symbol_ids":["?SetVersion@CTypeInfo2@@UEAAJGG@Z","CTypeInfo2::SetVersion"]}
 {"@id":"?UM910@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM910@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"IAdviseSinkEx_RemoteOnDataChange_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnDataChange_Thunk"]}
 {"@id":"ITypeLib_RemoteGetDocumentation_Thunk","symbol_ids":["ITypeLib_RemoteGetDocumentation_Thunk"]}

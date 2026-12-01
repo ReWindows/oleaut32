@@ -1,8 +1,8 @@
 {"@id":"??_G?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAPEAXI@Z","symbol_ids":["??_G?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAPEAXI@Z"]}
 {"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ","symbol_ids":["?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"]}
-{"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z","symbol_ids":["?SBGetConfigValue@@YAHW4SBConfigValue@@@Z"]}
+{"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z","symbol_ids":["?SBGetConfigValue@@YAHW4SBConfigValue@@@Z","SBGetConfigValue"]}
 {"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"]}
-{"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z","symbol_ids":["?SetLcid@CTypeLib2@@UEAAJK@Z"]}
+{"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z","symbol_ids":["?SetLcid@CTypeLib2@@UEAAJK@Z","CTypeLib2::SetLcid"]}
 {"@id":"?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z","symbol_ids":["?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"]}
 {"@id":"?UM124@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM124@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM23@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM23@@YAJPEAVCProxUniv@@ZZ"]}

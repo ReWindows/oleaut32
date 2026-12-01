@@ -1,4 +1,4 @@
-{"@id":"??$Read@I@SafeBuffer@@QEAAIXZ","symbol_ids":["??$Read@I@SafeBuffer@@QEAAIXZ"]}
+{"@id":"??$Read@I@SafeBuffer@@QEAAIXZ","symbol_ids":["??$Read@I@SafeBuffer@@QEAAIXZ","SafeBuffer::Read<unsigned int>"]}
 {"@id":"??_ECDefnTypeComp@@UEAAPEAXI@Z","symbol_ids":["??_ECDefnTypeComp@@UEAAPEAXI@Z","??_GCDefnTypeComp@@UEAAPEAXI@Z"]}
 {"@id":"?Connect@CPTCompProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Connect@CPTCompProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"]}
 {"@id":"?ConvertPathToUNC@@YAJPEBGPEAPEAG@Z","symbol_ids":["?ConvertPathToUNC@@YAJPEBGPEAPEAG@Z"]}
