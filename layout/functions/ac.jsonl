@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":3616,"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47956,"/size":185,"@id":"?ReadHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264168,"/size":104,"@id":"?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493200,"/size":48,"@id":"?UM136@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493440,"/size":48,"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539392,"/size":112,"@id":"UnivInvoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493248,"/size":48,"@id":"?UM136@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493488,"/size":48,"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539440,"/size":112,"@id":"UnivInvoke"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17168,"/size":144,"@id":"VarUI4FromStr"}

@@ -1,17 +1,17 @@
 {"/rva":118688,"/size":16,"/vaddr":6442569632,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
-{"/rva":494112,"/size":48,"/vaddr":6442945056,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":501936,"/size":48,"/vaddr":6442952880,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":503664,"/size":48,"/vaddr":6442954608,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511056,"/size":48,"/vaddr":6442962000,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":494160,"/size":48,"/vaddr":6442945104,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501984,"/size":48,"/vaddr":6442952928,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503712,"/size":48,"/vaddr":6442954656,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511104,"/size":48,"/vaddr":6442962048,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":110596,"/size":0,"/vaddr":6442561540,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
 {"/rva":118320,"/size":32,"/vaddr":6442569264,"@id":"DispCheckICall"}
-{"/rva":564560,"/size":0,"/vaddr":6443015504,"@id":"IEnumConnections_RemoteNext_Thunk"}
-{"/rva":571152,"/size":16,"/vaddr":6443022096,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
+{"/rva":564608,"/size":0,"/vaddr":6443015552,"@id":"IEnumConnections_RemoteNext_Thunk"}
+{"/rva":454320,"/size":16,"/vaddr":6442905264,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
 {"/rva":121616,"/size":22,"/vaddr":6442572560,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
 {"/rva":97488,"/size":44,"/vaddr":6442548432,"@id":"TlbIndexOfParam"}
 {"/rva":621504,"/size":0,"/vaddr":6443072448,"@id":"_IErrorInfoStubVtbl"}
 {"/procedure_size":84,"/rva":121812,"/size":84,"/vaddr":6442572756,"@id":"__DllMainCRTStartup$filt$0"}
 {"/rva":578760,"/size":0,"/vaddr":6443029704,"@id":"__imp_CStdStubBuffer_Invoke"}
-{"/procedure_size":27,"/rva":556133,"/size":27,"/vaddr":6443007077,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
+{"/procedure_size":27,"/rva":556181,"/size":27,"/vaddr":6443007125,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
 {"/rva":578176,"/size":0,"/vaddr":6443029120,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}
 {"/rva":579184,"/size":0,"/vaddr":6443030128,"@id":"combase_NULL_THUNK_DATA"}

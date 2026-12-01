@@ -1,12 +1,12 @@
 {"/rva":172792,"/size":604,"/vaddr":6442623736,"@id":"??0GenericTypeLibOLE@@IEAA@XZ"}
-{"/rva":481008,"/size":140,"/vaddr":6442931952,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":481056,"/size":140,"/vaddr":6442932000,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":372464,"/size":64,"/vaddr":6442823408,"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"}
 {"/rva":283584,"/size":1252,"/vaddr":6442734528,"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"}
-{"/rva":495264,"/size":48,"/vaddr":6442946208,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":504624,"/size":48,"/vaddr":6442955568,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":535392,"/size":48,"/vaddr":6442986336,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":495312,"/size":48,"/vaddr":6442946256,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504672,"/size":48,"/vaddr":6442955616,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":535440,"/size":48,"/vaddr":6442986384,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":289100,"/size":132,"/vaddr":6442740044,"@id":"?VariantVtOfHtdefn@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@HPEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
-{"/rva":560904,"/size":0,"/vaddr":6443011848,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z"}
+{"/rva":560952,"/size":0,"/vaddr":6443011896,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z"}
 {"/rva":629912,"/size":0,"/vaddr":6443080856,"@id":"IID_IOleUndoManager"}
 {"/rva":572144,"/size":68,"/vaddr":6443023088,"@id":"ITypeLib_GetLibAttr_Proxy"}
 {"/rva":98704,"/size":80,"/vaddr":6442549648,"@id":"OleCreateFontIndirect"}

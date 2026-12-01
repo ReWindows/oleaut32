@@ -1,4 +1,4 @@
-{"/rva":554100,"/size":74,"/vaddr":6443005044,"@id":"??0logic_error@std@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@1@@Z"}
+{"/rva":554148,"/size":74,"/vaddr":6443005092,"@id":"??0logic_error@std@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@1@@Z"}
 {"/rva":265988,"/size":148,"/vaddr":6442716932,"@id":"??1IMPMGR@@QEAA@XZ"}
 {"/rva":665576,"/size":0,"/vaddr":6443116520,"@id":"??_C@_0BA@GLJIJGHH@?$CFd?0?$CFd?0?$CFd?0?$CFd?3?$CFhd?$AA@"}
 {"/rva":425428,"/size":40,"/vaddr":6442876372,"@id":"??_GCProxUniv@@QEAAPEAXI@Z"}
@@ -11,14 +11,14 @@
 {"/rva":305976,"/size":472,"/vaddr":6442756920,"@id":"?IsNameHname@CTypeInfo2@@QEAAJPEAGKKHPEAPEAUNameEntry@@PEAJ@Z"}
 {"/rva":316140,"/size":100,"/vaddr":6442767084,"@id":"?ReleaseDesc@@YAXPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
 {"/rva":118736,"/size":32,"/vaddr":6442569680,"@id":"?SetVersion@GenericTypeLibOLE@@UEAAJGG@Z"}
-{"/rva":496560,"/size":48,"/vaddr":6442947504,"@id":"?UM19@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":503904,"/size":48,"/vaddr":6442954848,"@id":"?UM339@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":508224,"/size":48,"/vaddr":6442959168,"@id":"?UM41@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":523632,"/size":48,"/vaddr":6442974576,"@id":"?UM709@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524160,"/size":48,"/vaddr":6442975104,"@id":"?UM719@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":533328,"/size":48,"/vaddr":6442984272,"@id":"?UM891@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":496608,"/size":48,"/vaddr":6442947552,"@id":"?UM19@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503952,"/size":48,"/vaddr":6442954896,"@id":"?UM339@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":508272,"/size":48,"/vaddr":6442959216,"@id":"?UM41@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":523680,"/size":48,"/vaddr":6442974624,"@id":"?UM709@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":524208,"/size":48,"/vaddr":6442975152,"@id":"?UM719@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":533376,"/size":48,"/vaddr":6442984320,"@id":"?UM891@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":11460,"/size":164,"/vaddr":6442462404,"@id":"GetDayNameInfo"}
-{"/rva":564560,"/size":128,"/vaddr":6443015504,"@id":"IEnumOleUndoUnits_RemoteNext_Thunk"}
+{"/rva":564608,"/size":128,"/vaddr":6443015552,"@id":"IEnumOleUndoUnits_RemoteNext_Thunk"}
 {"/rva":120800,"/size":0,"/vaddr":6442571744,"@id":"ITypeInfo_AddressOfMember_Proxy"}
 {"/rva":80832,"/size":824,"/vaddr":6442531776,"@id":"LoadRegTypeLibOfSzGuid_WithSyskind"}
 {"/rva":117872,"/size":16,"/vaddr":6442568816,"@id":"ObjectStublessClient19"}

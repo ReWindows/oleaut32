@@ -5,12 +5,12 @@
 {"/rva":402364,"/size":52,"/vaddr":6442853308,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
 {"/rva":120800,"/size":0,"/vaddr":6442571744,"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z"}
 {"/rva":239776,"/size":112,"/vaddr":6442690720,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
-{"/rva":545212,"/size":496,"/vaddr":6442996156,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
-{"/rva":491856,"/size":48,"/vaddr":6442942800,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500400,"/size":48,"/vaddr":6442951344,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":517344,"/size":48,"/vaddr":6442968288,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":531696,"/size":48,"/vaddr":6442982640,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":476,"/rva":542996,"/size":476,"/vaddr":6442993940,"@id":"SafeArrayReadData"}
+{"/rva":545260,"/size":496,"/vaddr":6442996204,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/rva":491904,"/size":48,"/vaddr":6442942848,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500448,"/size":48,"/vaddr":6442951392,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517392,"/size":48,"/vaddr":6442968336,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531744,"/size":48,"/vaddr":6442982688,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":476,"/rva":543044,"/size":476,"/vaddr":6442993988,"@id":"SafeArrayReadData"}
 {"/procedure_size":104,"/rva":74636,"/size":104,"/vaddr":6442525580,"@id":"SafeBuffer::SafeBuffer"}
 {"/rva":42960,"/size":16,"/vaddr":6442493904,"@id":"SysFreeString"}
 {"/rva":356512,"/size":32,"/vaddr":6442807456,"@id":"VarUI4FromI2"}
@@ -22,4 +22,4 @@
 {"/rva":774312,"/size":0,"/vaddr":6443225256,"@id":"__imp_OleCreateFontIndirectExt"}
 {"/rva":113784,"/size":264,"/vaddr":6442564728,"@id":"__report_rangecheckfailure"}
 {"/procedure_size":25,"/rva":5024,"/size":25,"/vaddr":6442455968,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}
-{"/procedure_size":12,"/rva":560645,"/size":12,"/vaddr":6443011589,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::erase'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":560693,"/size":12,"/vaddr":6443011637,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::erase'::`1'::dtor$0"}

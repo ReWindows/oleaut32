@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":379824,"/size":64,"@id":"?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281544,"/size":108,"@id":"?SizeofConstVal@TYPE_DATA@@QEAAIPEAVVAR_DEFN@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65148,"/size":140,"@id":"?TypeLibUnloaded@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510000,"/size":48,"@id":"?UM453@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517776,"/size":48,"@id":"?UM59@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534192,"/size":48,"@id":"?UM907@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510048,"/size":48,"@id":"?UM453@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517824,"/size":48,"@id":"?UM59@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534240,"/size":48,"@id":"?UM907@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264796,"/size":328,"@id":"?UpdateDocStrings@TYPE_DATA@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386096,"/size":2192,"@id":"GetRecordInfoFromTypeInfo"}

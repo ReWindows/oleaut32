@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262736,"/size":92,"@id":"?HchunkOfString@TYPE_DATA@@AEAAJPEADPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267532,"/size":368,"@id":"?Read@IMPMGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316240,"/size":1352,"@id":"?SaveAllChanges@CTypeLib2@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492624,"/size":48,"@id":"?UM125@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508752,"/size":48,"@id":"?UM42@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509664,"/size":48,"@id":"?UM447@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526944,"/size":48,"@id":"?UM771@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492672,"/size":48,"@id":"?UM125@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508800,"/size":48,"@id":"?UM42@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509712,"/size":48,"@id":"?UM447@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526992,"/size":48,"@id":"?UM771@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293096,"/size":128,"@id":"?WriteBytes@CTypeLib2@@QEAAJPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564688,"/size":112,"@id":"IPersistMemory_RemoteLoad_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564736,"/size":112,"@id":"IPersistMemory_RemoteLoad_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121616,"/size":22,"@id":"ITypeInfo_LocalAddressOfMember_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399656,"/size":742,"@id":"IsImperialEra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91840,"/size":160,"@id":"SafeArrayPtrOfIndex"}

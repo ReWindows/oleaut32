@@ -3,10 +3,10 @@
 {"/rva":280576,"/size":96,"/vaddr":6442731520,"@id":"?HfdefnOfHmember@TYPE_DATA@@QEBAIKI@Z"}
 {"/rva":79536,"/size":368,"/vaddr":6442530480,"@id":"?Invoke@CUnivStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/rva":310304,"/size":320,"/vaddr":6442761248,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
-{"/rva":507408,"/size":48,"/vaddr":6442958352,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530208,"/size":48,"/vaddr":6442981152,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":567824,"/size":96,"/vaddr":6443018768,"@id":"IEnumConnections_Next_Proxy"}
-{"/procedure_size":247,"/rva":543480,"/size":247,"/vaddr":6442994424,"@id":"SafeArrayReadDataAndRelease"}
+{"/rva":507456,"/size":48,"/vaddr":6442958400,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530256,"/size":48,"/vaddr":6442981200,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":567872,"/size":96,"/vaddr":6443018816,"@id":"IEnumConnections_Next_Proxy"}
+{"/procedure_size":247,"/rva":543528,"/size":247,"/vaddr":6442994472,"@id":"SafeArrayReadDataAndRelease"}
 {"/rva":349904,"/size":32,"/vaddr":6442800848,"@id":"VarBoolFromR4"}
 {"/rva":356720,"/size":16,"/vaddr":6442807664,"@id":"VarUI8FromDate"}
 {"/procedure_size":93,"/rva":122064,"/size":93,"/vaddr":6442573008,"@id":"__DllMainCRTStartup$filt$3"}
