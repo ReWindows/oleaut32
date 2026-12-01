@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1776015297U || rva >= image_size) return nullptr;
+if (live_timestamp != 1780721416U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "a8bd776dd7a6022c8122aa0d87355115fb958b8d396500bcf211461527762e6b"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "14c70100984f8e53cbdf8d88121de3f81518d78d0e63e23417300a429446cdd8"; }
 
 // RVA 0x1D94; ?Div96By32@@YAKPEAKK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_Div96By32(void* p0, std::uint32_t p1) {
@@ -974,1648 +974,1648 @@ inline void global_SafeArray_ValidateVt(void* p0, std::uint16_t p1, std::uint16_
     target(p0, p1, p2);
 }
 
-// RVA 0x18EE0; ??3@YAXPEAX@Z; PDB internal.
+// RVA 0x18F90; ??3@YAXPEAX@Z; PDB internal.
 inline void global_operator_delete(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x18EE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x18F90U)));
     target(p0);
 }
 
-// RVA 0x1912C; ?CalculateHklmOnlyClassicCOMCatalogGlobalOptionStatus@@YAJXZ; PDB internal.
+// RVA 0x191DC; ?CalculateHklmOnlyClassicCOMCatalogGlobalOptionStatus@@YAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_CalculateHklmOnlyClassicCOMCatalogGlobalOptionStatus() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1912CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x191DCU)));
     return target();
 }
 
-// RVA 0x191F8; ?IsUserHiveOK@@YAJPEAXPEAH@Z; PDB internal.
+// RVA 0x192A8; ?IsUserHiveOK@@YAJPEAXPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsUserHiveOK(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x191F8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x192A8U)));
     return target(p0, p1);
 }
 
-// RVA 0x192D0; ?RegOpenOtherKeyEx@@YAJPEAUHKEY__@@PEBGKKPEAPEAU1@PEAG@Z; PDB internal.
+// RVA 0x19380; ?RegOpenOtherKeyEx@@YAJPEAUHKEY__@@PEBGKKPEAPEAU1@PEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RegOpenOtherKeyEx(void* p0, const void* p1, std::uint32_t p2, std::uint32_t p3, void* p4, void* p5) {
     using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x192D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19380U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x19468; ?IsUIAccessToken@@YAJPEAXPEAH@Z; PDB internal.
+// RVA 0x19518; ?IsUIAccessToken@@YAJPEAXPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsUIAccessToken(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19468U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19518U)));
     return target(p0, p1);
 }
 
-// RVA 0x19710; ?IsDBCS@@YAHK@Z; PDB internal.
+// RVA 0x197C0; ?IsDBCS@@YAHK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsDBCS(std::uint32_t p0) {
     using Fn = std::int32_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19710U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x197C0U)));
     return target(p0);
 }
 
-// RVA 0x1A12C; ?ExtractValueProperty@@YAJPEAUIDispatch@@KPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x1A1DC; ?ExtractValueProperty@@YAJPEAUIDispatch@@KPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ExtractValueProperty(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A12CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A1DCU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x1A1B4; ?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z; PDB internal.
+// RVA 0x1A264; ?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_BstrFromRgbData(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A1B4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A264U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x1A5B0; ?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ; PE export.
+// RVA 0x1A660; ?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ; PE export.
 [[nodiscard]] inline std::uint32_t CDispWrapper_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A660U)));
     return target(self);
 }
 
-// RVA 0x1A5B0; ?AddRef@CPSFactory@@UEAAKXZ; PE export.
+// RVA 0x1A660; ?AddRef@CPSFactory@@UEAAKXZ; PE export.
 [[nodiscard]] inline std::uint32_t CPSFactory_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A660U)));
     return target(self);
 }
 
-// RVA 0x1A5B0; ?AddRef@CStubRecordInfo@@UEAAKXZ; PE export.
+// RVA 0x1A660; ?AddRef@CStubRecordInfo@@UEAAKXZ; PE export.
 [[nodiscard]] inline std::uint32_t CStubRecordInfo_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A660U)));
     return target(self);
 }
 
-// RVA 0x1A5B0; ?AddRef@CStubRecordInfoCF@@UEAAKXZ; PE export.
+// RVA 0x1A660; ?AddRef@CStubRecordInfoCF@@UEAAKXZ; PE export.
 [[nodiscard]] inline std::uint32_t CStubRecordInfoCF_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A660U)));
     return target(self);
 }
 
-// RVA 0x1A5B0; ?Release@CPSFactory@@UEAAKXZ; PE export.
+// RVA 0x1A660; ?Release@CPSFactory@@UEAAKXZ; PE export.
 [[nodiscard]] inline std::uint32_t CPSFactory_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A660U)));
     return target(self);
 }
 
-// RVA 0x1A5B0; ?Release@CStubRecordInfo@@UEAAKXZ; PE export.
+// RVA 0x1A660; ?Release@CStubRecordInfo@@UEAAKXZ; PE export.
 [[nodiscard]] inline std::uint32_t CStubRecordInfo_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A660U)));
     return target(self);
 }
 
-// RVA 0x1A5B0; ?Release@CStubRecordInfoCF@@UEAAKXZ; PE export.
+// RVA 0x1A660; ?Release@CStubRecordInfoCF@@UEAAKXZ; PE export.
 [[nodiscard]] inline std::uint32_t CStubRecordInfoCF_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A660U)));
     return target(self);
 }
 
-// RVA 0x1A5DC; ?RequiredDcomProtocolVersion@@YAHPEAKKK@Z; PDB internal.
+// RVA 0x1A68C; ?RequiredDcomProtocolVersion@@YAHPEAKKK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RequiredDcomProtocolVersion(void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A5DCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1A68CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x1AA50; ?RecordClear@CRecordInfo@@UEAAJPEAX@Z; PDB internal.
+// RVA 0x1AB00; ?RecordClear@CRecordInfo@@UEAAJPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_RecordClear(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AA50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AB00U)));
     return target(self, p0);
 }
 
-// RVA 0x1AE18; ?Release@CDateInfo@@QEAAKXZ; PDB internal.
+// RVA 0x1AEC8; ?Release@CDateInfo@@QEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CDateInfo_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AE18U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AEC8U)));
     return target(self);
 }
 
-// RVA 0x1AE4C; ?Init@CDateInfo@@AEAAJKKPEAPEAD@Z; PDB internal.
+// RVA 0x1AEFC; ?Init@CDateInfo@@AEAAJKKPEAPEAD@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDateInfo_Init(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AE4CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AEFCU)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1BC24; ?SafeGetLocaleInfoPooled@@YAJPEAUtagDATEINFO@@KPEAPEAGPEAH@Z; PDB internal.
+// RVA 0x1BCD4; ?SafeGetLocaleInfoPooled@@YAJPEAUtagDATEINFO@@KPEAPEAGPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SafeGetLocaleInfoPooled(void* p0, std::uint32_t p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1BC24U)));
-    return target(p0, p1, p2, p3);
-}
-
-// RVA 0x1BCD4; ?SafeGetLocaleInfo@@YAJKKPEAGH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_SafeGetLocaleInfo(std::uint32_t p0, std::uint32_t p1, void* p2, std::int32_t p3) {
-    using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*, std::int32_t);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1BCD4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x1C5EC; ?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDateInfo_Create(std::uint32_t p0, std::uint32_t p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1C5ECU)));
+// RVA 0x1BD84; ?SafeGetLocaleInfo@@YAJKKPEAGH@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_SafeGetLocaleInfo(std::uint32_t p0, std::uint32_t p1, void* p2, std::int32_t p3) {
+    using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*, std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1BD84U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x1C770; ?GetDateWindow@@YAJKPEAUtagDATEINFO@@K@Z; PDB internal.
+// RVA 0x1C69C; ?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDateInfo_Create(std::uint32_t p0, std::uint32_t p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1C69CU)));
+    return target(p0, p1, p2, p3);
+}
+
+// RVA 0x1C820; ?GetDateWindow@@YAJKPEAUtagDATEINFO@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetDateWindow(std::uint32_t p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1C770U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1C820U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x1C87C; ?InitializeUserCalendars@@YAXXZ; PDB internal.
+// RVA 0x1C92C; ?InitializeUserCalendars@@YAXXZ; PDB internal.
 inline void global_InitializeUserCalendars() {
     using Fn = void (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1C87CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1C92CU)));
     target();
 }
 
-// RVA 0x1CA08; ?SetLcidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@K@Z; PDB internal.
+// RVA 0x1CAB8; ?SetLcidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@K@Z; PDB internal.
 inline void OLE_TYPEMGR_SetLcidOfLoadedTypelib(void* self, void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CA08U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CAB8U)));
     target(self, p0, p1);
 }
 
-// RVA 0x1CA64; ?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x1CB14; ?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z; PDB internal.
 inline void OLE_TYPEMGR_SetGuidOfLoadedTypelib(void* self, void* p0, const void* p1) {
     using Fn = void (*)(void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CA64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CB14U)));
     target(self, p0, p1);
 }
 
-// RVA 0x1CAC4; ?RefLibAttrOfLoadedTypeLib@OLE_TYPEMGR@@QEAAPEAUREFLIBATTR@@PEAUITypeLib@@@Z; PDB internal.
+// RVA 0x1CB74; ?RefLibAttrOfLoadedTypeLib@OLE_TYPEMGR@@QEAAPEAUREFLIBATTR@@PEAUITypeLib@@@Z; PDB internal.
 [[nodiscard]] inline void* OLE_TYPEMGR_RefLibAttrOfLoadedTypeLib(void* self, void* p0) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CAC4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CB74U)));
     return target(self, p0);
 }
 
-// RVA 0x1CB04; ?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z; PDB internal.
+// RVA 0x1CBB4; ?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z; PDB internal.
 [[nodiscard]] inline const void* OLE_TYPEMGR_GetPathOfLoadedTypelib(void* self, void* p0, std::int32_t p1) {
     using Fn = const void* (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CB04U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CBB4U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1CC10; ?SetVersion@CTypeInfo2@@UEAAJGG@Z; PDB internal.
+// RVA 0x1CCC0; ?SetVersion@CTypeInfo2@@UEAAJGG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_SetVersion(void* self, std::uint16_t p0, std::uint16_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint16_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CC10U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CCC0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1CC80; ?SetTypeInfoName@CTypeInfo2@@QEAAXPEAVInfoDef@@KPEAUNameEntry@@@Z; PDB internal.
+// RVA 0x1CD30; ?SetTypeInfoName@CTypeInfo2@@QEAAXPEAVInfoDef@@KPEAUNameEntry@@@Z; PDB internal.
 inline void CTypeInfo2_SetTypeInfoName(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = void (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CC80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CD30U)));
     target(self, p0, p1, p2);
 }
 
-// RVA 0x1CCD0; ?SetFuncAndParamNames@CTypeInfo2@@UEAAJIPEAPEAGI@Z; PDB internal.
+// RVA 0x1CD80; ?SetFuncAndParamNames@CTypeInfo2@@UEAAJIPEAPEAGI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_SetFuncAndParamNames(void* self, std::uint32_t p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CCD0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CD80U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1CE64; ?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z; PDB internal.
+// RVA 0x1CF14; ?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z; PDB internal.
 inline void CTypeInfo2_UpdateInfoDefOfName(void* self, std::uint32_t p0) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CE64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CF14U)));
     target(self, p0);
 }
 
-// RVA 0x1CEF0; ?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z; PDB internal.
+// RVA 0x1CFA0; ?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_AddFuncDesc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CEF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1CFA0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1D2A0; ?AddImplType@CTypeInfo2@@UEAAJIK@Z; PDB internal.
+// RVA 0x1D350; ?AddImplType@CTypeInfo2@@UEAAJIK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_AddImplType(void* self, std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D2A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D350U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1D490; ?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z; PDB internal.
+// RVA 0x1D540; ?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_AddRefTypeInfo(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D490U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D540U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1D580; ?SetDocString@CTypeInfo2@@UEAAJPEAG@Z; PDB internal.
+// RVA 0x1D630; ?SetDocString@CTypeInfo2@@UEAAJPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_SetDocString(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D580U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D630U)));
     return target(self, p0);
 }
 
-// RVA 0x1D5F0; ?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z; PDB internal.
+// RVA 0x1D6A0; ?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_SetGuid(void* self, const void* p0) {
     using Fn = std::int32_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D5F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D6A0U)));
     return target(self, p0);
 }
 
-// RVA 0x1D6C0; ?LayOut@CTypeInfo2@@UEAAJXZ; PDB internal.
+// RVA 0x1D770; ?LayOut@CTypeInfo2@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_LayOut(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D6C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D770U)));
     return target(self);
 }
 
-// RVA 0x1D6DC; ?TypeDescrFromTYPEDESC@CTypeInfo2@@QEAAJPEAUtagTYPEDESC@@PEATHTYPE@@PEAG@Z; PDB internal.
+// RVA 0x1D78C; ?TypeDescrFromTYPEDESC@CTypeInfo2@@QEAAJPEAUtagTYPEDESC@@PEATHTYPE@@PEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_TypeDescrFromTYPEDESC(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D6DCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D78CU)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1D78C; ?LookupGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@PEAK@Z; PDB internal.
+// RVA 0x1D83C; ?LookupGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_LookupGuidEntry(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D78CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D83CU)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1D7F8; ?HnameOfStrAIfExists@CTypeLib2@@QEBAKPEADPEAI1@Z; PDB internal.
+// RVA 0x1D8A8; ?HnameOfStrAIfExists@CTypeLib2@@QEBAKPEADPEAI1@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t CTypeLib2_HnameOfStrAIfExists(const void* self, void* p0, void* p1, void* p2) {
     using Fn = std::uint32_t (*)(const void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D7F8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D8A8U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1D898; ?HnameOfBucket@CTypeLib2@@AEBAKPEADII@Z; PDB internal.
+// RVA 0x1D948; ?HnameOfBucket@CTypeLib2@@AEBAKPEADII@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t CTypeLib2_HnameOfBucket(const void* self, void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = std::uint32_t (*)(const void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D898U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D948U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1D934; ?HstringOfStr@CTypeLib2@@QEAAJPEAGPEAK@Z; PDB internal.
+// RVA 0x1D9E4; ?HstringOfStr@CTypeLib2@@QEAAJPEAGPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_HstringOfStr(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D934U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1D9E4U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1DA58; ?CreateInfoRef@CTypeLib2@@QEAAJPEAUITypeLib@@PEAUITypeInfo@@IPEAK@Z; PDB internal.
+// RVA 0x1DB08; ?CreateInfoRef@CTypeLib2@@QEAAJPEAUITypeLib@@PEAUITypeInfo@@IPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_CreateInfoRef(void* self, void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DA58U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DB08U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x1DDB0; ?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z; PDB internal.
+// RVA 0x1DE60; ?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_HnameOfStrW(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DDB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DE60U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1DF20; ?SetLibFlags@CTypeLib2@@UEAAJI@Z; PDB internal.
+// RVA 0x1DFD0; ?SetLibFlags@CTypeLib2@@UEAAJI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_SetLibFlags(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DF20U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DFD0U)));
     return target(self, p0);
 }
 
-// RVA 0x1DF40; ?SetLcid@CTypeLib2@@UEAAJK@Z; PDB internal.
+// RVA 0x1DFF0; ?SetLcid@CTypeLib2@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_SetLcid(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DF40U)));
-    return target(self, p0);
-}
-
-// RVA 0x1DFC0; ?SetDocString@CTypeLib2@@UEAAJPEAG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CTypeLib2_SetDocString(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DFC0U)));
-    return target(self, p0);
-}
-
-// RVA 0x1DFF0; ?SetGuid@CTypeLib2@@UEAAJAEBU_GUID@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CTypeLib2_SetGuid(void* self, const void* p0) {
-    using Fn = std::int32_t (*)(void*, const void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1DFF0U)));
     return target(self, p0);
 }
 
-// RVA 0x1E040; ?SetVersion@CTypeLib2@@UEAAJGG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CTypeLib2_SetVersion(void* self, std::uint16_t p0, std::uint16_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint16_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E040U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x1E0C0; ?SetName@CTypeLib2@@UEAAJPEAG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CTypeLib2_SetName(void* self, void* p0) {
+// RVA 0x1E070; ?SetDocString@CTypeLib2@@UEAAJPEAG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CTypeLib2_SetDocString(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E0C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E070U)));
     return target(self, p0);
 }
 
-// RVA 0x1E588; ?AllocGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@KPEAK@Z; PDB internal.
+// RVA 0x1E0A0; ?SetGuid@CTypeLib2@@UEAAJAEBU_GUID@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CTypeLib2_SetGuid(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E0A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x1E0F0; ?SetVersion@CTypeLib2@@UEAAJGG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CTypeLib2_SetVersion(void* self, std::uint16_t p0, std::uint16_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint16_t, std::uint16_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E0F0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x1E170; ?SetName@CTypeLib2@@UEAAJPEAG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CTypeLib2_SetName(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E170U)));
+    return target(self, p0);
+}
+
+// RVA 0x1E638; ?AllocGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@KPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_AllocGuidEntry(void* self, const void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E588U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E638U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1E670; ?InitNew@ElemInfoTable@@QEAAXXZ; PDB internal.
+// RVA 0x1E720; ?InitNew@ElemInfoTable@@QEAAXXZ; PDB internal.
 inline void ElemInfoTable_InitNew(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E670U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E720U)));
     target(self);
 }
 
-// RVA 0x1E6A4; ?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z; PDB internal.
+// RVA 0x1E754; ?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t ElemInfoTable_AddElemDescr(void* self, std::uint32_t p0, std::uint16_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint16_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E6A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E754U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1E7A4; ?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z; PDB internal.
+// RVA 0x1E854; ?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t ElemInfoTable_AddFuncDescr(void* self, std::uint32_t p0, std::uint16_t p1, std::int32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint16_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E7A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E854U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x1E8DC; ?LookupFuncDescr@ElemInfoTable@@QEAAJIPEAK@Z; PDB internal.
+// RVA 0x1E98C; ?LookupFuncDescr@ElemInfoTable@@QEAAJIPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t ElemInfoTable_LookupFuncDescr(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E8DCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E98CU)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1E918; ?Realloc@HEAP@@QEAAJK@Z; PDB internal.
+// RVA 0x1E9C8; ?Realloc@HEAP@@QEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t HEAP_Realloc(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E918U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E9C8U)));
     return target(self, p0);
 }
 
-// RVA 0x1E958; ?ConvertStringFree@@YAXPEAD@Z; PDB internal.
+// RVA 0x1EA08; ?ConvertStringFree@@YAXPEAD@Z; PDB internal.
 inline void global_ConvertStringFree(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E958U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1EA08U)));
     target(p0);
 }
 
-// RVA 0x1E998; ?ConvertStringToA@@YAJPEBGPEAPEAD@Z; PDB internal.
+// RVA 0x1EA48; ?ConvertStringToA@@YAJPEBGPEAPEAD@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ConvertStringToA(const void* p0, void* p1) {
     using Fn = std::int32_t (*)(const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1E998U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1EA48U)));
     return target(p0, p1);
 }
 
-// RVA 0x1EA58; ?ConvertStringAlloc@@YAJKPEAPEAX@Z; PDB internal.
+// RVA 0x1EB08; ?ConvertStringAlloc@@YAJKPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ConvertStringAlloc(std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1EA58U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1EB08U)));
     return target(p0, p1);
 }
 
-// RVA 0x1EE98; ?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z; PDB internal.
+// RVA 0x1EF48; ?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t ElemInfoTable_ProcessElemMatch(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1EE98U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1EF48U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1EF04; ?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z; PDB internal.
+// RVA 0x1EFB4; ?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t ElemInfoTable_VerifyPropFuncs(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1EF04U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1EFB4U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x1F010; ?GetContainingTypeLib@CTypeInfo2@@UEAAJPEAPEAUITypeLib@@PEAI@Z; PDB internal.
+// RVA 0x1F0C0; ?GetContainingTypeLib@CTypeInfo2@@UEAAJPEAPEAUITypeLib@@PEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_GetContainingTypeLib(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1F010U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1F0C0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x1F070; ?QueryInterface@CTypeLib2@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x1F120; ?QueryInterface@CTypeLib2@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1F070U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1F120U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x214C8; ?ParseFormatString@@YAJPEAGHPEAEHHHK@Z; PDB internal.
+// RVA 0x21578; ?ParseFormatString@@YAJPEAGHPEAEHHHK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ParseFormatString(void* p0, std::int32_t p1, void* p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::uint32_t p6) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, std::int32_t, std::int32_t, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x214C8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x21578U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x229A4; ??_V@YAXPEAX@Z; PDB internal.
+// RVA 0x22A54; ??_V@YAXPEAX@Z; PDB internal.
 inline void global_operator_delete_2(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A54U)));
     target(p0);
 }
 
-// RVA 0x229C0; ?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z; PDB internal.
+// RVA 0x22A70; ?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z; PDB internal.
 inline void CStubDisp_DebugServerRelease(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?DebugServerRelease@CStubEnumVARIANT@@UEAAXPEAX@Z; PDB internal.
+// RVA 0x22A70; ?DebugServerRelease@CStubEnumVARIANT@@UEAAXPEAX@Z; PDB internal.
 inline void CStubEnumVARIANT_DebugServerRelease(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?DebugServerRelease@CStubSupportErrorInfo@@UEAAXPEAX@Z; PDB internal.
+// RVA 0x22A70; ?DebugServerRelease@CStubSupportErrorInfo@@UEAAXPEAX@Z; PDB internal.
 inline void CStubSupportErrorInfo_DebugServerRelease(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?DebugServerRelease@CStubTypeComp@@UEAAXPEAX@Z; PDB internal.
+// RVA 0x22A70; ?DebugServerRelease@CStubTypeComp@@UEAAXPEAX@Z; PDB internal.
 inline void CStubTypeComp_DebugServerRelease(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?DebugServerRelease@CStubTypeInfo@@UEAAXPEAX@Z; PDB internal.
+// RVA 0x22A70; ?DebugServerRelease@CStubTypeInfo@@UEAAXPEAX@Z; PDB internal.
 inline void CStubTypeInfo_DebugServerRelease(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?DebugServerRelease@CStubTypeLib@@UEAAXPEAX@Z; PDB internal.
+// RVA 0x22A70; ?DebugServerRelease@CStubTypeLib@@UEAAXPEAX@Z; PDB internal.
 inline void CStubTypeLib_DebugServerRelease(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?DebugServerRelease@CStubUniv@@UEAAXPEAX@Z; PDB internal.
+// RVA 0x22A70; ?DebugServerRelease@CStubUniv@@UEAAXPEAX@Z; PDB internal.
 inline void CStubUniv_DebugServerRelease(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?PrepareForDestruction@GEN_DTINFO@@UEAAXXZ; PDB internal.
+// RVA 0x22A70; ?PrepareForDestruction@GEN_DTINFO@@UEAAXXZ; PDB internal.
 inline void GEN_DTINFO_PrepareForDestruction(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self);
 }
 
-// RVA 0x229C0; ?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ; PDB internal.
+// RVA 0x22A70; ?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ; PDB internal.
 inline void STL_TYPEINFO_PrepareForDestruction(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self);
 }
 
-// RVA 0x229C0; ?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z; PDB internal.
+// RVA 0x22A70; ?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z; PDB internal.
 inline void STL_TYPEINFO_ReleaseFuncDesc(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?ReleaseTypeAttr@STL_TYPEINFO@@UEAAXPEAUtagTYPEATTR@@@Z; PDB internal.
+// RVA 0x22A70; ?ReleaseTypeAttr@STL_TYPEINFO@@UEAAXPEAUtagTYPEATTR@@@Z; PDB internal.
 inline void STL_TYPEINFO_ReleaseTypeAttr(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?ReleaseVarDesc@CDispTypeInfo@@UEAAXPEAUtagVARDESC@@@Z; PDB internal.
+// RVA 0x22A70; ?ReleaseVarDesc@CDispTypeInfo@@UEAAXPEAUtagVARDESC@@@Z; PDB internal.
 inline void CDispTypeInfo_ReleaseVarDesc(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x229C0; ?ReleaseVarDesc@STL_TYPEINFO@@UEAAXPEAUtagVARDESC@@@Z; PDB internal.
+// RVA 0x22A70; ?ReleaseVarDesc@STL_TYPEINFO@@UEAAXPEAUtagVARDESC@@@Z; PDB internal.
 inline void STL_TYPEINFO_ReleaseVarDesc(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x229C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x22A70U)));
     target(self, p0);
 }
 
-// RVA 0x23F60; ?AddFuncDesc@STL_TYPEINFO@@UEAAJIPEAUtagFUNCDESC@@@Z; PDB internal.
+// RVA 0x24010; ?AddFuncDesc@STL_TYPEINFO@@UEAAJIPEAUtagFUNCDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_AddFuncDesc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?AddImplType@STL_TYPEINFO@@UEAAJIK@Z; PDB internal.
+// RVA 0x24010; ?AddImplType@STL_TYPEINFO@@UEAAJIK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_AddImplType(void* self, std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?AddRefTypeInfo@STL_TYPEINFO@@UEAAJPEAUITypeInfo@@PEAK@Z; PDB internal.
+// RVA 0x24010; ?AddRefTypeInfo@STL_TYPEINFO@@UEAAJPEAUITypeInfo@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_AddRefTypeInfo(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?AddVarDesc@STL_TYPEINFO@@UEAAJIPEAUtagVARDESC@@@Z; PDB internal.
+// RVA 0x24010; ?AddVarDesc@STL_TYPEINFO@@UEAAJIPEAUtagVARDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_AddVarDesc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?AllDepReady@GEN_DTINFO@@UEAAJXZ; PDB internal.
+// RVA 0x24010; ?AllDepReady@GEN_DTINFO@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_DTINFO_AllDepReady(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self);
 }
 
-// RVA 0x23F60; ?BeginDepIteration@GEN_DTINFO@@UEAAJPEAPEAUTINODE@@PEAPEAPEAU2@@Z; PDB internal.
+// RVA 0x24010; ?BeginDepIteration@GEN_DTINFO@@UEAAJPEAPEAUTINODE@@PEAPEAPEAU2@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_DTINFO_BeginDepIteration(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?BindType@DEFN_TYPEBIND@@UEAAJKPEADI@Z; PDB internal.
+// RVA 0x24010; ?BindType@DEFN_TYPEBIND@@UEAAJKPEADI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t DEFN_TYPEBIND_BindType(void* self, std::uint32_t p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x23F60; ?Commit@GTLibStream@@UEAAJK@Z; PDB internal.
+// RVA 0x24010; ?Commit@GTLibStream@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GTLibStream_Commit(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?CreateInstance@STL_TYPEINFO@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x24010; ?CreateInstance@STL_TYPEINFO@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_CreateInstance(void* self, void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x23F60; ?DefineFuncAsDllEntry@STL_TYPEINFO@@UEAAJIPEAG0@Z; PDB internal.
+// RVA 0x24010; ?DefineFuncAsDllEntry@STL_TYPEINFO@@UEAAJIPEAG0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_DefineFuncAsDllEntry(void* self, std::uint32_t p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x23F60; ?DisconnectObject@CStubRecordInfo@@UEAAJK@Z; PDB internal.
+// RVA 0x24010; ?DisconnectObject@CStubRecordInfo@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubRecordInfo_DisconnectObject(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?Flush@FileLockBytes@@UEAAJXZ; PDB internal.
+// RVA 0x24010; ?Flush@FileLockBytes@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t FileLockBytes_Flush(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self);
 }
 
-// RVA 0x23F60; ?Flush@FileLockBytesMemory@@UEAAJXZ; PDB internal.
+// RVA 0x24010; ?Flush@FileLockBytesMemory@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t FileLockBytesMemory_Flush(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self);
 }
 
-// RVA 0x23F60; ?GetCbSizeVft@DEFN_TYPEBIND@@UEAAGXZ; PDB internal.
+// RVA 0x24010; ?GetCbSizeVft@DEFN_TYPEBIND@@UEAAGXZ; PDB internal.
 [[nodiscard]] inline std::uint16_t DEFN_TYPEBIND_GetCbSizeVft(void* self) {
     using Fn = std::uint16_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self);
 }
 
-// RVA 0x23F60; ?GetDocumentation@STL_TYPEINFO@@UEAAJJPEAPEAG0PEAK0@Z; PDB internal.
+// RVA 0x24010; ?GetDocumentation@STL_TYPEINFO@@UEAAJJPEAPEAG0PEAK0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetDocumentation(void* self, std::int32_t p0, void* p1, void* p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x23F60; ?GetFuncDesc@STL_TYPEINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z; PDB internal.
+// RVA 0x24010; ?GetFuncDesc@STL_TYPEINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetFuncDesc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?GetIDsOfNames@STL_TYPEINFO@@UEAAJPEAPEAGIPEAJ@Z; PDB internal.
+// RVA 0x24010; ?GetIDsOfNames@STL_TYPEINFO@@UEAAJPEAPEAGIPEAJ@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetIDsOfNames(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x23F60; ?GetImplTypeFlags@STL_TYPEINFO@@UEAAJIPEAH@Z; PDB internal.
+// RVA 0x24010; ?GetImplTypeFlags@STL_TYPEINFO@@UEAAJIPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetImplTypeFlags(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?GetMops@STL_TYPEINFO@@UEAAJJPEAPEAG@Z; PDB internal.
+// RVA 0x24010; ?GetMops@STL_TYPEINFO@@UEAAJJPEAPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetMops(void* self, std::int32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?GetNames@STL_TYPEINFO@@UEAAJJPEAPEAGIPEAI@Z; PDB internal.
+// RVA 0x24010; ?GetNames@STL_TYPEINFO@@UEAAJJPEAPEAGIPEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetNames(void* self, std::int32_t p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x23F60; ?GetRefTypeInfo@STL_TYPEINFO@@UEAAJKPEAPEAUITypeInfo@@@Z; PDB internal.
+// RVA 0x24010; ?GetRefTypeInfo@STL_TYPEINFO@@UEAAJKPEAPEAUITypeInfo@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetRefTypeInfo(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?GetRefTypeOfImplType@STL_TYPEINFO@@UEAAJIPEAK@Z; PDB internal.
+// RVA 0x24010; ?GetRefTypeOfImplType@STL_TYPEINFO@@UEAAJIPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetRefTypeOfImplType(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?GetTypeAttr@STL_TYPEINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z; PDB internal.
+// RVA 0x24010; ?GetTypeAttr@STL_TYPEINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetTypeAttr(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?GetTypeComp@STL_TYPEINFO@@UEAAJPEAPEAUITypeComp@@@Z; PDB internal.
+// RVA 0x24010; ?GetTypeComp@STL_TYPEINFO@@UEAAJPEAPEAUITypeComp@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetTypeComp(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?GetTypeFixups@GEN_DTINFO@@UEAAJPEAPEAVTYPEFIXUPS@@@Z; PDB internal.
+// RVA 0x24010; ?GetTypeFixups@GEN_DTINFO@@UEAAJPEAPEAVTYPEFIXUPS@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_DTINFO_GetTypeFixups(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?GetVarDesc@STL_TYPEINFO@@UEAAJIPEAPEAUtagVARDESC@@@Z; PDB internal.
+// RVA 0x24010; ?GetVarDesc@STL_TYPEINFO@@UEAAJIPEAPEAUtagVARDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_GetVarDesc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?Invoke@STL_TYPEINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
+// RVA 0x24010; ?Invoke@STL_TYPEINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_Invoke(void* self, void* p0, std::int32_t p1, std::uint16_t p2, void* p3, void* p4, void* p5, void* p6) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::uint16_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x23F60; ?IsProtocol@GENPROJ_TYPEBIND@@UEAAHXZ; PDB internal.
+// RVA 0x24010; ?IsProtocol@GENPROJ_TYPEBIND@@UEAAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t GENPROJ_TYPEBIND_IsProtocol(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self);
 }
 
-// RVA 0x23F60; ?LayOut@STL_TYPEINFO@@UEAAJXZ; PDB internal.
+// RVA 0x24010; ?LayOut@STL_TYPEINFO@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_LayOut(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self);
 }
 
-// RVA 0x23F60; ?LockServer@CStubRecordInfoCF@@UEAAJH@Z; PDB internal.
+// RVA 0x24010; ?LockServer@CStubRecordInfoCF@@UEAAJH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubRecordInfoCF_LockServer(void* self, std::int32_t p0) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?ReleaseMarshalData@CStubRecordInfo@@UEAAJPEAUIStream@@@Z; PDB internal.
+// RVA 0x24010; ?ReleaseMarshalData@CStubRecordInfo@@UEAAJPEAUIStream@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubRecordInfo_ReleaseMarshalData(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetAlignment@STL_TYPEINFO@@UEAAJG@Z; PDB internal.
+// RVA 0x24010; ?SetAlignment@STL_TYPEINFO@@UEAAJG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetAlignment(void* self, std::uint16_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetDocString@STL_TYPEINFO@@UEAAJPEAG@Z; PDB internal.
+// RVA 0x24010; ?SetDocString@STL_TYPEINFO@@UEAAJPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetDocString(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetFuncAndParamNames@STL_TYPEINFO@@UEAAJIPEAPEADI@Z; PDB internal.
+// RVA 0x24010; ?SetFuncAndParamNames@STL_TYPEINFO@@UEAAJIPEAPEADI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetFuncAndParamNames(void* self, std::uint32_t p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x23F60; ?SetFuncDocString@STL_TYPEINFO@@UEAAJIPEAG@Z; PDB internal.
+// RVA 0x24010; ?SetFuncDocString@STL_TYPEINFO@@UEAAJIPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetFuncDocString(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?SetFuncHelpContext@STL_TYPEINFO@@UEAAJIK@Z; PDB internal.
+// RVA 0x24010; ?SetFuncHelpContext@STL_TYPEINFO@@UEAAJIK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetFuncHelpContext(void* self, std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?SetGuid@STL_TYPEINFO@@UEAAJAEBU_GUID@@@Z; PDB internal.
+// RVA 0x24010; ?SetGuid@STL_TYPEINFO@@UEAAJAEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetGuid(void* self, const void* p0) {
     using Fn = std::int32_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetHelpContext@STL_TYPEINFO@@UEAAJK@Z; PDB internal.
+// RVA 0x24010; ?SetHelpContext@STL_TYPEINFO@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetHelpContext(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetImplTypeFlags@STL_TYPEINFO@@UEAAJIH@Z; PDB internal.
+// RVA 0x24010; ?SetImplTypeFlags@STL_TYPEINFO@@UEAAJIH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetImplTypeFlags(void* self, std::uint32_t p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?SetMops@STL_TYPEINFO@@UEAAJIPEAG@Z; PDB internal.
+// RVA 0x24010; ?SetMops@STL_TYPEINFO@@UEAAJIPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetMops(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?SetSchema@STL_TYPEINFO@@UEAAJPEAG@Z; PDB internal.
+// RVA 0x24010; ?SetSchema@STL_TYPEINFO@@UEAAJPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetSchema(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetTypeDescAlias@STL_TYPEINFO@@UEAAJPEAUtagTYPEDESC@@@Z; PDB internal.
+// RVA 0x24010; ?SetTypeDescAlias@STL_TYPEINFO@@UEAAJPEAUtagTYPEDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetTypeDescAlias(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetTypeFlags@STL_TYPEINFO@@UEAAJI@Z; PDB internal.
+// RVA 0x24010; ?SetTypeFlags@STL_TYPEINFO@@UEAAJI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetTypeFlags(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetTypeIdldesc@STL_TYPEINFO@@UEAAJPEAUtagIDLDESC@@@Z; PDB internal.
+// RVA 0x24010; ?SetTypeIdldesc@STL_TYPEINFO@@UEAAJPEAUtagIDLDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetTypeIdldesc(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0);
 }
 
-// RVA 0x23F60; ?SetVarDocString@STL_TYPEINFO@@UEAAJIPEAG@Z; PDB internal.
+// RVA 0x24010; ?SetVarDocString@STL_TYPEINFO@@UEAAJIPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetVarDocString(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?SetVarHelpContext@STL_TYPEINFO@@UEAAJIK@Z; PDB internal.
+// RVA 0x24010; ?SetVarHelpContext@STL_TYPEINFO@@UEAAJIK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetVarHelpContext(void* self, std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?SetVarName@STL_TYPEINFO@@UEAAJIPEAD@Z; PDB internal.
+// RVA 0x24010; ?SetVarName@STL_TYPEINFO@@UEAAJIPEAD@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetVarName(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x23F60; ?SetVersion@STL_TYPEINFO@@UEAAJGG@Z; PDB internal.
+// RVA 0x24010; ?SetVersion@STL_TYPEINFO@@UEAAJGG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t STL_TYPEINFO_SetVersion(void* self, std::uint16_t p0, std::uint16_t p1) {
     using Fn = std::int32_t (*)(void*, std::uint16_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23F60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24010U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x24230; ?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ; PDB internal.
+// RVA 0x242E0; ?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t GenericTypeLibOLE_GetTypeInfoCount(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24230U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242E0U)));
     return target(self);
 }
 
-// RVA 0x24260; ?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z; PDB internal.
+// RVA 0x24310; ?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GenericTypeLibOLE_SetGuid(void* self, const void* p0) {
     using Fn = std::int32_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24260U)));
-    return target(self, p0);
-}
-
-// RVA 0x24270; ?SetHelpContext@GenericTypeLibOLE@@UEAAJK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GenericTypeLibOLE_SetHelpContext(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24270U)));
-    return target(self, p0);
-}
-
-// RVA 0x24280; ?SetVersion@GenericTypeLibOLE@@UEAAJGG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GenericTypeLibOLE_SetVersion(void* self, std::uint16_t p0, std::uint16_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint16_t, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24280U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x242A0; ?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_SetClass(void* self, const void* p0) {
-    using Fn = std::int32_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242A0U)));
-    return target(self, p0);
-}
-
-// RVA 0x242B0; ?Stat@GTLibStorage@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_Stat(void* self, void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242B0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x242F0; ?Clone@GTLibStream@@UEAAJPEAPEAUIStream@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStream_Clone(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0);
-}
-
-// RVA 0x242F0; ?CopyTo@GTLibStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_CopyTo(void* self, std::uint32_t p0, const void* p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x242F0; ?CreateStorage@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_CreateStorage(void* self, const void* p0, std::uint32_t p1, std::uint32_t p2, std::uint32_t p3, void* p4) {
-    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1, p2, p3, p4);
-}
-
-// RVA 0x242F0; ?DestroyElement@GTLibStorage@@UEAAJPEBG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_DestroyElement(void* self, const void* p0) {
-    using Fn = std::int32_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0);
-}
-
-// RVA 0x242F0; ?EnumElements@GTLibStorage@@UEAAJKPEAXKPEAPEAUIEnumSTATSTG@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_EnumElements(void* self, std::uint32_t p0, void* p1, std::uint32_t p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x242F0; ?MoveElementTo@GTLibStorage@@UEAAJPEBGPEAUIStorage@@0K@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_MoveElementTo(void* self, const void* p0, void* p1, const void* p2, std::uint32_t p3) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, const void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x242F0; ?OpenStorage@GTLibStorage@@UEAAJPEBGPEAUIStorage@@KPEAPEAGKPEAPEAU2@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_OpenStorage(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1, p2, p3, p4, p5);
-}
-
-// RVA 0x242F0; ?RenameElement@GTLibStorage@@UEAAJPEBG0@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_RenameElement(void* self, const void* p0, const void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x242F0; ?Revert@GTLibStorage@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_Revert(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self);
-}
-
-// RVA 0x242F0; ?Revert@GTLibStream@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStream_Revert(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self);
-}
-
-// RVA 0x242F0; ?SetElementTimes@GTLibStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_SetElementTimes(void* self, const void* p0, const void* p1, const void* p2, const void* p3) {
-    using Fn = std::int32_t (*)(void*, const void*, const void*, const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x242F0; ?SetStateBits@GTLibStorage@@UEAAJKK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStorage_SetStateBits(void* self, std::uint32_t p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x242F0; ?Stat@FileLockBytes@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
-[[nodiscard]] inline std::int32_t FileLockBytes_Stat(void* self, void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x242F0; ?Stat@FileLockBytesMemory@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
-[[nodiscard]] inline std::int32_t FileLockBytesMemory_Stat(void* self, void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x242F0; ?Stat@GTLibStream@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GTLibStream_Stat(void* self, void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x242F0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x24300; ?GetAlignment@GENPROJ_TYPEBIND@@UEAAGXZ; PDB internal.
-[[nodiscard]] inline std::uint16_t GENPROJ_TYPEBIND_GetAlignment(void* self) {
-    using Fn = std::uint16_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24300U)));
-    return target(self);
-}
-
-// RVA 0x24300; ?GetCbSize@GENPROJ_TYPEBIND@@UEAAGXZ; PDB internal.
-[[nodiscard]] inline std::uint16_t GENPROJ_TYPEBIND_GetCbSize(void* self) {
-    using Fn = std::uint16_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24300U)));
-    return target(self);
-}
-
-// RVA 0x24310; ?GetTypeInfo@GENPROJ_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GENPROJ_TYPEBIND_GetTypeInfo(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24310U)));
     return target(self, p0);
 }
 
-// RVA 0x24330; ?EndDepIteration@GEN_DTINFO@@UEAAXXZ; PDB internal.
-inline void GEN_DTINFO_EndDepIteration(void* self) {
-    using Fn = void (*)(void*);
+// RVA 0x24320; ?SetHelpContext@GenericTypeLibOLE@@UEAAJK@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GenericTypeLibOLE_SetHelpContext(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24320U)));
+    return target(self, p0);
+}
+
+// RVA 0x24330; ?SetVersion@GenericTypeLibOLE@@UEAAJGG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GenericTypeLibOLE_SetVersion(void* self, std::uint16_t p0, std::uint16_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint16_t, std::uint16_t);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24330U)));
-    target(self);
+    return target(self, p0, p1);
 }
 
-// RVA 0x24340; ?GetCbSizeVft@DYN_TYPEBIND@@UEAAGXZ; PDB internal.
-[[nodiscard]] inline std::uint16_t DYN_TYPEBIND_GetCbSizeVft(void* self) {
-    using Fn = std::uint16_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24340U)));
-    return target(self);
-}
-
-// RVA 0x24350; ?InitializeIteration@GEN_DTINFO@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t GEN_DTINFO_InitializeIteration(void* self) {
-    using Fn = std::int32_t (*)(void*);
+// RVA 0x24350; ?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_SetClass(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24350U)));
-    return target(self);
+    return target(self, p0);
 }
 
-// RVA 0x24360; ?NotReady@GEN_DTINFO@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t GEN_DTINFO_NotReady(void* self) {
+// RVA 0x24360; ?Clone@GTLibStream@@UEAAJPEAPEAUIStream@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStream_Clone(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0);
+}
+
+// RVA 0x24360; ?CopyTo@GTLibStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_CopyTo(void* self, std::uint32_t p0, const void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1, p2, p3);
+}
+
+// RVA 0x24360; ?CreateStorage@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_CreateStorage(void* self, const void* p0, std::uint32_t p1, std::uint32_t p2, std::uint32_t p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, std::uint32_t, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1, p2, p3, p4);
+}
+
+// RVA 0x24360; ?DestroyElement@GTLibStorage@@UEAAJPEBG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_DestroyElement(void* self, const void* p0) {
+    using Fn = std::int32_t (*)(void*, const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0);
+}
+
+// RVA 0x24360; ?EnumElements@GTLibStorage@@UEAAJKPEAXKPEAPEAUIEnumSTATSTG@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_EnumElements(void* self, std::uint32_t p0, void* p1, std::uint32_t p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1, p2, p3);
+}
+
+// RVA 0x24360; ?MoveElementTo@GTLibStorage@@UEAAJPEBGPEAUIStorage@@0K@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_MoveElementTo(void* self, const void* p0, void* p1, const void* p2, std::uint32_t p3) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, const void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1, p2, p3);
+}
+
+// RVA 0x24360; ?OpenStorage@GTLibStorage@@UEAAJPEBGPEAUIStorage@@KPEAPEAGKPEAPEAU2@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_OpenStorage(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1, p2, p3, p4, p5);
+}
+
+// RVA 0x24360; ?RenameElement@GTLibStorage@@UEAAJPEBG0@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_RenameElement(void* self, const void* p0, const void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x24360; ?Revert@GTLibStorage@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_Revert(void* self) {
     using Fn = std::int32_t (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
     return target(self);
 }
 
-// RVA 0x243B0; ?SetAlignment@GEN_DTINFO@@UEAAJG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t GEN_DTINFO_SetAlignment(void* self, std::uint16_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint16_t);
+// RVA 0x24360; ?Revert@GTLibStream@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStream_Revert(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self);
+}
+
+// RVA 0x24360; ?SetElementTimes@GTLibStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_SetElementTimes(void* self, const void* p0, const void* p1, const void* p2, const void* p3) {
+    using Fn = std::int32_t (*)(void*, const void*, const void*, const void*, const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1, p2, p3);
+}
+
+// RVA 0x24360; ?SetStateBits@GTLibStorage@@UEAAJKK@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_SetStateBits(void* self, std::uint32_t p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x24360; ?Stat@FileLockBytes@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
+[[nodiscard]] inline std::int32_t FileLockBytes_Stat(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x24360; ?Stat@FileLockBytesMemory@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
+[[nodiscard]] inline std::int32_t FileLockBytesMemory_Stat(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x24360; ?Stat@GTLibStream@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStream_Stat(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24360U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x24370; ?Stat@GTLibStorage@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GTLibStorage_Stat(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24370U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x243B0; ?GetAlignment@GENPROJ_TYPEBIND@@UEAAGXZ; PDB internal.
+[[nodiscard]] inline std::uint16_t GENPROJ_TYPEBIND_GetAlignment(void* self) {
+    using Fn = std::uint16_t (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x243B0U)));
+    return target(self);
+}
+
+// RVA 0x243B0; ?GetCbSize@GENPROJ_TYPEBIND@@UEAAGXZ; PDB internal.
+[[nodiscard]] inline std::uint16_t GENPROJ_TYPEBIND_GetCbSize(void* self) {
+    using Fn = std::uint16_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x243B0U)));
+    return target(self);
+}
+
+// RVA 0x243C0; ?GetTypeInfo@GENPROJ_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GENPROJ_TYPEBIND_GetTypeInfo(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x243C0U)));
     return target(self, p0);
 }
 
-// RVA 0x243C0; ?GetAlignment@DYN_TYPEBIND@@UEAAGXZ; PDB internal.
-[[nodiscard]] inline std::uint16_t DYN_TYPEBIND_GetAlignment(void* self) {
-    using Fn = std::uint16_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x243C0U)));
-    return target(self);
-}
-
-// RVA 0x243D0; ?GetCbSize@DYN_TYPEBIND@@UEAAGXZ; PDB internal.
-[[nodiscard]] inline std::uint16_t DYN_TYPEBIND_GetCbSize(void* self) {
-    using Fn = std::uint16_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x243D0U)));
-    return target(self);
-}
-
-// RVA 0x243E0; ?GetOPvft@DYN_TYPEBIND@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t DYN_TYPEBIND_GetOPvft(void* self) {
-    using Fn = std::int32_t (*)(void*);
+// RVA 0x243E0; ?EndDepIteration@GEN_DTINFO@@UEAAXXZ; PDB internal.
+inline void GEN_DTINFO_EndDepIteration(void* self) {
+    using Fn = void (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x243E0U)));
+    target(self);
+}
+
+// RVA 0x243F0; ?GetCbSizeVft@DYN_TYPEBIND@@UEAAGXZ; PDB internal.
+[[nodiscard]] inline std::uint16_t DYN_TYPEBIND_GetCbSizeVft(void* self) {
+    using Fn = std::uint16_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x243F0U)));
     return target(self);
 }
 
-// RVA 0x24410; ?GetOPvft@DEFN_TYPEBIND@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t DEFN_TYPEBIND_GetOPvft(void* self) {
+// RVA 0x24400; ?InitializeIteration@GEN_DTINFO@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t GEN_DTINFO_InitializeIteration(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24400U)));
+    return target(self);
+}
+
+// RVA 0x24410; ?NotReady@GEN_DTINFO@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t GEN_DTINFO_NotReady(void* self) {
     using Fn = std::int32_t (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24410U)));
     return target(self);
 }
 
-// RVA 0x24440; ?IsLaidOut@DYN_TYPEMEMBERS@@UEAAHXZ; PDB internal.
+// RVA 0x24460; ?SetAlignment@GEN_DTINFO@@UEAAJG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t GEN_DTINFO_SetAlignment(void* self, std::uint16_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint16_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24460U)));
+    return target(self, p0);
+}
+
+// RVA 0x24470; ?GetAlignment@DYN_TYPEBIND@@UEAAGXZ; PDB internal.
+[[nodiscard]] inline std::uint16_t DYN_TYPEBIND_GetAlignment(void* self) {
+    using Fn = std::uint16_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24470U)));
+    return target(self);
+}
+
+// RVA 0x24480; ?GetCbSize@DYN_TYPEBIND@@UEAAGXZ; PDB internal.
+[[nodiscard]] inline std::uint16_t DYN_TYPEBIND_GetCbSize(void* self) {
+    using Fn = std::uint16_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24480U)));
+    return target(self);
+}
+
+// RVA 0x24490; ?GetOPvft@DYN_TYPEBIND@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t DYN_TYPEBIND_GetOPvft(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24490U)));
+    return target(self);
+}
+
+// RVA 0x244C0; ?GetOPvft@DEFN_TYPEBIND@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t DEFN_TYPEBIND_GetOPvft(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x244C0U)));
+    return target(self);
+}
+
+// RVA 0x244F0; ?IsLaidOut@DYN_TYPEMEMBERS@@UEAAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t DYN_TYPEMEMBERS_IsLaidOut(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24440U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x244F0U)));
     return target(self);
 }
 
-// RVA 0x244D0; ?GetTypeInfoCount@CTypeLib2@@UEAAIXZ; PDB internal.
+// RVA 0x24580; ?GetTypeInfoCount@CTypeLib2@@UEAAIXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CTypeLib2_GetTypeInfoCount(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x244D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24580U)));
     return target(self);
 }
 
-// RVA 0x24520; ?SetHelpContext@CTypeLib2@@UEAAJK@Z; PDB internal.
+// RVA 0x245D0; ?SetHelpContext@CTypeLib2@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_SetHelpContext(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24520U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245D0U)));
     return target(self, p0);
 }
 
-// RVA 0x24530; ?SetHelpStringContext@CTypeLib2@@UEAAJK@Z; PDB internal.
+// RVA 0x245E0; ?SetHelpStringContext@CTypeLib2@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_SetHelpStringContext(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24530U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245E0U)));
     return target(self, p0);
 }
 
-// RVA 0x24540; ?GetVarDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagVARDESC@@@Z; PDB internal.
+// RVA 0x245F0; ?GetVarDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagVARDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDispTypeInfo_GetVarDesc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24540U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245F0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x24550; ?AddRef@CStdDispUnkImpl@@UEAAKXZ; PDB internal.
+// RVA 0x24600; ?AddRef@CStdDispUnkImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CStdDispUnkImpl_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24550U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24600U)));
     return target(self);
 }
 
-// RVA 0x245A0; ?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z; PDB internal.
+// RVA 0x24650; ?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_GetMarshalSizeMax(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24650U)));
     return target(self, p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x245B0; ?Clone@CStreamOnBuffer@@UEAAJPEAPEAUIStream@@@Z; PDB internal.
+// RVA 0x24660; ?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_GetUnmarshalClass(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24660U)));
+    return target(self, p0, p1, p2, p3, p4, p5);
+}
+
+// RVA 0x246E0; ?Clone@CStreamOnBuffer@@UEAAJPEAPEAUIStream@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStreamOnBuffer_Clone(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?Commit@CStreamOnBuffer@@UEAAJK@Z; PDB internal.
+// RVA 0x246E0; ?Commit@CStreamOnBuffer@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStreamOnBuffer_Commit(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?CreateInstance@CDispTypeInfo@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x246E0; ?CreateInstance@CDispTypeInfo@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDispTypeInfo_CreateInstance(void* self, void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x245B0; ?DisconnectObject@CRecordInfo@@UEAAJK@Z; PDB internal.
+// RVA 0x246E0; ?DisconnectObject@CRecordInfo@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_DisconnectObject(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?GetContainingTypeLib@CDispTypeInfo@@UEAAJPEAPEAUITypeLib@@PEAI@Z; PDB internal.
+// RVA 0x246E0; ?GetContainingTypeLib@CDispTypeInfo@@UEAAJPEAPEAUITypeLib@@PEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDispTypeInfo_GetContainingTypeLib(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x245B0; ?GetEmbeddedTypeInfo@GEN_DTINFO@@UEAAJPEAGPEAPEAVTYPEINFO@@@Z; PDB internal.
+// RVA 0x246E0; ?GetEmbeddedTypeInfo@GEN_DTINFO@@UEAAJPEAGPEAPEAVTYPEINFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_DTINFO_GetEmbeddedTypeInfo(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x245B0; ?GetIDsOfNames@CPTITypeInfoImpl@@UEAAJPEAPEAGIPEAJ@Z; PDB internal.
+// RVA 0x246E0; ?GetIDsOfNames@CPTITypeInfoImpl@@UEAAJPEAPEAGIPEAJ@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetIDsOfNames(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x245B0; ?GetImplTypeFlags@CDispTypeInfo@@UEAAJIPEAH@Z; PDB internal.
+// RVA 0x246E0; ?GetImplTypeFlags@CDispTypeInfo@@UEAAJIPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDispTypeInfo_GetImplTypeFlags(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x245B0; ?GetMarshalSizeMax@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z; PDB internal.
+// RVA 0x246E0; ?GetMarshalSizeMax@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubRecordInfo_GetMarshalSizeMax(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x245B0; ?GetMops@CDispTypeInfo@@UEAAJJPEAPEAG@Z; PDB internal.
+// RVA 0x246E0; ?GetMops@CDispTypeInfo@@UEAAJJPEAPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDispTypeInfo_GetMops(void* self, std::int32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x245B0; ?GetTypeComp@CDispTypeInfo@@UEAAJPEAPEAUITypeComp@@@Z; PDB internal.
+// RVA 0x246E0; ?GetTypeComp@CDispTypeInfo@@UEAAJPEAPEAUITypeComp@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CDispTypeInfo_GetTypeComp(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?GetUnmarshalClass@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z; PDB internal.
+// RVA 0x246E0; ?GetUnmarshalClass@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubRecordInfo_GetUnmarshalClass(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x245B0; ?Invoke@CPTITypeInfoImpl@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
+// RVA 0x246E0; ?Invoke@CPTITypeInfoImpl@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_Invoke(void* self, void* p0, std::int32_t p1, std::uint16_t p2, void* p3, void* p4, void* p5, void* p6) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::uint16_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x245B0; ?MarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z; PDB internal.
+// RVA 0x246E0; ?MarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubRecordInfo_MarshalInterface(void* self, void* p0, const void* p1, void* p2, std::uint32_t p3, void* p4, std::uint32_t p5) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x245B0; ?ReadTextLine@DOCFILE_STREAM@@UEAAJPEADI@Z; PDB internal.
+// RVA 0x246E0; ?ReadTextLine@DOCFILE_STREAM@@UEAAJPEADI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t DOCFILE_STREAM_ReadTextLine(void* self, void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x245B0; ?ReleaseMarshalData@CRecordInfo@@UEAAJPEAUIStream@@@Z; PDB internal.
+// RVA 0x246E0; ?ReleaseMarshalData@CRecordInfo@@UEAAJPEAUIStream@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_ReleaseMarshalData(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?Revert@CStreamOnBuffer@@UEAAJXZ; PDB internal.
+// RVA 0x246E0; ?Revert@CStreamOnBuffer@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStreamOnBuffer_Revert(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self);
 }
 
-// RVA 0x245B0; ?SetMops@CTypeInfo2@@UEAAJIPEAG@Z; PDB internal.
+// RVA 0x246E0; ?SetMops@CTypeInfo2@@UEAAJIPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_SetMops(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x245B0; ?SetMops@GEN_DTINFO@@UEAAJIPEAG@Z; PDB internal.
+// RVA 0x246E0; ?SetMops@GEN_DTINFO@@UEAAJIPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_DTINFO_SetMops(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x245B0; ?SetSchema@CTypeInfo2@@UEAAJPEAG@Z; PDB internal.
+// RVA 0x246E0; ?SetSchema@CTypeInfo2@@UEAAJPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_SetSchema(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?SetSchema@GEN_DTINFO@@UEAAJPEAG@Z; PDB internal.
+// RVA 0x246E0; ?SetSchema@GEN_DTINFO@@UEAAJPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_DTINFO_SetSchema(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?SetTypeIdldesc@CTypeInfo2@@UEAAJPEAUtagIDLDESC@@@Z; PDB internal.
+// RVA 0x246E0; ?SetTypeIdldesc@CTypeInfo2@@UEAAJPEAUtagIDLDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeInfo2_SetTypeIdldesc(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?SetTypeIdldesc@GEN_DTINFO@@UEAAJPEAUtagIDLDESC@@@Z; PDB internal.
+// RVA 0x246E0; ?SetTypeIdldesc@GEN_DTINFO@@UEAAJPEAUtagIDLDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_DTINFO_SetTypeIdldesc(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0);
 }
 
-// RVA 0x245B0; ?Stat@CStreamOnBuffer@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
+// RVA 0x246E0; ?Stat@CStreamOnBuffer@@UEAAJPEAUtagSTATSTG@@K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStreamOnBuffer_Stat(void* self, void* p0, std::uint32_t p1) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x245B0; ?UnmarshalInterface@CRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x246E0; ?UnmarshalInterface@CRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_UnmarshalInterface(void* self, void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246E0U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x245C0; ?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_GetUnmarshalClass(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x245C0U)));
-    return target(self, p0, p1, p2, p3, p4, p5);
-}
-
-// RVA 0x246B0; ?AddRef@CDefnTypeComp@@UEAAKXZ; PDB internal.
+// RVA 0x24760; ?AddRef@CDefnTypeComp@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CDefnTypeComp_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24760U)));
     return target(self);
 }
 
-// RVA 0x246B0; ?AddRef@CPriv@CProxUniv@@UEAAKXZ; PDB internal.
+// RVA 0x24760; ?AddRef@CPriv@CProxUniv@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPriv_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24760U)));
     return target(self);
 }
 
-// RVA 0x246B0; ?AddRef@CStubUniv@@UEAAKXZ; PDB internal.
+// RVA 0x24760; ?AddRef@CStubUniv@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CStubUniv_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24760U)));
     return target(self);
 }
 
-// RVA 0x246D0; ?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z; PDB internal.
+// RVA 0x24780; ?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubUniv_DebugServerQueryInterface(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x246D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24780U)));
     return target(self, p0);
 }
 
-// RVA 0x24720; ?AddRef@CPDProxImpl@@UEAAKXZ; PDB internal.
+// RVA 0x247D0; ?AddRef@CPDProxImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPDProxImpl_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24720U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247D0U)));
     return target(self);
 }
 
-// RVA 0x24740; ?AddRef@CPDUnkImpl@@UEAAKXZ; PDB internal.
+// RVA 0x247F0; ?AddRef@CPDUnkImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPDUnkImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24740U)));
-    return target(self);
-}
-
-// RVA 0x24760; ?AddRef@CPEVProxImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPEVProxImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24760U)));
-    return target(self);
-}
-
-// RVA 0x24760; ?AddRef@CPSupErrProxImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPSupErrProxImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24760U)));
-    return target(self);
-}
-
-// RVA 0x24760; ?AddRef@CPTIProxImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTIProxImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24760U)));
-    return target(self);
-}
-
-// RVA 0x24780; ?AddRef@CPEVUnkImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPEVUnkImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24780U)));
-    return target(self);
-}
-
-// RVA 0x24780; ?AddRef@CPSupErrUnkImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPSupErrUnkImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24780U)));
-    return target(self);
-}
-
-// RVA 0x24780; ?AddRef@CPTIUnkImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTIUnkImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24780U)));
-    return target(self);
-}
-
-// RVA 0x247A0; ?AddRef@CPTCompProxImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTCompProxImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247A0U)));
-    return target(self);
-}
-
-// RVA 0x247A0; ?AddRef@CPTLibProxImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTLibProxImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247A0U)));
-    return target(self);
-}
-
-// RVA 0x247C0; ?AddRef@CPTCompUnkImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTCompUnkImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247C0U)));
-    return target(self);
-}
-
-// RVA 0x247C0; ?AddRef@CPTLibUnkImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTLibUnkImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247C0U)));
-    return target(self);
-}
-
-// RVA 0x247E0; ?DebugServerQueryInterface@CStubDisp@@UEAAJPEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubDisp_DebugServerQueryInterface(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247E0U)));
-    return target(self, p0);
-}
-
-// RVA 0x247E0; ?DebugServerQueryInterface@CStubEnumVARIANT@@UEAAJPEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubEnumVARIANT_DebugServerQueryInterface(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247E0U)));
-    return target(self, p0);
-}
-
-// RVA 0x247E0; ?DebugServerQueryInterface@CStubSupportErrorInfo@@UEAAJPEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubSupportErrorInfo_DebugServerQueryInterface(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247E0U)));
-    return target(self, p0);
-}
-
-// RVA 0x247E0; ?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubTypeComp_DebugServerQueryInterface(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247E0U)));
-    return target(self, p0);
-}
-
-// RVA 0x247E0; ?DebugServerQueryInterface@CStubTypeInfo@@UEAAJPEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubTypeInfo_DebugServerQueryInterface(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247E0U)));
-    return target(self, p0);
-}
-
-// RVA 0x247E0; ?DebugServerQueryInterface@CStubTypeLib@@UEAAJPEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubTypeLib_DebugServerQueryInterface(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247E0U)));
-    return target(self, p0);
-}
-
-// RVA 0x247F0; ?AddRef@CProxyWrapper@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CProxyWrapper_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x247F0U)));
     return target(self);
 }
 
-// RVA 0x24800; ?AddRef@CDispTypeInfo@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CDispTypeInfo_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@COleAutomationPSFactory@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t COleAutomationPSFactory_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@CStubDisp@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubDisp_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@CStubEnumVARIANT@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubEnumVARIANT_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@CStubSupportErrorInfo@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubSupportErrorInfo_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@CStubTypeComp@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubTypeComp_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@CStubTypeInfo@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubTypeInfo_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@CStubTypeLib@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubTypeLib_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@CStubWrapper@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubWrapper_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@FileLockBytes@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t FileLockBytes_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@FileLockBytesMemory@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t FileLockBytesMemory_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@GEN_CONNECTIONPOINT@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t GEN_CONNECTIONPOINT_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@GEN_CPCONTAINER@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t GEN_CPCONTAINER_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@GTLibStorage@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t GTLibStorage_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24800; ?AddRef@GTLibStream@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t GTLibStream_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24800U)));
-    return target(self);
-}
-
-// RVA 0x24810; ?AddRef@CStreamOnBuffer@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStreamOnBuffer_AddRef(void* self) {
+// RVA 0x24810; ?AddRef@CPEVProxImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPEVProxImpl_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24810U)));
     return target(self);
 }
 
-// RVA 0x2D1B8; ?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z; PDB internal.
+// RVA 0x24810; ?AddRef@CPSupErrProxImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPSupErrProxImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24810U)));
+    return target(self);
+}
+
+// RVA 0x24810; ?AddRef@CPTIProxImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTIProxImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24810U)));
+    return target(self);
+}
+
+// RVA 0x24830; ?AddRef@CPEVUnkImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPEVUnkImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24830U)));
+    return target(self);
+}
+
+// RVA 0x24830; ?AddRef@CPSupErrUnkImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPSupErrUnkImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24830U)));
+    return target(self);
+}
+
+// RVA 0x24830; ?AddRef@CPTIUnkImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTIUnkImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24830U)));
+    return target(self);
+}
+
+// RVA 0x24850; ?AddRef@CPTCompProxImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTCompProxImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24850U)));
+    return target(self);
+}
+
+// RVA 0x24850; ?AddRef@CPTLibProxImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTLibProxImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24850U)));
+    return target(self);
+}
+
+// RVA 0x24870; ?AddRef@CPTCompUnkImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTCompUnkImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24870U)));
+    return target(self);
+}
+
+// RVA 0x24870; ?AddRef@CPTLibUnkImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTLibUnkImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24870U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@CDispTypeInfo@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CDispTypeInfo_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@COleAutomationPSFactory@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t COleAutomationPSFactory_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@CStubDisp@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubDisp_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@CStubEnumVARIANT@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubEnumVARIANT_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@CStubSupportErrorInfo@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubSupportErrorInfo_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@CStubTypeComp@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubTypeComp_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@CStubTypeInfo@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubTypeInfo_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@CStubTypeLib@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubTypeLib_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@CStubWrapper@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubWrapper_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@FileLockBytes@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t FileLockBytes_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@FileLockBytesMemory@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t FileLockBytesMemory_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@GEN_CONNECTIONPOINT@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t GEN_CONNECTIONPOINT_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@GEN_CPCONTAINER@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t GEN_CPCONTAINER_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@GTLibStorage@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t GTLibStorage_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x24890; ?AddRef@GTLibStream@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t GTLibStream_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x24890U)));
+    return target(self);
+}
+
+// RVA 0x248A0; ?DebugServerQueryInterface@CStubDisp@@UEAAJPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubDisp_DebugServerQueryInterface(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x248A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x248A0; ?DebugServerQueryInterface@CStubEnumVARIANT@@UEAAJPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubEnumVARIANT_DebugServerQueryInterface(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x248A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x248A0; ?DebugServerQueryInterface@CStubSupportErrorInfo@@UEAAJPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubSupportErrorInfo_DebugServerQueryInterface(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x248A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x248A0; ?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubTypeComp_DebugServerQueryInterface(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x248A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x248A0; ?DebugServerQueryInterface@CStubTypeInfo@@UEAAJPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubTypeInfo_DebugServerQueryInterface(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x248A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x248A0; ?DebugServerQueryInterface@CStubTypeLib@@UEAAJPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubTypeLib_DebugServerQueryInterface(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x248A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x248B0; ?AddRef@CProxyWrapper@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CProxyWrapper_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x248B0U)));
+    return target(self);
+}
+
+// RVA 0x248C0; ?AddRef@CStreamOnBuffer@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStreamOnBuffer_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x248C0U)));
+    return target(self);
+}
+
+// RVA 0x2D1C4; ?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t CTypeLib2_HnameOfStrAIfExistsWithHashVal(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2D1B8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2D1C4U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x2D25C; ?HnameOfStrWIfExists@CTypeLib2@@QEAAJPEAGKPEAK@Z; PDB internal.
+// RVA 0x2D268; ?HnameOfStrWIfExists@CTypeLib2@@QEAAJPEAGKPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CTypeLib2_HnameOfStrWIfExists(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2D25CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2D268U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x2D464; ?InternalAddRef@CTypeInfo2@@QEAAXXZ; PDB internal.
+// RVA 0x2D470; ?InternalAddRef@CTypeInfo2@@QEAAXXZ; PDB internal.
 inline void CTypeInfo2_InternalAddRef(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2D464U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2D470U)));
     target(self);
 }
 
@@ -6133,2880 +6133,2908 @@ inline void global_BRECORD_GetCbRec(void* p0, void* p1, void* p2) {
     target(p0, p1, p2);
 }
 
-// RVA 0x55C30; ?Safe_Length_Align@@YAXAEAKH@Z; PDB internal.
-inline void global_Safe_Length_Align(void* p0, std::int32_t p1) {
-    using Fn = void (*)(void*, std::int32_t);
+// RVA 0x55C30; ?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_EvaluateCurrentState(const void* p0) {
+    using Fn = std::int32_t (*)(const void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55C30U)));
-    target(p0, p1);
-}
-
-// RVA 0x55C60; ?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z; PDB internal.
-inline void global_ULongAdd_RpcRaiseIfFailed(std::uint32_t p0, std::uint32_t p1, void* p2) {
-    using Fn = void (*)(std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55C60U)));
-    target(p0, p1, p2);
-}
-
-// RVA 0x55C8C; ?ULongMult_RpcRaiseIfFailed@@YAXKKPEAK@Z; PDB internal.
-inline void global_ULongMult_RpcRaiseIfFailed(std::uint32_t p0, std::uint32_t p1, void* p2) {
-    using Fn = void (*)(std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55C8CU)));
-    target(p0, p1, p2);
-}
-
-// RVA 0x57058; ?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_nls_number_to_bstr(std::uint32_t p0, std::uint32_t p1, void* p2, void* p3, std::int32_t p4) {
-    using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x57058U)));
-    return target(p0, p1, p2, p3, p4);
-}
-
-// RVA 0x58E28; ?AllocInvokeArgs@CDispTypeInfo@@AEAAJIPEAPEAUtagINVOKEARGS@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_AllocInvokeArgs(void* self, std::uint32_t p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58E28U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x58FC0; ?GetDocumentation@CDispTypeInfo@@UEAAJJPEAPEAG0PEAK0@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_GetDocumentation(void* self, std::int32_t p0, void* p1, void* p2, void* p3, void* p4) {
-    using Fn = std::int32_t (*)(void*, std::int32_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x58FC0U)));
-    return target(self, p0, p1, p2, p3, p4);
-}
-
-// RVA 0x59030; ?GetFuncDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagFUNCDESC@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_GetFuncDesc(void* self, std::uint32_t p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59030U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x591D0; ?GetIDsOfNames@CDispTypeInfo@@UEAAJPEAPEAGIPEAJ@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_GetIDsOfNames(void* self, void* p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x591D0U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x59340; ?GetInvokeArgs@CDispTypeInfo@@AEAAJPEAUtagMETHODDATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagINVOKEARGS@@PEAI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_GetInvokeArgs(void* self, void* p0, std::uint16_t p1, void* p2, void* p3, void* p4) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint16_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59340U)));
-    return target(self, p0, p1, p2, p3, p4);
-}
-
-// RVA 0x59550; ?GetNames@CDispTypeInfo@@UEAAJJPEAPEAGIPEAI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_GetNames(void* self, std::int32_t p0, void* p1, std::uint32_t p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::int32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59550U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x59640; ?GetRefTypeInfo@CDispTypeInfo@@UEAAJKPEAPEAUITypeInfo@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_GetRefTypeInfo(void* self, std::uint32_t p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59640U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x59690; ?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_GetRefTypeOfImplType(void* self, std::uint32_t p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59690U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x596B0; ?GetTypeAttr@CDispTypeInfo@@UEAAJPEAPEAUtagTYPEATTR@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_GetTypeAttr(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x596B0U)));
-    return target(self, p0);
-}
-
-// RVA 0x59780; ?Invoke@CDispTypeInfo@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_Invoke(void* self, void* p0, std::int32_t p1, std::uint16_t p2, void* p3, void* p4, void* p5, void* p6) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::uint16_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59780U)));
-    return target(self, p0, p1, p2, p3, p4, p5, p6);
-}
-
-// RVA 0x599F4; ?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_PmdataOfDispid(void* self, std::int32_t p0, std::uint16_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::int32_t, std::uint16_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x599F4U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x59A30; ?QueryInterface@CDispTypeInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59A30U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x59A90; ?Release@CDispTypeInfo@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CDispTypeInfo_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59A90U)));
-    return target(self);
-}
-
-// RVA 0x59AC0; ?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z; PDB internal.
-inline void CDispTypeInfo_ReleaseFuncDesc(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59AC0U)));
-    target(self, p0);
-}
-
-// RVA 0x59AF0; ?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z; PDB internal.
-inline void CDispTypeInfo_ReleaseInvokeArgs(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59AF0U)));
-    target(self, p0);
-}
-
-// RVA 0x59B80; ?ReleaseTypeAttr@CDispTypeInfo@@UEAAXPEAUtagTYPEATTR@@@Z; PDB internal.
-inline void CDispTypeInfo_ReleaseTypeAttr(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59B80U)));
-    target(self, p0);
-}
-
-// RVA 0x59B94; ?StrICmp@CDispTypeInfo@@QEAAHPEAGH0H@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispTypeInfo_StrICmp(void* self, void* p0, std::int32_t p1, void* p2, std::int32_t p3) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59B94U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x59C70; ?AddRef@CStdDisp@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStdDisp_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59C70U)));
-    return target(self);
-}
-
-// RVA 0x59C88; ?Create@CStdDisp@@SAJPEAUIUnknown@@PEAXPEAUITypeInfo@@PEAPEAU2@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStdDisp_Create(void* p0, void* p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59C88U)));
-    return target(p0, p1, p2, p3);
-}
-
-// RVA 0x59D70; ?GetIDsOfNames@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStdDisp_GetIDsOfNames(void* self, const void* p0, void* p1, std::uint32_t p2, std::uint32_t p3, void* p4) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59D70U)));
-    return target(self, p0, p1, p2, p3, p4);
-}
-
-// RVA 0x59DC0; ?GetTypeInfo@CStdDisp@@UEAAJIKPEAPEAUITypeInfo@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStdDisp_GetTypeInfo(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59DC0U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x59E00; ?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStdDisp_GetTypeInfoCount(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59E00U)));
-    return target(self, p0);
-}
-
-// RVA 0x59E20; ?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStdDisp_Invoke(void* self, std::int32_t p0, const void* p1, std::uint32_t p2, std::uint16_t p3, void* p4, void* p5, void* p6, void* p7) {
-    using Fn = std::int32_t (*)(void*, std::int32_t, const void*, std::uint32_t, std::uint16_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59E20U)));
-    return target(self, p0, p1, p2, p3, p4, p5, p6, p7);
-}
-
-// RVA 0x59EA0; ?QueryInterface@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStdDisp_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59EA0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x59EC0; ?QueryInterface@CStdDispUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStdDispUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59EC0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x59F40; ?Release@CStdDisp@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStdDisp_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59F40U)));
-    return target(self);
-}
-
-// RVA 0x59F60; ?Release@CStdDispUnkImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStdDispUnkImpl_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59F60U)));
-    return target(self);
-}
-
-// RVA 0x5A08C; ?Create@COleAutomationPSFactory@@SAPEAUIPSFactoryBuffer@@XZ; PDB internal.
-[[nodiscard]] inline void* COleAutomationPSFactory_Create() {
-    using Fn = void* (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A08CU)));
-    return target();
-}
-
-// RVA 0x5A0D0; ?CreateProxy@COleAutomationPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t COleAutomationPSFactory_CreateProxy(void* self, void* p0, const void* p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A0D0U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x5A370; ?CreateStub@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t COleAutomationPSFactory_CreateStub(void* self, const void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A370U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x5A5C0; ?QueryInterface@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t COleAutomationPSFactory_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A5C0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x5A620; ?Release@COleAutomationPSFactory@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t COleAutomationPSFactory_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A620U)));
-    return target(self);
-}
-
-// RVA 0x5B650; ?ActualSize@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAKPEAG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_ActualSize(void* self, void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B650U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x5B7F0; ?AddRef@CRecordInfo@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CRecordInfo_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B7F0U)));
-    return target(self);
-}
-
-// RVA 0x5BD6C; ?CanPack@?$LinearCookieSegManager@$0BN@@@AEAAHAEAK0@Z; PDB internal.
-[[nodiscard]] inline std::int32_t LinearCookieSegManager_29__CanPack(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5BD6CU)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x5BDC4; ?CopyTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAVCRecordInfo@@1H@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_CopyTypeDesc(void* p0, void* p1, void* p2, void* p3, std::int32_t p4) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5BDC4U)));
-    return target(p0, p1, p2, p3, p4);
-}
-
-// RVA 0x5C000; ?CreateInstance@CStubRecordInfoCF@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubRecordInfoCF_CreateInstance(void* self, void* p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C000U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x5C04C; ?DispUDT@@YAHPEAUITypeInfo@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_DispUDT(void* p0) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C04CU)));
     return target(p0);
 }
 
-// RVA 0x5C220; ?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_FieldCopy(void* self, void* p0, void* p1, std::uint32_t p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C220U)));
-    return target(self, p0, p1, p2, p3);
+// RVA 0x55CD8; ?EvaluateFeature@@YAXPEBUreg_FeatureDescriptor@@@Z; PDB internal.
+inline void global_EvaluateFeature(const void* p0) {
+    using Fn = void (*)(const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55CD8U)));
+    target(p0);
 }
 
-// RVA 0x5C4D0; ?Free@CRecordInfo@@UEAAJPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_Free(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C4D0U)));
-    return target(self, p0);
+// RVA 0x55D50; ?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_QueryFeatureOverride(std::uint32_t p0, std::int32_t p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(std::uint32_t, std::int32_t, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55D50U)));
+    return target(p0, p1, p2, p3);
 }
 
-// RVA 0x5C570; ?GetField@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_GetField(void* self, void* p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C570U)));
+// RVA 0x55EDC; ?Safe_Length_Align@@YAXAEAKH@Z; PDB internal.
+inline void global_Safe_Length_Align(void* p0, std::int32_t p1) {
+    using Fn = void (*)(void*, std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55EDCU)));
+    target(p0, p1);
+}
+
+// RVA 0x55F0C; ?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z; PDB internal.
+inline void global_ULongAdd_RpcRaiseIfFailed(std::uint32_t p0, std::uint32_t p1, void* p2) {
+    using Fn = void (*)(std::uint32_t, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55F0CU)));
+    target(p0, p1, p2);
+}
+
+// RVA 0x55F38; ?ULongMult_RpcRaiseIfFailed@@YAXKKPEAK@Z; PDB internal.
+inline void global_ULongMult_RpcRaiseIfFailed(std::uint32_t p0, std::uint32_t p1, void* p2) {
+    using Fn = void (*)(std::uint32_t, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x55F38U)));
+    target(p0, p1, p2);
+}
+
+// RVA 0x57308; ?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_nls_number_to_bstr(std::uint32_t p0, std::uint32_t p1, void* p2, void* p3, std::int32_t p4) {
+    using Fn = std::int32_t (*)(std::uint32_t, std::uint32_t, void*, void*, std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x57308U)));
+    return target(p0, p1, p2, p3, p4);
+}
+
+// RVA 0x590D8; ?AllocInvokeArgs@CDispTypeInfo@@AEAAJIPEAPEAUtagINVOKEARGS@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_AllocInvokeArgs(void* self, std::uint32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x590D8U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x59270; ?GetDocumentation@CDispTypeInfo@@UEAAJJPEAPEAG0PEAK0@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_GetDocumentation(void* self, std::int32_t p0, void* p1, void* p2, void* p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, void*, void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59270U)));
+    return target(self, p0, p1, p2, p3, p4);
+}
+
+// RVA 0x592E0; ?GetFuncDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagFUNCDESC@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_GetFuncDesc(void* self, std::uint32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x592E0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x59480; ?GetIDsOfNames@CDispTypeInfo@@UEAAJPEAPEAGIPEAJ@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_GetIDsOfNames(void* self, void* p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59480U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x5C610; ?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_GetFieldNames(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C610U)));
-    return target(self, p0, p1);
+// RVA 0x595F0; ?GetInvokeArgs@CDispTypeInfo@@AEAAJPEAUtagMETHODDATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagINVOKEARGS@@PEAI@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_GetInvokeArgs(void* self, void* p0, std::uint16_t p1, void* p2, void* p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint16_t, void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x595F0U)));
+    return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x5C720; ?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_GetFieldNoCopy(void* self, void* p0, const void* p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C720U)));
+// RVA 0x59800; ?GetNames@CDispTypeInfo@@UEAAJJPEAPEAGIPEAI@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_GetNames(void* self, std::int32_t p0, void* p1, std::uint32_t p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59800U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5C7D0; ?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z; PDB internal.
+// RVA 0x598F0; ?GetRefTypeInfo@CDispTypeInfo@@UEAAJKPEAPEAUITypeInfo@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_GetRefTypeInfo(void* self, std::uint32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x598F0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x59940; ?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_GetRefTypeOfImplType(void* self, std::uint32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59940U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x59960; ?GetTypeAttr@CDispTypeInfo@@UEAAJPEAPEAUtagTYPEATTR@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_GetTypeAttr(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59960U)));
+    return target(self, p0);
+}
+
+// RVA 0x59A30; ?Invoke@CDispTypeInfo@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_Invoke(void* self, void* p0, std::int32_t p1, std::uint16_t p2, void* p3, void* p4, void* p5, void* p6) {
+    using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::uint16_t, void*, void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59A30U)));
+    return target(self, p0, p1, p2, p3, p4, p5, p6);
+}
+
+// RVA 0x59CA4; ?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_PmdataOfDispid(void* self, std::int32_t p0, std::uint16_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, std::uint16_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59CA4U)));
+    return target(self, p0, p1, p2);
+}
+
+// RVA 0x59CE0; ?QueryInterface@CDispTypeInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59CE0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x59D40; ?Release@CDispTypeInfo@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CDispTypeInfo_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59D40U)));
+    return target(self);
+}
+
+// RVA 0x59D70; ?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z; PDB internal.
+inline void CDispTypeInfo_ReleaseFuncDesc(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59D70U)));
+    target(self, p0);
+}
+
+// RVA 0x59DA0; ?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z; PDB internal.
+inline void CDispTypeInfo_ReleaseInvokeArgs(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59DA0U)));
+    target(self, p0);
+}
+
+// RVA 0x59E30; ?ReleaseTypeAttr@CDispTypeInfo@@UEAAXPEAUtagTYPEATTR@@@Z; PDB internal.
+inline void CDispTypeInfo_ReleaseTypeAttr(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59E30U)));
+    target(self, p0);
+}
+
+// RVA 0x59E44; ?StrICmp@CDispTypeInfo@@QEAAHPEAGH0H@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispTypeInfo_StrICmp(void* self, void* p0, std::int32_t p1, void* p2, std::int32_t p3) {
+    using Fn = std::int32_t (*)(void*, void*, std::int32_t, void*, std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59E44U)));
+    return target(self, p0, p1, p2, p3);
+}
+
+// RVA 0x59F20; ?AddRef@CStdDisp@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStdDisp_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59F20U)));
+    return target(self);
+}
+
+// RVA 0x59F38; ?Create@CStdDisp@@SAJPEAUIUnknown@@PEAXPEAUITypeInfo@@PEAPEAU2@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStdDisp_Create(void* p0, void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x59F38U)));
+    return target(p0, p1, p2, p3);
+}
+
+// RVA 0x5A020; ?GetIDsOfNames@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStdDisp_GetIDsOfNames(void* self, const void* p0, void* p1, std::uint32_t p2, std::uint32_t p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A020U)));
+    return target(self, p0, p1, p2, p3, p4);
+}
+
+// RVA 0x5A070; ?GetTypeInfo@CStdDisp@@UEAAJIKPEAPEAUITypeInfo@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStdDisp_GetTypeInfo(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A070U)));
+    return target(self, p0, p1, p2);
+}
+
+// RVA 0x5A0B0; ?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStdDisp_GetTypeInfoCount(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A0B0U)));
+    return target(self, p0);
+}
+
+// RVA 0x5A0D0; ?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStdDisp_Invoke(void* self, std::int32_t p0, const void* p1, std::uint32_t p2, std::uint16_t p3, void* p4, void* p5, void* p6, void* p7) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, const void*, std::uint32_t, std::uint16_t, void*, void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A0D0U)));
+    return target(self, p0, p1, p2, p3, p4, p5, p6, p7);
+}
+
+// RVA 0x5A150; ?QueryInterface@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStdDisp_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A150U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x5A170; ?QueryInterface@CStdDispUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStdDispUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A170U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x5A1F0; ?Release@CStdDisp@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStdDisp_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A1F0U)));
+    return target(self);
+}
+
+// RVA 0x5A210; ?Release@CStdDispUnkImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStdDispUnkImpl_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A210U)));
+    return target(self);
+}
+
+// RVA 0x5A33C; ?Create@COleAutomationPSFactory@@SAPEAUIPSFactoryBuffer@@XZ; PDB internal.
+[[nodiscard]] inline void* COleAutomationPSFactory_Create() {
+    using Fn = void* (*)();
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A33CU)));
+    return target();
+}
+
+// RVA 0x5A380; ?CreateProxy@COleAutomationPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t COleAutomationPSFactory_CreateProxy(void* self, void* p0, const void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A380U)));
+    return target(self, p0, p1, p2, p3);
+}
+
+// RVA 0x5A620; ?CreateStub@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t COleAutomationPSFactory_CreateStub(void* self, const void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A620U)));
+    return target(self, p0, p1, p2);
+}
+
+// RVA 0x5A870; ?QueryInterface@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t COleAutomationPSFactory_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A870U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x5A8D0; ?Release@COleAutomationPSFactory@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t COleAutomationPSFactory_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5A8D0U)));
+    return target(self);
+}
+
+// RVA 0x5B900; ?ActualSize@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAKPEAG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_ActualSize(void* self, void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5B900U)));
+    return target(self, p0, p1, p2);
+}
+
+// RVA 0x5BAA0; ?AddRef@CRecordInfo@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CRecordInfo_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5BAA0U)));
+    return target(self);
+}
+
+// RVA 0x5C01C; ?CanPack@?$LinearCookieSegManager@$0BN@@@AEAAHAEAK0@Z; PDB internal.
+[[nodiscard]] inline std::int32_t LinearCookieSegManager_29__CanPack(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C01CU)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x5C074; ?CopyTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAVCRecordInfo@@1H@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_CopyTypeDesc(void* p0, void* p1, void* p2, void* p3, std::int32_t p4) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*, std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C074U)));
+    return target(p0, p1, p2, p3, p4);
+}
+
+// RVA 0x5C2B0; ?CreateInstance@CStubRecordInfoCF@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubRecordInfoCF_CreateInstance(void* self, void* p0, const void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C2B0U)));
+    return target(self, p0, p1, p2);
+}
+
+// RVA 0x5C2FC; ?DispUDT@@YAHPEAUITypeInfo@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_DispUDT(void* p0) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C2FCU)));
+    return target(p0);
+}
+
+// RVA 0x5C4D0; ?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_FieldCopy(void* self, void* p0, void* p1, std::uint32_t p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C4D0U)));
+    return target(self, p0, p1, p2, p3);
+}
+
+// RVA 0x5C780; ?Free@CRecordInfo@@UEAAJPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_Free(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C780U)));
+    return target(self, p0);
+}
+
+// RVA 0x5C820; ?GetField@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_GetField(void* self, void* p0, const void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C820U)));
+    return target(self, p0, p1, p2);
+}
+
+// RVA 0x5C8C0; ?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_GetFieldNames(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C8C0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x5C9D0; ?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_GetFieldNoCopy(void* self, void* p0, const void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C9D0U)));
+    return target(self, p0, p1, p2, p3);
+}
+
+// RVA 0x5CA80; ?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_GetGuid(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C7D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CA80U)));
     return target(self, p0);
 }
 
-// RVA 0x5C810; ?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z; PDB internal.
+// RVA 0x5CAC0; ?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_GetHRefOfRecordInfo(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C810U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CAC0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x5C880; ?GetName@CRecordInfo@@UEAAJPEAPEAG@Z; PDB internal.
+// RVA 0x5CB30; ?GetName@CRecordInfo@@UEAAJPEAPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_GetName(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C880U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CB30U)));
     return target(self, p0);
 }
 
-// RVA 0x5C8D0; ?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z; PDB internal.
+// RVA 0x5CB80; ?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_GetRefRecordInfo(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C8D0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x5C94C; ?GetRpcTypeMarshal@@YAJPEAUITypeInfo@@PEAPEAUITypeMarshal@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_GetRpcTypeMarshal(void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C94CU)));
-    return target(p0, p1);
-}
-
-// RVA 0x5C9E0; ?GetSize@CRecordInfo@@UEAAJPEAK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_GetSize(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5C9E0U)));
-    return target(self, p0);
-}
-
-// RVA 0x5CA00; ?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_GetTypeInfo(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CA00U)));
-    return target(self, p0);
-}
-
-// RVA 0x5CA40; ?GrowByChunk@?$LinearCookieSegManager@$0BN@@@AEAAHXZ; PDB internal.
-[[nodiscard]] inline std::int32_t LinearCookieSegManager_29__GrowByChunk(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CA40U)));
-    return target(self);
-}
-
-// RVA 0x5CB08; ?GrowByOne@?$LinearCookieSegManager@$0BN@@@AEAAHXZ; PDB internal.
-[[nodiscard]] inline std::int32_t LinearCookieSegManager_29__GrowByOne(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CB08U)));
-    return target(self);
-}
-
-// RVA 0x5CB80; ?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_IndexOfField(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CB80U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x5CE6C; ?IsEnum@@YAHPEAUITypeInfo@@K@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_IsEnum(void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CE6CU)));
+// RVA 0x5CBFC; ?GetRpcTypeMarshal@@YAJPEAUITypeInfo@@PEAPEAUITypeMarshal@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_GetRpcTypeMarshal(void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CBFCU)));
     return target(p0, p1);
 }
 
-// RVA 0x5CEF0; ?IsMatchingType@CRecordInfo@@UEAAHPEAUIRecordInfo@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CRecordInfo_IsMatchingType(void* self, void* p0) {
+// RVA 0x5CC90; ?GetSize@CRecordInfo@@UEAAJPEAK@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_GetSize(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CEF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CC90U)));
     return target(self, p0);
 }
 
-// RVA 0x5CF54; ?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z; PDB internal.
+// RVA 0x5CCB0; ?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_GetTypeInfo(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CCB0U)));
+    return target(self, p0);
+}
+
+// RVA 0x5CCF0; ?GrowByChunk@?$LinearCookieSegManager@$0BN@@@AEAAHXZ; PDB internal.
+[[nodiscard]] inline std::int32_t LinearCookieSegManager_29__GrowByChunk(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CCF0U)));
+    return target(self);
+}
+
+// RVA 0x5CDB8; ?GrowByOne@?$LinearCookieSegManager@$0BN@@@AEAAHXZ; PDB internal.
+[[nodiscard]] inline std::int32_t LinearCookieSegManager_29__GrowByOne(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CDB8U)));
+    return target(self);
+}
+
+// RVA 0x5CE30; ?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_IndexOfField(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CE30U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x5D11C; ?IsEnum@@YAHPEAUITypeInfo@@K@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_IsEnum(void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D11CU)));
+    return target(p0, p1);
+}
+
+// RVA 0x5D1A0; ?IsMatchingType@CRecordInfo@@UEAAHPEAUIRecordInfo@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CRecordInfo_IsMatchingType(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D1A0U)));
+    return target(self, p0);
+}
+
+// RVA 0x5D204; ?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_IsTrusted(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CF54U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D204U)));
     return target(p0);
 }
 
-// RVA 0x5CFD8; ?Lookup@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x5D288; ?Lookup@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* HashTable_Lookup(void* self, const void* p0) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5CFD8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D288U)));
     return target(self, p0);
 }
 
-// RVA 0x5D0C0; ?MakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x5D370; ?MakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_MakeVar(void* self, void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D0C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D370U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5D750; ?MakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAPEAUtagSAFEARRAY@@PEAXKPEAUtagVARIANT@@PEAPEAX@Z; PDB internal.
+// RVA 0x5DA00; ?MakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAPEAUtagSAFEARRAY@@PEAXKPEAUtagVARIANT@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_MakeVarNoCopy(void* self, void* p0, void* p1, void* p2, std::uint32_t p3, void* p4, void* p5) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5D750U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DA00U)));
     return target(self, p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x5DB90; ?Marshal@CRecordInfo@@UEAAJPEAXK0KPEAEPEAK@Z; PDB internal.
+// RVA 0x5DE40; ?Marshal@CRecordInfo@@UEAAJPEAXK0KPEAEPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_Marshal(void* self, void* p0, std::uint32_t p1, void* p2, std::uint32_t p3, void* p4, void* p5) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DB90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DE40U)));
     return target(self, p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x5DC60; ?MarshalInterface@CRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z; PDB internal.
+// RVA 0x5DF10; ?MarshalInterface@CRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_MarshalInterface(void* self, void* p0, const void* p1, void* p2, std::uint32_t p3, void* p4, std::uint32_t p5) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DC60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DF10U)));
     return target(self, p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x5DD80; ?PutField@CRecordInfo@@UEAAJKPEAXPEBGPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x5E030; ?PutField@CRecordInfo@@UEAAJKPEAXPEBGPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_PutField(void* self, std::uint32_t p0, void* p1, const void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DD80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E030U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5DE30; ?PutFieldNoCopy@CRecordInfo@@UEAAJKPEAXPEBGPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x5E0E0; ?PutFieldNoCopy@CRecordInfo@@UEAAJKPEAXPEBGPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_PutFieldNoCopy(void* self, std::uint32_t p0, void* p1, const void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DE30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E0E0U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5DEE0; ?QueryInterface@CRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x5E190; ?QueryInterface@CRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DEE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E190U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x5DFC0; ?QueryInterface@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x5E270; ?QueryInterface@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubRecordInfo_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5DFC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E270U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x5E010; ?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z; PDB internal.
+// RVA 0x5E2C0; ?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_RecordCopy(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E010U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E2C0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x5E140; ?RecordCreate@CRecordInfo@@UEAAPEAXXZ; PDB internal.
+// RVA 0x5E3F0; ?RecordCreate@CRecordInfo@@UEAAPEAXXZ; PDB internal.
 [[nodiscard]] inline void* CRecordInfo_RecordCreate(void* self) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E140U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E3F0U)));
     return target(self);
 }
 
-// RVA 0x5E180; ?RecordCreateCopy@CRecordInfo@@UEAAJPEAXPEAPEAX@Z; PDB internal.
+// RVA 0x5E430; ?RecordCreateCopy@CRecordInfo@@UEAAJPEAXPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_RecordCreateCopy(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E180U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E430U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x5E2C0; ?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z; PDB internal.
+// RVA 0x5E570; ?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_RecordDestroy(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E2C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E570U)));
     return target(self, p0);
 }
 
-// RVA 0x5E300; ?RecordInit@CRecordInfo@@UEAAJPEAX@Z; PDB internal.
+// RVA 0x5E5B0; ?RecordInit@CRecordInfo@@UEAAJPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_RecordInit(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E300U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E5B0U)));
     return target(self, p0);
 }
 
-// RVA 0x5E330; ?Release@CRecordInfo@@UEAAKXZ; PDB internal.
+// RVA 0x5E5E0; ?Release@CRecordInfo@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CRecordInfo_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E330U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E5E0U)));
     return target(self);
 }
 
-// RVA 0x5E4F0; ?ReleaseTdesc@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@@Z; PDB internal.
+// RVA 0x5E7A0; ?ReleaseTdesc@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_ReleaseTdesc(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E4F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E7A0U)));
     return target(self, p0);
 }
 
-// RVA 0x5E590; ?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x5E840; ?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* HashTable_Remove(void* self, const void* p0) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E590U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E840U)));
     return target(self, p0);
 }
 
-// RVA 0x5E644; ?RemoveInd@@YAXPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x5E8F4; ?RemoveInd@@YAXPEAUtagVARIANT@@@Z; PDB internal.
 inline void global_RemoveInd(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E644U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E8F4U)));
     target(p0);
 }
 
-// RVA 0x5E750; ?Size@CRecordInfo@@UEAAJPEAXK0PEAK@Z; PDB internal.
+// RVA 0x5EA00; ?Size@CRecordInfo@@UEAAJPEAXK0PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_Size(void* self, void* p0, std::uint32_t p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E750U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EA00U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5E810; ?TakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x5EAC0; ?TakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_TakeVar(void* self, void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5E810U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EAC0U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5EE80; ?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x5F130; ?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_TakeVarNoCopy(void* self, void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5EE80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F130U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5F2B0; ?TakeVarNoCopyRef@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x5F560; ?TakeVarNoCopyRef@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_TakeVarNoCopyRef(void* self, void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F2B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F560U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5F310; ?TakeVarRef@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x5F5C0; ?TakeVarRef@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_TakeVarRef(void* self, void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F310U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F5C0U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x5F560; ?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z; PDB internal.
+// RVA 0x5F810; ?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CRecordInfo_Unmarshal(void* self, void* p0, std::uint32_t p1, std::uint32_t p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F560U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F810U)));
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x5F630; ?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x5F8E0; ?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubRecordInfo_UnmarshalInterface(void* self, void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F630U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F8E0U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x5F814; ?VtTdescToVar@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z; PDB internal.
+// RVA 0x5FAC4; ?VtTdescToVar@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_VtTdescToVar(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5F814U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x5FAC4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x60B74; ?_SafeArrayFreeData@@YAXPEAX@Z; PDB internal.
+// RVA 0x60E24; ?_SafeArrayFreeData@@YAXPEAX@Z; PDB internal.
 inline void global__SafeArrayFreeData(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60B74U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60E24U)));
     target(p0);
 }
 
-// RVA 0x60BAC; ?_SafeArrayReleaseData@@YAXPEAX_NK@Z; PDB internal.
+// RVA 0x60E5C; ?_SafeArrayReleaseData@@YAXPEAX_NK@Z; PDB internal.
 inline void global__SafeArrayReleaseData(void* p0, bool p1, std::uint32_t p2) {
     using Fn = void (*)(void*, bool, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60BACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60E5CU)));
     target(p0, p1, p2);
 }
 
-// RVA 0x60C00; ?_SafeArrayReleaseDescriptor@@YAXPEAUtagSAFEARRAY@@_NK@Z; PDB internal.
+// RVA 0x60EB0; ?_SafeArrayReleaseDescriptor@@YAXPEAUtagSAFEARRAY@@_NK@Z; PDB internal.
 inline void global__SafeArrayReleaseDescriptor(void* p0, bool p1, std::uint32_t p2) {
     using Fn = void (*)(void*, bool, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60C00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60EB0U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x60F8C; ?SysFreeStringImpl@@YAXPEAG@Z; PDB internal.
+// RVA 0x6123C; ?SysFreeStringImpl@@YAXPEAG@Z; PDB internal.
 inline void global_SysFreeStringImpl(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x60F8CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6123CU)));
     target(p0);
 }
 
-// RVA 0x62490; ?DuplicateString@@YAPEAGPEAG@Z; PDB internal.
+// RVA 0x62740; ?DuplicateString@@YAPEAGPEAG@Z; PDB internal.
 [[nodiscard]] inline void* global_DuplicateString(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62490U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62740U)));
     return target(p0);
 }
 
-// RVA 0x62634; ?GetUserInfo@@YAXPEAPEAD@Z; PDB internal.
+// RVA 0x628E4; ?GetUserInfo@@YAXPEAPEAD@Z; PDB internal.
 inline void global_GetUserInfo(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62634U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x628E4U)));
     target(p0);
 }
 
-// RVA 0x62764; ?IntAdd@@YAJHHPEAH@Z; PDB internal.
+// RVA 0x62A14; ?IntAdd@@YAJHHPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IntAdd(std::int32_t p0, std::int32_t p1, void* p2) {
     using Fn = std::int32_t (*)(std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62764U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62A14U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x62798; ?IntOfString@@YAJKPEAGPEAH1@Z; PDB internal.
+// RVA 0x62A48; ?IntOfString@@YAJKPEAGPEAH1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IntOfString(std::uint32_t p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(std::uint32_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62798U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x62A48U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x632EC; ?IsIntOverflow@@YAHHH@Z; PDB internal.
+// RVA 0x6359C; ?IsIntOverflow@@YAHHH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsIntOverflow(std::int32_t p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x632ECU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6359CU)));
     return target(p0, p1);
 }
 
-// RVA 0x63314; ?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z; PDB internal.
+// RVA 0x635C4; ?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_IsPrefix(const void* p0, std::uint32_t p1, const void* p2, const void* p3) {
     using Fn = std::uint32_t (*)(const void*, std::uint32_t, const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63314U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x635C4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x636AC; ?IsSameUser@@YAHPEAD0@Z; PDB internal.
+// RVA 0x6395C; ?IsSameUser@@YAHPEAD0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsSameUser(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x636ACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6395CU)));
     return target(p0, p1);
 }
 
-// RVA 0x63A94; ?ParseEraInformation@@YAPEAGPEAGG@Z; PDB internal.
+// RVA 0x63D44; ?ParseEraInformation@@YAPEAGPEAGG@Z; PDB internal.
 [[nodiscard]] inline void* global_ParseEraInformation(void* p0, std::uint16_t p1) {
     using Fn = void* (*)(void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63A94U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63D44U)));
     return target(p0, p1);
 }
 
-// RVA 0x63AEC; ?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z; PDB internal.
+// RVA 0x63D9C; ?ResizeExtraPool@@YAJPEAUtagDATEINFO@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ResizeExtraPool(void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63AECU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x63D9CU)));
     return target(p0, p1);
 }
 
-// RVA 0x656B4; ?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z; PDB internal.
+// RVA 0x65964; ?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_FormatVarToNum(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x656B4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65964U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x658A0; ?GetMediumDateFormat@@YAXAEAPEAEK@Z; PDB internal.
+// RVA 0x65B50; ?GetMediumDateFormat@@YAXAEAPEAEK@Z; PDB internal.
 inline void global_GetMediumDateFormat(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x658A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65B50U)));
     target(p0, p1);
 }
 
-// RVA 0x65980; ?GetNlsFormat@@YAXKAEAPEAEK@Z; PDB internal.
+// RVA 0x65C30; ?GetNlsFormat@@YAXKAEAPEAEK@Z; PDB internal.
 inline void global_GetNlsFormat(std::uint32_t p0, void* p1, std::uint32_t p2) {
     using Fn = void (*)(std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65980U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65C30U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x65BE8; ?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z; PDB internal.
+// RVA 0x65E98; ?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_TokenizeNumericFormat(void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, std::int32_t p5, std::int32_t p6, std::uint32_t p7) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65BE8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65E98U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7);
 }
 
-// RVA 0x66AA0; ?IsValidDate@@YAJN@Z; PDB internal.
+// RVA 0x66D50; ?IsValidDate@@YAJN@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsValidDate(double p0) {
     using Fn = std::int32_t (*)(double);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66AA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x66D50U)));
     return target(p0);
 }
 
-// RVA 0x67068; ?CacheFuncDescs@CProxUniv@@QEAAJPEAUITypeInfo@@@Z; PDB internal.
+// RVA 0x67318; ?CacheFuncDescs@CProxUniv@@QEAAJPEAUITypeInfo@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CProxUniv_CacheFuncDescs(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67068U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67318U)));
     return target(self, p0);
 }
 
-// RVA 0x671EC; ?CanWeRemoteIt@@YAJPEAUITypeInfo@@PEAPEAU1@PEAGPEAH@Z; PDB internal.
+// RVA 0x6749C; ?CanWeRemoteIt@@YAJPEAUITypeInfo@@PEAPEAU1@PEAGPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_CanWeRemoteIt(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x671ECU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6749CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x67380; ?Connect@CPriv@CProxUniv@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
+// RVA 0x67630; ?Connect@CPriv@CProxUniv@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPriv_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67380U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67630U)));
     return target(self, p0);
 }
 
-// RVA 0x673E0; ?Connect@CStubUniv@@UEAAJPEAUIUnknown@@@Z; PDB internal.
+// RVA 0x67690; ?Connect@CStubUniv@@UEAAJPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubUniv_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x673E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67690U)));
     return target(self, p0);
 }
 
-// RVA 0x67440; ?CountRefs@CStubUniv@@UEAAKXZ; PDB internal.
+// RVA 0x676F0; ?CountRefs@CStubUniv@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CStubUniv_CountRefs(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67440U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x676F0U)));
     return target(self);
 }
 
-// RVA 0x6745C; ?Create@CProxUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAU2@@Z; PDB internal.
+// RVA 0x6770C; ?Create@CProxUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAU2@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CProxUniv_Create(void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6745CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6770CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x67640; ?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
+// RVA 0x678F0; ?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubUniv_Create(void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67640U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x678F0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x67720; ?Disconnect@CPriv@CProxUniv@@UEAAXXZ; PDB internal.
+// RVA 0x679D0; ?Disconnect@CPriv@CProxUniv@@UEAAXXZ; PDB internal.
 inline void CPriv_Disconnect(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67720U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x679D0U)));
     target(self);
 }
 
-// RVA 0x67760; ?Disconnect@CStubUniv@@UEAAXXZ; PDB internal.
+// RVA 0x67A10; ?Disconnect@CStubUniv@@UEAAXXZ; PDB internal.
 inline void CStubUniv_Disconnect(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67760U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67A10U)));
     target(self);
 }
 
-// RVA 0x677AC; ?DispatchMethod@CStubUniv@@QEAAJH@Z; PDB internal.
+// RVA 0x67A5C; ?DispatchMethod@CStubUniv@@QEAAJH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubUniv_DispatchMethod(void* self, std::int32_t p0) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x677ACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67A5CU)));
     return target(self, p0);
 }
 
-// RVA 0x67C14; ?GetVtableSize@CVtableSizeCache@@SAJAEBU_GUID@@PEAK@Z; PDB internal.
+// RVA 0x67EC4; ?GetVtableSize@CVtableSizeCache@@SAJAEBU_GUID@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CVtableSizeCache_GetVtableSize(const void* p0, void* p1) {
     using Fn = std::int32_t (*)(const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67C14U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67EC4U)));
     return target(p0, p1);
 }
 
-// RVA 0x67DF0; ?Invoke@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
+// RVA 0x680A0; ?Invoke@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubUniv_Invoke(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67DF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x680A0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x67F50; ?IsIIDSupported@CStubUniv@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x68200; ?IsIIDSupported@CStubUniv@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* CStubUniv_IsIIDSupported(void* self, const void* p0) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67F50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68200U)));
     return target(self, p0);
 }
 
-// RVA 0x67F7C; ?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z; PDB internal.
+// RVA 0x6822C; ?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z; PDB internal.
 [[nodiscard]] inline void* CVtableSizeCache_Lookup(const void* p0, void* p1) {
     using Fn = void* (*)(const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x67F7CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6822CU)));
     return target(p0, p1);
 }
 
-// RVA 0x68008; ?PSInit@CProxUniv@@QEAAJXZ; PDB internal.
+// RVA 0x682B8; ?PSInit@CProxUniv@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CProxUniv_PSInit(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68008U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x682B8U)));
     return target(self);
 }
 
-// RVA 0x68174; ?PSInit@CStubUniv@@QEAAJXZ; PDB internal.
+// RVA 0x68424; ?PSInit@CStubUniv@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubUniv_PSInit(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68174U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68424U)));
     return target(self);
 }
 
-// RVA 0x68280; ?QueryInterface@CPriv@CProxUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x68530; ?QueryInterface@CPriv@CProxUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPriv_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68280U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68530U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x68340; ?QueryInterface@CStubUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x685F0; ?QueryInterface@CStubUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubUniv_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68340U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x685F0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x683D0; ?Release@CPriv@CProxUniv@@UEAAKXZ; PDB internal.
+// RVA 0x68680; ?Release@CPriv@CProxUniv@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPriv_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x683D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68680U)));
     return target(self);
 }
 
-// RVA 0x68400; ?Release@CStubUniv@@UEAAKXZ; PDB internal.
+// RVA 0x686B0; ?Release@CStubUniv@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CStubUniv_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68400U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x686B0U)));
     return target(self);
 }
 
-// RVA 0x68460; ?ReleaseMarshalBuffer@CPriv@CProxUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z; PDB internal.
+// RVA 0x68710; ?ReleaseMarshalBuffer@CPriv@CProxUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPriv_ReleaseMarshalBuffer(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68460U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68710U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x68470; ?ReleaseMarshalBuffer@CProxUniv@@QEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z; PDB internal.
+// RVA 0x68720; ?ReleaseMarshalBuffer@CProxUniv@@QEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CProxUniv_ReleaseMarshalBuffer(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68470U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68720U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x685C0; ?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z; PDB internal.
+// RVA 0x68870; ?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubUniv_ReleaseMarshalBuffer(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x685C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68870U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x68820; ?TryInvokeCall@@YAJPEAVCProxUniv@@PEAUIStream@@J@Z; PDB internal.
+// RVA 0x68AD0; ?TryInvokeCall@@YAJPEAVCProxUniv@@PEAUIStream@@J@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_TryInvokeCall(void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68820U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68AD0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x68874; ?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z; PDB internal.
+// RVA 0x68B24; ?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_VarVtOfIface(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68874U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68B24U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x688B4; ?VarVtOfTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z; PDB internal.
+// RVA 0x68B64; ?VarVtOfTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_VarVtOfTypeDesc(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x688B4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68B64U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x68A8C; ?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z; PDB internal.
+// RVA 0x68D3C; ?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_VarVtOfUDT(void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68A8CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x68D3CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x69288; ?BRECORD_ValidateBuffer@@YAXPEAKPEAEIH@Z; PDB internal.
+// RVA 0x69538; ?BRECORD_ValidateBuffer@@YAXPEAKPEAEIH@Z; PDB internal.
 inline void global_BRECORD_ValidateBuffer(void* p0, void* p1, std::uint32_t p2, std::int32_t p3) {
     using Fn = void (*)(void*, void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69288U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69538U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x69460; ?SafeArray_RetrieveRecordSize@@YAIPEAKAEAVSafeBuffer@@H@Z; PDB internal.
+// RVA 0x69710; ?SafeArray_RetrieveRecordSize@@YAIPEAKAEAVSafeBuffer@@H@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_SafeArray_RetrieveRecordSize(void* p0, void* p1, std::int32_t p2) {
     using Fn = std::uint32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69460U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69710U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x69640; ?AddRef@CPDDispImpl@@UEAAKXZ; PDB internal.
+// RVA 0x698F0; ?AddRef@CPDDispImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPDDispImpl_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69640U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x698F0U)));
     return target(self);
 }
 
-// RVA 0x69660; ?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
+// RVA 0x69910; ?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPDProxImpl_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69660U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69910U)));
     return target(self, p0);
 }
 
-// RVA 0x696B4; ?Create@CProxDisp@@SAPEAUIUnknown@@PEAU2@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x69964; ?Create@CProxDisp@@SAPEAUIUnknown@@PEAU2@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* CProxDisp_Create(void* p0, const void* p1) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x696B4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69964U)));
     return target(p0, p1);
 }
 
-// RVA 0x69740; ?Disconnect@CPDProxImpl@@UEAAXXZ; PDB internal.
+// RVA 0x699F0; ?Disconnect@CPDProxImpl@@UEAAXXZ; PDB internal.
 inline void CPDProxImpl_Disconnect(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69740U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x699F0U)));
     target(self);
 }
 
-// RVA 0x69780; ?GetIDsOfNames@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z; PDB internal.
+// RVA 0x69A30; ?GetIDsOfNames@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPDDispImpl_GetIDsOfNames(void* self, const void* p0, void* p1, std::uint32_t p2, std::uint32_t p3, void* p4) {
     using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69780U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69A30U)));
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x697C0; ?GetTypeInfo@CPDDispImpl@@UEAAJIKPEAPEAUITypeInfo@@@Z; PDB internal.
+// RVA 0x69A70; ?GetTypeInfo@CPDDispImpl@@UEAAJIKPEAPEAUITypeInfo@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPDDispImpl_GetTypeInfo(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x697C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69A70U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x697F0; ?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z; PDB internal.
+// RVA 0x69AA0; ?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPDDispImpl_GetTypeInfoCount(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x697F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69AA0U)));
     return target(self, p0);
 }
 
-// RVA 0x69810; ?Invoke@CPDDispImpl@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
+// RVA 0x69AC0; ?Invoke@CPDDispImpl@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPDDispImpl_Invoke(void* self, std::int32_t p0, const void* p1, std::uint32_t p2, std::uint16_t p3, void* p4, void* p5, void* p6, void* p7) {
     using Fn = std::int32_t (*)(void*, std::int32_t, const void*, std::uint32_t, std::uint16_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69810U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69AC0U)));
     return target(self, p0, p1, p2, p3, p4, p5, p6, p7);
 }
 
-// RVA 0x6A380; ?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6A630; ?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPDDispImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A380U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A630U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6A3A0; ?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6A650; ?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPDProxImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A3A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A650U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6A3B0; ?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6A660; ?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPDUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A3B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A660U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6A480; ?Release@CPDDispImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6A730; ?Release@CPDDispImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPDDispImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A480U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A730U)));
     return target(self);
 }
 
-// RVA 0x6A4A0; ?Release@CPDProxImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6A750; ?Release@CPDProxImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPDProxImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A4A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A750U)));
     return target(self);
 }
 
-// RVA 0x6A4B0; ?Release@CPDUnkImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6A760; ?Release@CPDUnkImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPDUnkImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A4B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A760U)));
     return target(self);
 }
 
-// RVA 0x6A4F0; ?SysKind@CPDDispImpl@@UEAAJXZ; PDB internal.
+// RVA 0x6A7A0; ?SysKind@CPDDispImpl@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CPDDispImpl_SysKind(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A4F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A7A0U)));
     return target(self);
 }
 
-// RVA 0x6A610; ?Clone@CPEVEnumVARIANTImpl@@UEAAJPEAPEAUIEnumVARIANT@@@Z; PDB internal.
+// RVA 0x6A8C0; ?AddRef@CPEVEnumVARIANTImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPEVEnumVARIANTImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A8C0U)));
+    return target(self);
+}
+
+// RVA 0x6A8C0; ?AddRef@CPSupErrSupImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPSupErrSupImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A8C0U)));
+    return target(self);
+}
+
+// RVA 0x6A8C0; ?AddRef@CPTITypeInfoImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTITypeInfoImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A8C0U)));
+    return target(self);
+}
+
+// RVA 0x6A8E0; ?Clone@CPEVEnumVARIANTImpl@@UEAAJPEAPEAUIEnumVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPEVEnumVARIANTImpl_Clone(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A610U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A8E0U)));
     return target(self, p0);
 }
 
-// RVA 0x6A70C; ?Create@CProxEnumVARIANT@@SAPEAUIUnknown@@PEAU2@@Z; PDB internal.
+// RVA 0x6A9DC; ?Create@CProxEnumVARIANT@@SAPEAUIUnknown@@PEAU2@@Z; PDB internal.
 [[nodiscard]] inline void* CProxEnumVARIANT_Create(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A70CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A9DCU)));
     return target(p0);
 }
 
-// RVA 0x6A780; ?Next@CPEVEnumVARIANTImpl@@UEAAJKPEAUtagVARIANT@@PEAK@Z; PDB internal.
+// RVA 0x6AA50; ?Next@CPEVEnumVARIANTImpl@@UEAAJKPEAUtagVARIANT@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPEVEnumVARIANTImpl_Next(void* self, std::uint32_t p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A780U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AA50U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x6A990; ?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6AC60; ?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPEVProxImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A990U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AC60U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6A9A0; ?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6AC70; ?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPEVUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A9A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AC70U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6AA50; ?Release@CPEVEnumVARIANTImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPEVEnumVARIANTImpl_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AA50U)));
-    return target(self);
-}
-
-// RVA 0x6AA50; ?Release@CPSupErrSupImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPSupErrSupImpl_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AA50U)));
-    return target(self);
-}
-
-// RVA 0x6AA50; ?Release@CPTITypeInfoImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTITypeInfoImpl_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AA50U)));
-    return target(self);
-}
-
-// RVA 0x6AA70; ?Release@CPEVProxImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6AD20; ?Release@CPEVProxImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPEVProxImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AA70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AD20U)));
     return target(self);
 }
 
-// RVA 0x6AA80; ?Release@CPEVUnkImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6AD30; ?Release@CPEVUnkImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPEVUnkImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AA80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AD30U)));
     return target(self);
 }
 
-// RVA 0x6AAF0; ?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ; PDB internal.
+// RVA 0x6ADA0; ?Reset@CPEVEnumVARIANTImpl@@UEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CPEVEnumVARIANTImpl_Reset(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AAF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6ADA0U)));
     return target(self);
 }
 
-// RVA 0x6ABC0; ?Skip@CPEVEnumVARIANTImpl@@UEAAJK@Z; PDB internal.
+// RVA 0x6AE70; ?Skip@CPEVEnumVARIANTImpl@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPEVEnumVARIANTImpl_Skip(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6ABC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AE70U)));
     return target(self, p0);
 }
 
-// RVA 0x6ACB4; ?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z; PDB internal.
+// RVA 0x6AF70; ?Connect@CPEVProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CPEVProxImpl_Connect(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AF70U)));
+    return target(self, p0);
+}
+
+// RVA 0x6AF70; ?Connect@CPSupErrProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CPSupErrProxImpl_Connect(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AF70U)));
+    return target(self, p0);
+}
+
+// RVA 0x6AF70; ?Connect@CPTIProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CPTIProxImpl_Connect(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AF70U)));
+    return target(self, p0);
+}
+
+// RVA 0x6AFB8; ?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z; PDB internal.
 [[nodiscard]] inline void* CProxTypeInfo_Create(void* p0, std::int32_t p1) {
     using Fn = void* (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6ACB4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AFB8U)));
     return target(p0, p1);
 }
 
-// RVA 0x6AD40; ?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6B040; ?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_CreateInstance(void* self, void* p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AD40U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B040U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x6AE90; ?Disconnect@CPEVProxImpl@@UEAAXXZ; PDB internal.
+// RVA 0x6B190; ?Disconnect@CPEVProxImpl@@UEAAXXZ; PDB internal.
 inline void CPEVProxImpl_Disconnect(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AE90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B190U)));
     target(self);
 }
 
-// RVA 0x6AE90; ?Disconnect@CPSupErrProxImpl@@UEAAXXZ; PDB internal.
+// RVA 0x6B190; ?Disconnect@CPSupErrProxImpl@@UEAAXXZ; PDB internal.
 inline void CPSupErrProxImpl_Disconnect(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AE90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B190U)));
     target(self);
 }
 
-// RVA 0x6AE90; ?Disconnect@CPTIProxImpl@@UEAAXXZ; PDB internal.
+// RVA 0x6B190; ?Disconnect@CPTIProxImpl@@UEAAXXZ; PDB internal.
 inline void CPTIProxImpl_Disconnect(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AE90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B190U)));
     target(self);
 }
 
-// RVA 0x6AEC8; ?DoReleaseDanglingParamDesc@@YAXPEAUtagPARAMDESC@@@Z; PDB internal.
+// RVA 0x6B1C8; ?DoReleaseDanglingParamDesc@@YAXPEAUtagPARAMDESC@@@Z; PDB internal.
 inline void global_DoReleaseDanglingParamDesc(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AEC8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B1C8U)));
     target(p0);
 }
 
-// RVA 0x6AF00; ?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z; PDB internal.
+// RVA 0x6B200; ?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z; PDB internal.
 inline void global_DoReleaseDanglingTypeDesc(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AF00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B200U)));
     target(p0);
 }
 
-// RVA 0x6AF90; ?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z; PDB internal.
+// RVA 0x6B290; ?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z; PDB internal.
 inline void global_DoReleaseFuncDesc(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AF90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B290U)));
     target(p0);
 }
 
-// RVA 0x6B024; ?DoReleaseTypeAttr@@YAXPEAUtagTYPEATTR@@@Z; PDB internal.
+// RVA 0x6B324; ?DoReleaseTypeAttr@@YAXPEAUtagTYPEATTR@@@Z; PDB internal.
 inline void global_DoReleaseTypeAttr(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B024U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B324U)));
     target(p0);
 }
 
-// RVA 0x6B05C; ?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z; PDB internal.
+// RVA 0x6B35C; ?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z; PDB internal.
 inline void global_DoReleaseVarDesc(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B05CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B35CU)));
     target(p0);
 }
 
-// RVA 0x6B240; ?GetAllCustData@CPTITypeInfoImpl@@UEAAJPEAUtagCUSTDATA@@@Z; PDB internal.
+// RVA 0x6B540; ?GetAllCustData@CPTITypeInfoImpl@@UEAAJPEAUtagCUSTDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetAllCustData(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B240U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B540U)));
     return target(self, p0);
 }
 
-// RVA 0x6B290; ?GetAllFuncCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z; PDB internal.
+// RVA 0x6B590; ?GetAllFuncCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetAllFuncCustData(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B290U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B590U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6B2E0; ?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z; PDB internal.
+// RVA 0x6B5E0; ?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetAllImplTypeCustData(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B2E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B5E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6B330; ?GetAllParamCustData@CPTITypeInfoImpl@@UEAAJIIPEAUtagCUSTDATA@@@Z; PDB internal.
+// RVA 0x6B630; ?GetAllParamCustData@CPTITypeInfoImpl@@UEAAJIIPEAUtagCUSTDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetAllParamCustData(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B330U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B630U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x6B390; ?GetAllVarCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z; PDB internal.
+// RVA 0x6B690; ?GetAllVarCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetAllVarCustData(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B390U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B690U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6B3E0; ?GetContainingTypeLib@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeLib@@PEAI@Z; PDB internal.
+// RVA 0x6B6E0; ?GetContainingTypeLib@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeLib@@PEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetContainingTypeLib(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B3E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B6E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6B560; ?GetCustData@CPTITypeInfoImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x6B860; ?GetCustData@CPTITypeInfoImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetCustData(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B560U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B860U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6B5AC; ?GetCustDataProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@KPEAUtagCUSTDATA@@@Z; PDB internal.
+// RVA 0x6B8AC; ?GetCustDataProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@KPEAUtagCUSTDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetCustDataProxy(void* p0, void* p1, const void* p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B5ACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6B8ACU)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x6BAC0; ?GetDocumentation2@CPTITypeInfoImpl@@UEAAJJKPEAPEAGPEAK0@Z; PDB internal.
+// RVA 0x6BDC0; ?GetDocumentation2@CPTITypeInfoImpl@@UEAAJJKPEAPEAGPEAK0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetDocumentation2(void* self, std::int32_t p0, std::uint32_t p1, void* p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::uint32_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BAC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BDC0U)));
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x6BB00; ?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z; PDB internal.
+// RVA 0x6BE00; ?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetDocumentation(void* self, std::int32_t p0, void* p1, void* p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BB00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BE00U)));
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x6BB40; ?GetDocumentationX@CPTITypeInfoImpl@@EEAAJJPEAPEAG0PEAK0KK@Z; PDB internal.
+// RVA 0x6BE40; ?GetDocumentationX@CPTITypeInfoImpl@@EEAAJJPEAPEAG0PEAK0KK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetDocumentationX(void* self, std::int32_t p0, void* p1, void* p2, void* p3, void* p4, std::uint32_t p5, std::uint32_t p6) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, void*, void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BB40U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BE40U)));
     return target(self, p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x6BEA0; ?GetFuncCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x6C1A0; ?GetFuncCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetFuncCustData(void* self, std::uint32_t p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BEA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C1A0U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x6BF00; ?GetFuncDesc@CPTITypeInfoImpl@@UEAAJIPEAPEAUtagFUNCDESC@@@Z; PDB internal.
+// RVA 0x6C200; ?GetFuncDesc@CPTITypeInfoImpl@@UEAAJIPEAPEAUtagFUNCDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetFuncDesc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6BF00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C200U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6C250; ?GetImplTypeCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x6C550; ?GetImplTypeCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetImplTypeCustData(void* self, std::uint32_t p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C250U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C550U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x6C2B0; ?GetImplTypeFlags@CPTITypeInfoImpl@@UEAAJIPEAH@Z; PDB internal.
+// RVA 0x6C5B0; ?GetImplTypeFlags@CPTITypeInfoImpl@@UEAAJIPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetImplTypeFlags(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C2B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C5B0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6C420; ?GetNames@CPTITypeInfoImpl@@UEAAJJPEAPEAGIPEAI@Z; PDB internal.
+// RVA 0x6C720; ?GetNames@CPTITypeInfoImpl@@UEAAJJPEAPEAGIPEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetNames(void* self, std::int32_t p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C420U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C720U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x6C6B0; ?GetParamCustData@CPTITypeInfoImpl@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x6C9B0; ?GetParamCustData@CPTITypeInfoImpl@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetParamCustData(void* self, std::uint32_t p0, std::uint32_t p1, const void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C6B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C9B0U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x6C720; ?GetRefTypeInfo@CPTITypeInfoImpl@@UEAAJKPEAPEAUITypeInfo@@@Z; PDB internal.
+// RVA 0x6CA20; ?GetRefTypeInfo@CPTITypeInfoImpl@@UEAAJKPEAPEAUITypeInfo@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetRefTypeInfo(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C720U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CA20U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6C860; ?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z; PDB internal.
+// RVA 0x6CB60; ?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetRefTypeOfImplType(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C860U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CB60U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6C9D0; ?GetTypeAttr@CPTITypeInfoImpl@@UEAAJPEAPEAUtagTYPEATTR@@@Z; PDB internal.
+// RVA 0x6CCD0; ?GetTypeAttr@CPTITypeInfoImpl@@UEAAJPEAPEAUtagTYPEATTR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetTypeAttr(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6C9D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CCD0U)));
     return target(self, p0);
 }
 
-// RVA 0x6CB80; ?GetTypeComp@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeComp@@@Z; PDB internal.
+// RVA 0x6CE80; ?GetTypeComp@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeComp@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetTypeComp(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CB80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CE80U)));
     return target(self, p0);
 }
 
-// RVA 0x6CC90; ?GetTypeFlags@CPTITypeInfoImpl@@UEAAJPEAK@Z; PDB internal.
+// RVA 0x6CF90; ?GetTypeFlags@CPTITypeInfoImpl@@UEAAJPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetTypeFlags(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CC90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CF90U)));
     return target(self, p0);
 }
 
-// RVA 0x6CDE0; ?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z; PDB internal.
+// RVA 0x6D0E0; ?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetTypeKind(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CDE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D0E0U)));
     return target(self, p0);
 }
 
-// RVA 0x6CF30; ?GetVarCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x6D230; ?GetVarCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetVarCustData(void* self, std::uint32_t p0, const void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CF30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D230U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x6CF90; ?GetVarDesc@CPTITypeInfoImpl@@UEAAJIPEAPEAUtagVARDESC@@@Z; PDB internal.
+// RVA 0x6D290; ?GetVarDesc@CPTITypeInfoImpl@@UEAAJIPEAPEAUtagVARDESC@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetVarDesc(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CF90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D290U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6D150; ?GetVarIndexOfMemId@CPTITypeInfoImpl@@UEAAJJPEAI@Z; PDB internal.
+// RVA 0x6D450; ?GetVarIndexOfMemId@CPTITypeInfoImpl@@UEAAJJPEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTITypeInfoImpl_GetVarIndexOfMemId(void* self, std::int32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D150U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D450U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6D2C4; ?GetVariantProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@K1PEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x6D5C4; ?GetVariantProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@K1PEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetVariantProxy(void* p0, void* p1, const void* p2, void* p3, std::uint32_t p4, const void* p5, void* p6) {
     using Fn = std::int32_t (*)(void*, void*, const void*, void*, std::uint32_t, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D2C4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D5C4U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x6D710; ?QueryInterface@CPTIProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6DA10; ?QueryInterface@CPTIProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTIProxImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D710U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DA10U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6D720; ?QueryInterface@CPTIUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6DA20; ?QueryInterface@CPTIUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTIUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D720U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DA20U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6D800; ?Release@CPTIProxImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6DB00; ?Release@CPTIProxImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPTIProxImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D800U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DB00U)));
     return target(self);
 }
 
-// RVA 0x6D810; ?Release@CPTIUnkImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6DB10; ?Release@CPEVEnumVARIANTImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPEVEnumVARIANTImpl_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DB10U)));
+    return target(self);
+}
+
+// RVA 0x6DB10; ?Release@CPSupErrSupImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPSupErrSupImpl_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DB10U)));
+    return target(self);
+}
+
+// RVA 0x6DB10; ?Release@CPTITypeInfoImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTITypeInfoImpl_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DB10U)));
+    return target(self);
+}
+
+// RVA 0x6DB30; ?Release@CPTIUnkImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPTIUnkImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D810U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DB30U)));
     return target(self);
 }
 
-// RVA 0x6D880; ?ReleaseFuncDesc@CPTITypeInfoImpl@@UEAAXPEAUtagFUNCDESC@@@Z; PDB internal.
-inline void CPTITypeInfoImpl_ReleaseFuncDesc(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D880U)));
-    target(self, p0);
-}
-
-// RVA 0x6D890; ?ReleaseVarDesc@CPTITypeInfoImpl@@UEAAXPEAUtagVARDESC@@@Z; PDB internal.
+// RVA 0x6DBA0; ?ReleaseVarDesc@CPTITypeInfoImpl@@UEAAXPEAUtagVARDESC@@@Z; PDB internal.
 inline void CPTITypeInfoImpl_ReleaseVarDesc(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D890U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DBA0U)));
     target(self, p0);
 }
 
-// RVA 0x6DF00; ?Connect@CPTLibProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
+// RVA 0x6E210; ?AddRef@CPTCompTypeCompImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTCompTypeCompImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E210U)));
+    return target(self);
+}
+
+// RVA 0x6E210; ?AddRef@CPTLibTypeLibImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTLibTypeLibImpl_AddRef(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E210U)));
+    return target(self);
+}
+
+// RVA 0x6E230; ?Connect@CPTLibProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibProxImpl_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DF00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E230U)));
     return target(self, p0);
 }
 
-// RVA 0x6DF54; ?Create@CProxTypeLib@@SAPEAUIUnknown@@PEAU2@H@Z; PDB internal.
+// RVA 0x6E284; ?Create@CProxTypeLib@@SAPEAUIUnknown@@PEAU2@H@Z; PDB internal.
 [[nodiscard]] inline void* CProxTypeLib_Create(void* p0, std::int32_t p1) {
     using Fn = void* (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DF54U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E284U)));
     return target(p0, p1);
 }
 
-// RVA 0x6DFD8; ?DoGetTypeInfoCount@CPTLibTypeLibImpl@@QEAAJPEAI@Z; PDB internal.
+// RVA 0x6E310; ?Disconnect@CPTCompProxImpl@@UEAAXXZ; PDB internal.
+inline void CPTCompProxImpl_Disconnect(void* self) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E310U)));
+    target(self);
+}
+
+// RVA 0x6E310; ?Disconnect@CPTLibProxImpl@@UEAAXXZ; PDB internal.
+inline void CPTLibProxImpl_Disconnect(void* self) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E310U)));
+    target(self);
+}
+
+// RVA 0x6E348; ?DoGetTypeInfoCount@CPTLibTypeLibImpl@@QEAAJPEAI@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_DoGetTypeInfoCount(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DFD8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E348U)));
     return target(self, p0);
 }
 
-// RVA 0x6E0F0; ?FindName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z; PDB internal.
+// RVA 0x6E460; ?FindName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_FindName(void* self, void* p0, std::uint32_t p1, void* p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E0F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E460U)));
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x6E420; ?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z; PDB internal.
+// RVA 0x6E790; ?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetAllCustData(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E420U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E790U)));
     return target(self, p0);
 }
 
-// RVA 0x6E470; ?GetCustData@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x6E7E0; ?GetCustData@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetCustData(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E470U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E7E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6E4C0; ?GetDocumentation2@CPTLibTypeLibImpl@@UEAAJHKPEAPEAGPEAK0@Z; PDB internal.
+// RVA 0x6E830; ?GetDocumentation2@CPTLibTypeLibImpl@@UEAAJHKPEAPEAGPEAK0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetDocumentation2(void* self, std::int32_t p0, std::uint32_t p1, void* p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::int32_t, std::uint32_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E4C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E830U)));
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x6E500; ?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z; PDB internal.
+// RVA 0x6E870; ?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetDocumentation(void* self, std::int32_t p0, void* p1, void* p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E500U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E870U)));
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x6E540; ?GetDocumentationX@CPTLibTypeLibImpl@@EEAAJHPEAPEAG0PEAK0KK@Z; PDB internal.
+// RVA 0x6E8B0; ?GetDocumentationX@CPTLibTypeLibImpl@@EEAAJHPEAPEAG0PEAK0KK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetDocumentationX(void* self, std::int32_t p0, void* p1, void* p2, void* p3, void* p4, std::uint32_t p5, std::uint32_t p6) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*, void*, void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E540U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E8B0U)));
     return target(self, p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x6E8F0; ?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z; PDB internal.
+// RVA 0x6EC60; ?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetLibAttr(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E8F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6EC60U)));
     return target(self, p0);
 }
 
-// RVA 0x6EA40; ?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z; PDB internal.
+// RVA 0x6EDB0; ?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetLibStatistics(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6EA40U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6EDB0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6EBE0; ?GetTypeComp@CPTLibTypeLibImpl@@UEAAJPEAPEAUITypeComp@@@Z; PDB internal.
+// RVA 0x6EF50; ?GetTypeComp@CPTLibTypeLibImpl@@UEAAJPEAPEAUITypeComp@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetTypeComp(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6EBE0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6EF50U)));
     return target(self, p0);
 }
 
-// RVA 0x6ECF0; ?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z; PDB internal.
+// RVA 0x6F060; ?GetTypeInfo@CPTLibTypeLibImpl@@UEAAJIPEAPEAUITypeInfo@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetTypeInfo(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6ECF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F060U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6EE30; ?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ; PDB internal.
+// RVA 0x6F1A0; ?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPTLibTypeLibImpl_GetTypeInfoCount(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6EE30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F1A0U)));
     return target(self);
 }
 
-// RVA 0x6EE60; ?GetTypeInfoOfGuid@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z; PDB internal.
+// RVA 0x6F1D0; ?GetTypeInfoOfGuid@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetTypeInfoOfGuid(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6EE60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F1D0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6EFA0; ?GetTypeInfoType@CPTLibTypeLibImpl@@UEAAJIPEAW4tagTYPEKIND@@@Z; PDB internal.
+// RVA 0x6F310; ?GetTypeInfoType@CPTLibTypeLibImpl@@UEAAJIPEAW4tagTYPEKIND@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_GetTypeInfoType(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6EFA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F310U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6F110; ?IsName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAH@Z; PDB internal.
+// RVA 0x6F480; ?IsName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_IsName(void* self, void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F110U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F480U)));
     return target(self, p0, p1, p2);
 }
 
-// RVA 0x6F320; ?QueryInterface@CPTLibProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6F690; ?QueryInterface@CPTLibProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibProxImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F320U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F690U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6F330; ?QueryInterface@CPTCompTypeCompImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6F6A0; ?QueryInterface@CPTCompTypeCompImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTCompTypeCompImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F330U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F6A0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6F330; ?QueryInterface@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6F6A0; ?QueryInterface@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F330U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F6A0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6F350; ?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x6F6C0; ?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F350U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F6C0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6F420; ?ReadLibAttr@@YAJPEAUIStream@@PEAUtagTLIBATTR@@@Z; PDB internal.
+// RVA 0x6F790; ?ReadLibAttr@@YAJPEAUIStream@@PEAUtagTLIBATTR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ReadLibAttr(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F420U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F790U)));
     return target(p0, p1);
 }
 
-// RVA 0x6F5A0; ?Release@CPTLibProxImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6F910; ?Release@CPTLibProxImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPTLibProxImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F5A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F910U)));
     return target(self);
 }
 
-// RVA 0x6F5B0; ?Release@CPTLibUnkImpl@@UEAAKXZ; PDB internal.
+// RVA 0x6F920; ?Release@CPTCompTypeCompImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTCompTypeCompImpl_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F920U)));
+    return target(self);
+}
+
+// RVA 0x6F920; ?Release@CPTLibTypeLibImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPTLibTypeLibImpl_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F920U)));
+    return target(self);
+}
+
+// RVA 0x6F940; ?Release@CPTLibUnkImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPTLibUnkImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F5B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F940U)));
     return target(self);
 }
 
-// RVA 0x6F620; ?ReleaseTLibAttr@CPTLibTypeLibImpl@@UEAAXPEAUtagTLIBATTR@@@Z; PDB internal.
+// RVA 0x6F9B0; ?ReleaseTLibAttr@CPTLibTypeLibImpl@@UEAAXPEAUtagTLIBATTR@@@Z; PDB internal.
 inline void CPTLibTypeLibImpl_ReleaseTLibAttr(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F620U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F9B0U)));
     target(self, p0);
 }
 
-// RVA 0x6F644; ?SysKind@CPTLibTypeLibImpl@@QEAAJXZ; PDB internal.
+// RVA 0x6F9D4; ?SysKind@CPTLibTypeLibImpl@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CPTLibTypeLibImpl_SysKind(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F644U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F9D4U)));
     return target(self);
 }
 
-// RVA 0x6F78C; ?WriteLibAttr@@YAJPEAUIStream@@PEAUtagTLIBATTR@@@Z; PDB internal.
+// RVA 0x6FB1C; ?WriteLibAttr@@YAJPEAUIStream@@PEAUtagTLIBATTR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WriteLibAttr(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F78CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FB1CU)));
     return target(p0, p1);
 }
 
-// RVA 0x6F880; ?AddRef@CPTCompTypeCompImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTCompTypeCompImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F880U)));
-    return target(self);
-}
-
-// RVA 0x6F880; ?AddRef@CPTLibTypeLibImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTLibTypeLibImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F880U)));
-    return target(self);
-}
-
-// RVA 0x6F8A0; ?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z; PDB internal.
+// RVA 0x6FC10; ?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTCompTypeCompImpl_Bind(void* self, void* p0, std::uint32_t p1, std::uint16_t p2, void* p3, void* p4, void* p5) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint16_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6F8A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FC10U)));
     return target(self, p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x6FBB0; ?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z; PDB internal.
+// RVA 0x6FF20; ?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTCompTypeCompImpl_BindType(void* self, void* p0, std::uint32_t p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FBB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FF20U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x6FD90; ?Connect@CPTCompProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
+// RVA 0x70100; ?Connect@CPTCompProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTCompProxImpl_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FD90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70100U)));
     return target(self, p0);
 }
 
-// RVA 0x6FDE4; ?Create@CProxTypeComp@@SAPEAUIUnknown@@PEAU2@@Z; PDB internal.
+// RVA 0x70154; ?Create@CProxTypeComp@@SAPEAUIUnknown@@PEAU2@@Z; PDB internal.
 [[nodiscard]] inline void* CProxTypeComp_Create(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FDE4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70154U)));
     return target(p0);
 }
 
-// RVA 0x6FE60; ?Disconnect@CPTCompProxImpl@@UEAAXXZ; PDB internal.
-inline void CPTCompProxImpl_Disconnect(void* self) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FE60U)));
-    target(self);
-}
-
-// RVA 0x6FE60; ?Disconnect@CPTLibProxImpl@@UEAAXXZ; PDB internal.
-inline void CPTLibProxImpl_Disconnect(void* self) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FE60U)));
-    target(self);
-}
-
-// RVA 0x6FEA0; ?QueryInterface@CPTCompProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x701D0; ?QueryInterface@CPTCompProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTCompProxImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FEA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x701D0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6FEB0; ?QueryInterface@CPTCompUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x701E0; ?QueryInterface@CPTCompUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPTCompUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FEB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x701E0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x6FF50; ?Release@CPTCompProxImpl@@UEAAKXZ; PDB internal.
+// RVA 0x70280; ?Release@CPTCompProxImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPTCompProxImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FF50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70280U)));
     return target(self);
 }
 
-// RVA 0x6FF60; ?Release@CPTCompTypeCompImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTCompTypeCompImpl_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FF60U)));
-    return target(self);
-}
-
-// RVA 0x6FF60; ?Release@CPTLibTypeLibImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTLibTypeLibImpl_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FF60U)));
-    return target(self);
-}
-
-// RVA 0x6FF80; ?Release@CPTCompUnkImpl@@UEAAKXZ; PDB internal.
+// RVA 0x70290; ?Release@CPTCompUnkImpl@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CPTCompUnkImpl_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FF80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70290U)));
     return target(self);
 }
 
-// RVA 0x6FFEC; ?SysKind@CPTCompTypeCompImpl@@QEAAJXZ; PDB internal.
+// RVA 0x702FC; ?SysKind@CPTCompTypeCompImpl@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CPTCompTypeCompImpl_SysKind(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6FFECU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x702FCU)));
     return target(self);
 }
 
-// RVA 0x70140; ?AddRef@CPEVEnumVARIANTImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPEVEnumVARIANTImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70140U)));
-    return target(self);
-}
-
-// RVA 0x70140; ?AddRef@CPSupErrSupImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPSupErrSupImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70140U)));
-    return target(self);
-}
-
-// RVA 0x70140; ?AddRef@CPTITypeInfoImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPTITypeInfoImpl_AddRef(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70140U)));
-    return target(self);
-}
-
-// RVA 0x70160; ?Connect@CPEVProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CPEVProxImpl_Connect(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70160U)));
-    return target(self, p0);
-}
-
-// RVA 0x70160; ?Connect@CPSupErrProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CPSupErrProxImpl_Connect(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70160U)));
-    return target(self, p0);
-}
-
-// RVA 0x70160; ?Connect@CPTIProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CPTIProxImpl_Connect(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70160U)));
-    return target(self, p0);
-}
-
-// RVA 0x701A8; ?Create@CProxSupportErrorInfo@@SAPEAUIUnknown@@PEAU2@@Z; PDB internal.
+// RVA 0x70444; ?Create@CProxSupportErrorInfo@@SAPEAUIUnknown@@PEAU2@@Z; PDB internal.
 [[nodiscard]] inline void* CProxSupportErrorInfo_Create(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x701A8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70444U)));
     return target(p0);
 }
 
-// RVA 0x70220; ?InterfaceSupportsErrorInfo@CPSupErrSupImpl@@UEAAJAEBU_GUID@@@Z; PDB internal.
+// RVA 0x704B0; ?InterfaceSupportsErrorInfo@CPSupErrSupImpl@@UEAAJAEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CPSupErrSupImpl_InterfaceSupportsErrorInfo(void* self, const void* p0) {
     using Fn = std::int32_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70220U)));
-    return target(self, p0);
-}
-
-// RVA 0x70350; ?QueryInterface@CPSupErrProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CPSupErrProxImpl_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70350U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x70360; ?QueryInterface@CPEVEnumVARIANTImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CPEVEnumVARIANTImpl_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70360U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x70360; ?QueryInterface@CPSupErrSupImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CPSupErrSupImpl_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70360U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x70360; ?QueryInterface@CPTITypeInfoImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CPTITypeInfoImpl_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70360U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x70380; ?QueryInterface@CPSupErrUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CPSupErrUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70380U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x70430; ?Release@CPSupErrProxImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPSupErrProxImpl_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70430U)));
-    return target(self);
-}
-
-// RVA 0x70440; ?Release@CPSupErrUnkImpl@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CPSupErrUnkImpl_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70440U)));
-    return target(self);
-}
-
-// RVA 0x704B0; ?Connect@CStubDisp@@UEAAJPEAUIUnknown@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubDisp_Connect(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x704B0U)));
     return target(self, p0);
 }
 
-// RVA 0x70510; ?CountRefs@CStubDisp@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubDisp_CountRefs(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70510U)));
-    return target(self);
-}
-
-// RVA 0x70510; ?CountRefs@CStubEnumVARIANT@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubEnumVARIANT_CountRefs(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70510U)));
-    return target(self);
-}
-
-// RVA 0x70510; ?CountRefs@CStubSupportErrorInfo@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubSupportErrorInfo_CountRefs(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70510U)));
-    return target(self);
-}
-
-// RVA 0x70510; ?CountRefs@CStubTypeComp@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubTypeComp_CountRefs(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70510U)));
-    return target(self);
-}
-
-// RVA 0x70510; ?CountRefs@CStubTypeInfo@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubTypeInfo_CountRefs(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70510U)));
-    return target(self);
-}
-
-// RVA 0x70510; ?CountRefs@CStubTypeLib@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubTypeLib_CountRefs(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70510U)));
-    return target(self);
-}
-
-// RVA 0x7052C; ?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubDisp_Create(void* p0, const void* p1, void* p2) {
+// RVA 0x705E0; ?QueryInterface@CPSupErrProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CPSupErrProxImpl_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7052CU)));
-    return target(p0, p1, p2);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x705E0U)));
+    return target(self, p0, p1);
 }
 
-// RVA 0x70610; ?Invoke@CStubDisp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubDisp_Invoke(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
+// RVA 0x705F0; ?QueryInterface@CPEVEnumVARIANTImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CPEVEnumVARIANTImpl_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x705F0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x705F0; ?QueryInterface@CPSupErrSupImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CPSupErrSupImpl_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x705F0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x705F0; ?QueryInterface@CPTITypeInfoImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CPTITypeInfoImpl_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x705F0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x70610; ?QueryInterface@CPSupErrUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CPSupErrUnkImpl_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70610U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x70710; ?IsIIDSupported@CStubDisp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x706C0; ?Release@CPSupErrProxImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPSupErrProxImpl_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x706C0U)));
+    return target(self);
+}
+
+// RVA 0x706D0; ?Release@CPSupErrUnkImpl@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CPSupErrUnkImpl_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x706D0U)));
+    return target(self);
+}
+
+// RVA 0x70740; ?Connect@CStubDisp@@UEAAJPEAUIUnknown@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubDisp_Connect(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70740U)));
+    return target(self, p0);
+}
+
+// RVA 0x70794; ?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubDisp_Create(void* p0, const void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70794U)));
+    return target(p0, p1, p2);
+}
+
+// RVA 0x70830; ?Disconnect@CStubDisp@@UEAAXXZ; PDB internal.
+inline void CStubDisp_Disconnect(void* self) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70830U)));
+    target(self);
+}
+
+// RVA 0x70830; ?Disconnect@CStubEnumVARIANT@@UEAAXXZ; PDB internal.
+inline void CStubEnumVARIANT_Disconnect(void* self) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70830U)));
+    target(self);
+}
+
+// RVA 0x70830; ?Disconnect@CStubSupportErrorInfo@@UEAAXXZ; PDB internal.
+inline void CStubSupportErrorInfo_Disconnect(void* self) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70830U)));
+    target(self);
+}
+
+// RVA 0x70830; ?Disconnect@CStubTypeComp@@UEAAXXZ; PDB internal.
+inline void CStubTypeComp_Disconnect(void* self) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70830U)));
+    target(self);
+}
+
+// RVA 0x70830; ?Disconnect@CStubTypeInfo@@UEAAXXZ; PDB internal.
+inline void CStubTypeInfo_Disconnect(void* self) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70830U)));
+    target(self);
+}
+
+// RVA 0x70830; ?Disconnect@CStubTypeLib@@UEAAXXZ; PDB internal.
+inline void CStubTypeLib_Disconnect(void* self) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70830U)));
+    target(self);
+}
+
+// RVA 0x708D0; ?Invoke@CStubDisp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubDisp_Invoke(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x708D0U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x709D0; ?IsIIDSupported@CStubDisp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* CStubDisp_IsIIDSupported(void* self, const void* p0) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70710U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x709D0U)));
     return target(self, p0);
 }
 
-// RVA 0x70740; ?Release@CStubDisp@@UEAAKXZ; PDB internal.
+// RVA 0x70A00; ?Release@CStubDisp@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CStubDisp_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70740U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70A00U)));
     return target(self);
 }
 
-// RVA 0x7078C; ?StubGetIDsOfNames@@YAJPEAUIDispatch@@PEAUIStream@@@Z; PDB internal.
+// RVA 0x70A4C; ?StubGetIDsOfNames@@YAJPEAUIDispatch@@PEAUIStream@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StubGetIDsOfNames(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7078CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70A4CU)));
     return target(p0, p1);
 }
 
-// RVA 0x70C28; ?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z; PDB internal.
+// RVA 0x70EE8; ?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StubGetTypeInfo(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70C28U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70EE8U)));
     return target(p0, p1);
 }
 
-// RVA 0x70D3C; ?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z; PDB internal.
+// RVA 0x70FFC; ?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StubGetTypeInfoCount(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70D3CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70FFCU)));
     return target(p0, p1);
 }
 
-// RVA 0x70DB4; ?StubInvoke@@YAJPEAUIDispatch@@PEAUIStream@@@Z; PDB internal.
+// RVA 0x71074; ?StubInvoke@@YAJPEAUIDispatch@@PEAUIStream@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StubInvoke(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70DB4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71074U)));
     return target(p0, p1);
 }
 
-// RVA 0x712F0; ?Connect@CStubEnumVARIANT@@UEAAJPEAUIUnknown@@@Z; PDB internal.
+// RVA 0x715B0; ?Connect@CStubEnumVARIANT@@UEAAJPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubEnumVARIANT_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x712F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x715B0U)));
     return target(self, p0);
 }
 
-// RVA 0x71348; ?Create@CStubEnumVARIANT@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
+// RVA 0x71608; ?Create@CStubEnumVARIANT@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubEnumVARIANT_Create(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71348U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71608U)));
     return target(p0, p1);
 }
 
-// RVA 0x71700; ?Invoke@CStubEnumVARIANT@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
+// RVA 0x719C0; ?Invoke@CStubEnumVARIANT@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubEnumVARIANT_Invoke(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71700U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x719C0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x71800; ?IsIIDSupported@CStubEnumVARIANT@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x71AC0; ?IsIIDSupported@CStubEnumVARIANT@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* CStubEnumVARIANT_IsIIDSupported(void* self, const void* p0) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71800U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AC0U)));
     return target(self, p0);
 }
 
-// RVA 0x71830; ?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x71AF0; ?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubDisp_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71830U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AF0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x71830; ?QueryInterface@CStubEnumVARIANT@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x71AF0; ?QueryInterface@CStubEnumVARIANT@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubEnumVARIANT_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71830U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AF0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x71830; ?QueryInterface@CStubSupportErrorInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x71AF0; ?QueryInterface@CStubSupportErrorInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubSupportErrorInfo_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71830U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AF0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x71830; ?QueryInterface@CStubTypeComp@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x71AF0; ?QueryInterface@CStubTypeComp@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeComp_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71830U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AF0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x71830; ?QueryInterface@CStubTypeInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x71AF0; ?QueryInterface@CStubTypeInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71830U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AF0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x71830; ?QueryInterface@CStubTypeLib@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x71AF0; ?QueryInterface@CStubTypeLib@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71830U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AF0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x71890; ?Release@CStubEnumVARIANT@@UEAAKXZ; PDB internal.
+// RVA 0x71B50; ?Release@CStubEnumVARIANT@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CStubEnumVARIANT_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71890U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71B50U)));
     return target(self);
 }
 
-// RVA 0x718E0; ?Connect@CStubTypeInfo@@UEAAJPEAUIUnknown@@@Z; PDB internal.
+// RVA 0x71BA0; ?Connect@CStubTypeInfo@@UEAAJPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x718E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71BA0U)));
     return target(self, p0);
 }
 
-// RVA 0x71948; ?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z; PDB internal.
+// RVA 0x71C08; ?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_Create(void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71948U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71C08U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x719D8; ?CreateInstance@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x71C98; ?CreateInstance@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_CreateInstance(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x719D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71C98U)));
     return target(self);
 }
 
-// RVA 0x71AD4; ?GetContainingTypeLib@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x71D94; ?GetContainingTypeLib@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetContainingTypeLib(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71AD4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71D94U)));
     return target(self);
 }
 
-// RVA 0x71B90; ?GetCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x71E50; ?GetCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetCustData(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71B90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71E50U)));
     return target(self);
 }
 
-// RVA 0x71CA0; ?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z; PDB internal.
+// RVA 0x71F60; ?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetCustDataStub(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71CA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71F60U)));
     return target(self, p0);
 }
 
-// RVA 0x71F3C; ?GetDllEntry@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x721FC; ?GetDllEntry@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetDllEntry(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71F3CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x721FCU)));
     return target(self);
 }
 
-// RVA 0x72110; ?GetDocumentation@CStubTypeInfo@@QEAAJK@Z; PDB internal.
+// RVA 0x723D0; ?GetDocumentation@CStubTypeInfo@@QEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetDocumentation(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72110U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x723D0U)));
     return target(self, p0);
 }
 
-// RVA 0x723AC; ?GetFuncCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x7266C; ?GetFuncCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetFuncCustData(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x723ACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7266CU)));
     return target(self);
 }
 
-// RVA 0x724FC; ?GetFuncDesc@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x727BC; ?GetFuncDesc@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetFuncDesc(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x724FCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x727BCU)));
     return target(self);
 }
 
-// RVA 0x72630; ?GetFuncIndexOfMemId@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x728F0; ?GetFuncIndexOfMemId@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetFuncIndexOfMemId(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72630U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x728F0U)));
     return target(self);
 }
 
-// RVA 0x7272C; ?GetImplTypeCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x729EC; ?GetImplTypeCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetImplTypeCustData(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7272CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x729ECU)));
     return target(self);
 }
 
-// RVA 0x7287C; ?GetImplTypeFlags@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x72B3C; ?GetImplTypeFlags@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetImplTypeFlags(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7287CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72B3CU)));
     return target(self);
 }
 
-// RVA 0x72938; ?GetNames@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x72BF8; ?GetNames@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetNames(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72938U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72BF8U)));
     return target(self);
 }
 
-// RVA 0x72B54; ?GetParamCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x72E14; ?GetParamCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetParamCustData(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72B54U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72E14U)));
     return target(self);
 }
 
-// RVA 0x72CEC; ?GetRefTypeInfo@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x72FAC; ?GetRefTypeInfo@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetRefTypeInfo(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72CECU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72FACU)));
     return target(self);
 }
 
-// RVA 0x72DC0; ?GetRefTypeOfImplType@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x73080; ?GetRefTypeOfImplType@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetRefTypeOfImplType(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72DC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73080U)));
     return target(self);
 }
 
-// RVA 0x72E74; ?GetTypeAttr@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x73134; ?GetTypeAttr@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetTypeAttr(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72E74U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73134U)));
     return target(self);
 }
 
-// RVA 0x72F6C; ?GetTypeComp@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x7322C; ?GetTypeComp@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetTypeComp(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72F6CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7322CU)));
     return target(self);
 }
 
-// RVA 0x72FFC; ?GetTypeFlags@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x732BC; ?GetTypeFlags@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetTypeFlags(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72FFCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x732BCU)));
     return target(self);
 }
 
-// RVA 0x7306C; ?GetTypeKind@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x7332C; ?GetTypeKind@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetTypeKind(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7306CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7332CU)));
     return target(self);
 }
 
-// RVA 0x730E4; ?GetVarCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x733A4; ?GetVarCustData@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetVarCustData(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x730E4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x733A4U)));
     return target(self);
 }
 
-// RVA 0x73234; ?GetVarDesc@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x734F4; ?GetVarDesc@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetVarDesc(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73234U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x734F4U)));
     return target(self);
 }
 
-// RVA 0x7336C; ?GetVarIndexOfMemId@CStubTypeInfo@@QEAAJXZ; PDB internal.
+// RVA 0x7362C; ?GetVarIndexOfMemId@CStubTypeInfo@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_GetVarIndexOfMemId(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7336CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7362CU)));
     return target(self);
 }
 
-// RVA 0x73430; ?Invoke@CStubTypeInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
+// RVA 0x736F0; ?Invoke@CStubTypeInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeInfo_Invoke(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73430U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x736F0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x73690; ?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x73950; ?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* CStubTypeInfo_IsIIDSupported(void* self, const void* p0) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73690U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73950U)));
     return target(self, p0);
 }
 
-// RVA 0x736F0; ?Release@CStubTypeInfo@@UEAAKXZ; PDB internal.
+// RVA 0x739B0; ?Release@CStubTypeInfo@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CStubTypeInfo_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x736F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x739B0U)));
     return target(self);
 }
 
-// RVA 0x73740; ?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z; PDB internal.
+// RVA 0x73A00; ?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73740U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73A00U)));
     return target(self, p0);
 }
 
-// RVA 0x737A8; ?Create@CStubTypeLib@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z; PDB internal.
+// RVA 0x73A68; ?Create@CStubTypeLib@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_Create(void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x737A8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73A68U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x7383C; ?FindName@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x73AFC; ?FindName@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_FindName(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7383CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73AFCU)));
     return target(self);
 }
 
-// RVA 0x73ACC; ?GetAllCustData@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x73D8C; ?GetAllCustData@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetAllCustData(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73ACCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73D8CU)));
     return target(self);
 }
 
-// RVA 0x73BC8; ?GetCustData@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x73E88; ?GetCustData@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetCustData(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73BC8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73E88U)));
     return target(self);
 }
 
-// RVA 0x73CDC; ?GetDocumentation@CStubTypeLib@@QEAAJK@Z; PDB internal.
+// RVA 0x73F9C; ?GetDocumentation@CStubTypeLib@@QEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetDocumentation(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73CDCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73F9CU)));
     return target(self, p0);
 }
 
-// RVA 0x73FC8; ?GetLibAttr@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x74288; ?GetLibAttr@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetLibAttr(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x73FC8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74288U)));
     return target(self);
 }
 
-// RVA 0x74058; ?GetLibStatistics@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x74318; ?GetLibStatistics@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetLibStatistics(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74058U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74318U)));
     return target(self);
 }
 
-// RVA 0x74100; ?GetTypeComp@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x743C0; ?GetTypeComp@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetTypeComp(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74100U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x743C0U)));
     return target(self);
 }
 
-// RVA 0x74194; ?GetTypeInfo@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x74454; ?GetTypeInfo@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetTypeInfo(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74194U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74454U)));
     return target(self);
 }
 
-// RVA 0x7425C; ?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x7451C; ?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetTypeInfoCount(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7425CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7451CU)));
     return target(self);
 }
 
-// RVA 0x742AC; ?GetTypeInfoOfGuid@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x7456C; ?GetTypeInfoOfGuid@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetTypeInfoOfGuid(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x742ACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7456CU)));
     return target(self);
 }
 
-// RVA 0x743A0; ?GetTypeInfoType@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x74660; ?GetTypeInfoType@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_GetTypeInfoType(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x743A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74660U)));
     return target(self);
 }
 
-// RVA 0x74460; ?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
+// RVA 0x74720; ?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_Invoke(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74460U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74720U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x745F0; ?IsIIDSupported@CStubTypeLib@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x748B0; ?IsIIDSupported@CStubTypeLib@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* CStubTypeLib_IsIIDSupported(void* self, const void* p0) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x745F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x748B0U)));
     return target(self, p0);
 }
 
-// RVA 0x74644; ?IsName@CStubTypeLib@@QEAAJXZ; PDB internal.
+// RVA 0x74904; ?IsName@CStubTypeLib@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeLib_IsName(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74644U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74904U)));
     return target(self);
 }
 
-// RVA 0x74750; ?Release@CStubTypeLib@@UEAAKXZ; PDB internal.
+// RVA 0x74A10; ?Release@CStubTypeLib@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t CStubTypeLib_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74750U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74A10U)));
     return target(self);
 }
 
-// RVA 0x7479C; ?SysKind@CStubTypeComp@@QEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t CStubTypeComp_SysKind(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7479CU)));
-    return target(self);
-}
-
-// RVA 0x7479C; ?SysKind@CStubTypeLib@@QEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t CStubTypeLib_SysKind(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7479CU)));
-    return target(self);
-}
-
-// RVA 0x74834; ?Bind@CStubTypeComp@@QEAAJXZ; PDB internal.
+// RVA 0x74A5C; ?Bind@CStubTypeComp@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeComp_Bind(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74834U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74A5CU)));
     return target(self);
 }
 
-// RVA 0x74A70; ?BindType@CStubTypeComp@@QEAAJXZ; PDB internal.
+// RVA 0x74C98; ?BindType@CStubTypeComp@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeComp_BindType(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74A70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74C98U)));
     return target(self);
 }
 
-// RVA 0x74B80; ?Connect@CStubTypeComp@@UEAAJPEAUIUnknown@@@Z; PDB internal.
+// RVA 0x74DB0; ?Connect@CStubTypeComp@@UEAAJPEAUIUnknown@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CStubTypeComp_Connect(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74B80U)));
-    return target(self, p0);
-}
-
-// RVA 0x74BD8; ?Create@CStubTypeComp@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubTypeComp_Create(void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74BD8U)));
-    return target(p0, p1);
-}
-
-// RVA 0x74C60; ?Invoke@CStubTypeComp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubTypeComp_Invoke(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74C60U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x74D30; ?IsIIDSupported@CStubTypeComp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
-[[nodiscard]] inline void* CStubTypeComp_IsIIDSupported(void* self, const void* p0) {
-    using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74D30U)));
-    return target(self, p0);
-}
-
-// RVA 0x74D60; ?Release@CStubTypeComp@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubTypeComp_Release(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74D60U)));
-    return target(self);
-}
-
-// RVA 0x74DB0; ?Connect@CStubSupportErrorInfo@@UEAAJPEAUIUnknown@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubSupportErrorInfo_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74DB0U)));
     return target(self, p0);
 }
 
-// RVA 0x74E08; ?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubSupportErrorInfo_Create(void* p0, void* p1) {
+// RVA 0x74E08; ?Create@CStubTypeComp@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubTypeComp_Create(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74E08U)));
     return target(p0, p1);
 }
 
-// RVA 0x74E80; ?Disconnect@CStubDisp@@UEAAXXZ; PDB internal.
-inline void CStubDisp_Disconnect(void* self) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74E80U)));
-    target(self);
-}
-
-// RVA 0x74E80; ?Disconnect@CStubEnumVARIANT@@UEAAXXZ; PDB internal.
-inline void CStubEnumVARIANT_Disconnect(void* self) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74E80U)));
-    target(self);
-}
-
-// RVA 0x74E80; ?Disconnect@CStubSupportErrorInfo@@UEAAXXZ; PDB internal.
-inline void CStubSupportErrorInfo_Disconnect(void* self) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74E80U)));
-    target(self);
-}
-
-// RVA 0x74E80; ?Disconnect@CStubTypeComp@@UEAAXXZ; PDB internal.
-inline void CStubTypeComp_Disconnect(void* self) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74E80U)));
-    target(self);
-}
-
-// RVA 0x74E80; ?Disconnect@CStubTypeInfo@@UEAAXXZ; PDB internal.
-inline void CStubTypeInfo_Disconnect(void* self) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74E80U)));
-    target(self);
-}
-
-// RVA 0x74E80; ?Disconnect@CStubTypeLib@@UEAAXXZ; PDB internal.
-inline void CStubTypeLib_Disconnect(void* self) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74E80U)));
-    target(self);
-}
-
-// RVA 0x74FC0; ?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubSupportErrorInfo_Invoke(void* self, void* p0, void* p1) {
+// RVA 0x74E90; ?Invoke@CStubTypeComp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubTypeComp_Invoke(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74FC0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74E90U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x75070; ?IsIIDSupported@CStubSupportErrorInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
-[[nodiscard]] inline void* CStubSupportErrorInfo_IsIIDSupported(void* self, const void* p0) {
+// RVA 0x74F60; ?IsIIDSupported@CStubTypeComp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
+[[nodiscard]] inline void* CStubTypeComp_IsIIDSupported(void* self, const void* p0) {
     using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75070U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74F60U)));
     return target(self, p0);
 }
 
-// RVA 0x750A0; ?Release@CStubSupportErrorInfo@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubSupportErrorInfo_Release(void* self) {
+// RVA 0x74F90; ?Release@CStubTypeComp@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubTypeComp_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x750A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74F90U)));
     return target(self);
 }
 
-// RVA 0x756A0; ?CountRefs@CStubWrapper@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStubWrapper_CountRefs(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x756A0U)));
+// RVA 0x74FDC; ?SysKind@CStubTypeComp@@QEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t CStubTypeComp_SysKind(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74FDCU)));
     return target(self);
 }
 
-// RVA 0x75700; ?DebugServerQueryInterface@CStubWrapper@@UEAAJPEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStubWrapper_DebugServerQueryInterface(void* self, void* p0) {
+// RVA 0x74FDC; ?SysKind@CStubTypeLib@@QEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t CStubTypeLib_SysKind(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x74FDCU)));
+    return target(self);
+}
+
+// RVA 0x75080; ?Connect@CStubSupportErrorInfo@@UEAAJPEAUIUnknown@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubSupportErrorInfo_Connect(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75700U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75080U)));
     return target(self, p0);
 }
 
-// RVA 0x75730; ?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z; PDB internal.
-inline void CStubWrapper_DebugServerRelease(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75730U)));
-    target(self, p0);
-}
-
-// RVA 0x75760; ?Invoke@CDispStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispStubWrapper_Invoke(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75760U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x758A0; ?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
-[[nodiscard]] inline void* CStubWrapper_IsIIDSupported(void* self, const void* p0) {
-    using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x758A0U)));
-    return target(self, p0);
-}
-
-// RVA 0x758E0; ?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CDispWrapper_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x758E0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x75930; ?Release@CDispWrapper@CDispStubWrapper@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CDispWrapper_Release(void* self) {
+// RVA 0x750E0; ?CountRefs@CStubDisp@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubDisp_CountRefs(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75930U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x750E0U)));
     return target(self);
 }
 
-// RVA 0x81E78; ?DispUnmarshalInterfaceAndRelease@@YAJPEAUIStream@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_DispUnmarshalInterfaceAndRelease(void* p0) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x81E78U)));
-    return target(p0);
-}
-
-// RVA 0x84270; ?Win16ScodeFromWin32Scode@@YAJJ@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_Win16ScodeFromWin32Scode(std::int32_t p0) {
-    using Fn = std::int32_t (*)(std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84270U)));
-    return target(p0);
-}
-
-// RVA 0x84308; ?Win32ScodeFromWin16Scode@@YAJJ@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_Win32ScodeFromWin16Scode(std::int32_t p0) {
-    using Fn = std::int32_t (*)(std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84308U)));
-    return target(p0);
-}
-
-// RVA 0x845C0; ?Call@CStreamOnBuffer@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t CStreamOnBuffer_Call(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x845C0U)));
-    return target(self);
-}
-
-// RVA 0x84680; ?QueryInterface@CStreamOnBuffer@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStreamOnBuffer_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84680U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x846E0; ?Read@CStreamOnBuffer@@UEAAJPEAXKPEAK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStreamOnBuffer_Read(void* self, void* p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x846E0U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x84760; ?Release@CStreamOnBuffer@@UEAAKXZ; PDB internal.
-[[nodiscard]] inline std::uint32_t CStreamOnBuffer_Release(void* self) {
+// RVA 0x750E0; ?CountRefs@CStubEnumVARIANT@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubEnumVARIANT_CountRefs(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84760U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x750E0U)));
     return target(self);
 }
 
-// RVA 0x847B0; ?ResetBuffer@CStreamOnBuffer@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t CStreamOnBuffer_ResetBuffer(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x847B0U)));
+// RVA 0x750E0; ?CountRefs@CStubSupportErrorInfo@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubSupportErrorInfo_CountRefs(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x750E0U)));
     return target(self);
 }
 
-// RVA 0x84830; ?ResizeBuffer@CStreamOnBuffer@@UEAAJK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStreamOnBuffer_ResizeBuffer(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84830U)));
-    return target(self, p0);
-}
-
-// RVA 0x848C0; ?RewindBuffer@CStreamOnBuffer@@UEAAJXZ; PDB internal.
-[[nodiscard]] inline std::int32_t CStreamOnBuffer_RewindBuffer(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x848C0U)));
+// RVA 0x750E0; ?CountRefs@CStubTypeComp@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubTypeComp_CountRefs(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x750E0U)));
     return target(self);
 }
 
-// RVA 0x84960; ?Write@CStreamOnBuffer@@UEAAJPEBXKPEAK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t CStreamOnBuffer_Write(void* self, const void* p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84960U)));
-    return target(self, p0, p1, p2);
+// RVA 0x750E0; ?CountRefs@CStubTypeInfo@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubTypeInfo_CountRefs(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x750E0U)));
+    return target(self);
 }
 
-// RVA 0x84A18; ?GetPrimaryInterface@@YAJPEAUITypeInfo@@PEAPEAU1@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_GetPrimaryInterface(void* p0, void* p1) {
+// RVA 0x750E0; ?CountRefs@CStubTypeLib@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubTypeLib_CountRefs(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x750E0U)));
+    return target(self);
+}
+
+// RVA 0x750FC; ?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubSupportErrorInfo_Create(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84A18U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x750FCU)));
     return target(p0, p1);
 }
 
-// RVA 0x853FC; ?AtlThrowImpl@ATL@@YAXJ@Z; PDB internal.
-inline void ATL_AtlThrowImpl(void* self, std::int32_t p0) {
-    using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x853FCU)));
+// RVA 0x75270; ?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubSupportErrorInfo_Invoke(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75270U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x75320; ?IsIIDSupported@CStubSupportErrorInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
+[[nodiscard]] inline void* CStubSupportErrorInfo_IsIIDSupported(void* self, const void* p0) {
+    using Fn = void* (*)(void*, const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75320U)));
+    return target(self, p0);
+}
+
+// RVA 0x75350; ?Release@CStubSupportErrorInfo@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubSupportErrorInfo_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75350U)));
+    return target(self);
+}
+
+// RVA 0x75950; ?CountRefs@CStubWrapper@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStubWrapper_CountRefs(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75950U)));
+    return target(self);
+}
+
+// RVA 0x759B0; ?DebugServerQueryInterface@CStubWrapper@@UEAAJPEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStubWrapper_DebugServerQueryInterface(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x759B0U)));
+    return target(self, p0);
+}
+
+// RVA 0x759E0; ?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z; PDB internal.
+inline void CStubWrapper_DebugServerRelease(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x759E0U)));
     target(self, p0);
 }
 
-// RVA 0x85428; ?BeginInitialize@InitOnceHolder@@QEAA_NPEAT_RTL_RUN_ONCE@@@Z; PDB internal.
-[[nodiscard]] inline bool InitOnceHolder_BeginInitialize(void* self, void* p0) {
-    using Fn = bool (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85428U)));
+// RVA 0x75A10; ?Invoke@CDispStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispStubWrapper_Invoke(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75A10U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x75B50; ?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z; PDB internal.
+[[nodiscard]] inline void* CStubWrapper_IsIIDSupported(void* self, const void* p0) {
+    using Fn = void* (*)(void*, const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75B50U)));
     return target(self, p0);
 }
 
-// RVA 0x85470; ?BstrRefCountGet@@YAHPEAG@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_BstrRefCountGet(void* p0) {
+// RVA 0x75B90; ?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CDispWrapper_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75B90U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x75BE0; ?Release@CDispWrapper@CDispStubWrapper@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CDispWrapper_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x75BE0U)));
+    return target(self);
+}
+
+// RVA 0x82128; ?DispUnmarshalInterfaceAndRelease@@YAJPEAUIStream@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_DispUnmarshalInterfaceAndRelease(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85470U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x82128U)));
     return target(p0);
 }
 
-// RVA 0x854E8; ?Decrement@?$RefCountMap@PEAG@@QEAAHPEAG@Z; PDB internal.
+// RVA 0x84520; ?Win16ScodeFromWin32Scode@@YAJJ@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_Win16ScodeFromWin32Scode(std::int32_t p0) {
+    using Fn = std::int32_t (*)(std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84520U)));
+    return target(p0);
+}
+
+// RVA 0x845B8; ?Win32ScodeFromWin16Scode@@YAJJ@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_Win32ScodeFromWin16Scode(std::int32_t p0) {
+    using Fn = std::int32_t (*)(std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x845B8U)));
+    return target(p0);
+}
+
+// RVA 0x84870; ?Call@CStreamOnBuffer@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t CStreamOnBuffer_Call(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84870U)));
+    return target(self);
+}
+
+// RVA 0x84930; ?QueryInterface@CStreamOnBuffer@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStreamOnBuffer_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84930U)));
+    return target(self, p0, p1);
+}
+
+// RVA 0x84990; ?Read@CStreamOnBuffer@@UEAAJPEAXKPEAK@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStreamOnBuffer_Read(void* self, void* p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84990U)));
+    return target(self, p0, p1, p2);
+}
+
+// RVA 0x84A10; ?Release@CStreamOnBuffer@@UEAAKXZ; PDB internal.
+[[nodiscard]] inline std::uint32_t CStreamOnBuffer_Release(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84A10U)));
+    return target(self);
+}
+
+// RVA 0x84A60; ?ResetBuffer@CStreamOnBuffer@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t CStreamOnBuffer_ResetBuffer(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84A60U)));
+    return target(self);
+}
+
+// RVA 0x84AE0; ?ResizeBuffer@CStreamOnBuffer@@UEAAJK@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStreamOnBuffer_ResizeBuffer(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84AE0U)));
+    return target(self, p0);
+}
+
+// RVA 0x84B70; ?RewindBuffer@CStreamOnBuffer@@UEAAJXZ; PDB internal.
+[[nodiscard]] inline std::int32_t CStreamOnBuffer_RewindBuffer(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84B70U)));
+    return target(self);
+}
+
+// RVA 0x84C10; ?Write@CStreamOnBuffer@@UEAAJPEBXKPEAK@Z; PDB internal.
+[[nodiscard]] inline std::int32_t CStreamOnBuffer_Write(void* self, const void* p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84C10U)));
+    return target(self, p0, p1, p2);
+}
+
+// RVA 0x84CC8; ?GetPrimaryInterface@@YAJPEAUITypeInfo@@PEAPEAU1@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_GetPrimaryInterface(void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x84CC8U)));
+    return target(p0, p1);
+}
+
+// RVA 0x856AC; ?AtlThrowImpl@ATL@@YAXJ@Z; PDB internal.
+inline void ATL_AtlThrowImpl(void* self, std::int32_t p0) {
+    using Fn = void (*)(void*, std::int32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x856ACU)));
+    target(self, p0);
+}
+
+// RVA 0x856D8; ?BeginInitialize@InitOnceHolder@@QEAA_NPEAT_RTL_RUN_ONCE@@@Z; PDB internal.
+[[nodiscard]] inline bool InitOnceHolder_BeginInitialize(void* self, void* p0) {
+    using Fn = bool (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x856D8U)));
+    return target(self, p0);
+}
+
+// RVA 0x85720; ?BstrRefCountGet@@YAHPEAG@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_BstrRefCountGet(void* p0) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85720U)));
+    return target(p0);
+}
+
+// RVA 0x85798; ?Decrement@?$RefCountMap@PEAG@@QEAAHPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_unsigned_short____Decrement(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x854E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85798U)));
     return target(self, p0);
 }
 
-// RVA 0x85584; ?Decrement@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z; PDB internal.
+// RVA 0x85834; ?Decrement@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_struct_tagSAFEARRAY____Decrement(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85584U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85834U)));
     return target(self, p0);
 }
 
-// RVA 0x85620; ?Decrement@?$RefCountMap@PEAX@@QEAAHPEAX@Z; PDB internal.
+// RVA 0x858D0; ?Decrement@?$RefCountMap@PEAX@@QEAAHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_void____Decrement(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85620U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x858D0U)));
     return target(self, p0);
 }
 
-// RVA 0x856BC; ?Get@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z; PDB internal.
+// RVA 0x8596C; ?Get@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_struct_tagSAFEARRAY____Get(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x856BCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8596CU)));
     return target(self, p0);
 }
 
-// RVA 0x85734; ?Get@?$RefCountMap@PEAX@@QEAAHPEAX@Z; PDB internal.
+// RVA 0x859E4; ?Get@?$RefCountMap@PEAX@@QEAAHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_void____Get(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85734U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x859E4U)));
     return target(self, p0);
 }
 
-// RVA 0x857AC; ?Increment@?$RefCountMap@PEAG@@QEAAJPEAG@Z; PDB internal.
+// RVA 0x85A5C; ?Increment@?$RefCountMap@PEAG@@QEAAJPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_unsigned_short____Increment(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x857ACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85A5CU)));
     return target(self, p0);
 }
 
-// RVA 0x858DC; ?Increment@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAJPEAUtagSAFEARRAY@@@Z; PDB internal.
+// RVA 0x85B8C; ?Increment@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAJPEAUtagSAFEARRAY@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_struct_tagSAFEARRAY____Increment(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x858DCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85B8CU)));
     return target(self, p0);
 }
 
-// RVA 0x85A0C; ?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z; PDB internal.
+// RVA 0x85CBC; ?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t RefCountMap_void____Increment(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85A0CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85CBCU)));
     return target(self, p0);
 }
 
-// RVA 0x85B3C; ?Lock@CCritSecLock@ATL@@QEAAXXZ; PDB internal.
+// RVA 0x85DEC; ?Lock@CCritSecLock@ATL@@QEAAXXZ; PDB internal.
 inline void CCritSecLock_Lock(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85B3CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85DECU)));
     target(self);
 }
 
-// RVA 0x85B88; ?SafeArrayDataRefCountGet@@YAHPEAX@Z; PDB internal.
+// RVA 0x85E38; ?SafeArrayDataRefCountGet@@YAHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SafeArrayDataRefCountGet(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85B88U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x85E38U)));
     return target(p0);
 }
 
-// RVA 0x864F8; ?RtlRunOnceBeginInitializeSucceeded@@YA_NPEAT_RTL_RUN_ONCE@@KPEAPEAX@Z; PDB internal.
+// RVA 0x867A8; ?RtlRunOnceBeginInitializeSucceeded@@YA_NPEAT_RTL_RUN_ONCE@@KPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline bool global_RtlRunOnceBeginInitializeSucceeded(void* p0, std::uint32_t p1, void* p2) {
     using Fn = bool (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x864F8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x867A8U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x8651C; ?IsUserHiveOK@@YAJPEAH@Z; PDB internal.
+// RVA 0x867CC; ?IsUserHiveOK@@YAJPEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_IsUserHiveOK_2(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x8651CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x867CCU)));
     return target(p0);
 }
 
-// RVA 0x865A4; ?ResumeImpersonate@@YAXPEAX@Z; PDB internal.
+// RVA 0x86854; ?ResumeImpersonate@@YAXPEAX@Z; PDB internal.
 inline void global_ResumeImpersonate(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x865A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86854U)));
     target(p0);
 }
 
-// RVA 0x865D4; ?SuspendImpersonate@@YAJPEAPEAX@Z; PDB internal.
+// RVA 0x86884; ?SuspendImpersonate@@YAJPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_SuspendImpersonate(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x865D4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86884U)));
     return target(p0);
 }
 
-// RVA 0x86640; ?OpenLongFileA@@YAHPEBDPEAU_OFLONGSTRUCTA@@I@Z; PDB internal.
+// RVA 0x868F0; ?OpenLongFileA@@YAHPEBDPEAU_OFLONGSTRUCTA@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_OpenLongFileA(const void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(const void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86640U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x868F0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x867D8; ?OpenLongFileW@@YAHPEBGPEAU_OFLONGSTRUCTW@@I@Z; PDB internal.
+// RVA 0x86A88; ?OpenLongFileW@@YAHPEBGPEAU_OFLONGSTRUCTW@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_OpenLongFileW(const void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::int32_t (*)(const void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x867D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86A88U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x868A0; ?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z; PDB internal.
+// RVA 0x86B50; ?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CONNECTIONPOINT_Advise(void* self, void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x868A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86B50U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x86980; ?Create@GDTINFO_CP@@SAPEAV1@XZ; PDB internal.
+// RVA 0x86C30; ?Create@GDTINFO_CP@@SAPEAV1@XZ; PDB internal.
 [[nodiscard]] inline void* GDTINFO_CP_Create() {
     using Fn = void* (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86980U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86C30U)));
     return target();
 }
 
-// RVA 0x869D0; ?EnumConnectionPoints@GEN_CPCONTAINER@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z; PDB internal.
+// RVA 0x86C80; ?EnumConnectionPoints@GEN_CPCONTAINER@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CPCONTAINER_EnumConnectionPoints(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x869D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86C80U)));
     return target(self, p0);
 }
 
-// RVA 0x869D0; ?EnumConnections@GEN_CONNECTIONPOINT@@UEAAJPEAPEAUIEnumConnections@@@Z; PDB internal.
+// RVA 0x86C80; ?EnumConnections@GEN_CONNECTIONPOINT@@UEAAJPEAPEAUIEnumConnections@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CONNECTIONPOINT_EnumConnections(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x869D0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86C80U)));
     return target(self, p0);
 }
 
-// RVA 0x869F0; ?FindConnectionPoint@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z; PDB internal.
+// RVA 0x86CA0; ?FindConnectionPoint@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CPCONTAINER_FindConnectionPoint(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x869F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86CA0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x86A60; ?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z; PDB internal.
+// RVA 0x86D10; ?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CONNECTIONPOINT_GetConnectionInterface(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86A60U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86D10U)));
     return target(self, p0);
 }
 
-// RVA 0x86A80; ?GetConnectionPointContainer@GEN_CONNECTIONPOINT@@UEAAJPEAPEAUIConnectionPointContainer@@@Z; PDB internal.
+// RVA 0x86D30; ?GetConnectionPointContainer@GEN_CONNECTIONPOINT@@UEAAJPEAPEAUIConnectionPointContainer@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CONNECTIONPOINT_GetConnectionPointContainer(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86A80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86D30U)));
     return target(self, p0);
 }
 
-// RVA 0x86AB4; ?Init@GEN_CONNECTIONPOINT@@QEAAJPEAVGEN_CPCONTAINER@@AEBU_GUID@@@Z; PDB internal.
+// RVA 0x86D64; ?Init@GEN_CONNECTIONPOINT@@QEAAJPEAVGEN_CPCONTAINER@@AEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CONNECTIONPOINT_Init(void* self, void* p0, const void* p1) {
     using Fn = std::int32_t (*)(void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86AB4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86D64U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x86BA0; ?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x86E50; ?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CONNECTIONPOINT_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86BA0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86E50U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x86C30; ?QueryInterface@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
+// RVA 0x86EE0; ?QueryInterface@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CPCONTAINER_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86C30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86EE0U)));
     return target(self, p0, p1);
 }
 
-// RVA 0x86CB0; ?Release@GEN_CONNECTIONPOINT@@UEAAKXZ; PDB internal.
+// RVA 0x86F60; ?Release@GEN_CONNECTIONPOINT@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t GEN_CONNECTIONPOINT_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86CB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86F60U)));
     return target(self);
 }
 
-// RVA 0x86D90; ?Release@GEN_CPCONTAINER@@UEAAKXZ; PDB internal.
+// RVA 0x87040; ?Release@GEN_CPCONTAINER@@UEAAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t GEN_CPCONTAINER_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86D90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87040U)));
     return target(self);
 }
 
-// RVA 0x86DB8; ?RemoveConnectionPoint@GEN_CPCONTAINER@@QEAAJPEAVGEN_CONNECTIONPOINT@@@Z; PDB internal.
+// RVA 0x87068; ?RemoveConnectionPoint@GEN_CPCONTAINER@@QEAAJPEAVGEN_CONNECTIONPOINT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CPCONTAINER_RemoveConnectionPoint(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86DB8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87068U)));
     return target(self, p0);
 }
 
-// RVA 0x86E70; ?Unadvise@GEN_CONNECTIONPOINT@@UEAAJK@Z; PDB internal.
+// RVA 0x87120; ?Unadvise@GEN_CONNECTIONPOINT@@UEAAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t GEN_CONNECTIONPOINT_Unadvise(void* self, std::uint32_t p0) {
     using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x86E70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87120U)));
     return target(self, p0);
 }
 
-// RVA 0x878B0; ?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_EvaluateCurrentState(const void* p0) {
-    using Fn = std::int32_t (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x878B0U)));
+// RVA 0x87B60; ?GetByRefTargetSize@@YAKG@Z; PDB internal.
+[[nodiscard]] inline std::uint32_t global_GetByRefTargetSize(std::uint16_t p0) {
+    using Fn = std::uint32_t (*)(std::uint16_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87B60U)));
     return target(p0);
 }
 
-// RVA 0x87958; ?EvaluateFeature@@YAXPEBUreg_FeatureDescriptor@@@Z; PDB internal.
-inline void global_EvaluateFeature(const void* p0) {
-    using Fn = void (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87958U)));
-    target(p0);
+// RVA 0x87C20; ?InvokeProxyPostCheck@@YAXPEAUtagDISPPARAMS@@PEAUtagVARIANT@@I1PEAI@Z; PDB internal.
+inline void global_InvokeProxyPostCheck(void* p0, void* p1, std::uint32_t p2, void* p3, void* p4) {
+    using Fn = void (*)(void*, void*, std::uint32_t, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87C20U)));
+    target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x879D4; ?InvokeProxyPostCheck@@YAXPEAUtagDISPPARAMS@@PEAUtagVARIANT@@IPEAUtagEXCEPINFO@@@Z; PDB internal.
-inline void global_InvokeProxyPostCheck(void* p0, void* p1, std::uint32_t p2, void* p3) {
-    using Fn = void (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x879D4U)));
-    target(p0, p1, p2, p3);
+// RVA 0x87CD4; ?InvokeProxyPostCheck@@YAXPEAUtagDISPPARAMS@@PEAUtagVARIANT@@I1PEAIPEAUtagEXCEPINFO@@@Z; PDB internal.
+inline void global_InvokeProxyPostCheck_2(void* p0, void* p1, std::uint32_t p2, void* p3, void* p4, void* p5) {
+    using Fn = void (*)(void*, void*, std::uint32_t, void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87CD4U)));
+    target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x87A28; ?InvokeProxyPreCheck@@YAJPEAKPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAIPEAPEAIPEAPEAU2@5@Z; PDB internal.
+// RVA 0x87D98; ?InvokeProxyPreCheck@@YAJPEAKPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAIPEAPEAIPEAPEAU2@5@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InvokeProxyPreCheck(void* p0, void* p1, void* p2, void* p3, void* p4, void* p5, void* p6) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87A28U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87D98U)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x87B94; ?InvokeStubPostCheck@@YAJJPEAUtagDISPPARAMS@@PEAUtagEXCEPINFO@@PEAGIPEAIPEAUtagVARIANT@@@Z; PDB internal.
+// RVA 0x87F9C; ?InvokeStubPostCheck@@YAJJPEAUtagDISPPARAMS@@PEAUtagEXCEPINFO@@PEAGIPEAIPEAUtagVARIANT@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InvokeStubPostCheck(std::int32_t p0, void* p1, void* p2, void* p3, std::uint32_t p4, void* p5, void* p6) {
     using Fn = std::int32_t (*)(std::int32_t, void*, void*, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87B94U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87F9CU)));
     return target(p0, p1, p2, p3, p4, p5, p6);
 }
 
-// RVA 0x87C80; ?InvokeStubPreCheck@@YAJPEAUtagDISPPARAMS@@PEAPEAGKPEAPEAUtagVARIANT@@PEAPEAUtagEXCEPINFO@@PEAPEAIIPEAIPEAU2@@Z; PDB internal.
+// RVA 0x88088; ?InvokeStubPreCheck@@YAJPEAUtagDISPPARAMS@@PEAPEAGKPEAPEAUtagVARIANT@@PEAPEAUtagEXCEPINFO@@PEAPEAIIPEAIPEAU2@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InvokeStubPreCheck(void* p0, void* p1, std::uint32_t p2, void* p3, void* p4, void* p5, std::uint32_t p6, void* p7, void* p8) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*, void*, void*, std::uint32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87C80U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x88088U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8);
 }
 
-// RVA 0x87DC4; ?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_QueryFeatureOverride(std::uint32_t p0, std::int32_t p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(std::uint32_t, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87DC4U)));
-    return target(p0, p1, p2, p3);
+// RVA 0x881CC; ?RedirectByRefTarget@@YAJPEAUtagVARIANT@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_RedirectByRefTarget(void* p0) {
+    using Fn = std::int32_t (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x881CCU)));
+    return target(p0);
 }
 
-// RVA 0x87F50; ?SecureFuncDesc@@YAXPEAUtagFUNCDESC@@@Z; PDB internal.
+// RVA 0x882A8; ?RestoreByRefTarget@@YAXPEAUtagVARIANT@@0@Z; PDB internal.
+inline void global_RestoreByRefTarget(void* p0, void* p1) {
+    using Fn = void (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x882A8U)));
+    target(p0, p1);
+}
+
+// RVA 0x88350; ?SecureFuncDesc@@YAXPEAUtagFUNCDESC@@@Z; PDB internal.
 inline void global_SecureFuncDesc(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87F50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x88350U)));
     target(p0);
 }
 
-// RVA 0x88EB0; ?ReleaseTypeAttr@CPTITypeInfoImpl@@UEAAXPEAUtagTYPEATTR@@@Z; PDB internal.
+// RVA 0x892C0; ?ReleaseFuncDesc@CPTITypeInfoImpl@@UEAAXPEAUtagFUNCDESC@@@Z; PDB internal.
+inline void CPTITypeInfoImpl_ReleaseFuncDesc(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x892C0U)));
+    target(self, p0);
+}
+
+// RVA 0x892D0; ?ReleaseTypeAttr@CPTITypeInfoImpl@@UEAAXPEAUtagTYPEATTR@@@Z; PDB internal.
 inline void CPTITypeInfoImpl_ReleaseTypeAttr(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x88EB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x892D0U)));
     target(self, p0);
 }
 

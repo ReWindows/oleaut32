@@ -1,13 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":148272,"/size":16,"@id":"?EndDepIteration@GEN_DTINFO@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148448,"/size":16,"@id":"?EndDepIteration@GEN_DTINFO@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556064,"/size":180,"@id":"?InvokeProxyPostCheck@@YAXPEAUtagDISPPARAMS@@PEAUtagVARIANT@@I1PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223112,"/size":88,"@id":"?Read@NAMMGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284336,"/size":24,"@id":"?Release@DYN_TYPEMEMBERS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483600,"/size":48,"@id":"?UM116@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501504,"/size":48,"@id":"?UM454@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509856,"/size":48,"@id":"?UM610@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510096,"/size":48,"@id":"?UM615@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526224,"/size":48,"@id":"?UM918@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358608,"/size":176,"@id":"VarBstrFromI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414640,"/size":80,"@id":"VarI2FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363920,"/size":16,"@id":"VarI8FromUI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140944,"/size":40,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547611,"/size":27,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484288,"/size":48,"@id":"?UM116@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502192,"/size":48,"@id":"?UM454@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510544,"/size":48,"@id":"?UM610@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510784,"/size":48,"@id":"?UM615@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526912,"/size":48,"@id":"?UM918@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359296,"/size":176,"@id":"VarBstrFromI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415328,"/size":80,"@id":"VarI2FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364608,"/size":16,"@id":"VarI8FromUI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141120,"/size":40,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548299,"/size":27,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$0"}

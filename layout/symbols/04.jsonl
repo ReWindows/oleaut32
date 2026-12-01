@@ -1,21 +1,21 @@
 {"/rva":187100,"/size":484,"/vaddr":6442638044,"@id":"??1GenericTypeLibOLE@@MEAA@XZ"}
-{"/rva":147296,"/size":0,"/vaddr":6442598240,"@id":"?AddFuncDesc@STL_TYPEINFO@@UEAAJIPEAUtagFUNCDESC@@@Z"}
+{"/rva":147472,"/size":0,"/vaddr":6442598416,"@id":"?AddFuncDesc@STL_TYPEINFO@@UEAAJIPEAUtagFUNCDESC@@@Z"}
 {"/rva":279152,"/size":816,"/vaddr":6442730096,"@id":"?AllocHmembers@DYN_TYPEMEMBERS@@IEAAJXZ"}
-{"/rva":385040,"/size":304,"/vaddr":6442835984,"@id":"?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z"}
-{"/rva":461864,"/size":276,"/vaddr":6442912808,"@id":"?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
-{"/rva":486816,"/size":48,"/vaddr":6442937760,"@id":"?UM177@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":508320,"/size":48,"/vaddr":6442959264,"@id":"?UM582@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511728,"/size":48,"/vaddr":6442962672,"@id":"?UM646@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":521760,"/size":48,"/vaddr":6442972704,"@id":"?UM834@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":525312,"/size":48,"/vaddr":6442976256,"@id":"?UM900@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":385728,"/size":304,"/vaddr":6442836672,"@id":"?RecordCopy@CRecordInfo@@UEAAJPEAX0@Z"}
+{"/rva":462568,"/size":276,"/vaddr":6442913512,"@id":"?StubGetTypeInfo@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
+{"/rva":487504,"/size":48,"/vaddr":6442938448,"@id":"?UM177@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":509008,"/size":48,"/vaddr":6442959952,"@id":"?UM582@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512416,"/size":48,"/vaddr":6442963360,"@id":"?UM646@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":522448,"/size":48,"/vaddr":6442973392,"@id":"?UM834@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526000,"/size":48,"/vaddr":6442976944,"@id":"?UM900@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":691,"/rva":52560,"/size":691,"/vaddr":6442503504,"@id":"CTypeInfo2::GetDocumentation"}
-{"/rva":648800,"/size":0,"/vaddr":6443099744,"@id":"IID_IPicture"}
-{"/rva":359264,"/size":96,"/vaddr":6442810208,"@id":"VarDateFromDisp"}
-{"/rva":360288,"/size":32,"/vaddr":6442811232,"@id":"VarI1FromUI2"}
-{"/rva":360400,"/size":16,"/vaddr":6442811344,"@id":"VarI2FromDate"}
-{"/rva":362064,"/size":16,"/vaddr":6442813008,"@id":"VarR8FromDate"}
+{"/rva":648832,"/size":0,"/vaddr":6443099776,"@id":"IID_IPicture"}
+{"/rva":359952,"/size":96,"/vaddr":6442810896,"@id":"VarDateFromDisp"}
+{"/rva":360992,"/size":32,"/vaddr":6442811936,"@id":"VarI1FromUI2"}
+{"/rva":361104,"/size":16,"/vaddr":6442812048,"@id":"VarI2FromDate"}
+{"/rva":362768,"/size":16,"/vaddr":6442813712,"@id":"VarR8FromDate"}
 {"/rva":13472,"/size":832,"/vaddr":6442464416,"@id":"VarUdateFromDate"}
-{"/rva":615840,"/size":0,"/vaddr":6443066784,"@id":"__imp_CStdStubBuffer_AddRef"}
-{"/rva":145152,"/size":32,"/vaddr":6442596096,"@id":"__imp_load_RevokeActiveObjectExt"}
-{"/procedure_size":7,"/rva":548592,"/size":7,"/vaddr":6442999536,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$29"}
-{"/procedure_size":32,"/rva":543979,"/size":32,"/vaddr":6442994923,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$0"}
+{"/rva":615888,"/size":0,"/vaddr":6443066832,"@id":"__imp_CStdStubBuffer_AddRef"}
+{"/rva":145328,"/size":32,"/vaddr":6442596272,"@id":"__imp_load_RevokeActiveObjectExt"}
+{"/procedure_size":7,"/rva":549280,"/size":7,"/vaddr":6443000224,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$29"}
+{"/procedure_size":32,"/rva":544667,"/size":32,"/vaddr":6442995611,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$0"}
