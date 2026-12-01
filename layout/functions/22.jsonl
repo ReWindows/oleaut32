@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":120872,"/size":192,"@id":"?ConvertStringToA@@YAJPEBGPEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426272,"/size":144,"@id":"?QueryInterface@CStubUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120920,"/size":192,"@id":"?ConvertStringToA@@YAJPEBGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426320,"/size":144,"@id":"?QueryInterface@CStubUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48048,"/size":60,"@id":"?Release@FileLockBytesMemory@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499376,"/size":48,"@id":"?UM423@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505664,"/size":48,"@id":"?UM541@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506720,"/size":48,"@id":"?UM561@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514688,"/size":48,"@id":"?UM710@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523376,"/size":48,"@id":"?UM874@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202352,"/size":344,"@id":"?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560384,"/size":64,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85728,"/size":240,"@id":"SafeArrayAllocDescriptorEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360512,"/size":16,"@id":"VarI8FromBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139718,"/size":12,"@id":"__stdio_common_vsscanf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547977,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499360,"/size":48,"@id":"?UM423@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505648,"/size":48,"@id":"?UM541@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506704,"/size":48,"@id":"?UM561@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514672,"/size":48,"@id":"?UM710@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523360,"/size":48,"@id":"?UM874@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202368,"/size":344,"@id":"?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560352,"/size":64,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85776,"/size":240,"@id":"SafeArrayAllocDescriptorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363088,"/size":16,"@id":"VarI8FromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139766,"/size":12,"@id":"__stdio_common_vsscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547961,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$12"}
