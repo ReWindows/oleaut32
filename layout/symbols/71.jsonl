@@ -1,13 +1,13 @@
-{"/rva":639664,"/size":0,"/vaddr":6443090608,"@id":"??_C@_0BB@FEIMFBPD@IConnectionPoint?$AA@"}
-{"/rva":474556,"/size":144,"/vaddr":6442925500,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
-{"/rva":273840,"/size":68,"/vaddr":6442724784,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
-{"/rva":508304,"/size":48,"/vaddr":6442959248,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":509360,"/size":48,"/vaddr":6442960304,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519248,"/size":48,"/vaddr":6442970192,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520256,"/size":48,"/vaddr":6442971200,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530096,"/size":48,"/vaddr":6442981040,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":532016,"/size":48,"/vaddr":6442982960,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":117676,"/size":0,"/vaddr":6442568620,"@id":"IsOleLoadPictureExtPresent"}
-{"/rva":192888,"/size":312,"/vaddr":6442643832,"@id":"LoadTypeLib1LockBytes"}
-{"/rva":120096,"/size":16,"/vaddr":6442571040,"@id":"NdrOleFree"}
-{"/procedure_size":12,"/rva":557247,"/size":12,"/vaddr":6443008191,"@id":"`RefCountMap<unsigned short * __ptr64>::Decrement'::`1'::dtor$0"}
+{"/rva":639808,"/size":0,"/vaddr":6443090752,"@id":"??_C@_0BB@FEIMFBPD@IConnectionPoint?$AA@"}
+{"/rva":473548,"/size":144,"/vaddr":6442924492,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
+{"/rva":272896,"/size":68,"/vaddr":6442723840,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
+{"/rva":507456,"/size":48,"/vaddr":6442958400,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":508512,"/size":48,"/vaddr":6442959456,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518400,"/size":48,"/vaddr":6442969344,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":519408,"/size":48,"/vaddr":6442970352,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529248,"/size":48,"/vaddr":6442980192,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531168,"/size":48,"/vaddr":6442982112,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":116908,"/size":0,"/vaddr":6442567852,"@id":"IsOleLoadPictureExtPresent"}
+{"/rva":191976,"/size":312,"/vaddr":6442642920,"@id":"LoadTypeLib1LockBytes"}
+{"/rva":119328,"/size":16,"/vaddr":6442570272,"@id":"NdrOleFree"}
+{"/procedure_size":12,"/rva":556399,"/size":12,"/vaddr":6443007343,"@id":"`RefCountMap<unsigned short * __ptr64>::Decrement'::`1'::dtor$0"}
