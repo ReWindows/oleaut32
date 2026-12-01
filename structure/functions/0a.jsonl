@@ -7,3 +7,4 @@
 {"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
 {"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
 {"@id":"__DllMainCRTStartup$filt$0","symbol_ids":["__DllMainCRTStartup$filt$0"]}
+{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"]}

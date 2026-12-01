@@ -1,8 +1,10 @@
+{"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z","symbol_ids":["??_Ebad_alloc@std@@UEAAPEAXI@Z","??_Gbad_alloc@std@@UEAAPEAXI@Z"]}
 {"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ","symbol_ids":["?Release@OLE_TYPEMGR@@QEAAXXZ"]}
 {"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z","symbol_ids":["?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"]}
 {"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM300@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM657@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM789@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAAX_K0@Z","symbol_ids":["?_Copy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAAX_K0@Z"]}
 {"@id":"CStdStubBuffer_DebugServerRelease","symbol_ids":["CStdStubBuffer_DebugServerRelease"]}
 {"@id":"DayOfMN","symbol_ids":["DayOfMN"]}
 {"@id":"GetIntegerI8","symbol_ids":["GetIntegerI8"]}

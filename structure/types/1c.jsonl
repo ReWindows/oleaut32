@@ -1,0 +1,1 @@
+{"@id":"COleAutomationPSFactory","confidence":"certain","evidence_symbol":"?Create@COleAutomationPSFactory@@SAPEAUIPSFactoryBuffer@@XZ","identity":"vftable","kind":"allocation-size-evidence","name":"COleAutomationPSFactory","size":16,"source":"pe-allocation-vftable-dataflow"}

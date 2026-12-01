@@ -15,3 +15,4 @@
 {"@id":"LPSAFEARRAY_UserFree","symbol_ids":["LPSAFEARRAY_UserFree"]}
 {"@id":"VarCyFromUI1","symbol_ids":["VarCyFromUI1"]}
 {"@id":"VarCySub","symbol_ids":["VarCySub"]}
+{"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char>,_STL70>::_Copy'::`1'::catch$0","symbol_ids":["`std::basic_string<char,std::char_traits<char>,std::allocator<char>,_STL70>::_Copy'::`1'::catch$0"]}
