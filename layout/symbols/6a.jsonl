@@ -1,11 +1,11 @@
 {"/rva":678648,"/size":0,"/vaddr":6443129592,"@id":"??_C@_1BA@KFOBIOMM@?$AAT?$AAY?$AAP?$AAE?$AAL?$AAI?$AAB?$AA?$AA@"}
-{"/rva":497248,"/size":0,"/vaddr":6442948192,"@id":"?CountRefs@CStubTypeComp@@UEAAKXZ"}
-{"/rva":262320,"/size":112,"/vaddr":6442713264,"@id":"?SetFuncHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
-{"/rva":501648,"/size":48,"/vaddr":6442952592,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524064,"/size":48,"/vaddr":6442975008,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":541392,"/size":48,"/vaddr":6442992336,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":544800,"/size":48,"/vaddr":6442995744,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":263808,"/size":208,"/vaddr":6442714752,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
+{"/rva":496448,"/size":0,"/vaddr":6442947392,"@id":"?CountRefs@CStubTypeComp@@UEAAKXZ"}
+{"/rva":262288,"/size":112,"/vaddr":6442713232,"@id":"?SetFuncHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
+{"/rva":501600,"/size":48,"/vaddr":6442952544,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":524016,"/size":48,"/vaddr":6442974960,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":541344,"/size":48,"/vaddr":6442992288,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":544752,"/size":48,"/vaddr":6442995696,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":263776,"/size":208,"/vaddr":6442714720,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
 {"/procedure_size":102,"/rva":114732,"/size":102,"/vaddr":6442565676,"@id":"CTypeLib2::LookupGuidEntry"}
 {"/rva":724854,"/size":0,"/vaddr":6443175798,"@id":"HWND_UserUnmarshal64"}
 {"/rva":601752,"/size":0,"/vaddr":6443052696,"@id":"IID_IEnumVARIANT"}
@@ -13,7 +13,7 @@
 {"/rva":120040,"/size":40,"/vaddr":6442570984,"@id":"IsolateFilename"}
 {"/rva":139936,"/size":16,"/vaddr":6442590880,"@id":"NdrStubCall2"}
 {"/rva":139168,"/size":16,"/vaddr":6442590112,"@id":"ObjectStublessClient12"}
-{"/rva":442984,"/size":1420,"/vaddr":6442893928,"@id":"ProxyMethod"}
+{"/rva":442968,"/size":1420,"/vaddr":6442893912,"@id":"ProxyMethod"}
 {"/rva":223296,"/size":256,"/vaddr":6442674240,"@id":"QueryPathOfRegTypeLib"}
 {"/rva":8256,"/size":172,"/vaddr":6442459200,"@id":"VarBstrFromR4"}
 {"/rva":590632,"/size":0,"/vaddr":6443041576,"@id":"__imp_GetCurrentThread"}

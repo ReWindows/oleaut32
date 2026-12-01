@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":452864,"/size":84,"@id":"?Disconnect@CPEVProxImpl@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475504,"/size":96,"@id":"?Disconnect@CPEVProxImpl@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199068,"/size":980,"@id":"?FindMembers@GenericTypeLibOLE@@QEAAJPEADKPEAPEAUITypeInfo@@PEAJPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245400,"/size":224,"@id":"?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4HCODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510048,"/size":48,"@id":"?UM262@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518448,"/size":48,"@id":"?UM420@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410496,"/size":96,"@id":"HPALETTE_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510000,"/size":48,"@id":"?UM262@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518400,"/size":48,"@id":"?UM420@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410480,"/size":96,"@id":"HPALETTE_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136992,"/size":96,"@id":"_IsNonwritableInCurrentImage"}

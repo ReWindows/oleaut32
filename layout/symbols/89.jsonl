@@ -1,16 +1,16 @@
 {"/rva":649264,"/size":0,"/vaddr":6443100208,"@id":"??_C@_0BK@MDCOIHMI@IOleInPlaceSiteWindowless?$AA@"}
-{"/rva":382672,"/size":56,"/vaddr":6442833616,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
+{"/rva":382656,"/size":56,"/vaddr":6442833600,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
 {"/rva":19232,"/size":0,"/vaddr":6442470176,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/rva":483812,"/size":524,"/vaddr":6442934756,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
-{"/rva":566804,"/size":317,"/vaddr":6443017748,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
+{"/rva":483692,"/size":524,"/vaddr":6442934636,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":566684,"/size":317,"/vaddr":6443017628,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
 {"/rva":244120,"/size":696,"/vaddr":6442695064,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
-{"/rva":537936,"/size":48,"/vaddr":6442988880,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":321800,"/size":72,"/vaddr":6442772744,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/rva":537888,"/size":48,"/vaddr":6442988832,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":321768,"/size":72,"/vaddr":6442772712,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
 {"/rva":137468,"/size":0,"/vaddr":6442588412,"@id":"IsSTGMEDIUM_UserFreeExtPresent"}
 {"/rva":73568,"/size":480,"/vaddr":6442524512,"@id":"SysReAllocStringLen"}
-{"/rva":378992,"/size":64,"/vaddr":6442829936,"@id":"VarUI8FromR8"}
+{"/rva":378960,"/size":64,"/vaddr":6442829904,"@id":"VarUI8FromR8"}
 {"/rva":632080,"/size":0,"/vaddr":6443083024,"@id":"_ITypeLib2StubVtbl"}
 {"/rva":730728,"/size":0,"/vaddr":6443181672,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
-{"/rva":590184,"/size":0,"/vaddr":6443041128,"@id":"__imp_SetLastError"}
+{"/rva":590176,"/size":0,"/vaddr":6443041120,"@id":"__imp_SetLastError"}
 {"/rva":615664,"/size":0,"/vaddr":6443066608,"@id":"__sz_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}
-{"/procedure_size":32,"/rva":567629,"/size":32,"/vaddr":6443018573,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0#1"}
+{"/procedure_size":32,"/rva":567497,"/size":32,"/vaddr":6443018441,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0#1"}
