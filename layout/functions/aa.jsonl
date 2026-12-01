@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":183828,"/size":174,"@id":"?DecFixInt@@YAKPEAUtagDEC@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300704,"/size":352,"@id":"?QueryInterface@CDefnTypeComp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588080,"/size":64,"@id":"?UM486@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240672,"/size":244,"@id":"?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523388,"/size":252,"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193328,"/size":16,"@id":"CLEANLOCALSTORAGE_UserMarshal_XFG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175272,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185284,"/size":174,"@id":"?DecFixInt@@YAKPEAUtagDEC@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302176,"/size":352,"@id":"?QueryInterface@CDefnTypeComp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589552,"/size":64,"@id":"?UM486@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242144,"/size":244,"@id":"?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524860,"/size":252,"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194784,"/size":16,"@id":"CLEANLOCALSTORAGE_UserMarshal_XFG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176728,"/size":12,"@id":"memcpy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173308,"/size":252,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

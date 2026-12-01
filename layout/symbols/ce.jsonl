@@ -1,13 +1,13 @@
 {"/rva":659976,"/size":0,"/vaddr":6443110920,"@id":"??_7CUnivStubWrapper@@6B@"}
 {"/rva":745992,"/size":0,"/vaddr":6443196936,"@id":"??_C@_0BB@OAJJJKFE@IPointerInactive@"}
-{"/rva":192368,"/size":256,"/vaddr":6442643312,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
-{"/rva":531376,"/size":848,"/vaddr":6442982320,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
-{"/rva":396340,"/size":48,"/vaddr":6442847284,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":312496,"/size":416,"/vaddr":6442763440,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
-{"/rva":326776,"/size":320,"/vaddr":6442777720,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
-{"/rva":298592,"/size":176,"/vaddr":6442749536,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
+{"/rva":193824,"/size":256,"/vaddr":6442644768,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
+{"/rva":532848,"/size":848,"/vaddr":6442983792,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/rva":397812,"/size":48,"/vaddr":6442848756,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":313968,"/size":416,"/vaddr":6442764912,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
+{"/rva":328248,"/size":320,"/vaddr":6442779192,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/rva":300064,"/size":176,"/vaddr":6442751008,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
 {"/rva":116688,"/size":92,"/vaddr":6442567632,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/rva":608688,"/size":64,"/vaddr":6443059632,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":610160,"/size":64,"/vaddr":6443061104,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":819664,"/size":0,"/vaddr":6443270608,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/rva":745840,"/size":0,"/vaddr":6443196784,"@id":"IID_IPropertyPage"}
 {"/rva":46704,"/size":464,"/vaddr":6442497648,"@id":"SafeArrayPutElement"}
@@ -16,4 +16,4 @@
 {"/rva":868392,"/size":0,"/vaddr":6443319336,"@id":"__imp_CoMarshalHresult"}
 {"/rva":868536,"/size":0,"/vaddr":6443319480,"@id":"__imp_RevokeActiveObjectExt"}
 {"/rva":709752,"/size":0,"/vaddr":6443160696,"@id":"__imp_memset"}
-{"/procedure_size":20,"/rva":177003,"/size":20,"/vaddr":6442627947,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
+{"/procedure_size":20,"/rva":178459,"/size":20,"/vaddr":6442629403,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}

@@ -1,11 +1,11 @@
 {"/rva":12880,"/size":32,"/vaddr":6442463824,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":735640,"/size":0,"/vaddr":6443186584,"@id":"??_C@_0BG@KDDIDCFI@ReleaseMarshalBuffers@"}
 {"/rva":745088,"/size":0,"/vaddr":6443196032,"@id":"??_C@_0N@LJMECOGL@IOleUndoUnit@"}
-{"/rva":765312,"/size":0,"/vaddr":6443216256,"@id":"??_C@_1DM@GJANJKKA@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAI?$AAR@"}
-{"/rva":262064,"/size":332,"/vaddr":6442713008,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":593136,"/size":64,"/vaddr":6443044080,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":613040,"/size":64,"/vaddr":6443063984,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":642296,"/size":312,"/vaddr":6443093240,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@2@QEAU32@@Z"}
+{"/rva":765328,"/size":0,"/vaddr":6443216272,"@id":"??_C@_1DM@GJANJKKA@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAI?$AAR@"}
+{"/rva":263536,"/size":332,"/vaddr":6442714480,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/rva":594608,"/size":64,"/vaddr":6443045552,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":614512,"/size":64,"/vaddr":6443065456,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":643768,"/size":312,"/vaddr":6443094712,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@2@QEAU32@@Z"}
 {"/rva":758016,"/size":0,"/vaddr":6443208960,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
 {"/procedure_size":154,"/rva":73940,"/size":154,"/vaddr":6442524884,"@id":"ErrOpen"}
 {"/rva":167324,"/size":0,"/vaddr":6442618268,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}

@@ -2,16 +2,16 @@
 {"/rva":689000,"/size":0,"/vaddr":6443139944,"@id":"??_7CPSupErrProxImpl@@6B@"}
 {"/rva":659848,"/size":0,"/vaddr":6443110792,"@id":"??_7CStubWrapper@@6B@"}
 {"/rva":126064,"/size":32,"/vaddr":6442577008,"@id":"?AddRef@CPTIUnkImpl@@UEAAKXZ"}
-{"/rva":428432,"/size":48,"/vaddr":6442879376,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
-{"/rva":522000,"/size":80,"/vaddr":6442972944,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
-{"/rva":294544,"/size":64,"/vaddr":6442745488,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
-{"/rva":240060,"/size":128,"/vaddr":6442691004,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
-{"/rva":579312,"/size":64,"/vaddr":6443030256,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":603504,"/size":64,"/vaddr":6443054448,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":798320,"/size":0,"/vaddr":6443249264,"@id":"HWND_UserMarshal#1"}
+{"/rva":429904,"/size":48,"/vaddr":6442880848,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
+{"/rva":523472,"/size":80,"/vaddr":6442974416,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
+{"/rva":296016,"/size":64,"/vaddr":6442746960,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
+{"/rva":241532,"/size":128,"/vaddr":6442692476,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
+{"/rva":580784,"/size":64,"/vaddr":6443031728,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":604976,"/size":64,"/vaddr":6443055920,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":798336,"/size":0,"/vaddr":6443249280,"@id":"HWND_UserMarshal#1"}
 {"/rva":169088,"/size":16,"/vaddr":6442620032,"@id":"NdrProxyForwardingFunction12"}
 {"/procedure_size":56,"/rva":7500,"/size":56,"/vaddr":6442458444,"@id":"RefCountMap<unsigned short *>::Get"}
-{"/rva":423488,"/size":32,"/vaddr":6442874432,"@id":"VarUI1FromUI2"}
+{"/rva":424960,"/size":32,"/vaddr":6442875904,"@id":"VarUI1FromUI2"}
 {"/rva":815520,"/size":0,"/vaddr":6443266464,"@id":"_IPersistPropertyBag2StubVtbl"}
 {"/rva":708176,"/size":0,"/vaddr":6443159120,"@id":"__imp_SetErrorMode"}
 {"/rva":163644,"/size":60,"/vaddr":6442614588,"@id":"__scrt_dllmain_after_initialize_c"}
