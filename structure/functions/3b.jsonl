@@ -1,3 +1,4 @@
+{"@id":"??1?$RefCountMap@PEAG@@QEAA@XZ","symbol_ids":["??1?$RefCountMap@PEAG@@QEAA@XZ"]}
 {"@id":"??1ENTRYMGR@@QEAA@XZ","symbol_ids":["??1ENTRYMGR@@QEAA@XZ"]}
 {"@id":"?CreateSubTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@0PEAPEAU2@@Z","symbol_ids":["?CreateSubTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@0PEAPEAU2@@Z"]}
 {"@id":"?GetInfo@@YA_JPEAG00@Z","symbol_ids":["?GetInfo@@YA_JPEAG00@Z"]}
@@ -9,5 +10,6 @@
 {"@id":"?UM560@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM560@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM621@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM621@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM87@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM87@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAAX_N_K@Z","symbol_ids":["?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAAX_N_K@Z"]}
 {"@id":"SafeArrayCopy","symbol_ids":["SafeArrayCopy"]}
 {"@id":"VarI1FromI4","symbol_ids":["VarI1FromI4"]}

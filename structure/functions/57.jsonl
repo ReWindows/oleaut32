@@ -1,3 +1,4 @@
+{"@id":"?Decrement@?$RefCountMap@PEAX@@QEAAHPEAX@Z","symbol_ids":["?Decrement@?$RefCountMap@PEAX@@QEAAHPEAX@Z"]}
 {"@id":"?GetAppData@@YAJPEAPEAUAPP_DATA@@@Z","symbol_ids":["?GetAppData@@YAJPEAPEAUAPP_DATA@@@Z"]}
 {"@id":"?GetGdtiOfItyp@GenericTypeLibOLE@@QEAAJIPEAPEAVGEN_DTINFO@@@Z","symbol_ids":["?GetGdtiOfItyp@GenericTypeLibOLE@@QEAAJIPEAPEAVGEN_DTINFO@@@Z"]}
 {"@id":"?QueryInterface@CTypeLib2@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CTypeLib2@@UEAAJAEBU_GUID@@PEAPEAX@Z","CTypeLib2::QueryInterface"]}
