@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":249344,"/size":640,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249408,"/size":640,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81020,"/size":84,"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283716,"/size":96,"@id":"?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206364,"/size":264,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497088,"/size":48,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499632,"/size":48,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519504,"/size":48,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479552,"/size":244,"@id":"DispatchInterfaceSupportsErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283780,"/size":96,"@id":"?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206428,"/size":264,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497184,"/size":48,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499728,"/size":48,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519600,"/size":48,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479568,"/size":244,"@id":"DispatchInterfaceSupportsErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":96,"@id":"OleCreatePictureIndirect"}
