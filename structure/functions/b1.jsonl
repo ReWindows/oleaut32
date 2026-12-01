@@ -1,4 +1,3 @@
-{"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_alloc@std@@QEAA@AEBV01@@Z","??0bad_array_new_length@std@@QEAA@AEBV01@@Z"]}
 {"@id":"?Disconnect@CPTCompProxImpl@@UEAAXXZ","symbol_ids":["?Disconnect@CPTCompProxImpl@@UEAAXXZ","?Disconnect@CPTLibProxImpl@@UEAAXXZ"]}
 {"@id":"?GetAllImplTypeCustData@CTypeInfo2@@UEAAJIPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllImplTypeCustData@CTypeInfo2@@UEAAJIPEAUtagCUSTDATA@@@Z"]}
 {"@id":"?GetTypeKind@CTypeInfo2@@UEAAJPEAW4tagTYPEKIND@@@Z","symbol_ids":["?GetTypeKind@CTypeInfo2@@UEAAJPEAW4tagTYPEKIND@@@Z"]}

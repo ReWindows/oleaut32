@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324688,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?7???$EnsureCoalescedTimer@VEnabledStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@AEA_NPEAVEnabledStateManager@23@@Z@SA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384316,"/size":52,"@id":"??1GENPROJ_TYPEBIND@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638252,"/size":180,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3189663032@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337768,"/size":212,"@id":"?GetDstrMgr@GenericTypeLibOLE@@QEAAJPEAPEAVDOCSTR_MGR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469200,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449780,"/size":148,"@id":"?ReleaseDllentrydefn@TYPE_DATA@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576464,"/size":64,"@id":"?UM162@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595792,"/size":64,"@id":"?UM436@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601680,"/size":64,"@id":"?UM519@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615760,"/size":64,"@id":"?UM717@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433832,"/size":696,"@id":"OpenLongFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310416,"/size":104,"@id":"VarI8FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659444,"/size":30,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331872,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_1>@?7???$EnsureCoalescedTimer@VEnabledStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@AEA_NPEAVEnabledStateManager@23@@Z@SA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386904,"/size":56,"@id":"??1GENPROJ_TYPEBIND@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632632,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3189663032@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344444,"/size":192,"@id":"?GetDstrMgr@GenericTypeLibOLE@@QEAAJPEAPEAVDOCSTR_MGR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467584,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450256,"/size":144,"@id":"?ReleaseDllentrydefn@TYPE_DATA@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570832,"/size":64,"@id":"?UM162@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590160,"/size":64,"@id":"?UM436@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596048,"/size":64,"@id":"?UM519@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610128,"/size":64,"@id":"?UM717@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434644,"/size":704,"@id":"OpenLongFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308928,"/size":104,"@id":"VarI8FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652964,"/size":30,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::catch$5"}

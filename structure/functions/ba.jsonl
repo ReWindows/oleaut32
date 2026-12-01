@@ -7,6 +7,5 @@
 {"@id":"?UM211@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM211@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM463@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM463@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"SafeArrayLock","symbol_ids":["SafeArrayLock"]}
-{"@id":"SafeArrayUnlock","symbol_ids":["SafeArrayUnlock"]}
 {"@id":"VarDecRound","symbol_ids":["VarDecRound"]}
 {"@id":"_o_pow","symbol_ids":["_o_pow","pow"]}

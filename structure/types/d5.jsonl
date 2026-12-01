@@ -1,1 +1,0 @@
-{"@id":"CStreamOnBuffer","confidence":"certain","evidence_symbol":"?GetCustDataProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@KPEAUtagCUSTDATA@@@Z","identity":"constructor","kind":"allocation-size-evidence","name":"CStreamOnBuffer","size":96,"source":"pe-allocation-constructor-dataflow"}

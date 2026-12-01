@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 32 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 33 member(s).
 class CStubTypeInfo {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -76,6 +76,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetTypeComp@CStubTypeInfo@@QEAAJXZ
     long GetTypeComp();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetTypeKind@CStubTypeInfo@@QEAAJXZ
+    long GetTypeKind();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetVarCustData@CStubTypeInfo@@QEAAJXZ
     long GetVarCustData();

@@ -1,5 +1,6 @@
 {"@id":"?AddRef@CTypeLib2@@W7EAAKXZ","symbol_ids":["?AddRef@CTypeLib2@@W7EAAKXZ"]}
 {"@id":"?GetDllEntry@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z","symbol_ids":["?GetDllEntry@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"]}
+{"@id":"?IsLocked@BLK_DESC@@QEBAHXZ","symbol_ids":["?IsLocked@BLK_DESC@@QEBAHXZ"]}
 {"@id":"?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UM412@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM412@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM782@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM782@@YAJPEAVCProxUniv@@ZZ"]}

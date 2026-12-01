@@ -9,4 +9,4 @@
 {"@id":"?UM910@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM910@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"IAdviseSinkEx_RemoteOnDataChange_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnDataChange_Thunk"]}
 {"@id":"ITypeLib_RemoteGetDocumentation_Thunk","symbol_ids":["ITypeLib_RemoteGetDocumentation_Thunk"]}
-{"@id":"SafeArrayUnaccessData","symbol_ids":["SafeArrayUnaccessData"]}
+{"@id":"SafeArrayUnaccessData","symbol_ids":["SafeArrayUnaccessData","SafeArrayUnlock"]}

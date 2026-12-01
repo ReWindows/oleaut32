@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 24 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 23 member(s).
 class GTLibStorage {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -65,9 +65,6 @@ public:
     // Symbol: ?Stat@GTLibStorage@@UEAAJPEAUtagSTATSTG@@K@Z
     virtual long Stat(tagSTATSTG *, unsigned long);
 protected:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z
-    StreamInfo * LookupStream(char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z
     void SortStreamInfo(StreamInfo *, unsigned int);

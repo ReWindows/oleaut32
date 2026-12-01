@@ -13,3 +13,4 @@
 {"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk","symbol_ids":["IClassFactory2_RemoteCreateInstanceLic_Thunk"]}
 {"@id":"ITypeComp_Bind_Proxy","symbol_ids":["ITypeComp_Bind_Proxy"]}
 {"@id":"ObjectStublessClient21","symbol_ids":["ObjectStublessClient21"]}
+{"@id":"disp_itoa","symbol_ids":["disp_itoa"]}

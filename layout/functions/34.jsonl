@@ -1,15 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":339408,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":272,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355276,"/size":172,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598224,"/size":64,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517288,"/size":380,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313120,"/size":12,"@id":"CreateStdDispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658132,"/size":156,"@id":"ITypeLib_GetLibAttr_Stub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324416,"/size":16,"@id":"IUnknown_Release_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481240,"/size":80,"@id":"IsArabic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660157,"/size":26,"@id":"LPSAFEARRAY_UserMarshal64$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315904,"/size":64,"@id":"VarI1FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287712,"/size":64,"@id":"VarR4FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484016,"/size":64,"@id":"VarUI4FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317544,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5744,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346000,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36756,"/size":236,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592592,"/size":64,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513048,"/size":380,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311600,"/size":12,"@id":"CreateStdDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331600,"/size":16,"@id":"IUnknown_Release_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479640,"/size":80,"@id":"IsArabic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653651,"/size":26,"@id":"LPSAFEARRAY_UserMarshal64$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314320,"/size":64,"@id":"VarI1FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272480,"/size":64,"@id":"VarR4FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482416,"/size":64,"@id":"VarUI4FromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325916,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5680,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

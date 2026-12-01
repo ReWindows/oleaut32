@@ -4,7 +4,6 @@
 {"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ","symbol_ids":["?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"]}
 {"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ","symbol_ids":["?GetLibStatistics@CStubTypeLib@@QEAAJXZ"]}
 {"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"]}
-{"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z","symbol_ids":["?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"]}
 {"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM344@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM882@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"CoerceArg","symbol_ids":["CoerceArg"]}

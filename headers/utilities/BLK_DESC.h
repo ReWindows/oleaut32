@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 7 member(s).
 class BLK_DESC {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z
     long Init(SHEAP_MGR *, unsigned int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsLocked@BLK_DESC@@QEBAHXZ
+    int IsLocked() const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@BLK_DESC@@QEAAJPEAVSTREAM@@@Z
     long Read(STREAM *);
