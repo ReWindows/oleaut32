@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":387116,"/size":372,"@id":"?ParseString@DOCSTR_MGR@@AEAAJPEBDPEAPEAPEADPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463328,"/size":16,"@id":"?QueryInterface@CTypeInfo2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8520,"/size":332,"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598016,"/size":64,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631744,"/size":64,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597904,"/size":64,"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631632,"/size":64,"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363740,"/size":100,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526576,"/size":384,"@id":"GetRecordInfoFromGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675968,"/size":96,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526464,"/size":384,"@id":"GetRecordInfoFromGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675856,"/size":96,"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275456,"/size":336,"@id":"ITypeComp_Bind_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326912,"/size":16,"@id":"ObjectStublessClient21"}

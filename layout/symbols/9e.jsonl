@@ -2,7 +2,7 @@
 {"/rva":708160,"/size":0,"/vaddr":6443159104,"@id":"??_7CDefnTypeComp@@6B@"}
 {"/rva":690168,"/size":0,"/vaddr":6443141112,"@id":"??_7FileLockBytesMemory@@6B@"}
 {"/rva":331296,"/size":200,"/vaddr":6442782240,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
-{"/rva":548720,"/size":32,"/vaddr":6442999664,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":548608,"/size":32,"/vaddr":6442999552,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":248752,"/size":0,"/vaddr":6442699696,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z"}
 {"/rva":762416,"/size":0,"/vaddr":6443213360,"@id":"IID_IPointerInactive"}
 {"/rva":239104,"/size":144,"/vaddr":6442690048,"@id":"SafeArrayAllocDescriptor"}

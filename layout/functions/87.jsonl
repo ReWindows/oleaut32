@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347788,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496968,"/size":240,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496928,"/size":240,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369444,"/size":48,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410336,"/size":160,"@id":"?QueryInterface@DYNTYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616640,"/size":64,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653952,"/size":64,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655040,"/size":64,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616528,"/size":64,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653840,"/size":64,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654928,"/size":64,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222080,"/size":516,"@id":"BRECORD_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326576,"/size":16,"@id":"ObjectStublessClient15"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506608,"/size":32,"@id":"VarBoolFromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513232,"/size":192,"@id":"VariantTimeToDosDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506496,"/size":32,"@id":"VarBoolFromI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513120,"/size":192,"@id":"VariantTimeToDosDateTime"}
