@@ -1,4 +1,5 @@
 {"@id":"?GetHimptypeIfExists@IMPMGR@@QEAAIPEAUITypeInfo@@@Z","symbol_ids":["?GetHimptypeIfExists@IMPMGR@@QEAAIPEAUITypeInfo@@@Z"]}
+{"@id":"?RecordReturn@details@wil@@YAHJ@Z","symbol_ids":["?RecordReturn@details@wil@@YAHJ@Z"]}
 {"@id":"?Release@CRecordInfo@@W7EAAKXZ","symbol_ids":["?Release@CRecordInfo@@W7EAAKXZ"]}
 {"@id":"?Release@GEN_CONNECTIONPOINT@@UEAAKXZ","symbol_ids":["?Release@GEN_CONNECTIONPOINT@@UEAAKXZ"]}
 {"@id":"?SetFuncAndParamNames@GEN_DTINFO@@UEAAJIPEAPEAGI@Z","symbol_ids":["?SetFuncAndParamNames@GEN_DTINFO@@UEAAJIPEAPEAGI@Z"]}

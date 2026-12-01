@@ -3,6 +3,7 @@
 {"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z","symbol_ids":["?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"]}
 {"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"]}
 {"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z","symbol_ids":["?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"]}
+{"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z","symbol_ids":["?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"]}
 {"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM175@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM352@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM92@@YAJPEAVCProxUniv@@ZZ"]}

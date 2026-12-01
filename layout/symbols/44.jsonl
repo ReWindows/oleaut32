@@ -1,28 +1,30 @@
-{"/rva":649048,"/size":0,"/vaddr":6443099992,"@id":"??_C@_0N@LJMECOGL@IOleUndoUnit?$AA@"}
-{"/rva":661224,"/size":0,"/vaddr":6443112168,"@id":"??_C@_1BA@KKCMNOC@?$AAm?$AAp?$AAr?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":254960,"/size":80,"/vaddr":6442705904,"@id":"?AddRef@STL_TYPEINFO@@UEAAKXZ"}
-{"/rva":94268,"/size":0,"/vaddr":6442545212,"@id":"?CalculateHklmOnlyClassicCOMCatalogGlobalOptionStatus@@YAJXZ"}
-{"/rva":114144,"/size":0,"/vaddr":6442565088,"@id":"?CreateTypeInfo@CTypeLib2@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z"}
-{"/rva":462544,"/size":0,"/vaddr":6442913488,"@id":"?Disconnect@CStubSupportErrorInfo@@UEAAXXZ"}
-{"/rva":268188,"/size":428,"/vaddr":6442719132,"@id":"?EquivTypeDefnsIgnoreByRef@@YAJPEAVTYPE_DATA@@HG0HGGPEAHH@Z"}
-{"/rva":30696,"/size":92,"/vaddr":6442481640,"@id":"?ErrOpen@@YAJPEBGPEAH@Z"}
-{"/rva":209584,"/size":304,"/vaddr":6442660528,"@id":"?FindTypeLibUnqual@@YAJPEBGPEAULoadInfo@@@Z"}
-{"/rva":415008,"/size":196,"/vaddr":6442865952,"@id":"?GetNlsFormat@@YAXKAEAPEAEK@Z"}
-{"/rva":245852,"/size":88,"/vaddr":6442696796,"@id":"?IsFunkyDispinterface@@YAJPEAVGEN_DTINFO@@PEAH@Z"}
-{"/rva":272848,"/size":64,"/vaddr":6442723792,"@id":"?IsSub@FUNC_DEFN@@QEBAHXZ"}
-{"/rva":456816,"/size":16,"/vaddr":6442907760,"@id":"?Release@CPSupErrProxImpl@@UEAAKXZ"}
-{"/rva":317952,"/size":208,"/vaddr":6442768896,"@id":"?SetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/rva":484160,"/size":48,"/vaddr":6442935104,"@id":"?UM182@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":491840,"/size":48,"/vaddr":6442942784,"@id":"?UM328@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":507968,"/size":48,"/vaddr":6442958912,"@id":"?UM630@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":525344,"/size":48,"/vaddr":6442976288,"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":135640,"/size":0,"/vaddr":6442586584,"@id":"IsRegisterActiveObjectExtPresent"}
-{"/rva":95360,"/size":160,"/vaddr":6442546304,"@id":"LHashValOfNameSys"}
-{"/rva":91504,"/size":416,"/vaddr":6442542448,"@id":"VARIANT_UserMarshal64"}
-{"/rva":358080,"/size":16,"/vaddr":6442809024,"@id":"VarBstrFromUI2"}
-{"/rva":358864,"/size":48,"/vaddr":6442809808,"@id":"VarDateFromR4"}
-{"/rva":343888,"/size":448,"/vaddr":6442794832,"@id":"VarIdiv"}
-{"/rva":358960,"/size":32,"/vaddr":6442809904,"@id":"VarR8FromUI1"}
-{"/procedure_size":12,"/rva":544006,"/size":12,"/vaddr":6442994950,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"}
-{"/procedure_size":7,"/rva":545697,"/size":7,"/vaddr":6442996641,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$36"}
-{"/procedure_size":7,"/rva":545248,"/size":7,"/vaddr":6442996192,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$23"}
+{"/rva":649496,"/size":0,"/vaddr":6443100440,"@id":"??_C@_0N@LJMECOGL@IOleUndoUnit?$AA@"}
+{"/rva":661672,"/size":0,"/vaddr":6443112616,"@id":"??_C@_1BA@KKCMNOC@?$AAm?$AAp?$AAr?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":254144,"/size":80,"/vaddr":6442705088,"@id":"?AddRef@STL_TYPEINFO@@UEAAKXZ"}
+{"/rva":93308,"/size":0,"/vaddr":6442544252,"@id":"?CalculateHklmOnlyClassicCOMCatalogGlobalOptionStatus@@YAJXZ"}
+{"/rva":113136,"/size":0,"/vaddr":6442564080,"@id":"?CreateTypeInfo@CTypeLib2@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z"}
+{"/rva":476800,"/size":0,"/vaddr":6442927744,"@id":"?Disconnect@CStubSupportErrorInfo@@UEAAXXZ"}
+{"/rva":267372,"/size":428,"/vaddr":6442718316,"@id":"?EquivTypeDefnsIgnoreByRef@@YAJPEAVTYPE_DATA@@HG0HGGPEAHH@Z"}
+{"/rva":30712,"/size":92,"/vaddr":6442481656,"@id":"?ErrOpen@@YAJPEBGPEAH@Z"}
+{"/rva":208800,"/size":304,"/vaddr":6442659744,"@id":"?FindTypeLibUnqual@@YAJPEBGPEAULoadInfo@@@Z"}
+{"/rva":414592,"/size":196,"/vaddr":6442865536,"@id":"?GetNlsFormat@@YAXKAEAPEAEK@Z"}
+{"/rva":245036,"/size":88,"/vaddr":6442695980,"@id":"?IsFunkyDispinterface@@YAJPEAVGEN_DTINFO@@PEAH@Z"}
+{"/rva":272032,"/size":64,"/vaddr":6442722976,"@id":"?IsSub@FUNC_DEFN@@QEBAHXZ"}
+{"/rva":419016,"/size":680,"/vaddr":6442869960,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/rva":458320,"/size":16,"/vaddr":6442909264,"@id":"?Release@CPSupErrProxImpl@@UEAAKXZ"}
+{"/rva":317136,"/size":208,"/vaddr":6442768080,"@id":"?SetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":485616,"/size":48,"/vaddr":6442936560,"@id":"?UM182@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":493296,"/size":48,"/vaddr":6442944240,"@id":"?UM328@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":509424,"/size":48,"/vaddr":6442960368,"@id":"?UM630@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526800,"/size":48,"/vaddr":6442977744,"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":134744,"/size":0,"/vaddr":6442585688,"@id":"IsRegisterActiveObjectExtPresent"}
+{"/rva":94400,"/size":160,"/vaddr":6442545344,"@id":"LHashValOfNameSys"}
+{"/rva":90544,"/size":416,"/vaddr":6442541488,"@id":"VARIANT_UserMarshal64"}
+{"/rva":357264,"/size":16,"/vaddr":6442808208,"@id":"VarBstrFromUI2"}
+{"/rva":358048,"/size":48,"/vaddr":6442808992,"@id":"VarDateFromR4"}
+{"/rva":343072,"/size":448,"/vaddr":6442794016,"@id":"VarIdiv"}
+{"/rva":360704,"/size":32,"/vaddr":6442811648,"@id":"VarR8FromUI1"}
+{"/rva":134194,"/size":12,"/vaddr":6442585138,"@id":"_o___stdio_common_vswprintf"}
+{"/procedure_size":12,"/rva":545462,"/size":12,"/vaddr":6442996406,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"}
+{"/procedure_size":7,"/rva":547153,"/size":7,"/vaddr":6442998097,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$36"}
+{"/procedure_size":7,"/rva":546704,"/size":7,"/vaddr":6442997648,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$23"}
