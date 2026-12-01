@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":582576,"/size":72,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134640,"/size":36,"@id":"?ParseEraInformation@@YAPEAGPEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102020,"/size":92,"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246688,"/size":16,"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529488,"/size":48,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548448,"/size":48,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555456,"/size":48,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372048,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131840,"/size":16,"@id":"CStdStubBuffer_DebugServerRelease"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426384,"/size":157,"@id":"DayOfMN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353404,"/size":343,"@id":"GetIntegerI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515236,"/size":544,"@id":"NdrpRegisterInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355440,"/size":416,"@id":"VarOr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581802,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583072,"/size":72,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134864,"/size":36,"@id":"?ParseEraInformation@@YAPEAGPEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101972,"/size":92,"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246912,"/size":16,"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529984,"/size":48,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548944,"/size":48,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555952,"/size":48,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372320,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131792,"/size":16,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426880,"/size":157,"@id":"DayOfMN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353676,"/size":343,"@id":"GetIntegerI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515732,"/size":544,"@id":"NdrpRegisterInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355712,"/size":416,"@id":"VarOr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582298,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$32"}

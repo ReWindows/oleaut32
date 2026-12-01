@@ -1,19 +1,19 @@
 {"/rva":602392,"/size":0,"/vaddr":6443053336,"@id":"??_7CUnivStubWrapper@@6B@"}
-{"/rva":706648,"/size":0,"/vaddr":6443157592,"@id":"??_C@_1DM@GJANJKKA@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAI?$AAR?$AAe?$AAc?$AAo?$AAr?$AAd?$AAI?$AAn?$AAf?$AAo?$AAC?$AAh?$AAe?$AAc?$AAk?$AA?$AA@"}
-{"/rva":586464,"/size":228,"/vaddr":6443037408,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
-{"/rva":492432,"/size":736,"/vaddr":6442943376,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
-{"/rva":364552,"/size":68,"/vaddr":6442815496,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":264228,"/size":416,"/vaddr":6442715172,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
-{"/rva":278048,"/size":288,"/vaddr":6442728992,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
-{"/rva":251088,"/size":164,"/vaddr":6442702032,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
-{"/rva":109088,"/size":76,"/vaddr":6442560032,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/rva":554784,"/size":48,"/vaddr":6443005728,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":706680,"/size":0,"/vaddr":6443157624,"@id":"??_C@_1DM@GJANJKKA@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAI?$AAR?$AAe?$AAc?$AAo?$AAr?$AAd?$AAI?$AAn?$AAf?$AAo?$AAC?$AAh?$AAe?$AAc?$AAk?$AA?$AA@"}
+{"/rva":586960,"/size":228,"/vaddr":6443037904,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
+{"/rva":492928,"/size":736,"/vaddr":6442943872,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/rva":364824,"/size":68,"/vaddr":6442815768,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":264452,"/size":416,"/vaddr":6442715396,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
+{"/rva":278272,"/size":288,"/vaddr":6442729216,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/rva":251312,"/size":164,"/vaddr":6442702256,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
+{"/rva":109040,"/size":76,"/vaddr":6442559984,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/rva":555280,"/size":48,"/vaddr":6443006224,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":766136,"/size":0,"/vaddr":6443217080,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
-{"/rva":689944,"/size":0,"/vaddr":6443140888,"@id":"IID_IPropertyPage"}
-{"/rva":47632,"/size":480,"/vaddr":6442498576,"@id":"SafeArrayPutElement"}
-{"/rva":609088,"/size":0,"/vaddr":6443060032,"@id":"_IErrorInfoProxyVtbl"}
-{"/rva":616384,"/size":0,"/vaddr":6443067328,"@id":"_IPerPropertyBrowsingProxyVtbl"}
-{"/rva":651072,"/size":0,"/vaddr":6443102016,"@id":"__imp_CoMarshalHresult"}
+{"/rva":689976,"/size":0,"/vaddr":6443140920,"@id":"IID_IPropertyPage"}
+{"/rva":47584,"/size":480,"/vaddr":6442498528,"@id":"SafeArrayPutElement"}
+{"/rva":609120,"/size":0,"/vaddr":6443060064,"@id":"_IErrorInfoProxyVtbl"}
+{"/rva":616416,"/size":0,"/vaddr":6443067360,"@id":"_IPerPropertyBrowsingProxyVtbl"}
+{"/rva":651104,"/size":0,"/vaddr":6443102048,"@id":"__imp_CoMarshalHresult"}
 {"/rva":815160,"/size":0,"/vaddr":6443266104,"@id":"__imp_RevokeActiveObjectExt"}
-{"/rva":652856,"/size":0,"/vaddr":6443103800,"@id":"__imp_memset"}
-{"/procedure_size":40,"/rva":137272,"/size":40,"/vaddr":6442588216,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/rva":652888,"/size":0,"/vaddr":6443103832,"@id":"__imp_memset"}
+{"/procedure_size":40,"/rva":137496,"/size":40,"/vaddr":6442588440,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
