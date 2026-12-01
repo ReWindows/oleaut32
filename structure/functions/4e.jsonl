@@ -1,6 +1,7 @@
 {"@id":"?AddRef@CRecordInfo@@WBI@EAAKXZ","symbol_ids":["?AddRef@CRecordInfo@@WBI@EAAKXZ"]}
 {"@id":"?AddRef@GenericTypeLibOLE@@UEAAKXZ","symbol_ids":["?AddRef@GenericTypeLibOLE@@UEAAKXZ"]}
 {"@id":"?Get@?$RefCountMap@PEAX@@QEAAHPEAX@Z","symbol_ids":["?Get@?$RefCountMap@PEAX@@QEAAHPEAX@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3390989624@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3390989624@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetSizeAlignmentOfHtdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z","symbol_ids":["?GetSizeAlignmentOfHtdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"]}
 {"@id":"?Release@GTLibStorage@@UEAAKXZ","symbol_ids":["?Release@GTLibStorage@@UEAAKXZ"]}
 {"@id":"?SafeArray_ValidateVt@@YAXAEAVSafeBuffer@@GG@Z","symbol_ids":["?SafeArray_ValidateVt@@YAXAEAVSafeBuffer@@GG@Z"]}
