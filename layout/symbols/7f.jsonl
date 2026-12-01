@@ -2,16 +2,16 @@
 {"/rva":707752,"/size":0,"/vaddr":6443158696,"@id":"??_C@_17CALBLIFC@?$AAd?$AAi?$AAr@"}
 {"/rva":28656,"/size":0,"/vaddr":6442479600,"@id":"?AddRef@CStubRecordInfoCF@@UEAAKXZ"}
 {"/rva":38624,"/size":0,"/vaddr":6442489568,"@id":"?CreateStub@CPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/rva":399684,"/size":312,"/vaddr":6442850628,"@id":"?Insert64BitPtr@?$LinearCookieSegManager@$0BN@@@QEAAHAEAK_J@Z"}
-{"/rva":426860,"/size":40,"/vaddr":6442877804,"@id":"?IsSameUser@@YAHPEAD0@Z"}
-{"/rva":286188,"/size":356,"/vaddr":6442737132,"@id":"?LayoutVarOfHvdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAGPEAIHIH@Z"}
-{"/rva":466576,"/size":32,"/vaddr":6442917520,"@id":"?Release@CPTITypeInfoImpl@@UEAAKXZ"}
-{"/rva":544480,"/size":64,"/vaddr":6442995424,"@id":"?UM520@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":545888,"/size":64,"/vaddr":6442996832,"@id":"?UM540@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":550816,"/size":64,"/vaddr":6443001760,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":399668,"/size":312,"/vaddr":6442850612,"@id":"?Insert64BitPtr@?$LinearCookieSegManager@$0BN@@@QEAAHAEAK_J@Z"}
+{"/rva":426844,"/size":40,"/vaddr":6442877788,"@id":"?IsSameUser@@YAHPEAD0@Z"}
+{"/rva":286172,"/size":356,"/vaddr":6442737116,"@id":"?LayoutVarOfHvdefn@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAGPEAIHIH@Z"}
+{"/rva":466560,"/size":32,"/vaddr":6442917504,"@id":"?Release@CPTITypeInfoImpl@@UEAAKXZ"}
+{"/rva":544464,"/size":64,"/vaddr":6442995408,"@id":"?UM520@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":545872,"/size":64,"/vaddr":6442996816,"@id":"?UM540@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":550800,"/size":64,"/vaddr":6443001744,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":680848,"/size":0,"/vaddr":6443131792,"@id":"IID_ITypeComp"}
-{"/rva":434832,"/size":64,"/vaddr":6442885776,"@id":"VarCyFromI8"}
-{"/rva":381712,"/size":64,"/vaddr":6442832656,"@id":"VarUI2FromR8"}
-{"/rva":121456,"/size":68,"/vaddr":6442572400,"@id":"_RTC_Initialize"}
+{"/rva":434816,"/size":64,"/vaddr":6442885760,"@id":"VarCyFromI8"}
+{"/rva":381696,"/size":64,"/vaddr":6442832640,"@id":"VarUI2FromR8"}
+{"/rva":121488,"/size":68,"/vaddr":6442572432,"@id":"_RTC_Initialize"}
 {"/rva":665112,"/size":0,"/vaddr":6443116056,"@id":"__imp_RtlReleasePath"}
 {"/procedure_size":215,"/rva":9080,"/size":215,"/vaddr":6442460024,"@id":"std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned short * const,int> > >::_Extract"}
