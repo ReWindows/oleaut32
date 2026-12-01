@@ -1,19 +1,19 @@
-{"/rva":138224,"/size":0,"/vaddr":6442589168,"@id":"?AddRef@CStubTypeLib@@UEAAKXZ"}
-{"/rva":225832,"/size":312,"/vaddr":6442676776,"@id":"?BindModulesWithNammgr@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
-{"/rva":530896,"/size":208,"/vaddr":6442981840,"@id":"?ExcepinfoWrite@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
-{"/rva":321216,"/size":64,"/vaddr":6442772160,"@id":"?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/rva":430576,"/size":32,"/vaddr":6442881520,"@id":"?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z"}
+{"/rva":138240,"/size":0,"/vaddr":6442589184,"@id":"?AddRef@CStubTypeLib@@UEAAKXZ"}
+{"/rva":225848,"/size":312,"/vaddr":6442676792,"@id":"?BindModulesWithNammgr@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
+{"/rva":530912,"/size":208,"/vaddr":6442981856,"@id":"?ExcepinfoWrite@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
+{"/rva":321232,"/size":64,"/vaddr":6442772176,"@id":"?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":430592,"/size":32,"/vaddr":6442881536,"@id":"?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z"}
 {"/rva":41664,"/size":0,"/vaddr":6442492608,"@id":"?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"}
-{"/rva":419828,"/size":264,"/vaddr":6442870772,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
-{"/rva":495936,"/size":48,"/vaddr":6442946880,"@id":"?UM378@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":498864,"/size":48,"/vaddr":6442949808,"@id":"?UM432@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":499776,"/size":48,"/vaddr":6442950720,"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":502032,"/size":48,"/vaddr":6442952976,"@id":"?UM492@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":300288,"/size":140,"/vaddr":6442751232,"@id":"ClearCustData"}
-{"/rva":393184,"/size":96,"/vaddr":6442844128,"@id":"HWND_UserMarshal"}
-{"/rva":138672,"/size":0,"/vaddr":6442589616,"@id":"ITypeInfo_GetIDsOfNames_Proxy"}
-{"/rva":136784,"/size":16,"/vaddr":6442587728,"@id":"ObjectStublessClient7"}
-{"/rva":397728,"/size":128,"/vaddr":6442848672,"@id":"VarI2FromDec"}
+{"/rva":419844,"/size":264,"/vaddr":6442870788,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
+{"/rva":495952,"/size":48,"/vaddr":6442946896,"@id":"?UM378@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":498880,"/size":48,"/vaddr":6442949824,"@id":"?UM432@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499792,"/size":48,"/vaddr":6442950736,"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":502048,"/size":48,"/vaddr":6442952992,"@id":"?UM492@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":300304,"/size":140,"/vaddr":6442751248,"@id":"ClearCustData"}
+{"/rva":393200,"/size":96,"/vaddr":6442844144,"@id":"HWND_UserMarshal"}
+{"/rva":138688,"/size":0,"/vaddr":6442589632,"@id":"ITypeInfo_GetIDsOfNames_Proxy"}
+{"/rva":136800,"/size":16,"/vaddr":6442587744,"@id":"ObjectStublessClient7"}
+{"/rva":397744,"/size":128,"/vaddr":6442848688,"@id":"VarI2FromDec"}
 {"/rva":572304,"/size":0,"/vaddr":6443023248,"@id":"__IPropertyBagProxyVtbl"}
-{"/procedure_size":7,"/rva":547006,"/size":7,"/vaddr":6442997950,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15"}
-{"/procedure_size":7,"/rva":546929,"/size":7,"/vaddr":6442997873,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4"}
+{"/procedure_size":7,"/rva":547022,"/size":7,"/vaddr":6442997966,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15"}
+{"/procedure_size":7,"/rva":546945,"/size":7,"/vaddr":6442997889,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4"}
