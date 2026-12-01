@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 25 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 24 member(s).
 class ElemInfoTable {
 public:
     // Category: Method | Source: PDB Internal
@@ -55,9 +55,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?IndexOfName@ElemInfoTable@@QEAAIKI@Z
     unsigned int IndexOfName(unsigned long, unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?InitNew@ElemInfoTable@@QEAAXXZ
-    void InitNew();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Layout@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUITypeInfo@@G@Z
     long Layout(CTypeLib2*, ITypeInfo *, unsigned short);

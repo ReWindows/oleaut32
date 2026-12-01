@@ -9,6 +9,7 @@
 {"@id":"?UM466@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM466@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM522@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM744@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"ErrStringCopy","symbol_ids":["ErrStringCopy"]}
 {"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk","symbol_ids":["ITypeInfo_RemoteGetContainingTypeLib_Thunk"]}
 {"@id":"LPSAFEARRAY_Marshal","symbol_ids":["LPSAFEARRAY_Marshal"]}
 {"@id":"VarCyRound","symbol_ids":["VarCyRound"]}

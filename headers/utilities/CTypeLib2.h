@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 87 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 89 member(s).
 class CTypeLib2 {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -50,8 +50,14 @@ public:
     // Symbol: ?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z
     void DeleteCTypeInfo2(CTypeInfo2*);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?DeleteMemberName@CTypeLib2@@QEAAXK@Z
+    void DeleteMemberName(unsigned long);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z
     virtual long DeleteTypeInfo(unsigned short *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureInfoBasesReadable@CTypeLib2@@QEAAJXZ
+    long EnsureInfoBasesReadable();
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnsureStringsReadable@CTypeLib2@@QEAAJXZ
     long EnsureStringsReadable();

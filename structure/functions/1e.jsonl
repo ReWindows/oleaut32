@@ -7,6 +7,7 @@
 {"@id":"?UM862@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM862@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z","symbol_ids":["?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"]}
 {"@id":"CLEANLOCALSTORAGE_UserSize","symbol_ids":["CLEANLOCALSTORAGE_UserSize"]}
+{"@id":"MemFree","symbol_ids":["MemFree"]}
 {"@id":"NdrProxyForwardingFunction6","symbol_ids":["NdrProxyForwardingFunction6"]}
 {"@id":"VarR4FromStr","symbol_ids":["VarR4FromStr"]}
 {"@id":"VarSub","symbol_ids":["VarSub"]}

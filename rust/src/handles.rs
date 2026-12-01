@@ -263,9 +263,6 @@ pub struct HashTable { _opaque: [u8; 0] }
 pub struct IMPMGR { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct InfoDef { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct InfodefOffsetsPatched { _opaque: [u8; 0] }
 
 #[repr(C)]

@@ -6,7 +6,7 @@
 {"@id":"?UM302@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM302@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM312@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM312@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM511@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z","symbol_ids":["?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z","CTypeInfo2::UpdateInfoDefOfName"]}
+{"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z","symbol_ids":["?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"]}
 {"@id":"AdjustUDSTime","symbol_ids":["AdjustUDSTime"]}
 {"@id":"IPersistMemory_Load_Proxy","symbol_ids":["IPersistMemory_Load_Proxy"]}
 {"@id":"ITypeInfo2_GetDocumentation2_Proxy","symbol_ids":["ITypeInfo2_GetDocumentation2_Proxy"]}

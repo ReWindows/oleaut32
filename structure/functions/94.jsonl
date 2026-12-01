@@ -13,4 +13,3 @@
 {"@id":"ITypeLib2_RemoteGetDocumentation2_Thunk","symbol_ids":["ITypeLib2_RemoteGetDocumentation2_Thunk"]}
 {"@id":"VarBstrCmp","symbol_ids":["VarBstrCmp"]}
 {"@id":"VarI4FromStr","symbol_ids":["VarI4FromStr"]}
-{"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$15","symbol_ids":["`RefCountMap<void * __ptr64>::Increment'::`1'::catch$15"]}

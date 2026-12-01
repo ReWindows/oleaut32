@@ -10,4 +10,3 @@
 {"@id":"MemZalloc","symbol_ids":["MemZalloc"]}
 {"@id":"VarUI2FromI2","symbol_ids":["VarUI2FromI2"]}
 {"@id":"__imp_load_OleCreateFontIndirectExt","symbol_ids":["__imp_load_OleCreateFontIndirectExt"]}
-{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$57","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$57"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 107 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 108 member(s).
 class CTypeInfo2 {
 public:
     // Category: Method | Source: PDB Internal
@@ -298,6 +298,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TypeChangeEpilog@CTypeInfo2@@QEAAJJW4tagCHANGEKIND@@@Z
     long TypeChangeEpilog(long, int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TypeChangePrologName@CTypeInfo2@@QEAAJW4tagCHANGEKIND@@PEAG@Z
+    long TypeChangePrologName(int, unsigned short *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TypeDescrFromTYPEDESC@CTypeInfo2@@QEAAJPEAUtagTYPEDESC@@PEATHTYPE@@PEAG@Z
     long TypeDescrFromTYPEDESC(tagTYPEDESC *, HTYPE *, unsigned short *);

@@ -12,4 +12,3 @@
 {"@id":"ITypeLib_RemoteFindName_Thunk","symbol_ids":["ITypeLib_RemoteFindName_Thunk"]}
 {"@id":"VarI4FromR4","symbol_ids":["VarI4FromR4"]}
 {"@id":"VarUI4FromDate","symbol_ids":["VarUI4FromDate"]}
-{"@id":"_o_memset","symbol_ids":["_o_memset","memset"]}

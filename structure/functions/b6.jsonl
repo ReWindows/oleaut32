@@ -1,8 +1,7 @@
-{"@id":"?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z","CTypeInfo2::SetGuid"]}
+{"@id":"?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z"]}
 {"@id":"?SetLibFlags@CTypeLib2@@UEAAJI@Z","symbol_ids":["?SetLibFlags@CTypeLib2@@UEAAJI@Z"]}
 {"@id":"?UM144@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM144@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM411@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM411@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM503@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM503@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"IsBuddhistYear","symbol_ids":["IsBuddhistYear"]}
 {"@id":"VarUI8FromI1","symbol_ids":["VarUI8FromI1"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$56","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$56"]}

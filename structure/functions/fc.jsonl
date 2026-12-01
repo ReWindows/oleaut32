@@ -4,10 +4,8 @@
 {"@id":"?Read@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"]}
 {"@id":"?ReleaseTable@DYN_BINDNAME_TABLE@@QEAAXXZ","symbol_ids":["?ReleaseTable@DYN_BINDNAME_TABLE@@QEAAXXZ"]}
 {"@id":"?UM811@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM811@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?_Allocate@std@@YAPEAX_K0_N@Z","symbol_ids":["?_Allocate@std@@YAPEAX_K0_N@Z"]}
 {"@id":"VARIANT_UserSize","symbol_ids":["VARIANT_UserSize"]}
 {"@id":"VarCyFromDate","symbol_ids":["VarCyFromDate","VarCyFromR8"]}
 {"@id":"VarI4FromI1","symbol_ids":["VarI4FromI1"]}
 {"@id":"VarR8Pow","symbol_ids":["VarR8Pow"]}
 {"@id":"VarUI8FromCy","symbol_ids":["VarUI8FromCy"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$124","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$124","`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$124"]}

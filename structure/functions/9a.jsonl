@@ -7,6 +7,7 @@
 {"@id":"?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z","symbol_ids":["?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z"]}
 {"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z","symbol_ids":["?SetVersion@CTypeLib2@@UEAAJGG@Z"]}
 {"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM47@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@AEBQEAUtagSAFEARRAY@@@Z","symbol_ids":["?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@AEBQEAUtagSAFEARRAY@@@Z","?find@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@2@AEBQEAX@Z"]}
 {"@id":"LoadTypeLibEx","symbol_ids":["LoadTypeLibEx"]}
 {"@id":"SystemTimeToVariantTime","symbol_ids":["SystemTimeToVariantTime"]}
 {"@id":"VarR8FromI1","symbol_ids":["VarR8FromI1"]}

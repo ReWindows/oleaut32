@@ -11,4 +11,5 @@
 {"@id":"VarCyFromUI2","symbol_ids":["VarCyFromUI2"]}
 {"@id":"VarDateFromUI1","symbol_ids":["VarDateFromUI1","VarR8FromUI1"]}
 {"@id":"__crt_debugger_hook","symbol_ids":["__crt_debugger_hook"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52"]}
 {"@id":"nDays2HD","symbol_ids":["nDays2HD"]}
