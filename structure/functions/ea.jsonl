@@ -12,6 +12,7 @@
 {"@id":"?UM552@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM552@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"ITypeInfo_GetFuncDesc_Proxy","symbol_ids":["ITypeInfo_GetFuncDesc_Proxy"]}
 {"@id":"NdrProxyForwardingFunction9","symbol_ids":["NdrProxyForwardingFunction9"]}
+{"@id":"StringCopyWorkerA","symbol_ids":["StringCopyWorkerA"]}
 {"@id":"VarDecFromUI2","symbol_ids":["VarDecFromUI2"]}
 {"@id":"VarUI8FromI8","symbol_ids":["VarUI8FromI8"]}
 {"@id":"__imp_load_HWND_UserSizeExt","symbol_ids":["__imp_load_HWND_UserSizeExt"]}
