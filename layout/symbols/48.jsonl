@@ -1,22 +1,22 @@
-{"/rva":266624,"/size":284,"/vaddr":6442717568,"@id":"??1DYN_TYPEROOT@@IEAA@XZ"}
+{"/rva":266688,"/size":284,"/vaddr":6442717632,"@id":"??1DYN_TYPEROOT@@IEAA@XZ"}
 {"/rva":673192,"/size":0,"/vaddr":6443124136,"@id":"??_7GenericTypeLibOLE@@6BICreateTypeLib@@@"}
-{"/rva":43168,"/size":160,"/vaddr":6442494112,"@id":"?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z"}
-{"/rva":511648,"/size":80,"/vaddr":6442962592,"@id":"?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
-{"/rva":271440,"/size":560,"/vaddr":6442722384,"@id":"?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
-{"/rva":327264,"/size":2504,"/vaddr":6442778208,"@id":"?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
-{"/rva":280688,"/size":304,"/vaddr":6442731632,"@id":"?Read@DYN_TYPEROOT@@MEAAJXZ"}
-{"/rva":104384,"/size":16,"/vaddr":6442555328,"@id":"?SetElementTimes@GTLibStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z"}
-{"/rva":227424,"/size":40,"/vaddr":6442678368,"@id":"?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z"}
-{"/rva":579408,"/size":64,"/vaddr":6443030352,"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":581264,"/size":64,"/vaddr":6443032208,"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":588240,"/size":64,"/vaddr":6443039184,"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":171,"/rva":67888,"/size":171,"/vaddr":6442518832,"@id":"CProxyWrapper::QueryInterface"}
-{"/procedure_size":693,"/rva":125572,"/size":693,"/vaddr":6442576516,"@id":"ElemInfoTable32Bit::Write"}
-{"/rva":636768,"/size":64,"/vaddr":6443087712,"@id":"IPersistMemory_Save_Proxy"}
-{"/rva":77900,"/size":136,"/vaddr":6442528844,"@id":"LoadRegTypeLibIsolated"}
-{"/rva":102400,"/size":140,"/vaddr":6442553344,"@id":"VarDecCmp"}
-{"/rva":406752,"/size":32,"/vaddr":6442857696,"@id":"VarR8FromI4"}
+{"/rva":44272,"/size":160,"/vaddr":6442495216,"@id":"?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z"}
+{"/rva":511664,"/size":80,"/vaddr":6442962608,"@id":"?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
+{"/rva":271504,"/size":560,"/vaddr":6442722448,"@id":"?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
+{"/rva":327328,"/size":2504,"/vaddr":6442778272,"@id":"?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/rva":280752,"/size":304,"/vaddr":6442731696,"@id":"?Read@DYN_TYPEROOT@@MEAAJXZ"}
+{"/rva":105504,"/size":16,"/vaddr":6442556448,"@id":"?SetElementTimes@GTLibStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z"}
+{"/rva":227488,"/size":40,"/vaddr":6442678432,"@id":"?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z"}
+{"/rva":579424,"/size":64,"/vaddr":6443030368,"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":581280,"/size":64,"/vaddr":6443032224,"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":588256,"/size":64,"/vaddr":6443039200,"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":171,"/rva":68992,"/size":171,"/vaddr":6442519936,"@id":"CProxyWrapper::QueryInterface"}
+{"/procedure_size":693,"/rva":127348,"/size":693,"/vaddr":6442578292,"@id":"ElemInfoTable32Bit::Write"}
+{"/rva":636784,"/size":64,"/vaddr":6443087728,"@id":"IPersistMemory_Save_Proxy"}
+{"/rva":79004,"/size":136,"/vaddr":6442529948,"@id":"LoadRegTypeLibIsolated"}
+{"/rva":103520,"/size":140,"/vaddr":6442554464,"@id":"VarDecCmp"}
+{"/rva":406768,"/size":32,"/vaddr":6442857712,"@id":"VarR8FromI4"}
 {"/rva":697432,"/size":0,"/vaddr":6443148376,"@id":"__imp__o__cexit"}
-{"/rva":138896,"/size":56,"/vaddr":6442589840,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/procedure_size":12,"/rva":146928,"/size":12,"/vaddr":6442597872,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":12,"/rva":146960,"/size":12,"/vaddr":6442597904,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":140672,"/size":56,"/vaddr":6442591616,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/procedure_size":12,"/rva":148752,"/size":12,"/vaddr":6442599696,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":12,"/rva":148784,"/size":12,"/vaddr":6442599728,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
