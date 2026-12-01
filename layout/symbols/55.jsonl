@@ -1,15 +1,15 @@
-{"/rva":58816,"/size":128,"/vaddr":6442509760,"@id":"?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z"}
-{"/rva":410792,"/size":408,"/vaddr":6442861736,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
-{"/rva":374640,"/size":272,"/vaddr":6442825584,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
-{"/rva":166976,"/size":152,"/vaddr":6442617920,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
-{"/rva":61664,"/size":0,"/vaddr":6442512608,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
-{"/rva":83108,"/size":0,"/vaddr":6442534052,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
-{"/rva":491168,"/size":48,"/vaddr":6442942112,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":507776,"/size":48,"/vaddr":6442958720,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":532880,"/size":48,"/vaddr":6442983824,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":563168,"/size":64,"/vaddr":6443014112,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
-{"/rva":356928,"/size":352,"/vaddr":6442807872,"@id":"VarI8FromStr"}
+{"/rva":59008,"/size":128,"/vaddr":6442509952,"@id":"?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z"}
+{"/rva":410776,"/size":408,"/vaddr":6442861720,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
+{"/rva":374624,"/size":272,"/vaddr":6442825568,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
+{"/rva":166952,"/size":152,"/vaddr":6442617896,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
+{"/rva":61856,"/size":0,"/vaddr":6442512800,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
+{"/rva":83300,"/size":0,"/vaddr":6442534244,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/rva":491136,"/size":48,"/vaddr":6442942080,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507744,"/size":48,"/vaddr":6442958688,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":532848,"/size":48,"/vaddr":6442983792,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":563136,"/size":64,"/vaddr":6443014080,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
+{"/rva":356912,"/size":352,"/vaddr":6442807856,"@id":"VarI8FromStr"}
 {"/rva":619296,"/size":0,"/vaddr":6443070240,"@id":"__imp__o_iswspace"}
-{"/rva":110404,"/size":28,"/vaddr":6442561348,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/rva":110596,"/size":28,"/vaddr":6442561540,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/rva":615088,"/size":0,"/vaddr":6443066032,"@id":"g_rgfdescElemdesc"}
 {"/procedure_size":29,"/rva":4896,"/size":29,"/vaddr":6442455840,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
