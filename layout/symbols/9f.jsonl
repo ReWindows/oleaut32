@@ -1,18 +1,18 @@
 {"/rva":573976,"/size":0,"/vaddr":6443024920,"@id":"??_7CTypeLib2@@6BICreateTypeLib2@@@"}
 {"/rva":92128,"/size":0,"/vaddr":6442543072,"@id":"?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z"}
-{"/rva":444616,"/size":80,"/vaddr":6442895560,"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"}
+{"/rva":444632,"/size":80,"/vaddr":6442895576,"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"}
 {"/rva":78748,"/size":0,"/vaddr":6442529692,"@id":"?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z"}
-{"/rva":479264,"/size":80,"/vaddr":6442930208,"@id":"?Release@CStubTypeInfo@@UEAAKXZ"}
-{"/rva":496320,"/size":48,"/vaddr":6442947264,"@id":"?UM234@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":497952,"/size":48,"/vaddr":6442948896,"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511872,"/size":48,"/vaddr":6442962816,"@id":"?UM527@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":479392,"/size":80,"/vaddr":6442930336,"@id":"?Release@CStubTypeInfo@@UEAAKXZ"}
+{"/rva":496528,"/size":48,"/vaddr":6442947472,"@id":"?UM234@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":498160,"/size":48,"/vaddr":6442949104,"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512080,"/size":48,"/vaddr":6442963024,"@id":"?UM527@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":73972,"/size":0,"/vaddr":6442524916,"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z"}
-{"/rva":562128,"/size":192,"/vaddr":6443013072,"@id":"IQuickActivate_QuickActivate_Proxy"}
-{"/rva":705936,"/size":0,"/vaddr":6443156880,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/rva":562336,"/size":192,"/vaddr":6443013280,"@id":"IQuickActivate_QuickActivate_Proxy"}
+{"/rva":706080,"/size":0,"/vaddr":6443157024,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
 {"/procedure_size":113,"/rva":36928,"/size":113,"/vaddr":6442487872,"@id":"_SafeArrayReleaseDescriptor"}
 {"/rva":778464,"/size":0,"/vaddr":6443229408,"@id":"__imp_HWND_UserUnmarshalExt"}
 {"/rva":624184,"/size":0,"/vaddr":6443075128,"@id":"__imp_ObjectStublessClient5"}
 {"/rva":623592,"/size":0,"/vaddr":6443074536,"@id":"__imp__crt_atexit"}
-{"/rva":649256,"/size":0,"/vaddr":6443100200,"@id":"__real@3fe0000000000000"}
+{"/rva":649400,"/size":0,"/vaddr":6443100344,"@id":"__real@3fe0000000000000"}
 {"/rva":585920,"/size":0,"/vaddr":6443036864,"@id":"_dcomoff_BaseIIDList"}
 {"/procedure_size":161,"/rva":5520,"/size":161,"/vaddr":6442456464,"@id":"std::map<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> > >::_Try_emplace<unsigned short * __ptr64 const & __ptr64>"}

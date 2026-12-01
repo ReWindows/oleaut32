@@ -1,21 +1,21 @@
-{"/rva":549968,"/size":78,"/vaddr":6443000912,"@id":"??$_Buynode@AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAX@2@V?$tuple@$$V@2@@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAX@1@$$QEAV?$tuple@$$V@1@@Z"}
-{"/rva":397876,"/size":220,"/vaddr":6442848820,"@id":"??1CDateInfo@@QEAA@XZ"}
+{"/rva":550176,"/size":78,"/vaddr":6443001120,"@id":"??$_Buynode@AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAX@2@V?$tuple@$$V@2@@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAX@1@$$QEAV?$tuple@$$V@1@@Z"}
+{"/rva":398020,"/size":232,"/vaddr":6442848964,"@id":"??1CDateInfo@@QEAA@XZ"}
 {"/rva":602488,"/size":0,"/vaddr":6443053432,"@id":"??_7CPTCompUnkImpl@@6B@"}
-{"/rva":272080,"/size":460,"/vaddr":6442723024,"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"}
-{"/rva":284908,"/size":576,"/vaddr":6442735852,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
+{"/rva":272192,"/size":460,"/vaddr":6442723136,"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"}
+{"/rva":285020,"/size":576,"/vaddr":6442735964,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
 {"/rva":19384,"/size":0,"/vaddr":6442470328,"@id":"?ISOADIGIT@@YAHKG@Z"}
 {"/rva":65364,"/size":52,"/vaddr":6442516308,"@id":"?ReadNames@CTypeLib2@@QEAAJXZ"}
-{"/rva":433888,"/size":320,"/vaddr":6442884832,"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
-{"/rva":489936,"/size":48,"/vaddr":6442940880,"@id":"?UM113@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":494256,"/size":48,"/vaddr":6442945200,"@id":"?UM195@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":505488,"/size":48,"/vaddr":6442956432,"@id":"?UM407@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":510432,"/size":48,"/vaddr":6442961376,"@id":"?UM4@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515520,"/size":48,"/vaddr":6442966464,"@id":"?UM596@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":545616,"/size":1312,"/vaddr":6442996560,"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"}
-{"/rva":553256,"/size":0,"/vaddr":6443004200,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
+{"/rva":434000,"/size":320,"/vaddr":6442884944,"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
+{"/rva":490144,"/size":48,"/vaddr":6442941088,"@id":"?UM113@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":494464,"/size":48,"/vaddr":6442945408,"@id":"?UM195@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":505696,"/size":48,"/vaddr":6442956640,"@id":"?UM407@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":510640,"/size":48,"/vaddr":6442961584,"@id":"?UM4@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515728,"/size":48,"/vaddr":6442966672,"@id":"?UM596@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":545824,"/size":1312,"/vaddr":6442996768,"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"}
+{"/rva":553464,"/size":0,"/vaddr":6443004408,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
 {"/procedure_size":79,"/rva":63312,"/size":79,"/vaddr":6442514256,"@id":"CTypeLib2::AllocCTypeInfo2"}
 {"/procedure_size":148,"/rva":64880,"/size":148,"/vaddr":6442515824,"@id":"CTypeLib2::Release"}
-{"/rva":331536,"/size":224,"/vaddr":6442782480,"@id":"VarCat"}
+{"/rva":331680,"/size":224,"/vaddr":6442782624,"@id":"VarCat"}
 {"/rva":729552,"/size":0,"/vaddr":6443180496,"@id":"_IPersistMemoryStubVtbl"}
-{"/rva":109168,"/size":0,"/vaddr":6442560112,"@id":"__chkstk"}
-{"/procedure_size":12,"/rva":552910,"/size":12,"/vaddr":6443003854,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2"}
+{"/rva":109312,"/size":0,"/vaddr":6442560256,"@id":"__chkstk"}
+{"/procedure_size":12,"/rva":553118,"/size":12,"/vaddr":6443004062,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2"}
