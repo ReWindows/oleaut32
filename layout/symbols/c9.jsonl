@@ -1,15 +1,15 @@
 {"/rva":639464,"/size":0,"/vaddr":6443090408,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
 {"/rva":703208,"/size":0,"/vaddr":6443154152,"@id":"??_C@_0BE@GBHPJPDJ@IPersistPropertyBag@"}
-{"/rva":343104,"/size":136,"/vaddr":6442794048,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
-{"/rva":550464,"/size":64,"/vaddr":6443001408,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":557056,"/size":64,"/vaddr":6443008000,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":564544,"/size":64,"/vaddr":6443015488,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":567680,"/size":64,"/vaddr":6443018624,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":578368,"/size":64,"/vaddr":6443029312,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":578752,"/size":64,"/vaddr":6443029696,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":343184,"/size":136,"/vaddr":6442794128,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
+{"/rva":550512,"/size":64,"/vaddr":6443001456,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":557104,"/size":64,"/vaddr":6443008048,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":564592,"/size":64,"/vaddr":6443015536,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":567728,"/size":64,"/vaddr":6443018672,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":578416,"/size":64,"/vaddr":6443029360,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":578800,"/size":64,"/vaddr":6443029744,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":688296,"/size":0,"/vaddr":6443139240,"@id":"CLSID_GlobalOptions"}
-{"/rva":391904,"/size":64,"/vaddr":6442842848,"@id":"GetAltMonthNames"}
+{"/rva":391952,"/size":64,"/vaddr":6442842896,"@id":"GetAltMonthNames"}
 {"/rva":701632,"/size":0,"/vaddr":6443152576,"@id":"IID_IFontDisp"}
-{"/rva":382640,"/size":16,"/vaddr":6442833584,"@id":"VarUI4FromR4"}
-{"/rva":127164,"/size":139,"/vaddr":6442578108,"@id":"__imp_load_ReadStorageProperties"}
-{"/procedure_size":12,"/rva":130988,"/size":12,"/vaddr":6442581932,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
+{"/rva":382688,"/size":16,"/vaddr":6442833632,"@id":"VarUI4FromR4"}
+{"/rva":129548,"/size":139,"/vaddr":6442580492,"@id":"__imp_load_ReadStorageProperties"}
+{"/procedure_size":12,"/rva":133420,"/size":12,"/vaddr":6442584364,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}

@@ -1,20 +1,20 @@
 {"/rva":717144,"/size":0,"/vaddr":6443168088,"@id":"??_C@_0CC@FNOAAPPI@Unknown?5or?5invalid?5vartype?5?$CI?$CFlx@"}
-{"/rva":256948,"/size":72,"/vaddr":6442707892,"@id":"?ConvertBstrToAInPlace@@YAJPEAPEAD@Z"}
-{"/rva":119460,"/size":0,"/vaddr":6442570404,"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
-{"/rva":496816,"/size":288,"/vaddr":6442947760,"@id":"?GetCustData@CStubTypeInfo@@QEAAJXZ"}
-{"/rva":341420,"/size":144,"/vaddr":6442792364,"@id":"?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z"}
-{"/rva":523264,"/size":64,"/vaddr":6442974208,"@id":"?UM213@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":533504,"/size":64,"/vaddr":6442984448,"@id":"?UM359@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":257028,"/size":72,"/vaddr":6442707972,"@id":"?ConvertBstrToAInPlace@@YAJPEAPEAD@Z"}
+{"/rva":121844,"/size":0,"/vaddr":6442572788,"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
+{"/rva":496864,"/size":288,"/vaddr":6442947808,"@id":"?GetCustData@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":341500,"/size":144,"/vaddr":6442792444,"@id":"?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z"}
+{"/rva":523312,"/size":64,"/vaddr":6442974256,"@id":"?UM213@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":533552,"/size":64,"/vaddr":6442984496,"@id":"?UM359@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":778712,"/size":0,"/vaddr":6443229656,"@id":"?g_dwProcessNlsFlags@@3KA"}
-{"/rva":590532,"/size":52,"/vaddr":6443041476,"@id":"DispUnmarshalHresult"}
-{"/rva":42368,"/size":500,"/vaddr":6442493312,"@id":"DllGetClassObject"}
-{"/procedure_size":622,"/rva":95800,"/size":622,"/vaddr":6442546744,"@id":"ElemInfoTable::Layout"}
-{"/procedure_size":410,"/rva":15184,"/size":410,"/vaddr":6442466128,"@id":"HEAP::AllocChunk2"}
-{"/rva":415168,"/size":96,"/vaddr":6442866112,"@id":"HWND_UserUnmarshal"}
-{"/rva":20880,"/size":64,"/vaddr":6442471824,"@id":"SafeArrayGetLBound"}
-{"/rva":381584,"/size":16,"/vaddr":6442832528,"@id":"VarUI1FromDate"}
+{"/rva":590580,"/size":52,"/vaddr":6443041524,"@id":"DispUnmarshalHresult"}
+{"/rva":44752,"/size":500,"/vaddr":6442495696,"@id":"DllGetClassObject"}
+{"/procedure_size":622,"/rva":98184,"/size":622,"/vaddr":6442549128,"@id":"ElemInfoTable::Layout"}
+{"/procedure_size":410,"/rva":15872,"/size":410,"/vaddr":6442466816,"@id":"HEAP::AllocChunk2"}
+{"/rva":415216,"/size":96,"/vaddr":6442866160,"@id":"HWND_UserUnmarshal"}
+{"/rva":22704,"/size":64,"/vaddr":6442473648,"@id":"SafeArrayGetLBound"}
+{"/rva":381632,"/size":16,"/vaddr":6442832576,"@id":"VarUI1FromDate"}
 {"/rva":620944,"/size":0,"/vaddr":6443071888,"@id":"_ICreateErrorInfoProxyVtbl"}
 {"/rva":663216,"/size":0,"/vaddr":6443114160,"@id":"__imp_GetProcessHeap"}
 {"/rva":662960,"/size":0,"/vaddr":6443113904,"@id":"__imp_NdrClientCall2"}
-{"/procedure_size":12,"/rva":130927,"/size":12,"/vaddr":6442581871,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":133359,"/size":12,"/vaddr":6442584303,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$4"}
 {"/rva":663360,"/size":0,"/vaddr":6443114304,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
