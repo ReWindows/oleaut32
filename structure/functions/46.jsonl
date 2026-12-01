@@ -1,4 +1,5 @@
 {"@id":"?ComputeCbFUNCDESC@CTypeLib2@@QEAAJPEAUtagFuncDescr@@W4tagSYSKIND@@PEAK@Z","symbol_ids":["?ComputeCbFUNCDESC@CTypeLib2@@QEAAJPEAUtagFuncDescr@@W4tagSYSKIND@@PEAK@Z"]}
+{"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z","symbol_ids":["?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z"]}
 {"@id":"?FindName@CStubTypeLib@@QEAAJXZ","symbol_ids":["?FindName@CStubTypeLib@@QEAAJXZ"]}
 {"@id":"?GetTypeComp@GenericTypeLibOLE@@UEAAJPEAPEAUITypeComp@@@Z","symbol_ids":["?GetTypeComp@GenericTypeLibOLE@@UEAAJPEAPEAUITypeComp@@@Z"]}
 {"@id":"?RecordException@details@wil@@YAHJ@Z","symbol_ids":["?RecordException@details@wil@@YAHJ@Z"]}

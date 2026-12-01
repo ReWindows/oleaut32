@@ -1,18 +1,18 @@
-{"/rva":626056,"/size":0,"/vaddr":6443077000,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserEr@"}
-{"/rva":476592,"/size":84,"/vaddr":6442927536,"@id":"?IsIIDSupported@CStubTypeLib@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":195332,"/size":332,"/vaddr":6442646276,"@id":"?OpenTypeStream@GenericTypeLibOLE@@QEAAJIW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
+{"/rva":626088,"/size":0,"/vaddr":6443077032,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserEr@"}
+{"/rva":476656,"/size":84,"/vaddr":6442927600,"@id":"?IsIIDSupported@CStubTypeLib@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":195348,"/size":332,"/vaddr":6442646292,"@id":"?OpenTypeStream@GenericTypeLibOLE@@QEAAJIW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
 {"/rva":458592,"/size":0,"/vaddr":6442909536,"@id":"?Release@CPTCompTypeCompImpl@@UEAAKXZ"}
-{"/rva":317328,"/size":288,"/vaddr":6442768272,"@id":"?SetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/rva":482336,"/size":48,"/vaddr":6442933280,"@id":"?UM1014@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":517808,"/size":48,"/vaddr":6442968752,"@id":"?UM760@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524480,"/size":48,"/vaddr":6442975424,"@id":"?UM886@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":529136,"/size":48,"/vaddr":6442980080,"@id":"?UM973@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":541432,"/size":152,"/vaddr":6442992376,"@id":"?Win32ScodeFromWin16Scode@@YAJJ@Z"}
-{"/procedure_size":3033,"/rva":34992,"/size":3033,"/vaddr":6442485936,"@id":"HEAP::Map32To64"}
-{"/rva":98832,"/size":496,"/vaddr":6442549776,"@id":"LPSAFEARRAY_UserMarshal64"}
-{"/rva":399024,"/size":32,"/vaddr":6442849968,"@id":"VarDecFromUI4"}
-{"/rva":614296,"/size":0,"/vaddr":6443065240,"@id":"__imp_NlsGetCacheUpdateCount"}
-{"/rva":615440,"/size":0,"/vaddr":6443066384,"@id":"__imp_ObjectStublessClient22"}
-{"/rva":614456,"/size":0,"/vaddr":6443065400,"@id":"__imp_OpenThreadToken"}
-{"/procedure_size":7,"/rva":543823,"/size":7,"/vaddr":6442994767,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$6"}
-{"/procedure_size":7,"/rva":548415,"/size":7,"/vaddr":6442999359,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$6"}
+{"/rva":317344,"/size":288,"/vaddr":6442768288,"@id":"?SetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":482352,"/size":48,"/vaddr":6442933296,"@id":"?UM1014@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517824,"/size":48,"/vaddr":6442968768,"@id":"?UM760@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":524496,"/size":48,"/vaddr":6442975440,"@id":"?UM886@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529152,"/size":48,"/vaddr":6442980096,"@id":"?UM973@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":541448,"/size":152,"/vaddr":6442992392,"@id":"?Win32ScodeFromWin16Scode@@YAJJ@Z"}
+{"/procedure_size":3033,"/rva":34416,"/size":3033,"/vaddr":6442485360,"@id":"HEAP::Map32To64"}
+{"/rva":99952,"/size":1136,"/vaddr":6442550896,"@id":"LPSAFEARRAY_UserMarshal64"}
+{"/rva":399072,"/size":32,"/vaddr":6442850016,"@id":"VarDecFromUI4"}
+{"/rva":614328,"/size":0,"/vaddr":6443065272,"@id":"__imp_NlsGetCacheUpdateCount"}
+{"/rva":615472,"/size":0,"/vaddr":6443066416,"@id":"__imp_ObjectStublessClient22"}
+{"/rva":614488,"/size":0,"/vaddr":6443065432,"@id":"__imp_OpenThreadToken"}
+{"/procedure_size":7,"/rva":543839,"/size":7,"/vaddr":6442994783,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$6"}
+{"/procedure_size":7,"/rva":548431,"/size":7,"/vaddr":6442999375,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$6"}
