@@ -1,10 +1,12 @@
-{"/rva":602464,"/size":0,"/vaddr":6443053408,"@id":"??_7CStreamOnBuffer@@6B@"}
-{"/rva":455772,"/size":148,"/vaddr":6442906716,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/rva":129328,"/size":16,"/vaddr":6442580272,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":539572,"/size":48,"/vaddr":6442990516,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
-{"/rva":477696,"/size":48,"/vaddr":6442928640,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":501024,"/size":48,"/vaddr":6442951968,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":74144,"/size":48,"/vaddr":6442525088,"@id":"BSTR_UserFree"}
-{"/rva":361600,"/size":32,"/vaddr":6442812544,"@id":"VarUI1FromI1"}
-{"/rva":605344,"/size":0,"/vaddr":6443056288,"@id":"__imp_lstrcmpiA"}
-{"/rva":606680,"/size":0,"/vaddr":6443057624,"@id":"__imp_modf"}
+{"/rva":606608,"/size":0,"/vaddr":6443057552,"@id":"??_7CStreamOnBuffer@@6B@"}
+{"/rva":456524,"/size":148,"/vaddr":6442907468,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":136512,"/size":16,"/vaddr":6442587456,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":546832,"/size":48,"/vaddr":6442997776,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
+{"/rva":478448,"/size":48,"/vaddr":6442929392,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501776,"/size":48,"/vaddr":6442952720,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":79520,"/size":44,"/vaddr":6442530464,"@id":"BSTR_UserFree"}
+{"/rva":361760,"/size":32,"/vaddr":6442812704,"@id":"VarUI1FromI1"}
+{"/rva":135616,"/size":12,"/vaddr":6442586560,"@id":"__CxxFrameHandler3"}
+{"/rva":609488,"/size":0,"/vaddr":6443060432,"@id":"__imp_lstrcmpiA"}
+{"/rva":610880,"/size":0,"/vaddr":6443061824,"@id":"__imp_modf"}
+{"/procedure_size":7,"/rva":540312,"/size":7,"/vaddr":6442991256,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$5"}

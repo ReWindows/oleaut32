@@ -1,3 +1,4 @@
+{"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","symbol_ids":["??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"]}
 {"@id":"?InitProcessData@@YAJXZ","symbol_ids":["?InitProcessData@@YAJXZ","InitProcessData"]}
 {"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"]}
@@ -5,4 +6,5 @@
 {"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM149@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM21@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM927@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z","symbol_ids":["?_Rrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z","?_Rrotate@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z","?_Rrotate@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"]}
 {"@id":"ObjectStublessClient29","symbol_ids":["ObjectStublessClient29"]}

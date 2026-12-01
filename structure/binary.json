@@ -3,13 +3,14 @@
     "KERNELBASE.dll",
     "RPCRT4.dll",
     "combase.dll",
+    "msvcp_win.dll",
     "ntdll.dll"
   ],
   "file": "oleaut32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "867AA1CDFAAE4F5488F05FB9535075B2",
+  "pdb_guid": "11AF184D15484D799DACC2E2552157C5",
   "pdb_name": "oleaut32.pdb",
-  "sha256": "6b750c7b7ca6e5ef2ade039ecd39c0d999a3c8391540d0cb3588e1c41bc4af95",
-  "timestamp": "1468635460"
+  "sha256": "8de3e1695f048070cfea02b1aec854ed858e0ec8653d405b7f77e75e69d995ea",
+  "timestamp": "1473223966"
 }

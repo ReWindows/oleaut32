@@ -14,3 +14,4 @@
 {"@id":"VarCyFromDisp","symbol_ids":["VarCyFromDisp"]}
 {"@id":"VarUI8FromStr","symbol_ids":["VarUI8FromStr"]}
 {"@id":"_IPropertyBag_Read_Proxy","symbol_ids":["_IPropertyBag_Read_Proxy"]}
+{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$2"]}

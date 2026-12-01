@@ -14,3 +14,4 @@
 {"@id":"SysAllocString","symbol_ids":["SysAllocString"]}
 {"@id":"VarBstrFromCy","symbol_ids":["VarBstrFromCy"]}
 {"@id":"__scrt_initialize_crt","symbol_ids":["__scrt_initialize_crt"]}
+{"@id":"`dynamic initializer for 'BstrRefCounts''","symbol_ids":["`dynamic initializer for 'BstrRefCounts''"]}

@@ -4,4 +4,5 @@
 {"@id":"?UM313@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM313@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM839@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"__scrt_is_nonwritable_in_current_image$filt$0","symbol_ids":["__scrt_is_nonwritable_in_current_image$filt$0"]}
+{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$1"]}
 {"@id":"`TryInvokeCall'::`1'::fin$0","symbol_ids":["`TryInvokeCall'::`1'::fin$0"]}

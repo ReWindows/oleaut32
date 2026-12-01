@@ -1,3 +1,4 @@
+{"@id":"??0?$RefCountMap@PEAG@@QEAA@XZ","symbol_ids":["??0?$RefCountMap@PEAG@@QEAA@XZ"]}
 {"@id":"??_GCTypeLib2@@QEAAPEAXI@Z","symbol_ids":["??_GCTypeLib2@@QEAAPEAXI@Z"]}
 {"@id":"?Disconnect@CStubDisp@@UEAAXXZ","symbol_ids":["?Disconnect@CStubDisp@@UEAAXXZ","?Disconnect@CStubEnumVARIANT@@UEAAXXZ","?Disconnect@CStubSupportErrorInfo@@UEAAXXZ","?Disconnect@CStubTypeComp@@UEAAXXZ","?Disconnect@CStubTypeInfo@@UEAAXXZ","?Disconnect@CStubTypeLib@@UEAAXXZ"]}
 {"@id":"?HfreechunkOfCbSize@BLK_MGR@@AEAAII@Z","symbol_ids":["?HfreechunkOfCbSize@BLK_MGR@@AEAAII@Z"]}
@@ -9,5 +10,7 @@
 {"@id":"?UM715@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM715@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM752@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM752@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM878@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM878@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ","symbol_ids":["?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ","?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ","?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@XZ"]}
 {"@id":"ObjectStublessClient25","symbol_ids":["ObjectStublessClient25"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}
+{"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$0"]}

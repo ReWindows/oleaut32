@@ -1,4 +1,5 @@
 {"@id":"?AdjustElemDescrs@ElemInfoTable@@QEAAXKIH@Z","symbol_ids":["?AdjustElemDescrs@ElemInfoTable@@QEAAXKIH@Z"]}
+{"@id":"?BstrRefCountGet@@YAHPEAG@Z","symbol_ids":["?BstrRefCountGet@@YAHPEAG@Z"]}
 {"@id":"?PdfntbindSemiDeclared@DYN_TYPEROOT@@QEAAJPEAPEAVDEFN_TYPEBIND@@@Z","symbol_ids":["?PdfntbindSemiDeclared@DYN_TYPEROOT@@QEAAJPEAPEAVDEFN_TYPEBIND@@@Z"]}
 {"@id":"?ProxyGetTypeInfo@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@IKPEAPEAUITypeInfo@@2@Z","symbol_ids":["?ProxyGetTypeInfo@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@IKPEAPEAUITypeInfo@@2@Z"]}
 {"@id":"?SysKind@CPDDispImpl@@UEAAJXZ","symbol_ids":["?SysKind@CPDDispImpl@@UEAAJXZ"]}
@@ -9,3 +10,4 @@
 {"@id":"AdjustTime","symbol_ids":["AdjustTime"]}
 {"@id":"VariantChangeTypeEx","symbol_ids":["VariantChangeTypeEx"]}
 {"@id":"__imp_load_OleSavePictureFileExt","symbol_ids":["__imp_load_OleSavePictureFileExt"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$31","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$31","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$31","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$31"]}

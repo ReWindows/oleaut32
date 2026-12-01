@@ -11,3 +11,4 @@
 {"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z","symbol_ids":["?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z","CTypeLib2::VariantFromConstData"]}
 {"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z","symbol_ids":["?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"]}
 {"@id":"DllRegisterServer","symbol_ids":["DllRegisterServer"]}
+{"@id":"SysReleaseString","symbol_ids":["SysReleaseString"]}
