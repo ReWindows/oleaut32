@@ -1,17 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66368,"/size":528,"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179376,"/size":404,"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198508,"/size":44,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471072,"/size":80,"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206272,"/size":196,"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273064,"/size":428,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445868,"/size":96,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317024,"/size":288,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532608,"/size":48,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543072,"/size":48,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546192,"/size":48,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552672,"/size":48,"@id":"?UM792@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363928,"/size":100,"@id":"DispAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200592,"/size":48,"@id":"RegisterPathAndAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":464,"@id":"SafeArrayGetElement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364560,"/size":80,"@id":"VarBoolFromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116678,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57220,"/size":528,"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172960,"/size":404,"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192092,"/size":44,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450672,"/size":80,"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199760,"/size":196,"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266552,"/size":428,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310512,"/size":288,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512208,"/size":48,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522672,"/size":48,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525792,"/size":48,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532272,"/size":48,"@id":"?UM792@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357416,"/size":100,"@id":"DispAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194176,"/size":48,"@id":"RegisterPathAndAlias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36320,"/size":464,"@id":"SafeArrayGetElement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358048,"/size":80,"@id":"VarBoolFromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117910,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$7"}

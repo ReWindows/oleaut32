@@ -11,7 +11,5 @@
 {"@id":"?UM938@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM938@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM972@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM972@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?__scrt_initialize_type_info@@YAXXZ","symbol_ids":["?__scrt_initialize_type_info@@YAXXZ"]}
-{"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z","symbol_ids":["?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"]}
 {"@id":"VarBstrFromDisp","symbol_ids":["VarBstrFromDisp"]}
 {"@id":"VarI2FromUI8","symbol_ids":["VarI2FromUI8"]}
-{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"]}
