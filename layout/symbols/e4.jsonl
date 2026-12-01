@@ -1,7 +1,7 @@
 {"/rva":605064,"/size":0,"/vaddr":6443056008,"@id":"??_7bad_alloc@std@@6B@"}
 {"/rva":639816,"/size":0,"/vaddr":6443090760,"@id":"??_C@_0BB@KBNBOBE@IEnumConnections?$AA@"}
 {"/rva":465312,"/size":64,"/vaddr":6442916256,"@id":"?AddRef@CPTLibTypeLibImpl@@UEAAKXZ"}
-{"/rva":131792,"/size":0,"/vaddr":6442582736,"@id":"?CreateInstance@CDispTypeInfo@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":132720,"/size":0,"/vaddr":6442583664,"@id":"?CreateInstance@CDispTypeInfo@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":304720,"/size":64,"/vaddr":6442755664,"@id":"?GetFuncCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/rva":234048,"/size":156,"/vaddr":6442684992,"@id":"?GetTypeComp@GEN_DTINFO@@UEAAJPEAPEAUITypeComp@@@Z"}
 {"/rva":468352,"/size":192,"/vaddr":6442919296,"@id":"?QueryInterface@CPSupErrUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128912,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129840,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495984,"/size":48,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503808,"/size":48,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505536,"/size":48,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512928,"/size":48,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120820,"/size":247,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128544,"/size":32,"@id":"DispCheckICall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107716,"/size":44,"@id":"TlbIndexOfParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132020,"/size":84,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121748,"/size":247,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129472,"/size":32,"@id":"DispCheckICall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108644,"/size":44,"@id":"TlbIndexOfParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132948,"/size":84,"@id":"__DllMainCRTStartup$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558005,"/size":27,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}

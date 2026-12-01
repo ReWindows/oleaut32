@@ -1,6 +1,6 @@
 {"/rva":437932,"/size":148,"/vaddr":6442888876,"@id":"??1CProxDisp@@AEAA@XZ"}
 {"/rva":451456,"/size":112,"/vaddr":6442902400,"@id":"?GetParamCustData@CPTITypeInfoImpl@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/rva":73444,"/size":220,"/vaddr":6442524388,"@id":"?IsAutomationCLSID@@YAHAEBU_GUID@@@Z"}
+{"/rva":74372,"/size":220,"/vaddr":6442525316,"@id":"?IsAutomationCLSID@@YAHAEBU_GUID@@@Z"}
 {"/rva":184260,"/size":156,"/vaddr":6442635204,"@id":"?Read@GenericTypeLibOLE@@IEAAJXZ"}
 {"/rva":489392,"/size":80,"/vaddr":6442940336,"@id":"?Release@CStubTypeComp@@UEAAKXZ"}
 {"/rva":495888,"/size":48,"/vaddr":6442946832,"@id":"?UM151@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,7 +12,7 @@
 {"/procedure_size":86,"/rva":410944,"/size":86,"/vaddr":6442861888,"@id":"DaysInYear"}
 {"/rva":631616,"/size":0,"/vaddr":6443082560,"@id":"IID_IPictureDisp"}
 {"/rva":632208,"/size":0,"/vaddr":6443083152,"@id":"IID_IPropertyPageSite"}
-{"/rva":131824,"/size":0,"/vaddr":6442582768,"@id":"ITypeInfo_LocalReleaseVarDesc_Thunk"}
+{"/rva":132752,"/size":0,"/vaddr":6442583696,"@id":"ITypeInfo_LocalReleaseVarDesc_Thunk"}
 {"/procedure_size":258,"/rva":7516,"/size":258,"/vaddr":6442458460,"@id":"InvokeStubPreCheck"}
 {"/rva":322048,"/size":496,"/vaddr":6442772992,"@id":"VarFix"}
 {"/rva":4400,"/size":320,"/vaddr":6442455344,"@id":"_dcomoff_IID_Lookup"}

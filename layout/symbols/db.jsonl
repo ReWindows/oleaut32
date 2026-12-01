@@ -3,11 +3,11 @@
 {"/rva":226540,"/size":148,"/vaddr":6442677484,"@id":"?AllocDllentrydefnByName@ENTRYMGR@@QEAAJIPEADPEAI@Z"}
 {"/rva":175404,"/size":132,"/vaddr":6442626348,"@id":"?CreateHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"}
 {"/rva":279704,"/size":96,"/vaddr":6442730648,"@id":"?DefnSize@TYPE_DEFN@@QEAAIXZ"}
-{"/rva":128880,"/size":16,"/vaddr":6442579824,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
-{"/rva":128992,"/size":0,"/vaddr":6442579936,"@id":"?LockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":129808,"/size":16,"/vaddr":6442580752,"@id":"?GetTypeInfoCount@GenericTypeLibOLE@@UEAAIXZ"}
+{"/rva":129920,"/size":0,"/vaddr":6442580864,"@id":"?LockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
 {"/rva":442144,"/size":80,"/vaddr":6442893088,"@id":"?Release@CPDUnkImpl@@UEAAKXZ"}
-{"/rva":119020,"/size":96,"/vaddr":6442569964,"@id":"?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z"}
-{"/rva":470924,"/size":148,"/vaddr":6442921868,"@id":"?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
+{"/rva":119948,"/size":96,"/vaddr":6442570892,"@id":"?SetGuidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@AEBU_GUID@@@Z"}
+{"/rva":471020,"/size":148,"/vaddr":6442921964,"@id":"?StubGetTypeInfoCount@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
 {"/rva":494544,"/size":48,"/vaddr":6442945488,"@id":"?UM126@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":496272,"/size":48,"/vaddr":6442947216,"@id":"?UM159@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":497184,"/size":48,"/vaddr":6442948128,"@id":"?UM176@@YAJPEAVCProxUniv@@ZZ"}
@@ -17,7 +17,7 @@
 {"/rva":524208,"/size":48,"/vaddr":6442975152,"@id":"?UM685@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":533328,"/size":48,"/vaddr":6442984272,"@id":"?UM856@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":533472,"/size":48,"/vaddr":6442984416,"@id":"?UM859@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":102544,"/size":80,"/vaddr":6442553488,"@id":"SafeArrayGetVartype"}
+{"/rva":103472,"/size":80,"/vaddr":6442554416,"@id":"SafeArrayGetVartype"}
 {"/rva":355216,"/size":16,"/vaddr":6442806160,"@id":"VarUI8FromUI2"}
 {"/rva":774376,"/size":0,"/vaddr":6443225320,"@id":"__imp_CLIPFORMAT_UserSizeExt"}
 {"/rva":577608,"/size":0,"/vaddr":6443028552,"@id":"__imp_NdrGetDcomProtocolVersion"}

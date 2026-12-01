@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":172436,"/size":120,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75184,"/size":114,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172440,"/size":120,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76112,"/size":114,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313856,"/size":168,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373920,"/size":432,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268092,"/size":100,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":530256,"/size":48,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539184,"/size":48,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194432,"/size":32,"@id":"OaEnablePerUserTLibRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127632,"/size":16,"@id":"ObjectStublessClient13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128560,"/size":16,"@id":"ObjectStublessClient13"}

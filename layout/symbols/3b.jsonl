@@ -1,10 +1,10 @@
-{"/rva":121524,"/size":108,"/vaddr":6442572468,"@id":"??1?$RefCountMap@PEAG@@QEAA@XZ"}
+{"/rva":122452,"/size":108,"/vaddr":6442573396,"@id":"??1?$RefCountMap@PEAG@@QEAA@XZ"}
 {"/rva":282584,"/size":84,"/vaddr":6442733528,"@id":"??1ENTRYMGR@@QEAA@XZ"}
 {"/rva":218388,"/size":168,"/vaddr":6442669332,"@id":"?CreateSubTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@0PEAPEAU2@@Z"}
 {"/rva":411680,"/size":80,"/vaddr":6442862624,"@id":"?GetInfo@@YA_JPEAG00@Z"}
 {"/rva":398800,"/size":52,"/vaddr":6442849744,"@id":"?IntAdd@@YAJHHPEAH@Z"}
 {"/rva":379136,"/size":224,"/vaddr":6442830080,"@id":"?QueryInterface@CRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":471072,"/size":1392,"/vaddr":6442922016,"@id":"?StubInvoke@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
+{"/rva":471168,"/size":1392,"/vaddr":6442922112,"@id":"?StubInvoke@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
 {"/rva":498960,"/size":48,"/vaddr":6442949904,"@id":"?UM20@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":500112,"/size":48,"/vaddr":6442951056,"@id":"?UM231@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":516288,"/size":48,"/vaddr":6442967232,"@id":"?UM536@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,9 +13,9 @@
 {"/rva":534576,"/size":48,"/vaddr":6442985520,"@id":"?UM87@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":560828,"/size":108,"/vaddr":6443011772,"@id":"?_Tidy@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAAX_N_K@Z"}
 {"/rva":631440,"/size":0,"/vaddr":6443082384,"@id":"IID_IPersistStreamInit"}
-{"/rva":126996,"/size":92,"/vaddr":6442577940,"@id":"IsSxsOleAut32RedirectTypeLibraryPresent"}
-{"/rva":125708,"/size":84,"/vaddr":6442576652,"@id":"IsWriteStoragePropertiesPresent"}
-{"/rva":68048,"/size":256,"/vaddr":6442518992,"@id":"SafeArrayCopy"}
+{"/rva":127924,"/size":92,"/vaddr":6442578868,"@id":"IsSxsOleAut32RedirectTypeLibraryPresent"}
+{"/rva":126636,"/size":84,"/vaddr":6442577580,"@id":"IsWriteStoragePropertiesPresent"}
+{"/rva":68976,"/size":256,"/vaddr":6442519920,"@id":"SafeArrayCopy"}
 {"/rva":353664,"/size":32,"/vaddr":6442804608,"@id":"VarI1FromI4"}
 {"/rva":774224,"/size":0,"/vaddr":6443225168,"@id":"__imp_HPALETTE_UserSizeExt"}
 {"/rva":578608,"/size":0,"/vaddr":6443029552,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}

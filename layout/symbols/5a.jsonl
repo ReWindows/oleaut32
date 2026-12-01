@@ -11,7 +11,7 @@
 {"/rva":560092,"/size":0,"/vaddr":6443011036,"@id":"?_Insert@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AViterator@12@_NPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@2@AEBU?$pair@QEAUtagSAFEARRAY@@H@2@@Z"}
 {"/rva":730176,"/size":0,"/vaddr":6443181120,"@id":"?m_pDateInfoCache@CDateInfo@@0PEAV1@EA"}
 {"/rva":603640,"/size":0,"/vaddr":6443054584,"@id":"IID_IPropertyBag"}
-{"/rva":68864,"/size":288,"/vaddr":6442519808,"@id":"LHashValOfNameSysA"}
+{"/rva":69792,"/size":288,"/vaddr":6442520736,"@id":"LHashValOfNameSysA"}
 {"/rva":578712,"/size":0,"/vaddr":6443029656,"@id":"__imp_GetTokenInformation"}
 {"/rva":607344,"/size":0,"/vaddr":6443058288,"@id":"__real@c124103600000000"}
 {"/rva":606960,"/size":0,"/vaddr":6443057904,"@id":"__real@c1e0000000100000"}

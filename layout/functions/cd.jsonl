@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":520656,"/size":48,"@id":"?UM618@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531168,"/size":48,"@id":"?UM815@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395980,"/size":40,"@id":"AdjustTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40016,"/size":7888,"@id":"VariantChangeTypeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126432,"/size":32,"@id":"__imp_load_OleSavePictureFileExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":7888,"@id":"VariantChangeTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127360,"/size":32,"@id":"__imp_load_OleSavePictureFileExt"}

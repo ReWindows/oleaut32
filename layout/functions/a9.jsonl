@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":528144,"/size":48,"@id":"?UM759@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530352,"/size":48,"@id":"?UM7@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264840,"/size":148,"@id":"?UpdateADocString@TYPE_DATA@@QEAAJPEAVDOCSTR_MGR@@IPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64536,"/size":270,"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65464,"/size":270,"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349176,"/size":280,"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363808,"/size":768,"@id":"DllRegisterServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392752,"/size":48,"@id":"SysReleaseString"}

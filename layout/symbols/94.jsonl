@@ -1,7 +1,7 @@
 {"/rva":289576,"/size":104,"/vaddr":6442740520,"@id":"?FindIndexOfHlnam@DYN_BINDNAME_TABLE@@IEBAIII@Z"}
 {"/rva":209164,"/size":384,"/vaddr":6442660108,"@id":"?FindTextNam@NAMMGR@@AEAAIPEBDIHPEAHH@Z"}
 {"/rva":179024,"/size":160,"/vaddr":6442629968,"@id":"?GetLibAttr@GenericTypeLibOLE@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
-{"/rva":120712,"/size":0,"/vaddr":6442571656,"@id":"?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z"}
+{"/rva":121640,"/size":0,"/vaddr":6442572584,"@id":"?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z"}
 {"/rva":440360,"/size":348,"/vaddr":6442891304,"@id":"?ProxyGetTypeInfoCount@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@PEAI@Z"}
 {"/rva":185616,"/size":16,"/vaddr":6442636560,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJPEAUIStorage@@@Z"}
 {"/rva":524304,"/size":48,"/vaddr":6442975248,"@id":"?UM687@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,12 +10,12 @@
 {"/rva":541008,"/size":48,"/vaddr":6442991952,"@id":"?UM9@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":281844,"/size":712,"/vaddr":6442732788,"@id":"?Write@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":560936,"/size":60,"/vaddr":6443011880,"@id":"?allocate@?$throwingAllocator@U_Node@?$_Tree_nod@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@@@QEAAPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@_K@Z"}
-{"/procedure_size":270,"/rva":64536,"/size":270,"/vaddr":6442515480,"@id":"CTypeLib2::VariantFromConstData"}
+{"/procedure_size":270,"/rva":65464,"/size":270,"/vaddr":6442516408,"@id":"CTypeLib2::VariantFromConstData"}
 {"/rva":7088,"/size":296,"/vaddr":6442458032,"@id":"IDispatch_Invoke_Stub"}
 {"/rva":631912,"/size":0,"/vaddr":6443082856,"@id":"IID_IEnumConnections"}
 {"/rva":568416,"/size":80,"/vaddr":6443019360,"@id":"ITypeLib2_RemoteGetDocumentation2_Thunk"}
-{"/rva":105728,"/size":240,"/vaddr":6442556672,"@id":"VarBstrCmp"}
-{"/rva":21040,"/size":224,"/vaddr":6442471984,"@id":"VarI4FromStr"}
-{"/rva":716148,"/size":0,"/vaddr":6443167092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-com-l1-1-1"}
+{"/rva":106656,"/size":240,"/vaddr":6442557600,"@id":"VarBstrCmp"}
+{"/rva":21968,"/size":224,"/vaddr":6442472912,"@id":"VarI4FromStr"}
+{"/rva":716100,"/size":0,"/vaddr":6443167044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-com-l1-1-1"}
 {"/rva":679408,"/size":0,"/vaddr":6443130352,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":577936,"/size":0,"/vaddr":6443028880,"@id":"__imp_GetDriveTypeW"}

@@ -1,7 +1,7 @@
 {"/rva":604664,"/size":0,"/vaddr":6443055608,"@id":"??_7CStubEnumVARIANT@@6B@"}
 {"/rva":357472,"/size":268,"/vaddr":6442808416,"@id":"?AllocInvokeArgs@CDispTypeInfo@@AEAAJIPEAPEAUtagINVOKEARGS@@@Z"}
 {"/rva":305760,"/size":48,"/vaddr":6442756704,"@id":"?GetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/rva":64960,"/size":0,"/vaddr":6442515904,"@id":"?InitTYPEDESCFromTypeDescr@CTypeLib2@@QEAAJTHTYPE@@PEAUtagTYPEDESC@@IPEAPEAE@Z"}
+{"/rva":65888,"/size":0,"/vaddr":6442516832,"@id":"?InitTYPEDESCFromTypeDescr@CTypeLib2@@QEAAJTHTYPE@@PEAUtagTYPEDESC@@IPEAPEAE@Z"}
 {"/rva":207920,"/size":0,"/vaddr":6442658864,"@id":"?QueryInterface@FileLockBytes@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":221328,"/size":400,"/vaddr":6442672272,"@id":"?Read@DOCSTR_MGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":243552,"/size":284,"/vaddr":6442694496,"@id":"?SplitGuidLibId@@YAJPEAGPEAPEAG100PEAK11@Z"}
@@ -9,9 +9,9 @@
 {"/rva":510192,"/size":48,"/vaddr":6442961136,"@id":"?UM421@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":517440,"/size":48,"/vaddr":6442968384,"@id":"?UM558@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":252756,"/size":400,"/vaddr":6442703700,"@id":"?Write@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":121976,"/size":92,"/vaddr":6442572920,"@id":"?_Xlen@_String_base@std@@SAXXZ"}
-{"/procedure_size":225,"/rva":117480,"/size":225,"/vaddr":6442568424,"@id":"CTypeLib2::AllocGuidEntry"}
-{"/rva":101904,"/size":112,"/vaddr":6442552848,"@id":"SafeArrayGetUBound"}
+{"/rva":122904,"/size":92,"/vaddr":6442573848,"@id":"?_Xlen@_String_base@std@@SAXXZ"}
+{"/procedure_size":225,"/rva":118408,"/size":225,"/vaddr":6442569352,"@id":"CTypeLib2::AllocGuidEntry"}
+{"/rva":102832,"/size":112,"/vaddr":6442553776,"@id":"SafeArrayGetUBound"}
 {"/rva":578104,"/size":0,"/vaddr":6443029048,"@id":"__imp_GetModuleHandleExW"}
 {"/procedure_size":32,"/rva":558853,"/size":32,"/vaddr":6443009797,"@id":"`ATL::CCritSecLock::Lock'::`1'::filt$0"}
 {"/procedure_size":12,"/rva":557981,"/size":12,"/vaddr":6443008925,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$1"}

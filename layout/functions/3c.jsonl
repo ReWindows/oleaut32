@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343328,"/size":284,"@id":"?BRECORD_GetCbRec@@YAXPEAKPEAE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480836,"/size":144,"@id":"?GetTypeFlags@CStubTypeInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65860,"/size":40,"@id":"?LookupFuncDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480932,"/size":144,"@id":"?GetTypeFlags@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66788,"/size":40,"@id":"?LookupFuncDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443936,"/size":16,"@id":"?Release@CPEVProxImpl@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264012,"/size":152,"@id":"?SetInvokeKind@FUNC_DEFN@@QEAAXW4tagINVOKEKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509760,"/size":48,"@id":"?UM413@@YAJPEAVCProxUniv@@ZZ"}

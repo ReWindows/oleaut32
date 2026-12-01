@@ -10,6 +10,6 @@
 {"/rva":524976,"/size":48,"/vaddr":6442975920,"@id":"?UM69@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":539664,"/size":48,"/vaddr":6442990608,"@id":"?UM975@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":569296,"/size":48,"/vaddr":6443020240,"@id":"IAdviseSinkEx_OnDataChange_Proxy"}
-{"/rva":127376,"/size":16,"/vaddr":6442578320,"@id":"NdrProxyForwardingFunction4"}
+{"/rva":128304,"/size":16,"/vaddr":6442579248,"@id":"NdrProxyForwardingFunction4"}
 {"/rva":392048,"/size":48,"/vaddr":6442842992,"@id":"SafeArrayGetIID"}
 {"/rva":579288,"/size":0,"/vaddr":6443030232,"@id":"__imp_atoi"}

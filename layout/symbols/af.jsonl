@@ -1,4 +1,4 @@
-{"/rva":98932,"/size":0,"/vaddr":6442549876,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
+{"/rva":99860,"/size":0,"/vaddr":6442550804,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
 {"/rva":604472,"/size":0,"/vaddr":6443055416,"@id":"??_7CStubUniv@@6BIReleaseMarshalBuffers@@@"}
 {"/rva":605360,"/size":0,"/vaddr":6443056304,"@id":"??_C@_1HK@FGDAIDEH@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
 {"/rva":489968,"/size":176,"/vaddr":6442940912,"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
@@ -15,5 +15,5 @@
 {"/rva":356512,"/size":80,"/vaddr":6442807456,"@id":"VarUI2FromDisp"}
 {"/rva":623024,"/size":0,"/vaddr":6443073968,"@id":"__IPropertyBagStubVtbl"}
 {"/rva":578664,"/size":0,"/vaddr":6443029608,"@id":"__imp_GetSystemDirectoryW"}
-{"/rva":126848,"/size":32,"/vaddr":6442577792,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}
+{"/rva":127776,"/size":32,"/vaddr":6442578720,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}
 {"/rva":679560,"/size":0,"/vaddr":6443130504,"@id":"__real@c060100000000000"}

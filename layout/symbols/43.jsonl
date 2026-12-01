@@ -12,4 +12,4 @@
 {"/rva":392224,"/size":144,"/vaddr":6442843168,"@id":"SafeArraySetRecordInfo"}
 {"/rva":634672,"/size":0,"/vaddr":6443085616,"@id":"_IEnumConnectionsStubVtbl"}
 {"/rva":733488,"/size":0,"/vaddr":6443184432,"@id":"__@@_PchSym_@00@nrmxlivUxlnUlovzfgDCUgbkvoryUoryUlyquivUznwGEUgorykxsOlyq@typelib"}
-{"/rva":126784,"/size":32,"/vaddr":6442577728,"@id":"__imp_load_STGMEDIUM_UserFreeExt"}
+{"/rva":127712,"/size":32,"/vaddr":6442578656,"@id":"__imp_load_STGMEDIUM_UserFreeExt"}

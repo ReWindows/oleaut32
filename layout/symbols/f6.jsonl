@@ -5,7 +5,7 @@
 {"/rva":521616,"/size":48,"/vaddr":6442972560,"@id":"?UM636@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":539376,"/size":48,"/vaddr":6442990320,"@id":"?UM96@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":394976,"/size":80,"/vaddr":6442845920,"@id":"VarR4FromDec"}
-{"/rva":125152,"/size":80,"/vaddr":6442576096,"@id":"_FindPESection"}
-{"/rva":716608,"/size":0,"/vaddr":6443167552,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":126080,"/size":80,"/vaddr":6442577024,"@id":"_FindPESection"}
+{"/rva":716560,"/size":0,"/vaddr":6443167504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":577728,"/size":0,"/vaddr":6443028672,"@id":"__imp_CoMarshalInterface"}
 {"/rva":579400,"/size":0,"/vaddr":6443030344,"@id":"__imp__CxxThrowException"}

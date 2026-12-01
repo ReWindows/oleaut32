@@ -1,5 +1,5 @@
 {"/rva":278828,"/size":128,"/vaddr":6442729772,"@id":"?AllocTypeDefn@TYPE_DATA@@AEAAJIQEAW4TYPEDESCKIND@@PEAG@Z"}
-{"/rva":18432,"/size":0,"/vaddr":6442469376,"@id":"?GETOADIGIT@@YAHKG@Z"}
+{"/rva":19360,"/size":0,"/vaddr":6442470304,"@id":"?GETOADIGIT@@YAHKG@Z"}
 {"/rva":358384,"/size":368,"/vaddr":6442809328,"@id":"?GetIDsOfNames@CDispTypeInfo@@UEAAJPEAPEAGIPEAJ@Z"}
 {"/rva":305616,"/size":64,"/vaddr":6442756560,"@id":"?GetTypeComp@CTypeInfo2@@UEAAJPEAPEAUITypeComp@@@Z"}
 {"/rva":361760,"/size":160,"/vaddr":6442812704,"@id":"?QueryInterface@CStdDispUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -9,7 +9,7 @@
 {"/rva":501936,"/size":48,"/vaddr":6442952880,"@id":"?UM266@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":504096,"/size":48,"/vaddr":6442955040,"@id":"?UM307@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":505104,"/size":48,"/vaddr":6442956048,"@id":"?UM326@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":125708,"/size":0,"/vaddr":6442576652,"@id":"IsHWND_UserSizeExtPresent"}
+{"/rva":126636,"/size":0,"/vaddr":6442577580,"@id":"IsHWND_UserSizeExtPresent"}
 {"/rva":353200,"/size":48,"/vaddr":6442804144,"@id":"VarDateFromR8"}
 {"/rva":353920,"/size":32,"/vaddr":6442804864,"@id":"VarI1FromUI4"}
 {"/rva":356448,"/size":48,"/vaddr":6442807392,"@id":"VarUI2FromCy"}

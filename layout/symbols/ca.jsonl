@@ -1,6 +1,6 @@
 {"/rva":648320,"/size":0,"/vaddr":6443099264,"@id":"??_7CRecordInfo@@6BITypeChangeEvents@@@"}
 {"/rva":267024,"/size":56,"/vaddr":6442717968,"@id":"?GetHimptypeIfExists@IMPMGR@@QEAAIPEAUITypeInfo@@@Z"}
-{"/rva":130944,"/size":16,"/vaddr":6442581888,"@id":"?Release@CRecordInfo@@W7EAAKXZ"}
+{"/rva":131872,"/size":16,"/vaddr":6442582816,"@id":"?Release@CRecordInfo@@W7EAAKXZ"}
 {"/rva":565584,"/size":224,"/vaddr":6443016528,"@id":"?Release@GEN_CONNECTIONPOINT@@UEAAKXZ"}
 {"/rva":238496,"/size":160,"/vaddr":6442689440,"@id":"?SetFuncAndParamNames@GEN_DTINFO@@UEAAJIPEAPEAGI@Z"}
 {"/rva":268472,"/size":296,"/vaddr":6442719416,"@id":"?SetPtinfo@IMPMGR@@AEAAJIPEAUITypeInfo@@H@Z"}
@@ -11,10 +11,10 @@
 {"/rva":561672,"/size":0,"/vaddr":6443012616,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@V312@@Z"}
 {"/rva":620416,"/size":0,"/vaddr":6443071360,"@id":"IID__IPropertyBag"}
 {"/rva":573164,"/size":180,"/vaddr":6443024108,"@id":"ITypeLib2_GetDocumentation2_Stub"}
-{"/rva":50092,"/size":92,"/vaddr":6442501036,"@id":"MemAlloc"}
+{"/rva":51020,"/size":92,"/vaddr":6442501964,"@id":"MemAlloc"}
 {"/rva":353856,"/size":32,"/vaddr":6442804800,"@id":"VarI1FromUI1"}
 {"/rva":354544,"/size":0,"/vaddr":6442805488,"@id":"VarI4FromUI1"}
-{"/procedure_size":84,"/rva":132365,"/size":84,"/vaddr":6442583309,"@id":"__DllMainCRTStartup$filt$4"}
+{"/procedure_size":84,"/rva":133293,"/size":84,"/vaddr":6442584237,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":578080,"/size":0,"/vaddr":6443029024,"@id":"__imp_LoadLibraryExW"}
 {"/rva":607024,"/size":0,"/vaddr":6443057968,"@id":"__real@42d6bcc41e900000"}
 {"/rva":578240,"/size":0,"/vaddr":6443029184,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

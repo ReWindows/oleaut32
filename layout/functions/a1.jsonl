@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516192,"/size":48,"@id":"?UM534@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522528,"/size":48,"@id":"?UM653@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348864,"/size":12,"@id":"LPSAFEARRAY_UserFree64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107760,"/size":108,"@id":"MemRealloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108688,"/size":108,"@id":"MemRealloc"}

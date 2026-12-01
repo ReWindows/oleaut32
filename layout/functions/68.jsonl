@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500640,"/size":48,"@id":"?UM241@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520128,"/size":48,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530448,"/size":48,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27120,"/size":752,"@id":"DispCallFunc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28048,"/size":752,"@id":"DispCallFunc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324688,"/size":198,"@id":"GetValuePropOfDispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85260,"/size":52,"@id":"GetWrapperPSFactory_Imp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86188,"/size":52,"@id":"GetWrapperPSFactory_Imp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206624,"/size":60,"@id":"MemZalloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356624,"/size":32,"@id":"VarUI2FromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126592,"/size":32,"@id":"__imp_load_OleCreateFontIndirectExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127520,"/size":32,"@id":"__imp_load_OleCreateFontIndirectExt"}

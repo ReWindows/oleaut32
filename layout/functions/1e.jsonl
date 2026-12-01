@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":438384,"/size":96,"@id":"?Disconnect@CPDProxImpl@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445356,"/size":136,"@id":"?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75728,"/size":97,"@id":"?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76656,"/size":97,"@id":"?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499104,"/size":48,"@id":"?UM212@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501456,"/size":48,"@id":"?UM257@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509904,"/size":48,"@id":"?UM416@@YAJPEAVCProxUniv@@ZZ"}
@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240816,"/size":288,"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561216,"/size":192,"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAAAEAV12@PEBD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348672,"/size":64,"@id":"CLEANLOCALSTORAGE_UserSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50184,"/size":168,"@id":"MemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127344,"/size":16,"@id":"NdrProxyForwardingFunction6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51112,"/size":168,"@id":"MemFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128272,"/size":16,"@id":"NdrProxyForwardingFunction6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8448,"/size":144,"@id":"VarR4FromStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332272,"/size":2312,"@id":"VarSub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126688,"/size":32,"@id":"__imp_load_OleIconToCursorExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124284,"/size":164,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127616,"/size":32,"@id":"__imp_load_OleIconToCursorExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125212,"/size":164,"@id":"_onexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559509,"/size":49,"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char>,_STL70>::_Copy'::`1'::catch$1"}

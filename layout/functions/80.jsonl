@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":533808,"/size":48,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207276,"/size":350,"@id":"IsDispatchType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402904,"/size":802,"@id":"MonthNumOfMonthName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125824,"/size":128,"@id":"__tailMerge_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132832,"/size":5,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126752,"/size":128,"@id":"__tailMerge_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133760,"/size":5,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}

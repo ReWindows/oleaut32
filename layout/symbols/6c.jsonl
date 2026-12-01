@@ -7,5 +7,5 @@
 {"/rva":389344,"/size":96,"/vaddr":6442840288,"@id":"HPALETTE_UserUnmarshal"}
 {"/rva":630880,"/size":0,"/vaddr":6443081824,"@id":"IID_IFont"}
 {"/rva":625536,"/size":0,"/vaddr":6443076480,"@id":"IID_IQuickActivate"}
-{"/rva":125232,"/size":96,"/vaddr":6442576176,"@id":"_IsNonwritableInCurrentImage"}
+{"/rva":126160,"/size":96,"/vaddr":6442577104,"@id":"_IsNonwritableInCurrentImage"}
 {"/rva":618784,"/size":0,"/vaddr":6443069728,"@id":"_dcomoa_InterfaceNamesList"}

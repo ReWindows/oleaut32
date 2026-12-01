@@ -1,7 +1,7 @@
-{"/rva":129584,"/size":16,"/vaddr":6442580528,"@id":"?GetTypeInfoCount@CTypeLib2@@UEAAIXZ"}
+{"/rva":130512,"/size":16,"/vaddr":6442581456,"@id":"?GetTypeInfoCount@CTypeLib2@@UEAAIXZ"}
 {"/rva":431848,"/size":404,"/vaddr":6442882792,"@id":"?PSInit@CProxUniv@@QEAAJXZ"}
-{"/rva":129504,"/size":16,"/vaddr":6442580448,"@id":"?QueryInterface@CTypeLib2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":108512,"/size":0,"/vaddr":6442559456,"@id":"?Release@CPSFactory@@UEAAKXZ"}
+{"/rva":130432,"/size":16,"/vaddr":6442581376,"@id":"?QueryInterface@CTypeLib2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":109440,"/size":0,"/vaddr":6442560384,"@id":"?Release@CPSFactory@@UEAAKXZ"}
 {"/rva":464544,"/size":28,"/vaddr":6442915488,"@id":"?ReleaseTLibAttr@CPTLibTypeLibImpl@@UEAAXPEAUtagTLIBATTR@@@Z"}
 {"/rva":573008,"/size":0,"/vaddr":6443023952,"@id":"?ReleaseVarDesc@CPTITypeInfoImpl@@UEAAXPEAUtagVARDESC@@@Z"}
 {"/rva":456272,"/size":108,"/vaddr":6442907216,"@id":"?TypeattrRead@@YAJPEAUIStream@@PEAUtagTYPEATTR@@W4tagSYSKIND@@@Z"}
@@ -10,11 +10,11 @@
 {"/rva":520896,"/size":48,"/vaddr":6442971840,"@id":"?UM622@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":523248,"/size":48,"/vaddr":6442974192,"@id":"?UM667@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":526464,"/size":48,"/vaddr":6442977408,"@id":"?UM727@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":122068,"/size":108,"/vaddr":6442573012,"@id":"?_Xran@_String_base@std@@SAXXZ"}
-{"/procedure_size":306,"/rva":37756,"/size":306,"/vaddr":6442488700,"@id":"CTypeInfo2::GetIDsOfNamesHname"}
-{"/rva":21476,"/size":68,"/vaddr":6442472420,"@id":"ErrSysAllocString"}
+{"/rva":122996,"/size":108,"/vaddr":6442573940,"@id":"?_Xran@_String_base@std@@SAXXZ"}
+{"/procedure_size":306,"/rva":38684,"/size":306,"/vaddr":6442489628,"@id":"CTypeInfo2::GetIDsOfNamesHname"}
+{"/rva":22404,"/size":68,"/vaddr":6442473348,"@id":"ErrSysAllocString"}
 {"/procedure_size":73,"/rva":365800,"/size":73,"/vaddr":6442816744,"@id":"GY2nDays"}
 {"/rva":567104,"/size":80,"/vaddr":6443018048,"@id":"IAdviseSinkEx_RemoteOnViewChange_Thunk"}
-{"/procedure_size":29,"/rva":108472,"/size":29,"/vaddr":6442559416,"@id":"IsDBCS#1"}
-{"/rva":127712,"/size":16,"/vaddr":6442578656,"@id":"ObjectStublessClient24"}
+{"/procedure_size":29,"/rva":109400,"/size":29,"/vaddr":6442560344,"@id":"IsDBCS#1"}
+{"/rva":128640,"/size":16,"/vaddr":6442579584,"@id":"ObjectStublessClient24"}
 {"/rva":579312,"/size":0,"/vaddr":6443030256,"@id":"__imp__wtol"}

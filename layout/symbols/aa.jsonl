@@ -5,9 +5,9 @@
 {"/rva":187904,"/size":228,"/vaddr":6442638848,"@id":"?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z"}
 {"/rva":457520,"/size":236,"/vaddr":6442908464,"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
 {"/rva":560936,"/size":0,"/vaddr":6443011880,"@id":"?allocate@?$throwingAllocator@U_Node@?$_Tree_nod@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@@@QEAAPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_K@Z"}
-{"/procedure_size":109,"/rva":75504,"/size":109,"/vaddr":6442526448,"@id":"CStubWrapper::Connect"}
-{"/procedure_size":114,"/rva":75184,"/size":114,"/vaddr":6442526128,"@id":"CStubWrapper::Disconnect"}
-{"/procedure_size":190,"/rva":9996,"/size":190,"/vaddr":6442460940,"@id":"InvokeProxyPreCheck"}
+{"/procedure_size":109,"/rva":76432,"/size":109,"/vaddr":6442527376,"@id":"CStubWrapper::Connect"}
+{"/procedure_size":114,"/rva":76112,"/size":114,"/vaddr":6442527056,"@id":"CStubWrapper::Disconnect"}
+{"/procedure_size":190,"/rva":10924,"/size":190,"/vaddr":6442461868,"@id":"InvokeProxyPreCheck"}
 {"/rva":628672,"/size":0,"/vaddr":6443079616,"@id":"_IOleControlProxyVtbl"}
 {"/rva":729032,"/size":0,"/vaddr":6443179976,"@id":"__hmod__ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
-{"/rva":128482,"/size":12,"/vaddr":6442579426,"@id":"memcpy"}
+{"/rva":129410,"/size":12,"/vaddr":6442580354,"@id":"memcpy"}

@@ -1,6 +1,6 @@
 {"/rva":649720,"/size":0,"/vaddr":6443100664,"@id":"??_7CPSupErrProxImpl@@6B@"}
 {"/rva":591104,"/size":0,"/vaddr":6443042048,"@id":"??_7CStubWrapper@@6B@"}
-{"/rva":131632,"/size":32,"/vaddr":6442582576,"@id":"?AddRef@CPTIUnkImpl@@UEAAKXZ"}
+{"/rva":132560,"/size":32,"/vaddr":6442583504,"@id":"?AddRef@CPTIUnkImpl@@UEAAKXZ"}
 {"/rva":242392,"/size":320,"/vaddr":6442693336,"@id":"?GetLibIdOfTypeLib@@YAJPEAUITypeLib@@PEAPEAG@Z"}
 {"/rva":360640,"/size":0,"/vaddr":6442811584,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
 {"/rva":456176,"/size":64,"/vaddr":6442907120,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
@@ -9,8 +9,8 @@
 {"/rva":507024,"/size":48,"/vaddr":6442957968,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525168,"/size":48,"/vaddr":6442976112,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":729088,"/size":0,"/vaddr":6443180032,"@id":"?s_hmod@?1??GetNTDLLModuleHandle@details@wil@@YAPEAUHINSTANCE__@@XZ@4PEAU4@EA"}
-{"/rva":710160,"/size":0,"/vaddr":6443161104,"@id":"HWND_UserMarshal#1"}
-{"/rva":128032,"/size":16,"/vaddr":6442578976,"@id":"NdrProxyForwardingFunction12"}
+{"/rva":710112,"/size":0,"/vaddr":6443161056,"@id":"HWND_UserMarshal#1"}
+{"/rva":128960,"/size":16,"/vaddr":6442579904,"@id":"NdrProxyForwardingFunction12"}
 {"/rva":356256,"/size":32,"/vaddr":6442807200,"@id":"VarUI1FromUI2"}
 {"/rva":725360,"/size":0,"/vaddr":6443176304,"@id":"_IPersistPropertyBag2StubVtbl"}
 {"/rva":577904,"/size":0,"/vaddr":6443028848,"@id":"__imp_SetErrorMode"}

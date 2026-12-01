@@ -6,7 +6,7 @@
 {"/rva":441728,"/size":96,"/vaddr":6442892672,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/procedure_size":134,"/rva":8296,"/size":134,"/vaddr":6442459240,"@id":"ElemInfoTable::GetFuncIndexOfElemInvkind"}
 {"/rva":632536,"/size":0,"/vaddr":6443083480,"@id":"IID_IPointerInactive"}
-{"/rva":107088,"/size":144,"/vaddr":6442558032,"@id":"SafeArrayAllocDescriptor"}
+{"/rva":108016,"/size":144,"/vaddr":6442558960,"@id":"SafeArrayAllocDescriptor"}
 {"/rva":356080,"/size":48,"/vaddr":6442807024,"@id":"VarUI1FromCy"}
 {"/rva":356256,"/size":0,"/vaddr":6442807200,"@id":"VarUI1FromI2"}
-{"/rva":126336,"/size":32,"/vaddr":6442577280,"@id":"__imp_load_HWND_UserUnmarshalExt"}
+{"/rva":127264,"/size":32,"/vaddr":6442578208,"@id":"__imp_load_HWND_UserUnmarshalExt"}

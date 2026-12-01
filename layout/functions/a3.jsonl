@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302416,"/size":144,"@id":"?DeleteFuncDesc@CTypeInfo2@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34868,"/size":115,"@id":"?MakeDual@CTypeInfo2@@QEAAJPEAVInfoDef@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35796,"/size":115,"@id":"?MakeDual@CTypeInfo2@@QEAAJPEAVInfoDef@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526080,"/size":48,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529200,"/size":48,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532512,"/size":48,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561424,"/size":248,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@V312@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127904,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17696,"/size":112,"@id":"VarBstrFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128832,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18624,"/size":112,"@id":"VarBstrFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355344,"/size":96,"@id":"VarR4FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128434,"/size":12,"@id":"floor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129362,"/size":12,"@id":"floor"}

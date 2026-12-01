@@ -13,9 +13,9 @@
 {"/rva":293288,"/size":128,"/vaddr":6442744232,"@id":"?WriteBytes@CTypeLib2@@QEAAJPEAXK@Z"}
 {"/rva":561408,"/size":0,"/vaddr":6443012352,"@id":"?deallocate@?$allocator@U_Node@?$_Tree_nod@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@@std@@QEAAXPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@2@_K@Z"}
 {"/rva":566560,"/size":112,"/vaddr":6443017504,"@id":"IPersistMemory_RemoteLoad_Thunk"}
-{"/rva":131824,"/size":0,"/vaddr":6442582768,"@id":"ITypeInfo_LocalAddressOfMember_Thunk"}
+{"/rva":132752,"/size":0,"/vaddr":6442583696,"@id":"ITypeInfo_LocalAddressOfMember_Thunk"}
 {"/procedure_size":900,"/rva":400844,"/size":900,"/vaddr":6442851788,"@id":"IsImperialEra"}
-{"/rva":102384,"/size":160,"/vaddr":6442553328,"@id":"SafeArrayPtrOfIndex"}
+{"/rva":103312,"/size":160,"/vaddr":6442554256,"@id":"SafeArrayPtrOfIndex"}
 {"/rva":355328,"/size":16,"/vaddr":6442806272,"@id":"VarR4FromDate"}
 {"/rva":579720,"/size":0,"/vaddr":6443030664,"@id":"__imp_wcscpy_s"}
 {"/rva":679600,"/size":0,"/vaddr":6443130544,"@id":"__real@c3e0000000000000"}

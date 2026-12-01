@@ -1,11 +1,11 @@
 {"/rva":556560,"/size":0,"/vaddr":6443007504,"@id":"??_Eout_of_range@std@@UEAAPEAXI@Z"}
 {"/rva":213192,"/size":184,"/vaddr":6442664136,"@id":"?AddNameToTable@GENPROJ_TYPEBIND@@QEAAJPEADIH@Z"}
-{"/rva":129712,"/size":20,"/vaddr":6442580656,"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ"}
-{"/rva":129120,"/size":16,"/vaddr":6442580064,"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ"}
+{"/rva":130640,"/size":20,"/vaddr":6442581584,"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ"}
+{"/rva":130048,"/size":16,"/vaddr":6442580992,"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ"}
 {"/rva":214308,"/size":520,"/vaddr":6442665252,"@id":"?BindModulesWithCaches@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
 {"/rva":489588,"/size":120,"/vaddr":6442940532,"@id":"?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/rva":128992,"/size":0,"/vaddr":6442579936,"@id":"?CreateStorage@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z"}
-{"/rva":82892,"/size":204,"/vaddr":6442533836,"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"}
+{"/rva":129920,"/size":0,"/vaddr":6442580864,"@id":"?CreateStorage@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z"}
+{"/rva":83820,"/size":204,"/vaddr":6442534764,"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"}
 {"/rva":359600,"/size":32,"/vaddr":6442810544,"@id":"?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z"}
 {"/rva":373804,"/size":116,"/vaddr":6442824748,"@id":"?GrowByOne@?$LinearCookieSegManager@$0BN@@@AEAAHXZ"}
 {"/rva":210404,"/size":88,"/vaddr":6442661348,"@id":"?HlnamOfStrIfExist@NAMMGR@@QEAAIPEBD@Z"}
@@ -13,9 +13,9 @@
 {"/rva":503376,"/size":48,"/vaddr":6442954320,"@id":"?UM293@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":506544,"/size":48,"/vaddr":6442957488,"@id":"?UM353@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":208364,"/size":364,"/vaddr":6442659308,"@id":"AllocInvokeArgs"}
-{"/rva":126996,"/size":0,"/vaddr":6442577940,"@id":"IsSxsOleAut32MapIIDToProxyStubCLSIDPresent"}
+{"/rva":127924,"/size":0,"/vaddr":6442578868,"@id":"IsSxsOleAut32MapIIDToProxyStubCLSIDPresent"}
 {"/rva":541376,"/size":96,"/vaddr":6442992320,"@id":"UnivQueryInterface"}
-{"/rva":125126,"/size":12,"/vaddr":6442576070,"@id":"_XcptFilter"}
+{"/rva":126054,"/size":12,"/vaddr":6442576998,"@id":"_XcptFilter"}
 {"/rva":578144,"/size":0,"/vaddr":6443029088,"@id":"__imp_GetSystemDefaultLCID"}
 {"/rva":579800,"/size":0,"/vaddr":6443030744,"@id":"__imp_RtlVirtualUnwind"}
 {"/rva":774152,"/size":0,"/vaddr":6443225096,"@id":"__imp_WriteStorageProperties"}

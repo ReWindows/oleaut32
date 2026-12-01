@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":67500,"/size":76,"@id":"??1FileLockBytesMemory@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":64,"@id":"?AddRef@CTypeInfo2@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68428,"/size":76,"@id":"??1FileLockBytesMemory@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35408,"/size":64,"@id":"?AddRef@CTypeInfo2@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":64,"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103684,"/size":44,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104612,"/size":44,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196848,"/size":116,"@id":"?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEAG1HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485608,"/size":184,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59024,"/size":919,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485704,"/size":184,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59952,"/size":919,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204228,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506064,"/size":48,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534720,"/size":48,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49220,"/size":872,"@id":"CoerceArg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120224,"/size":312,"@id":"DosDateTimeToVariantTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127456,"/size":16,"@id":"ObjectStublessClient17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127648,"/size":16,"@id":"ObjectStublessClient6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50148,"/size":872,"@id":"CoerceArg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121152,"/size":312,"@id":"DosDateTimeToVariantTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128384,"/size":16,"@id":"ObjectStublessClient17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128576,"/size":16,"@id":"ObjectStublessClient6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353984,"/size":16,"@id":"VarI2FromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356592,"/size":32,"@id":"VarUI2FromI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5040,"/size":25,"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''"}

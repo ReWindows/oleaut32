@@ -6,17 +6,17 @@
 {"/rva":313728,"/size":64,"/vaddr":6442764672,"@id":"?GetAllCustData@CTypeLib2@@UEAAJPEAUtagCUSTDATA@@@Z"}
 {"/rva":303632,"/size":432,"/vaddr":6442754576,"@id":"?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/rva":372736,"/size":176,"/vaddr":6442823680,"@id":"?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z"}
-{"/rva":32856,"/size":0,"/vaddr":6442483800,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
+{"/rva":33784,"/size":0,"/vaddr":6442484728,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
 {"/rva":563580,"/size":136,"/vaddr":6443014524,"@id":"?IsUserHiveOK@@YAJPEAH@Z"}
 {"/rva":431708,"/size":140,"/vaddr":6442882652,"@id":"?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z"}
 {"/rva":8656,"/size":112,"/vaddr":6442459600,"@id":"?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":544392,"/size":476,"/vaddr":6442995336,"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
 {"/rva":525696,"/size":48,"/vaddr":6442976640,"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":535872,"/size":48,"/vaddr":6442986816,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":194,"/rva":31840,"/size":194,"/vaddr":6442482784,"@id":"CTypeInfo2::GetRefTypeOfImplType"}
-{"/rva":108544,"/size":76,"/vaddr":6442559488,"@id":"OleTranslateColor"}
-{"/rva":103632,"/size":32,"/vaddr":6442554576,"@id":"SysStringLen"}
+{"/procedure_size":194,"/rva":32768,"/size":194,"/vaddr":6442483712,"@id":"CTypeInfo2::GetRefTypeOfImplType"}
+{"/rva":109472,"/size":76,"/vaddr":6442560416,"@id":"OleTranslateColor"}
+{"/rva":104560,"/size":32,"/vaddr":6442555504,"@id":"SysStringLen"}
 {"/rva":574544,"/size":32,"/vaddr":6443025488,"@id":"VariantInit"}
-{"/procedure_size":35,"/rva":132710,"/size":35,"/vaddr":6442583654,"@id":"__DllMainCRTStartup$fin$8"}
+{"/procedure_size":35,"/rva":133638,"/size":35,"/vaddr":6442584582,"@id":"__DllMainCRTStartup$fin$8"}
 {"/rva":578336,"/size":0,"/vaddr":6443029280,"@id":"__imp_OpenProcessToken"}
 {"/procedure_size":12,"/rva":560583,"/size":12,"/vaddr":6443011527,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert'::`1'::dtor$0"}
