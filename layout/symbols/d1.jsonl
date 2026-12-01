@@ -1,17 +1,17 @@
 {"/rva":617192,"/size":0,"/vaddr":6443068136,"@id":"??_C@_0BG@KDDIDCFI@ReleaseMarshalBuffers?$AA@"}
 {"/rva":601424,"/size":0,"/vaddr":6443052368,"@id":"??_C@_1BC@IFJOCMDA@?$AA?2?$AAF?$AAo?$AAr?$AAw?$AAa?$AAr?$AAd?$AA?$AA@"}
-{"/rva":564864,"/size":64,"/vaddr":6443015808,"@id":"??_Gout_of_range@std@@UEAAPEAXI@Z"}
+{"/rva":564816,"/size":64,"/vaddr":6443015760,"@id":"??_Gout_of_range@std@@UEAAPEAXI@Z"}
 {"/rva":743392,"/size":0,"/vaddr":6443194336,"@id":"??_R0?AVexception@@@8"}
-{"/rva":453000,"/size":132,"/vaddr":6442903944,"@id":"?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
-{"/rva":394816,"/size":84,"/vaddr":6442845760,"@id":"?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z"}
-{"/rva":490560,"/size":96,"/vaddr":6442941504,"@id":"?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":520656,"/size":48,"/vaddr":6442971600,"@id":"?UM462@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":539232,"/size":48,"/vaddr":6442990176,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":539520,"/size":48,"/vaddr":6442990464,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":452888,"/size":132,"/vaddr":6442903832,"@id":"?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
+{"/rva":394800,"/size":84,"/vaddr":6442845744,"@id":"?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z"}
+{"/rva":490432,"/size":96,"/vaddr":6442941376,"@id":"?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":520608,"/size":48,"/vaddr":6442971552,"@id":"?UM462@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":539184,"/size":48,"/vaddr":6442990128,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":539472,"/size":48,"/vaddr":6442990416,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":137468,"/size":0,"/vaddr":6442588412,"@id":"IsHWND_UserUnmarshalExtPresent"}
 {"/rva":139344,"/size":16,"/vaddr":6442590288,"@id":"NdrProxyForwardingFunction3"}
 {"/procedure_size":42,"/rva":79856,"/size":42,"/vaddr":6442530800,"@id":"SafeBuffer::Read<unsigned __int64>"}
-{"/rva":590872,"/size":0,"/vaddr":6443041816,"@id":"__imp_InitializeCriticalSection"}
-{"/rva":591456,"/size":0,"/vaddr":6443042400,"@id":"__imp_ObjectStublessClient26"}
+{"/rva":590840,"/size":0,"/vaddr":6443041784,"@id":"__imp_InitializeCriticalSection"}
+{"/rva":591416,"/size":0,"/vaddr":6443042360,"@id":"__imp_ObjectStublessClient26"}
 {"/rva":619440,"/size":0,"/vaddr":6443070384,"@id":"__real@4146924100000000"}
 {"/rva":628016,"/size":0,"/vaddr":6443078960,"@id":"dcomoff_ProxyFileInfo"}
