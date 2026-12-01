@@ -21,5 +21,5 @@
 {"/rva":414448,"/size":32,"/vaddr":6442865392,"@id":"VarI2FromUI8"}
 {"/rva":758816,"/size":0,"/vaddr":6443209760,"@id":"__real@c3d0000000000000"}
 {"/rva":811048,"/size":0,"/vaddr":6443261992,"@id":"__scrt_native_startup_lock"}
-{"/rva":659456,"/size":0,"/vaddr":6443110400,"@id":"dcomoc_ProxyFileInfo"}
+{"/rva":659376,"/size":0,"/vaddr":6443110320,"@id":"dcomoc_ProxyFileInfo"}
 {"/procedure_size":44,"/rva":5168,"/size":44,"/vaddr":6442456112,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

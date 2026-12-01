@@ -24,9 +24,9 @@
 {"/rva":119040,"/size":112,"/vaddr":6442569984,"@id":"SafeArrayDestroyDescriptor"}
 {"/rva":410496,"/size":32,"/vaddr":6442861440,"@id":"VarBoolFromUI1"}
 {"/rva":385232,"/size":16,"/vaddr":6442836176,"@id":"VarDecAdd"}
-{"/rva":659296,"/size":0,"/vaddr":6443110240,"@id":"_IClassFactory2ProxyVtbl"}
+{"/rva":659216,"/size":0,"/vaddr":6443110160,"@id":"_IClassFactory2ProxyVtbl"}
 {"/rva":795636,"/size":0,"/vaddr":6443246580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
-{"/rva":657856,"/size":0,"/vaddr":6443108800,"@id":"__IPerPropertyBrowsingProxyVtbl"}
+{"/rva":657776,"/size":0,"/vaddr":6443108720,"@id":"__IPerPropertyBrowsingProxyVtbl"}
 {"/rva":701664,"/size":0,"/vaddr":6443152608,"@id":"__imp_CStdStubBuffer_CountRefs"}
 {"/rva":700264,"/size":0,"/vaddr":6443151208,"@id":"__imp_LCMapStringW"}
 {"/rva":860384,"/size":0,"/vaddr":6443311328,"@id":"__imp_STGMEDIUM_UserMarshalExt"}

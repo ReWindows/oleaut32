@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":274992,"/size":656,"@id":"?AddRefTypeInfo@GEN_DTINFO@@UEAAJPEAUITypeInfo@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168912,"/size":52,"@id":"?AlignAndZeroGap@@YAXAEAPEAEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617956,"/size":508,"@id":"?BstrRead@@YAJPEAUIStream@@PEAPEAGW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10772,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10676,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528096,"/size":64,"@id":"?IsIIDSupported@CStubDisp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114888,"/size":68,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563232,"/size":64,"@id":"?UM235@@YAJPEAVCProxUniv@@ZZ"}

@@ -1,6 +1,6 @@
 {"/rva":679832,"/size":0,"/vaddr":6443130776,"@id":"??_7CPriv@CProxUniv@@6BIRpcProxyBuffer@@@"}
-{"/rva":737944,"/size":0,"/vaddr":6443188888,"@id":"??_C@_0BG@MNNJGGHK@ISpecifyPropertyPages@"}
-{"/rva":736592,"/size":0,"/vaddr":6443187536,"@id":"??_C@_0N@BKPAEAFM@ITypeFactory@"}
+{"/rva":737920,"/size":0,"/vaddr":6443188864,"@id":"??_C@_0BG@MNNJGGHK@ISpecifyPropertyPages@"}
+{"/rva":736576,"/size":0,"/vaddr":6443187520,"@id":"??_C@_0N@BKPAEAFM@ITypeFactory@"}
 {"/rva":67868,"/size":116,"/vaddr":6442518812,"@id":"?AllocCTypeInfo2@CTypeLib2@@QEAAJPEAPEAVCTypeInfo2@@@Z"}
 {"/rva":330404,"/size":144,"/vaddr":6442781348,"@id":"?AllocDllentrydefn@ENTRYMGR@@AEAAJPEAIIH@Z"}
 {"/rva":294696,"/size":136,"/vaddr":6442745640,"@id":"?Create@CDefnTypeComp@@SAJPEAPEAV1@PEAVDEFN_TYPEBIND@@@Z"}
@@ -24,5 +24,5 @@
 {"/rva":413440,"/size":0,"/vaddr":6442864384,"@id":"VarI1FromBool"}
 {"/rva":417008,"/size":32,"/vaddr":6442867952,"@id":"VarUI1FromUI8"}
 {"/rva":382208,"/size":344,"/vaddr":6442833152,"@id":"VarXor"}
-{"/rva":669520,"/size":0,"/vaddr":6443120464,"@id":"_IOleControlSiteStubVtbl"}
+{"/rva":669744,"/size":0,"/vaddr":6443120688,"@id":"_IOleControlSiteStubVtbl"}
 {"/rva":700416,"/size":0,"/vaddr":6443151360,"@id":"__imp_TlsSetValue"}

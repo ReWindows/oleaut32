@@ -12,7 +12,7 @@
 {"/rva":398780,"/size":136,"/vaddr":6442849724,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
 {"/rva":675216,"/size":0,"/vaddr":6443126160,"@id":"IViewObjectEx_table"}
 {"/rva":120784,"/size":112,"/vaddr":6442571728,"@id":"VarBstrFromUI4"}
-{"/rva":668512,"/size":0,"/vaddr":6443119456,"@id":"_IEnumOleUndoUnitsStubVtbl"}
+{"/rva":670192,"/size":0,"/vaddr":6443121136,"@id":"_IEnumOleUndoUnitsStubVtbl"}
 {"/rva":165054,"/size":12,"/vaddr":6442615998,"@id":"__CxxFrameHandler4"}
 {"/rva":701984,"/size":0,"/vaddr":6443152928,"@id":"__imp_NdrProxyForwardingFunction3"}
 {"/rva":701936,"/size":0,"/vaddr":6443152880,"@id":"__imp_ObjectStublessClient10"}

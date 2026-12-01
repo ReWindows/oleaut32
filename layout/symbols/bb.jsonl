@@ -10,7 +10,7 @@
 {"/rva":559712,"/size":64,"/vaddr":6443010656,"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":578784,"/size":64,"/vaddr":6443029728,"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":601376,"/size":64,"/vaddr":6443052320,"@id":"?UM773@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":714480,"/size":0,"/vaddr":6443165424,"@id":"CLSID_PSTypeComp"}
+{"/rva":714496,"/size":0,"/vaddr":6443165440,"@id":"CLSID_PSTypeComp"}
 {"/rva":671384,"/size":0,"/vaddr":6443122328,"@id":"IPersistPropertyBag2_table"}
 {"/rva":167920,"/size":16,"/vaddr":6442618864,"@id":"ObjectStublessClient16"}
 {"/procedure_size":28,"/rva":29940,"/size":28,"/vaddr":6442480884,"@id":"SafeBuffer::Increment"}

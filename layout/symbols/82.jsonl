@@ -21,4 +21,4 @@
 {"/rva":414816,"/size":32,"/vaddr":6442865760,"@id":"VarI4FromUI2"}
 {"/rva":168172,"/size":0,"/vaddr":6442619116,"@id":"__acrt_thread_attach"}
 {"/rva":701696,"/size":0,"/vaddr":6443152640,"@id":"__imp_CStdStubBuffer_IsIIDSupported"}
-{"/rva":663728,"/size":0,"/vaddr":6443114672,"@id":"_dcomoc_ProxyVtblList"}
+{"/rva":663776,"/size":0,"/vaddr":6443114720,"@id":"_dcomoc_ProxyVtblList"}

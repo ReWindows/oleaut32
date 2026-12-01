@@ -17,7 +17,7 @@
 {"/rva":68976,"/size":392,"/vaddr":6442519920,"@id":"SafeArrayCreateVector"}
 {"/rva":449808,"/size":0,"/vaddr":6442900752,"@id":"SafeArrayDestroyData"}
 {"/rva":453376,"/size":176,"/vaddr":6442904320,"@id":"VarUI1FromDec"}
-{"/rva":658176,"/size":0,"/vaddr":6443109120,"@id":"_IPersistPropertyBagProxyVtbl"}
+{"/rva":657936,"/size":0,"/vaddr":6443108880,"@id":"_IPersistPropertyBagProxyVtbl"}
 {"/rva":795116,"/size":0,"/vaddr":6443246060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":701312,"/size":0,"/vaddr":6443152256,"@id":"__imp__o_wcscpy_s"}
 {"/procedure_size":40,"/rva":163696,"/size":40,"/vaddr":6442614640,"@id":"__scrt_uninitialize_thread_safe_statics"}

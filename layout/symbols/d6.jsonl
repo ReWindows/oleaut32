@@ -11,7 +11,7 @@
 {"/rva":43296,"/size":972,"/vaddr":6442494240,"@id":"BSTR_UserUnmarshal"}
 {"/procedure_size":95,"/rva":157376,"/size":95,"/vaddr":6442608320,"@id":"CTypeLib2::SetLcid"}
 {"/procedure_size":132,"/rva":121484,"/size":132,"/vaddr":6442572428,"@id":"ExtractValueProperty"}
-{"/rva":105988,"/size":72,"/vaddr":6442556932,"@id":"IsJapan"}
+{"/rva":106048,"/size":80,"/vaddr":6442556992,"@id":"IsJapan"}
 {"/rva":670080,"/size":0,"/vaddr":6443121024,"@id":"_IObjectWithSiteStubVtbl"}
 {"/rva":701576,"/size":0,"/vaddr":6443152520,"@id":"__imp_EqualSid"}
 {"/rva":701816,"/size":0,"/vaddr":6443152760,"@id":"__imp_ObjectStublessClient23"}

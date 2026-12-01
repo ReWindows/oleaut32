@@ -12,7 +12,7 @@
 {"/rva":582176,"/size":64,"/vaddr":6443033120,"@id":"?UM502@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":115,"/rva":403265,"/size":115,"/vaddr":6442854209,"@id":"BRECORD_UserUnmarshal$fin$0"}
 {"/rva":726440,"/size":0,"/vaddr":6443177384,"@id":"IID_IClassFactory"}
-{"/rva":714544,"/size":0,"/vaddr":6443165488,"@id":"IID_ITypeInfo2"}
+{"/rva":714560,"/size":0,"/vaddr":6443165504,"@id":"IID_ITypeInfo2"}
 {"/procedure_size":90,"/rva":86648,"/size":90,"/vaddr":6442537592,"@id":"IsUIAccessToken"}
 {"/rva":414016,"/size":32,"/vaddr":6442864960,"@id":"VarI1FromUI8"}
 {"/rva":181152,"/size":48,"/vaddr":6442632096,"@id":"VarI2FromI4"}

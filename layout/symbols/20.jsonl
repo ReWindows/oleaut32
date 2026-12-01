@@ -16,7 +16,7 @@
 {"/rva":452080,"/size":64,"/vaddr":6442903024,"@id":"VarDecFromI1"}
 {"/rva":416816,"/size":64,"/vaddr":6442867760,"@id":"VarUI1FromR8"}
 {"/rva":417840,"/size":32,"/vaddr":6442868784,"@id":"VarUI4FromI8"}
-{"/rva":668176,"/size":0,"/vaddr":6443119120,"@id":"_IPropertyNotifySinkStubVtbl"}
+{"/rva":669072,"/size":0,"/vaddr":6443120016,"@id":"_IPropertyNotifySinkStubVtbl"}
 {"/rva":700696,"/size":0,"/vaddr":6443151640,"@id":"__imp_MultiByteToWideChar"}
 {"/rva":808859,"/size":0,"/vaddr":6443259803,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
 {"/rva":816104,"/size":0,"/vaddr":6443267048,"@id":"g_hinstMPRDLL"}

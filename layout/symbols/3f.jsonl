@@ -23,4 +23,4 @@
 {"/rva":795256,"/size":0,"/vaddr":6443246200,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":860368,"/size":0,"/vaddr":6443311312,"@id":"__imp_STGMEDIUM_UserFreeExt"}
 {"/rva":166503,"/size":18,"/vaddr":6442617447,"@id":"__imp_load_GetActiveObjectExt"}
-{"/rva":731040,"/size":0,"/vaddr":6443181984,"@id":"__real@4146924080000000"}
+{"/rva":731032,"/size":0,"/vaddr":6443181976,"@id":"__real@4146924080000000"}

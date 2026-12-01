@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":552288,"/size":64,"@id":"?UM1001@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577696,"/size":64,"@id":"?UM43@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595552,"/size":64,"@id":"?UM691@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106060,"/size":68,"@id":"IsKorea"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105988,"/size":60,"@id":"IsKorea"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167440,"/size":16,"@id":"ObjectStublessClient4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448192,"/size":96,"@id":"OleCreatePropertyFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417808,"/size":32,"@id":"VarUI4FromI4"}

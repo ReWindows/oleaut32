@@ -13,8 +13,8 @@
 {"/procedure_size":116,"/rva":453760,"/size":116,"/vaddr":6442904704,"@id":"AdjustUDSDate"}
 {"/rva":413536,"/size":80,"/vaddr":6442864480,"@id":"VarI1FromDisp"}
 {"/rva":415056,"/size":32,"/vaddr":6442866000,"@id":"VarI8FromI1"}
-{"/rva":666832,"/size":0,"/vaddr":6443117776,"@id":"_IEnumVARIANTStubVtbl"}
-{"/rva":667952,"/size":0,"/vaddr":6443118896,"@id":"_IOleUndoManagerStubVtbl"}
+{"/rva":667280,"/size":0,"/vaddr":6443118224,"@id":"_IEnumVARIANTStubVtbl"}
+{"/rva":669184,"/size":0,"/vaddr":6443120128,"@id":"_IOleUndoManagerStubVtbl"}
 {"/rva":781560,"/size":0,"/vaddr":6443232504,"@id":"_TI2?AVbad_alloc@std@@"}
 {"/rva":795656,"/size":0,"/vaddr":6443246600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":699872,"/size":0,"/vaddr":6443150816,"@id":"__imp_ApiSetQueryApiSetPresence"}

@@ -19,7 +19,7 @@
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsOleCreatePictureIndirectExtPresent"}
 {"/rva":360784,"/size":624,"/vaddr":6442811728,"@id":"VarAbs"}
 {"/rva":385248,"/size":1712,"/vaddr":6442836192,"@id":"VarDecDiv"}
-{"/rva":658336,"/size":0,"/vaddr":6443109280,"@id":"_IEnumConnectionPointsProxyVtbl"}
-{"/rva":667280,"/size":0,"/vaddr":6443118224,"@id":"_ITypeFactoryStubVtbl"}
+{"/rva":658256,"/size":0,"/vaddr":6443109200,"@id":"_IEnumConnectionPointsProxyVtbl"}
+{"/rva":666720,"/size":0,"/vaddr":6443117664,"@id":"_ITypeFactoryStubVtbl"}
 {"/rva":699768,"/size":0,"/vaddr":6443150712,"@id":"__imp_NdrOleAllocate"}
 {"/rva":701168,"/size":0,"/vaddr":6443152112,"@id":"__imp__wcsnicmp"}

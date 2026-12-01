@@ -9,6 +9,6 @@
 {"/rva":737424,"/size":0,"/vaddr":6443188368,"@id":"IID_IFont"}
 {"/rva":738624,"/size":0,"/vaddr":6443189568,"@id":"IID_IQuickActivate"}
 {"/rva":701112,"/size":0,"/vaddr":6443152056,"@id":"__imp__register_onexit_function"}
-{"/rva":660960,"/size":0,"/vaddr":6443111904,"@id":"_dcomoa_InterfaceNamesList"}
+{"/rva":661104,"/size":0,"/vaddr":6443112048,"@id":"_dcomoa_InterfaceNamesList"}
 {"/rva":816216,"/size":0,"/vaddr":6443267160,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":700528,"/size":0,"/vaddr":6443151472,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

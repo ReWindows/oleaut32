@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":606752,"/size":64,"@id":"?UM849@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610208,"/size":64,"@id":"?UM898@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43296,"/size":972,"@id":"BSTR_UserUnmarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105988,"/size":72,"@id":"IsJapan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106048,"/size":80,"@id":"IsJapan"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166557,"/size":18,"@id":"__imp_load_HPALETTE_UserSizeExt"}

@@ -16,6 +16,6 @@
 {"/rva":644624,"/size":176,"/vaddr":6443095568,"@id":"ITypeInfo_GetFuncDesc_Stub"}
 {"/rva":413344,"/size":96,"/vaddr":6442864288,"@id":"VarDateFromUI8"}
 {"/rva":729600,"/size":0,"/vaddr":6443180544,"@id":"_GUID_21d1ca69_d24a_40fd_892c_5fbe36933b6f"}
-{"/rva":657456,"/size":0,"/vaddr":6443108400,"@id":"_IConnectionPointContainerProxyVtbl"}
+{"/rva":657568,"/size":0,"/vaddr":6443108512,"@id":"_IConnectionPointContainerProxyVtbl"}
 {"/rva":745256,"/size":0,"/vaddr":6443196200,"@id":"__real@47efffffe0000004"}
 {"/procedure_size":12,"/rva":171760,"/size":12,"/vaddr":6442622704,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

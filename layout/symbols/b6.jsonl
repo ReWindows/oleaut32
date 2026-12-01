@@ -8,7 +8,7 @@
 {"/rva":575712,"/size":64,"/vaddr":6443026656,"@id":"?UM411@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":582240,"/size":64,"/vaddr":6443033184,"@id":"?UM503@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":816228,"/size":0,"/vaddr":6443267172,"@id":"?g_bReleaseMarshalBuffers@@3HA"}
-{"/rva":714608,"/size":0,"/vaddr":6443165552,"@id":"CLSID_PSSupportErrorInfo"}
+{"/rva":714528,"/size":0,"/vaddr":6443165472,"@id":"CLSID_PSSupportErrorInfo"}
 {"/rva":736752,"/size":0,"/vaddr":6443187696,"@id":"IID_IPropertyBag2"}
 {"/procedure_size":819,"/rva":457236,"/size":819,"/vaddr":6442908180,"@id":"IsBuddhistYear"}
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsCLIPFORMAT_UserMarshalExtPresent"}

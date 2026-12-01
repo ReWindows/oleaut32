@@ -14,7 +14,7 @@
 {"/rva":597216,"/size":64,"/vaddr":6443048160,"@id":"?UM714@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":54976,"/size":256,"/vaddr":6442505920,"@id":"SysAllocString"}
 {"/rva":410816,"/size":1008,"/vaddr":6442861760,"@id":"VarBstrFromCy"}
-{"/rva":668400,"/size":0,"/vaddr":6443119344,"@id":"_IOleParentUndoUnitStubVtbl"}
+{"/rva":668176,"/size":0,"/vaddr":6443119120,"@id":"_IOleParentUndoUnitStubVtbl"}
 {"/rva":795776,"/size":0,"/vaddr":6443246720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":701720,"/size":0,"/vaddr":6443152664,"@id":"__imp_ObjectStublessClient12"}
 {"/rva":701384,"/size":0,"/vaddr":6443152328,"@id":"__imp__errno"}

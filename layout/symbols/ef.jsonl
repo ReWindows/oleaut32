@@ -1,5 +1,5 @@
 {"/rva":736400,"/size":0,"/vaddr":6443187344,"@id":"??_C@_08LBODOMHE@IPicture@"}
-{"/rva":736976,"/size":0,"/vaddr":6443187920,"@id":"??_C@_0BA@MKHLIEMF@IOleUndoManager@"}
+{"/rva":737024,"/size":0,"/vaddr":6443187968,"@id":"??_C@_0BA@MKHLIEMF@IOleUndoManager@"}
 {"/rva":342624,"/size":840,"/vaddr":6442793568,"@id":"?BindHname@CTypeInfo2@@QEAAJPEAGKKGHPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
 {"/rva":314616,"/size":292,"/vaddr":6442765560,"@id":"?HimptypeAlloc@IMPMGR@@AEAAJPEAG@Z"}
 {"/rva":522672,"/size":0,"/vaddr":6442973616,"@id":"?QueryInterface@CPTCompTypeCompImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -12,7 +12,7 @@
 {"/rva":811376,"/size":0,"/vaddr":6443262320,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@_EEA"}
 {"/procedure_size":285,"/rva":133896,"/size":285,"/vaddr":6442584840,"@id":"RegisterInterfaceWorker"}
 {"/rva":129392,"/size":1888,"/vaddr":6442580336,"@id":"VARIANT_UserUnmarshal64"}
-{"/rva":670640,"/size":0,"/vaddr":6443121584,"@id":"_IPicture2StubVtbl"}
+{"/rva":669968,"/size":0,"/vaddr":6443120912,"@id":"_IPicture2StubVtbl"}
 {"/rva":795076,"/size":0,"/vaddr":6443246020,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":702208,"/size":0,"/vaddr":6443153152,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":701600,"/size":0,"/vaddr":6443152544,"@id":"__imp_WdtpInterfacePointer_UserUnmarshal"}

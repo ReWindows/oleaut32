@@ -6,7 +6,7 @@
 {"/rva":608992,"/size":64,"/vaddr":6443059936,"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":811560,"/size":0,"/vaddr":6443262504,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
 {"/rva":715176,"/size":0,"/vaddr":6443166120,"@id":"CLSID_PSEnumVARIANT"}
-{"/rva":714576,"/size":0,"/vaddr":6443165520,"@id":"IID_ITypeLib2"}
+{"/rva":714544,"/size":0,"/vaddr":6443165488,"@id":"IID_ITypeLib2"}
 {"/rva":638864,"/size":80,"/vaddr":6443089808,"@id":"IPersistMemory_RemoteSave_Thunk"}
 {"/rva":68288,"/size":616,"/vaddr":6442519232,"@id":"SafeArrayRedim"}
 {"/procedure_size":114,"/rva":246588,"/size":114,"/vaddr":6442697532,"@id":"StripDirsFromEnd"}

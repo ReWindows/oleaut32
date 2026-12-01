@@ -9,7 +9,7 @@
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsSTGMEDIUM_UserFreeExtPresent"}
 {"/rva":44384,"/size":376,"/vaddr":6442495328,"@id":"SysReAllocStringLen"}
 {"/rva":181568,"/size":80,"/vaddr":6442632512,"@id":"VarUI8FromR8"}
-{"/rva":666944,"/size":0,"/vaddr":6443117888,"@id":"_ITypeLib2StubVtbl"}
+{"/rva":666496,"/size":0,"/vaddr":6443117440,"@id":"_ITypeLib2StubVtbl"}
 {"/rva":700000,"/size":0,"/vaddr":6443150944,"@id":"__imp_SetLastError"}
 {"/rva":701104,"/size":0,"/vaddr":6443152048,"@id":"__imp__o__purecall"}
 {"/rva":726336,"/size":0,"/vaddr":6443177280,"@id":"__sz_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}

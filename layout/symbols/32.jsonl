@@ -12,7 +12,7 @@
 {"/rva":601824,"/size":64,"/vaddr":6443052768,"@id":"?UM77@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":604576,"/size":64,"/vaddr":6443055520,"@id":"?UM818@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":7780,"/size":0,"/vaddr":6442458724,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"}
-{"/rva":714448,"/size":0,"/vaddr":6443165392,"@id":"CLSID_PSTypeInfo"}
+{"/rva":714464,"/size":0,"/vaddr":6443165408,"@id":"CLSID_PSTypeInfo"}
 {"/rva":659056,"/size":0,"/vaddr":6443110000,"@id":"_IPersistPropertyBag2ProxyVtbl"}
-{"/rva":666720,"/size":0,"/vaddr":6443117664,"@id":"_ITypeCompStubVtbl"}
+{"/rva":667504,"/size":0,"/vaddr":6443118448,"@id":"_ITypeCompStubVtbl"}
 {"/rva":726048,"/size":0,"/vaddr":6443176992,"@id":"__sz_api_ms_win_core_com_l1_1_0_dll"}

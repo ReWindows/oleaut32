@@ -1,4 +1,4 @@
-{"/rva":736608,"/size":0,"/vaddr":6443187552,"@id":"??_C@_0N@BPEFNEMF@IPictureDisp@"}
+{"/rva":736624,"/size":0,"/vaddr":6443187568,"@id":"??_C@_0N@BPEFNEMF@IPictureDisp@"}
 {"/rva":726128,"/size":0,"/vaddr":6443177072,"@id":"??_C@_1EM@DAMPAEOH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAo?$AAl?$AAe?$AA3@"}
 {"/rva":262832,"/size":168,"/vaddr":6442713776,"@id":"?BindDefnStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z"}
 {"/rva":469636,"/size":252,"/vaddr":6442920580,"@id":"?GetWeekOfYear@@YAHUUDATE@@HHKK@Z"}
@@ -15,7 +15,7 @@
 {"/procedure_size":186,"/rva":149048,"/size":186,"/vaddr":6442599992,"@id":"OpenFileLockBytes"}
 {"/rva":451728,"/size":144,"/vaddr":6442902672,"@id":"VarDateFromDec"}
 {"/rva":10176,"/size":416,"/vaddr":6442461120,"@id":"VarDecFromR4"}
-{"/rva":666272,"/size":0,"/vaddr":6443117216,"@id":"_IDispatchStubVtbl"}
+{"/rva":667168,"/size":0,"/vaddr":6443118112,"@id":"_IDispatchStubVtbl"}
 {"/rva":701680,"/size":0,"/vaddr":6443152624,"@id":"__imp_CStdStubBuffer_DebugServerRelease"}
 {"/rva":701192,"/size":0,"/vaddr":6443152136,"@id":"__imp__o__wtoi"}
 {"/rva":701280,"/size":0,"/vaddr":6443152224,"@id":"__imp_strcat_s"}

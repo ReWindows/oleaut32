@@ -13,8 +13,8 @@
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
 {"/rva":115888,"/size":224,"/vaddr":6442566832,"@id":"SafeArrayAllocDescriptorEx"}
 {"/rva":414912,"/size":0,"/vaddr":6442865856,"@id":"VarI8FromBool"}
-{"/rva":668960,"/size":0,"/vaddr":6443119904,"@id":"_IConnectionPointContainerStubVtbl"}
-{"/rva":658016,"/size":0,"/vaddr":6443108960,"@id":"_IFontEventsDispProxyVtbl"}
+{"/rva":668848,"/size":0,"/vaddr":6443119792,"@id":"_IConnectionPointContainerStubVtbl"}
+{"/rva":658096,"/size":0,"/vaddr":6443109040,"@id":"_IFontEventsDispProxyVtbl"}
 {"/rva":660016,"/size":0,"/vaddr":6443110960,"@id":"_IOleParentUndoUnitProxyVtbl"}
 {"/rva":700288,"/size":0,"/vaddr":6443151232,"@id":"__imp_FormatMessageW"}
 {"/rva":860576,"/size":0,"/vaddr":6443311520,"@id":"__imp_SxsOleAut32MapConfiguredClsidToReferenceClsid"}

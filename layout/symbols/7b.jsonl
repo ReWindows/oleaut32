@@ -17,6 +17,6 @@
 {"/rva":189056,"/size":96,"/vaddr":6442640000,"@id":"IEnumVARIANT_Next_Proxy"}
 {"/rva":736832,"/size":0,"/vaddr":6443187776,"@id":"IID_IPersistPropertyBag2"}
 {"/rva":415568,"/size":32,"/vaddr":6442866512,"@id":"VarI8FromUI4"}
-{"/rva":658256,"/size":0,"/vaddr":6443109200,"@id":"_IPictureDispProxyVtbl"}
+{"/rva":658496,"/size":0,"/vaddr":6443109440,"@id":"_IPictureDispProxyVtbl"}
 {"/rva":701264,"/size":0,"/vaddr":6443152208,"@id":"__imp_pow"}
 {"/rva":168172,"/size":12,"/vaddr":6442619116,"@id":"__vcrt_thread_detach"}

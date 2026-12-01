@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1632073798U || rva >= image_size) return nullptr;
+if (live_timestamp != 1716104012U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "c45b3280447a0404449c3b0974e1cc376d80c88f5023ef5a3da5208544b43f77"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "bfb7ffc6ed43e8875d5a7d2669a1889501611450cd855b91afb465ab41bdda19"; }
 
 // RVA 0x1808; ?Div96By32@@YAKPEAKK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_Div96By32(void* p0, std::uint32_t p1) {
@@ -302,18 +302,18 @@ inline void CTypeInfo2_ReleaseTypeAttr(void* self, void* p0) {
     return target(self, p0);
 }
 
-// RVA 0x7968; ?Layout@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUITypeInfo@@G@Z; PDB internal.
-[[nodiscard]] inline std::int32_t ElemInfoTable_Layout(void* self, void* p0, void* p1, std::uint16_t p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7968U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x7BF8; ?IndexOfName@ElemInfoTable@@QEAAIKI@Z; PDB internal.
+// RVA 0x7968; ?IndexOfName@ElemInfoTable@@QEAAIKI@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t ElemInfoTable_IndexOfName(void* self, std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7BF8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7968U)));
     return target(self, p0, p1);
+}
+
+// RVA 0x79A0; ?Layout@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUITypeInfo@@G@Z; PDB internal.
+[[nodiscard]] inline std::int32_t ElemInfoTable_Layout(void* self, void* p0, void* p1, std::uint16_t p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, std::uint16_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x79A0U)));
+    return target(self, p0, p1, p2);
 }
 
 // RVA 0x7C30; ?IndexOfMemid@ElemInfoTable@@QEAAIJI@Z; PDB internal.

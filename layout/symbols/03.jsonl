@@ -15,8 +15,8 @@
 {"/procedure_size":106,"/rva":29976,"/size":106,"/vaddr":6442480920,"@id":"SafeBuffer::SafeBuffer"}
 {"/rva":55392,"/size":192,"/vaddr":6442506336,"@id":"SysFreeString"}
 {"/rva":181472,"/size":32,"/vaddr":6442632416,"@id":"VarUI4FromI2"}
-{"/rva":808384,"/size":0,"/vaddr":6443259328,"@id":"_IOleInPlaceObjectWindowlessStubVtbl"}
-{"/rva":658736,"/size":0,"/vaddr":6443109680,"@id":"_IOleUndoUnitProxyVtbl"}
+{"/rva":807712,"/size":0,"/vaddr":6443258656,"@id":"_IOleInPlaceObjectWindowlessStubVtbl"}
+{"/rva":658176,"/size":0,"/vaddr":6443109120,"@id":"_IOleUndoUnitProxyVtbl"}
 {"/rva":700064,"/size":0,"/vaddr":6443151008,"@id":"__imp_CreateFileA"}
 {"/rva":860408,"/size":0,"/vaddr":6443311352,"@id":"__imp_OleCreateFontIndirectExt"}
 {"/rva":166044,"/size":18,"/vaddr":6442616988,"@id":"__imp_load_CoGetMalloc"}

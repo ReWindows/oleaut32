@@ -12,4 +12,4 @@
 {"/rva":700752,"/size":0,"/vaddr":6443151696,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":701920,"/size":0,"/vaddr":6443152864,"@id":"__imp_ObjectStublessClient26"}
 {"/rva":731024,"/size":0,"/vaddr":6443181968,"@id":"__real@4146924100000000"}
-{"/rva":659536,"/size":0,"/vaddr":6443110480,"@id":"dcomoff_ProxyFileInfo"}
+{"/rva":659456,"/size":0,"/vaddr":6443110400,"@id":"dcomoff_ProxyFileInfo"}

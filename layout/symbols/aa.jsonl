@@ -8,7 +8,7 @@
 {"/rva":187760,"/size":16,"/vaddr":6442638704,"@id":"CLEANLOCALSTORAGE_UserMarshal_XFG"}
 {"/procedure_size":93,"/rva":81408,"/size":93,"/vaddr":6442532352,"@id":"CStubWrapper::Connect"}
 {"/procedure_size":100,"/rva":115488,"/size":100,"/vaddr":6442566432,"@id":"CStubWrapper::Disconnect"}
-{"/rva":658496,"/size":0,"/vaddr":6443109440,"@id":"_IOleControlProxyVtbl"}
+{"/rva":658416,"/size":0,"/vaddr":6443109360,"@id":"_IOleControlProxyVtbl"}
 {"/rva":811192,"/size":0,"/vaddr":6443262136,"@id":"__hmod__ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
 {"/rva":811488,"/size":0,"/vaddr":6443262432,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
 {"/rva":169736,"/size":12,"/vaddr":6442620680,"@id":"memcpy"}

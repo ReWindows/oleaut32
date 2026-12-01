@@ -17,8 +17,8 @@
 {"/procedure_size":988,"/rva":21352,"/size":988,"/vaddr":6442472296,"@id":"CTypeLib2::GetTypeInfoOfInfoRef"}
 {"/rva":736928,"/size":0,"/vaddr":6443187872,"@id":"IID_IPersistPropertyBag"}
 {"/rva":617616,"/size":64,"/vaddr":6443068560,"@id":"UnivGetIDsOfNames"}
-{"/rva":670416,"/size":0,"/vaddr":6443121360,"@id":"_IProvideClassInfo2StubVtbl"}
+{"/rva":668288,"/size":0,"/vaddr":6443119232,"@id":"_IProvideClassInfo2StubVtbl"}
 {"/rva":860192,"/size":0,"/vaddr":6443311136,"@id":"__imp_CoUnmarshalHresult"}
 {"/rva":860432,"/size":0,"/vaddr":6443311376,"@id":"__imp_HWND_UserSizeExt"}
 {"/rva":758896,"/size":0,"/vaddr":6443209840,"@id":"__xmm@fffffff0fffffff0fffffff0fffffff0"}
-{"/rva":663776,"/size":0,"/vaddr":6443114720,"@id":"_dcomoc_InterfaceNamesList"}
+{"/rva":663728,"/size":0,"/vaddr":6443114672,"@id":"_dcomoc_InterfaceNamesList"}

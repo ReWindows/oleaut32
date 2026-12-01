@@ -1,4 +1,4 @@
-{"/rva":736496,"/size":0,"/vaddr":6443187440,"@id":"??_C@_09LKKJACLI@IPicture2@"}
+{"/rva":736480,"/size":0,"/vaddr":6443187424,"@id":"??_C@_09LKKJACLI@IPicture2@"}
 {"/rva":221560,"/size":160,"/vaddr":6442672504,"@id":"?Create@GenericTypeLibOLE@@SAJPEAUIStorage@@PEAPEAV1@@Z"}
 {"/rva":267924,"/size":532,"/vaddr":6442718868,"@id":"?GetDecodedDocStrOfHst@DOCSTR_MGR@@QEAAJPEAEPEAPEAG@Z"}
 {"/rva":351408,"/size":192,"/vaddr":6442802352,"@id":"?SetTypeDescAlias@CTypeInfo2@@UEAAJPEAUtagTYPEDESC@@@Z"}
@@ -19,7 +19,7 @@
 {"/rva":122048,"/size":32,"/vaddr":6442572992,"@id":"LoadTypeLib"}
 {"/rva":72816,"/size":56,"/vaddr":6442523760,"@id":"OaInitializeCriticalSectionAndSpinCount"}
 {"/rva":452592,"/size":32,"/vaddr":6442903536,"@id":"VarDecFromUI8"}
-{"/rva":668064,"/size":0,"/vaddr":6443119008,"@id":"_ISimpleFrameSiteStubVtbl"}
+{"/rva":668400,"/size":0,"/vaddr":6443119344,"@id":"_ISimpleFrameSiteStubVtbl"}
 {"/rva":702072,"/size":0,"/vaddr":6443153016,"@id":"__imp_NdrCStdStubBuffer2_Release"}
 {"/rva":701872,"/size":0,"/vaddr":6443152816,"@id":"__imp_NdrProxyForwardingFunction4"}
 {"/rva":700808,"/size":0,"/vaddr":6443151752,"@id":"__imp_ReleaseSemaphore"}

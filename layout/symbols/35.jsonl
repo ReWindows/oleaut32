@@ -21,6 +21,6 @@
 {"/rva":117088,"/size":160,"/vaddr":6442568032,"@id":"SafeArrayAllocData"}
 {"/rva":417968,"/size":32,"/vaddr":6442868912,"@id":"VarUI4FromUI8"}
 {"/rva":418272,"/size":32,"/vaddr":6442869216,"@id":"VarUI8FromR4"}
-{"/rva":658816,"/size":0,"/vaddr":6443109760,"@id":"_IProvideMultipleClassInfoProxyVtbl"}
+{"/rva":658336,"/size":0,"/vaddr":6443109280,"@id":"_IProvideMultipleClassInfoProxyVtbl"}
 {"/rva":657136,"/size":0,"/vaddr":6443108080,"@id":"_ISpecifyPropertyPagesProxyVtbl"}
 {"/rva":699992,"/size":0,"/vaddr":6443150936,"@id":"__imp_GetLastError"}

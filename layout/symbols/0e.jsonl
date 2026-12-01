@@ -9,7 +9,7 @@
 {"/rva":56800,"/size":0,"/vaddr":6442507744,"@id":"?_SafeArrayReleaseDescriptor@@YAXPEAUtagSAFEARRAY@@_NK@Z"}
 {"/rva":806920,"/size":0,"/vaddr":6443257864,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
 {"/rva":125264,"/size":16,"/vaddr":6442576208,"@id":"CLEANLOCALSTORAGE_UserFree_XFG"}
-{"/rva":714496,"/size":0,"/vaddr":6443165440,"@id":"CLSID_PSAutomation"}
+{"/rva":714448,"/size":0,"/vaddr":6443165392,"@id":"CLSID_PSAutomation"}
 {"/rva":700104,"/size":0,"/vaddr":6443151048,"@id":"__imp_HeapAlloc"}
 {"/rva":699792,"/size":0,"/vaddr":6443150736,"@id":"__imp_IUnknown_AddRef_Proxy"}
 {"/rva":700832,"/size":0,"/vaddr":6443151776,"@id":"__imp_WaitForSingleObjectEx"}

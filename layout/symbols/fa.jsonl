@@ -11,6 +11,6 @@
 {"/procedure_size":38,"/rva":121632,"/size":38,"/vaddr":6442572576,"@id":"CTypeInfo2::ReleaseVarDesc"}
 {"/rva":106532,"/size":84,"/vaddr":6442557476,"@id":"IsDBCS"}
 {"/rva":448704,"/size":144,"/vaddr":6442899648,"@id":"OleLoadPictureFileEx"}
-{"/rva":667504,"/size":0,"/vaddr":6443118448,"@id":"__IErrorLogStubVtbl"}
+{"/rva":666832,"/size":0,"/vaddr":6443117776,"@id":"__IErrorLogStubVtbl"}
 {"/rva":701832,"/size":0,"/vaddr":6443152776,"@id":"__imp_ObjectStublessClient7"}
 {"/procedure_size":12,"/rva":634400,"/size":12,"/vaddr":6443085344,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}

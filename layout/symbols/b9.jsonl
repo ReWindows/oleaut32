@@ -20,5 +20,5 @@
 {"/rva":397892,"/size":48,"/vaddr":6442848836,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/procedure_size":532,"/rva":150288,"/size":532,"/vaddr":6442601232,"@id":"CTypeLib2::CreateTypeInfo"}
 {"/rva":644800,"/size":96,"/vaddr":6443095744,"@id":"ITypeInfo_GetNames_Proxy"}
-{"/rva":667056,"/size":0,"/vaddr":6443118000,"@id":"_ITypeInfo2StubVtbl"}
+{"/rva":667392,"/size":0,"/vaddr":6443118336,"@id":"_ITypeInfo2StubVtbl"}
 {"/rva":701280,"/size":0,"/vaddr":6443152224,"@id":"__imp__o_strcat_s"}
