@@ -1,8 +1,8 @@
 {"/rva":729912,"/size":0,"/vaddr":6443180856,"@id":"??_C@_0BG@KDDIDCFI@ReleaseMarshalBuffers@"}
 {"/rva":732736,"/size":0,"/vaddr":6443183680,"@id":"??_C@_0N@LJMECOGL@IOleUndoUnit@"}
 {"/rva":381556,"/size":300,"/vaddr":6442832500,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":598736,"/size":64,"/vaddr":6443049680,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":618640,"/size":64,"/vaddr":6443069584,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":598752,"/size":64,"/vaddr":6443049696,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":618656,"/size":64,"/vaddr":6443069600,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":247260,"/size":316,"/vaddr":6442698204,"@id":"?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@2@QEAU32@@Z"}
 {"/rva":730976,"/size":0,"/vaddr":6443181920,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
 {"/rva":329692,"/size":0,"/vaddr":6442780636,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}

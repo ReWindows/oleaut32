@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129820,"/size":40,"@id":"??0CCritSecLock@ATL@@QEAA@AEAU_RTL_CRITICAL_SECTION@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507344,"/size":96,"@id":"?Connect@CPriv@CProxUniv@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570448,"/size":64,"@id":"?UM157@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570960,"/size":64,"@id":"?UM164@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578832,"/size":64,"@id":"?UM276@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589456,"/size":64,"@id":"?UM426@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591696,"/size":64,"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645824,"/size":48,"@id":"IAdviseSinkEx_RemoteOnSave_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507360,"/size":96,"@id":"?Connect@CPriv@CProxUniv@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570464,"/size":64,"@id":"?UM157@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570976,"/size":64,"@id":"?UM164@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578848,"/size":64,"@id":"?UM276@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589472,"/size":64,"@id":"?UM426@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591712,"/size":64,"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645840,"/size":48,"@id":"IAdviseSinkEx_RemoteOnSave_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358756,"/size":23,"@id":"StringValidateDestA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191552,"/size":188,"@id":"VarR8FromDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652946,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564632,"/size":31,"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >::~lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652978,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564648,"/size":31,"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >::~lambda_call<`CUnivStubWrapper::Invoke'::`33'::<lambda_3> >"}

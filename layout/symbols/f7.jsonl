@@ -2,13 +2,13 @@
 {"/rva":745172,"/size":0,"/vaddr":6443196116,"@id":"??_C@_05LKGDKHFF@LogNt@"}
 {"/rva":398320,"/size":592,"/vaddr":6442849264,"@id":"?AddRefTypeInfo@GEN_DTINFO@@UEAAJPEAUITypeInfo@@PEAK@Z"}
 {"/rva":475392,"/size":52,"/vaddr":6442926336,"@id":"?AlignAndZeroGap@@YAXAEAPEAEE@Z"}
-{"/rva":630632,"/size":504,"/vaddr":6443081576,"@id":"?BstrRead@@YAJPEAUIStream@@PEAPEAGW4tagSYSKIND@@@Z"}
+{"/rva":630648,"/size":504,"/vaddr":6443081592,"@id":"?BstrRead@@YAJPEAUIStream@@PEAPEAGW4tagSYSKIND@@@Z"}
 {"/rva":236868,"/size":92,"/vaddr":6442687812,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
-{"/rva":544672,"/size":64,"/vaddr":6442995616,"@id":"?IsIIDSupported@CStubDisp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":544688,"/size":64,"/vaddr":6442995632,"@id":"?IsIIDSupported@CStubDisp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
 {"/rva":221696,"/size":52,"/vaddr":6442672640,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/rva":575952,"/size":64,"/vaddr":6443026896,"@id":"?UM235@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":602960,"/size":64,"/vaddr":6443053904,"@id":"?UM616@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":609616,"/size":64,"/vaddr":6443060560,"@id":"?UM70@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":575968,"/size":64,"/vaddr":6443026912,"@id":"?UM235@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":602976,"/size":64,"/vaddr":6443053920,"@id":"?UM616@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":609632,"/size":64,"/vaddr":6443060576,"@id":"?UM70@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":752766,"/size":0,"/vaddr":6443203710,"@id":"?bFirstSerByte@DYN_TYPEROOT@@1EB"}
 {"/rva":733192,"/size":0,"/vaddr":6443184136,"@id":"CLSID_RecordInfo"}
 {"/rva":737808,"/size":0,"/vaddr":6443188752,"@id":"IID_IOleUndoUnit"}
@@ -16,4 +16,4 @@
 {"/rva":469392,"/size":688,"/vaddr":6442920336,"@id":"VarNeg"}
 {"/rva":804180,"/size":0,"/vaddr":6443255124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
 {"/rva":817420,"/size":0,"/vaddr":6443268364,"@id":"__isa_enabled"}
-{"/procedure_size":39,"/rva":564584,"/size":39,"/vaddr":6443015528,"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`8'::<lambda_1> >::~lambda_call<`CUnivStubWrapper::Invoke'::`8'::<lambda_1> >"}
+{"/procedure_size":39,"/rva":564600,"/size":39,"/vaddr":6443015544,"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`8'::<lambda_1> >::~lambda_call<`CUnivStubWrapper::Invoke'::`8'::<lambda_1> >"}

@@ -6,16 +6,16 @@
 {"/rva":378688,"/size":0,"/vaddr":6442829632,"@id":"?CreateStorage@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStorage@@@Z"}
 {"/rva":62084,"/size":212,"/vaddr":6442513028,"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"}
 {"/rva":236100,"/size":192,"/vaddr":6442687044,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":483232,"/size":32,"/vaddr":6442934176,"@id":"?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z"}
+{"/rva":483248,"/size":32,"/vaddr":6442934192,"@id":"?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z"}
 {"/rva":128500,"/size":108,"/vaddr":6442579444,"@id":"?GrowByOne@?$LinearCookieSegManager@$0BN@@@AEAAHXZ"}
 {"/rva":384632,"/size":96,"/vaddr":6442835576,"@id":"?HlnamOfStrIfExist@NAMMGR@@QEAAIPEBD@Z"}
 {"/rva":236292,"/size":108,"/vaddr":6442687236,"@id":"?SetLastError@wil@@YAXAEBUFailureInfo@1@@Z"}
-{"/rva":569424,"/size":64,"/vaddr":6443020368,"@id":"?UM142@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":580048,"/size":64,"/vaddr":6443030992,"@id":"?UM293@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":584272,"/size":64,"/vaddr":6443035216,"@id":"?UM353@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":569440,"/size":64,"/vaddr":6443020384,"@id":"?UM142@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580064,"/size":64,"/vaddr":6443031008,"@id":"?UM293@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":584288,"/size":64,"/vaddr":6443035232,"@id":"?UM353@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":24296,"/size":488,"/vaddr":6442475240,"@id":"AllocInvokeArgs"}
 {"/rva":330512,"/size":0,"/vaddr":6442781456,"@id":"IsSxsOleAut32MapIIDToProxyStubCLSIDPresent"}
-{"/rva":630576,"/size":32,"/vaddr":6443081520,"@id":"UnivQueryInterface"}
+{"/rva":630592,"/size":32,"/vaddr":6443081536,"@id":"UnivQueryInterface"}
 {"/rva":713064,"/size":0,"/vaddr":6443164008,"@id":"__imp_GetSystemDefaultLCID"}
 {"/rva":713552,"/size":0,"/vaddr":6443164496,"@id":"__imp_ReleaseSRWLockShared"}
 {"/rva":864432,"/size":0,"/vaddr":6443315376,"@id":"__imp_WriteStorageProperties"}
@@ -23,4 +23,4 @@
 {"/rva":666720,"/size":0,"/vaddr":6443117664,"@id":"_dcomoa_ProxyVtblList"}
 {"/rva":328722,"/size":0,"/vaddr":6442779666,"@id":"_initialize_onexit_table"}
 {"/rva":328734,"/size":0,"/vaddr":6442779678,"@id":"_invalid_parameter_noinfo"}
-{"/procedure_size":25,"/rva":653469,"/size":25,"/vaddr":6443104413,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/procedure_size":25,"/rva":653501,"/size":25,"/vaddr":6443104445,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

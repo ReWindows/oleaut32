@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461888,"/size":128,"@id":"?DeleteFuncDesc@CTypeInfo2@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55996,"/size":212,"@id":"?MakeDual@CTypeInfo2@@QEAAJPEAVInfoDef@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309304,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610320,"/size":64,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614480,"/size":64,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618896,"/size":64,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610336,"/size":64,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614496,"/size":64,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618912,"/size":64,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330816,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231312,"/size":192,"@id":"VarBstrFromBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481584,"/size":80,"@id":"VarR4FromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481600,"/size":80,"@id":"VarR4FromDisp"}

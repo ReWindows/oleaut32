@@ -1,9 +1,9 @@
 {"/rva":263056,"/size":312,"/vaddr":6442714000,"@id":"?ComputeSysSpecificOinsts@ElemInfoTable@@QEAAJPEAVInfoDef@@PEAK1W4tagSYSKIND@@@Z"}
-{"/rva":522992,"/size":416,"/vaddr":6442973936,"@id":"?GetContainingTypeLib@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
+{"/rva":523008,"/size":416,"/vaddr":6442973952,"@id":"?GetContainingTypeLib@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
 {"/rva":180592,"/size":224,"/vaddr":6442631536,"@id":"?GetFuncIndexOfMemidInvkind@ElemInfoTable@@QEAAJJIPEAI@Z"}
-{"/rva":599824,"/size":64,"/vaddr":6443050768,"@id":"?UM572@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":604368,"/size":64,"/vaddr":6443055312,"@id":"?UM636@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":628048,"/size":64,"/vaddr":6443078992,"@id":"?UM96@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":599840,"/size":64,"/vaddr":6443050784,"@id":"?UM572@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":604384,"/size":64,"/vaddr":6443055328,"@id":"?UM636@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":628064,"/size":64,"/vaddr":6443079008,"@id":"?UM96@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":84768,"/size":144,"/vaddr":6442535712,"@id":"VarR4FromDec"}
 {"/rva":804360,"/size":0,"/vaddr":6443255304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":864360,"/size":0,"/vaddr":6443315304,"@id":"__imp_CoMarshalInterface"}

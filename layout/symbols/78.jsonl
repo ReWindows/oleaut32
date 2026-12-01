@@ -6,12 +6,12 @@
 {"/rva":180816,"/size":576,"/vaddr":6442631760,"@id":"?GetDocumentation@CTypeLib2@@UEAAJHPEAPEAG0PEAK0@Z"}
 {"/rva":113376,"/size":128,"/vaddr":6442564320,"@id":"?RecordClear@CRecordInfo@@UEAAJPEAX@Z"}
 {"/rva":467904,"/size":32,"/vaddr":6442918848,"@id":"?SetHelpFileName@CTypeLib2@@UEAAJPEAG@Z"}
-{"/rva":580112,"/size":64,"/vaddr":6443031056,"@id":"?UM294@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":580944,"/size":64,"/vaddr":6443031888,"@id":"?UM306@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":587216,"/size":64,"/vaddr":6443038160,"@id":"?UM395@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":613328,"/size":64,"/vaddr":6443064272,"@id":"?UM762@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":620240,"/size":64,"/vaddr":6443071184,"@id":"?UM85@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":625360,"/size":64,"/vaddr":6443076304,"@id":"?UM931@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580128,"/size":64,"/vaddr":6443031072,"@id":"?UM294@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580960,"/size":64,"/vaddr":6443031904,"@id":"?UM306@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":587232,"/size":64,"/vaddr":6443038176,"@id":"?UM395@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":613344,"/size":64,"/vaddr":6443064288,"@id":"?UM762@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":620256,"/size":64,"/vaddr":6443071200,"@id":"?UM85@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":625376,"/size":64,"/vaddr":6443076320,"@id":"?UM931@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":821204,"/size":0,"/vaddr":6443272148,"@id":"?cPopulation@CVtableSizeCache@@0KA"}
 {"/rva":744024,"/size":0,"/vaddr":6443194968,"@id":"?g_rgcb64BitAlignment@@3QBDB"}
 {"/rva":817460,"/size":0,"/vaddr":6443268404,"@id":"?s_telemetryId@ThreadFailureCallbackHolder@details@wil@@0JC"}
@@ -21,7 +21,7 @@
 {"/rva":133456,"/size":336,"/vaddr":6442584400,"@id":"SafeArrayCreateEx"}
 {"/rva":281760,"/size":32,"/vaddr":6442732704,"@id":"SetOaNoCache"}
 {"/rva":435348,"/size":204,"/vaddr":6442886292,"@id":"TraceGetDocumentationDllLoad"}
-{"/rva":654240,"/size":688,"/vaddr":6443105184,"@id":"VariantCopyInd"}
+{"/rva":654272,"/size":688,"/vaddr":6443105216,"@id":"VariantCopyInd"}
 {"/rva":713000,"/size":0,"/vaddr":6443163944,"@id":"__imp_GetModuleHandleW"}
 {"/rva":713448,"/size":0,"/vaddr":6443164392,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":714160,"/size":0,"/vaddr":6443165104,"@id":"__imp_strchr"}

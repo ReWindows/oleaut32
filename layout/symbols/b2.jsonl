@@ -6,9 +6,9 @@
 {"/rva":422848,"/size":20,"/vaddr":6442873792,"@id":"?Release@DYN_TYPEBIND@@UEAAXXZ"}
 {"/rva":820384,"/size":0,"/vaddr":6443271328,"@id":"?SafeArrayDescriptorRefCounts@@3V?$RefCountMap@PEAUtagSAFEARRAY@@@@A"}
 {"/rva":357456,"/size":16,"/vaddr":6442808400,"@id":"?SetHelpContext@GenericTypeLibOLE@@UEAAJK@Z"}
-{"/rva":587984,"/size":64,"/vaddr":6443038928,"@id":"?UM405@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":590288,"/size":64,"/vaddr":6443041232,"@id":"?UM438@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":604432,"/size":64,"/vaddr":6443055376,"@id":"?UM637@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":588000,"/size":64,"/vaddr":6443038944,"@id":"?UM405@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":590304,"/size":64,"/vaddr":6443041248,"@id":"?UM438@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":604448,"/size":64,"/vaddr":6443055392,"@id":"?UM637@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":819256,"/size":0,"/vaddr":6443270200,"@id":"?g_fOaPerUserTlibReg@@3HA"}
 {"/rva":819128,"/size":0,"/vaddr":6443270072,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
 {"/rva":797835,"/size":0,"/vaddr":6443248779,"@id":"HWND_UserSize64"}
