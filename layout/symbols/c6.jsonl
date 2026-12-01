@@ -1,22 +1,22 @@
-{"/rva":251112,"/size":68,"/vaddr":6442702056,"@id":"?FreeVarDesc@@YAXPEAUtagVARDESC@@@Z"}
-{"/rva":279776,"/size":192,"/vaddr":6442730720,"@id":"?GenerateOverrides@DYN_TYPEMEMBERS@@IEAAJXZ"}
-{"/rva":137488,"/size":0,"/vaddr":6442588432,"@id":"?GetTypeAttr@STL_TYPEINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
-{"/rva":221108,"/size":80,"/vaddr":6442672052,"@id":"?HgnamOfStr@NAMMGR@@QEAAJPEADPEAK@Z"}
-{"/rva":223440,"/size":112,"/vaddr":6442674384,"@id":"?Init@BLK_MGR@@QEAAJPEAVSHEAP_MGR@@HH@Z"}
-{"/rva":139472,"/size":16,"/vaddr":6442590416,"@id":"?Release@CPriv@CProxUniv@@W7EAAKXZ"}
-{"/rva":485888,"/size":48,"/vaddr":6442936832,"@id":"?UM188@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":495824,"/size":48,"/vaddr":6442946768,"@id":"?UM376@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":523760,"/size":48,"/vaddr":6442974704,"@id":"?UM8@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":527072,"/size":48,"/vaddr":6442978016,"@id":"?UM962@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":366112,"/size":64,"/vaddr":6442817056,"@id":"CreateDispTypeInfo"}
+{"/rva":251128,"/size":68,"/vaddr":6442702072,"@id":"?FreeVarDesc@@YAXPEAUtagVARDESC@@@Z"}
+{"/rva":279792,"/size":192,"/vaddr":6442730736,"@id":"?GenerateOverrides@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/rva":137296,"/size":0,"/vaddr":6442588240,"@id":"?GetTypeAttr@STL_TYPEINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/rva":221124,"/size":80,"/vaddr":6442672068,"@id":"?HgnamOfStr@NAMMGR@@QEAAJPEADPEAK@Z"}
+{"/rva":223456,"/size":112,"/vaddr":6442674400,"@id":"?Init@BLK_MGR@@QEAAJPEAVSHEAP_MGR@@HH@Z"}
+{"/rva":139280,"/size":16,"/vaddr":6442590224,"@id":"?Release@CPriv@CProxUniv@@W7EAAKXZ"}
+{"/rva":485904,"/size":48,"/vaddr":6442936848,"@id":"?UM188@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":495840,"/size":48,"/vaddr":6442946784,"@id":"?UM376@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":523776,"/size":48,"/vaddr":6442974720,"@id":"?UM8@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527088,"/size":48,"/vaddr":6442978032,"@id":"?UM962@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":366128,"/size":64,"/vaddr":6442817072,"@id":"CreateDispTypeInfo"}
 {"/procedure_size":326,"/rva":22516,"/size":326,"/vaddr":6442473460,"@id":"CreateRealProxy"}
-{"/rva":202160,"/size":176,"/vaddr":6442653104,"@id":"CreateTypeLib"}
-{"/rva":99408,"/size":80,"/vaddr":6442550352,"@id":"GetActiveObject"}
+{"/rva":202176,"/size":176,"/vaddr":6442653120,"@id":"CreateTypeLib"}
+{"/rva":99216,"/size":80,"/vaddr":6442550160,"@id":"GetActiveObject"}
 {"/rva":648696,"/size":0,"/vaddr":6443099640,"@id":"IID_IConnectionPointContainer"}
 {"/rva":9284,"/size":76,"/vaddr":6442460228,"@id":"IsChina"}
 {"/procedure_size":99,"/rva":75084,"/size":99,"/vaddr":6442526028,"@id":"SBGetConfigValue"}
-{"/rva":362368,"/size":0,"/vaddr":6442813312,"@id":"VarI8FromUI2"}
+{"/rva":362384,"/size":0,"/vaddr":6442813328,"@id":"VarI8FromUI2"}
 {"/rva":766104,"/size":0,"/vaddr":6443217048,"@id":"__imp_OleLoadPicturePathExt"}
 {"/rva":614808,"/size":0,"/vaddr":6443065752,"@id":"__imp__o__gcvt"}
-{"/procedure_size":7,"/rva":547095,"/size":7,"/vaddr":6442998039,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$30"}
-{"/procedure_size":7,"/rva":542314,"/size":7,"/vaddr":6442993258,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$3"}
+{"/procedure_size":7,"/rva":547111,"/size":7,"/vaddr":6442998055,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$30"}
+{"/procedure_size":7,"/rva":542330,"/size":7,"/vaddr":6442993274,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$3"}
