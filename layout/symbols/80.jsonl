@@ -1,0 +1,22 @@
+{"/rva":747552,"/size":0,"/vaddr":6443198496,"@id":"??_C@_15JGPBBLHF@?$AA3?$AA2@"}
+{"/rva":751256,"/size":0,"/vaddr":6443202200,"@id":"??_C@_1BE@DIECCCJE@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAU?$AAP?$AAS@"}
+{"/rva":622976,"/size":208,"/vaddr":6443073920,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
+{"/rva":492784,"/size":32,"/vaddr":6442943728,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":135024,"/size":0,"/vaddr":6442585968,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
+{"/rva":136032,"/size":60,"/vaddr":6442586976,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
+{"/rva":343376,"/size":128,"/vaddr":6442794320,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
+{"/rva":555536,"/size":64,"/vaddr":6443006480,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":596880,"/size":64,"/vaddr":6443047824,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":600528,"/size":64,"/vaddr":6443051472,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":600784,"/size":64,"/vaddr":6443051728,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":71,"/rva":630144,"/size":71,"/vaddr":6443081088,"@id":"HPALETTE_UserFree_XFG"}
+{"/procedure_size":369,"/rva":250484,"/size":369,"/vaddr":6442701428,"@id":"IsDispatchType"}
+{"/rva":142300,"/size":0,"/vaddr":6442593244,"@id":"IsHPALETTE_UserFreeExtPresent"}
+{"/procedure_size":859,"/rva":454080,"/size":859,"/vaddr":6442905024,"@id":"MonthNumOfMonthName"}
+{"/rva":406064,"/size":32,"/vaddr":6442857008,"@id":"VarR4FromI2"}
+{"/rva":409008,"/size":32,"/vaddr":6442859952,"@id":"VarUI8FromUI1"}
+{"/rva":856448,"/size":0,"/vaddr":6443307392,"@id":"__imp_HPALETTE_UserMarshalExt"}
+{"/rva":697144,"/size":0,"/vaddr":6443148088,"@id":"__imp__seh_filter_dll"}
+{"/rva":142396,"/size":0,"/vaddr":6442593340,"@id":"__tailMerge_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
+{"/rva":753968,"/size":0,"/vaddr":6443204912,"@id":"__xmm@00000015000000120000000f0000000d"}
+{"/procedure_size":12,"/rva":147056,"/size":12,"/vaddr":6442598000,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}

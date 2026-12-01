@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":255760,"/size":168,"@id":"?BindDefnStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463300,"/size":252,"@id":"?GetWeekOfYear@@YAHUUDATE@@HHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430992,"/size":320,"@id":"?RecordCreateCopy@CRecordInfo@@UEAAJPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44880,"/size":165,"@id":"?ReleaseResources@@YAXPEAUtagSAFEARRAY@@PEAXKGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412692,"/size":156,"@id":"?StrICmp@CDispTypeInfo@@QEAAHPEAGH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521504,"/size":1256,"@id":"?StubGetIDsOfNames@@YAJPEAUIDispatch@@PEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551312,"/size":64,"@id":"?UM167@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565392,"/size":64,"@id":"?UM367@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578064,"/size":64,"@id":"?UM545@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590672,"/size":64,"@id":"?UM722@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445280,"/size":144,"@id":"VarDateFromDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9936,"/size":416,"@id":"VarDecFromR4"}

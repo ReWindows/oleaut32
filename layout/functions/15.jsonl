@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":625196,"/size":212,"@id":"??$_Try_emplace@AEBQEAUtagSAFEARRAY@@$$V@?$map@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@std@@_N@1@AEBQEAUtagSAFEARRAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517352,"/size":72,"@id":"??1CPTCompProxImpl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10624,"/size":328,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333184,"/size":544,"@id":"?AddVarDesc@CTypeInfo2@@UEAAJIPEAUtagVARDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252228,"/size":332,"@id":"?HlnamOfStr@NAMMGR@@QEAAJPEBDPEAIHPEAHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100684,"/size":48,"@id":"?InternalAddRef@CTypeInfo2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32832,"/size":80,"@id":"?IsLegalVartype@@YAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289380,"/size":140,"@id":"?ReleaseResources@GENPROJ_BINDNAME_TABLE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105504,"/size":16,"@id":"?SetMops@STL_TYPEINFO@@UEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559312,"/size":64,"@id":"?UM280@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563664,"/size":64,"@id":"?UM342@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574352,"/size":64,"@id":"?UM493@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590608,"/size":64,"@id":"?UM721@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598224,"/size":64,"@id":"?UM829@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606480,"/size":64,"@id":"?UM945@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395621,"/size":26,"@id":"LPSAFEARRAY_UserMarshal64$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92832,"/size":168,"@id":"VarBstrFromR8"}

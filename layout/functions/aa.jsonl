@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":372596,"/size":176,"@id":"?DecFixInt@@YAKPEAUtagDEC@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287648,"/size":352,"@id":"?QueryInterface@CDefnTypeComp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573840,"/size":64,"@id":"?UM486@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228304,"/size":244,"@id":"?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509440,"/size":252,"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155632,"/size":5,"@id":"CLEANLOCALSTORAGE_UserMarshal_XFG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145067,"/size":12,"@id":"memcpy"}

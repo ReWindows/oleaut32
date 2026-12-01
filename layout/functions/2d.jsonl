@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":106880,"/size":16,"@id":"?Commit@CStreamOnBuffer@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495888,"/size":356,"@id":"?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323268,"/size":552,"@id":"?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223008,"/size":228,"@id":"?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66208,"/size":60,"@id":"?Release@CProxyWrapper@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584400,"/size":64,"@id":"?UM634@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586512,"/size":64,"@id":"?UM664@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103408,"/size":16,"@id":"DllCanUnloadNow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232492,"/size":664,"@id":"GetRegGuidsFromTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":192,"@id":"SysAllocStringByteLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13664,"/size":5,"@id":"VARIANT_UserMarshal_XFG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407424,"/size":32,"@id":"VarUI1FromUI4"}

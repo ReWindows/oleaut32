@@ -1,0 +1,12 @@
+{"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z","symbol_ids":["?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"]}
+{"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z","symbol_ids":["?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"]}
+{"@id":"?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z","symbol_ids":["?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z"]}
+{"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ","symbol_ids":["?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"]}
+{"@id":"?SetTypeFlags@STL_TYPEINFO@@UEAAJI@Z","symbol_ids":["?SetTypeFlags@STL_TYPEINFO@@UEAAJI@Z"]}
+{"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM360@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM408@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM781@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"BSTR_UserSize_XFG","symbol_ids":["BSTR_UserSize_XFG"]}
+{"@id":"DispatchInterfaceSupportsErrorInfo","symbol_ids":["DispatchInterfaceSupportsErrorInfo"]}
+{"@id":"OleCreatePictureIndirect","symbol_ids":["OleCreatePictureIndirect"]}
+{"@id":"VARIANT_UserFree_XFG","symbol_ids":["VARIANT_UserFree_XFG"]}

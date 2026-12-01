@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":348336,"/size":592,"@id":"?FindName@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154252,"/size":182,"@id":"?IsEnum@@YAHPEAUITypeInfo@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548176,"/size":64,"@id":"?UM122@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555472,"/size":64,"@id":"?UM226@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580048,"/size":64,"@id":"?UM573@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98004,"/size":68,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144016,"/size":16,"@id":"ObjectStublessClient10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143696,"/size":16,"@id":"ObjectStublessClient27"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404816,"/size":32,"@id":"VarI2FromUI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362544,"/size":2288,"@id":"VarMul"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141412,"/size":12,"@id":"_o_ceil"}

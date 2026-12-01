@@ -1,0 +1,12 @@
+{"@id":"?Commit@CStreamOnBuffer@@UEAAJK@Z","symbol_ids":["?Commit@CStreamOnBuffer@@UEAAJK@Z"]}
+{"@id":"?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z","symbol_ids":["?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z"]}
+{"@id":"?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?Release@CProxyWrapper@@UEAAKXZ","symbol_ids":["?Release@CProxyWrapper@@UEAAKXZ"]}
+{"@id":"?UM634@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM634@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM664@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM664@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"DllCanUnloadNow","symbol_ids":["DllCanUnloadNow"]}
+{"@id":"GetRegGuidsFromTypeLib","symbol_ids":["GetRegGuidsFromTypeLib"]}
+{"@id":"SysAllocStringByteLen","symbol_ids":["SysAllocStringByteLen"]}
+{"@id":"VARIANT_UserMarshal_XFG","symbol_ids":["VARIANT_UserMarshal_XFG"]}
+{"@id":"VarUI1FromUI4","symbol_ids":["VarUI1FromUI4"]}

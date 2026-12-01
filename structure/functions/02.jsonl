@@ -1,0 +1,13 @@
+{"@id":"?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z","symbol_ids":["?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z"]}
+{"@id":"?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z","symbol_ids":["?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"]}
+{"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM161@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM32@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM626@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM825@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"]}
+{"@id":"DllUnregisterServer","symbol_ids":["DllUnregisterServer"]}
+{"@id":"IsCharType","symbol_ids":["IsCharType"]}
+{"@id":"ObjectStublessClient22","symbol_ids":["ObjectStublessClient22"]}
+{"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
+{"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
+{"@id":"_mbscmp","symbol_ids":["_mbscmp"]}

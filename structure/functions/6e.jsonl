@@ -1,0 +1,17 @@
+{"@id":"?Commit@GTLibStream@@UEAAJK@Z","symbol_ids":["?Commit@GTLibStream@@UEAAJK@Z"]}
+{"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ","symbol_ids":["?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"]}
+{"@id":"?GetCompressedTypeId@GenericTypeLibOLE@@QEAAJPEAUITypeInfo@@PEAPEAG@Z","symbol_ids":["?GetCompressedTypeId@GenericTypeLibOLE@@QEAAJPEAUITypeInfo@@PEAPEAG@Z"]}
+{"@id":"?GetOPvft@DYN_TYPEBIND@@UEAAJXZ","symbol_ids":["?GetOPvft@DYN_TYPEBIND@@UEAAJXZ"]}
+{"@id":"?GetRefTypeInfo@CDispTypeInfo@@UEAAJKPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetRefTypeInfo@CDispTypeInfo@@UEAAJKPEAPEAUITypeInfo@@@Z"]}
+{"@id":"?GetUserInfo@@YAXPEAPEAD@Z","symbol_ids":["?GetUserInfo@@YAXPEAPEAD@Z"]}
+{"@id":"?GetVarDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagVARDESC@@@Z","symbol_ids":["?GetVarDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagVARDESC@@@Z"]}
+{"@id":"?Invoke@CStubDisp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Invoke@CStubDisp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"]}
+{"@id":"?Invoke@CStubEnumVARIANT@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Invoke@CStubEnumVARIANT@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"]}
+{"@id":"?SetImplTypeFlags@STL_TYPEINFO@@UEAAJIH@Z","symbol_ids":["?SetImplTypeFlags@STL_TYPEINFO@@UEAAJIH@Z"]}
+{"@id":"?SetSize@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@@Z","symbol_ids":["?SetSize@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@@Z","?SetSize@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@@Z"]}
+{"@id":"?Stat@GTLibStream@@UEAAJPEAUtagSTATSTG@@K@Z","symbol_ids":["?Stat@GTLibStream@@UEAAJPEAUtagSTATSTG@@K@Z"]}
+{"@id":"?UM682@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM682@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM695@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM695@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM919@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM919@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"VarBoolFromUI8","symbol_ids":["VarBoolFromUI8"]}
+{"@id":"__imp_load_OleCreatePictureIndirectExt","symbol_ids":["__imp_load_OleCreatePictureIndirectExt"]}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":217044,"/size":188,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492736,"/size":48,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47168,"/size":144,"@id":"SafeArrayAllocDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406976,"/size":64,"@id":"VarUI1FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153408,"/size":32,"@id":"VarUI1FromI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142991,"/size":18,"@id":"__imp_load_HWND_UserUnmarshalExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138296,"/size":109,"@id":"capture_current_context"}

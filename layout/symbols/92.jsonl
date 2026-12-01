@@ -1,0 +1,20 @@
+{"/rva":751544,"/size":0,"/vaddr":6443202488,"@id":"??_C@_0BG@ILPLGHOM@Illegal?5vartype?3?5?$CFlxh@"}
+{"/rva":106240,"/size":0,"/vaddr":6442557184,"@id":"?AddRef@CPSFactory@@UEAAKXZ"}
+{"/rva":496744,"/size":240,"/vaddr":6442947688,"@id":"?FuncdescRead@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":511936,"/size":1040,"/vaddr":6442962880,"@id":"?GetDocumentationX@CPTLibTypeLibImpl@@EEAAJHPEAPEAG0PEAK0KK@Z"}
+{"/rva":219124,"/size":292,"/vaddr":6442670068,"@id":"?GetNamMgr@GenericTypeLibOLE@@QEAAJPEAPEAVNAMMGR@@@Z"}
+{"/rva":130624,"/size":44,"/vaddr":6442581568,"@id":"?InfoDefOfIndex@CTypeLib2@@QEAAJIPEAK@Z"}
+{"/rva":155088,"/size":432,"/vaddr":6442606032,"@id":"?Invoke@CStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/rva":258852,"/size":144,"/vaddr":6442709796,"@id":"?RemoveNameFromTable@GENPROJ_TYPEBIND@@QEAAJPEAG@Z"}
+{"/rva":57032,"/size":0,"/vaddr":6442507976,"@id":"?SafeArrayElementSizeFeatures@@YAJGPEAG0PEAUIRecordInfo@@@Z"}
+{"/rva":581456,"/size":64,"/vaddr":6443032400,"@id":"?UM593@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":598736,"/size":64,"/vaddr":6443049680,"@id":"?UM836@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":807824,"/size":0,"/vaddr":6443258768,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":733232,"/size":0,"/vaddr":6443184176,"@id":"IID_IOleControl"}
+{"/rva":446720,"/size":208,"/vaddr":6442897664,"@id":"VarI8FromDec"}
+{"/rva":405520,"/size":64,"/vaddr":6442856464,"@id":"VarI8FromR8"}
+{"/rva":145043,"/size":12,"/vaddr":6442595987,"@id":"_CxxThrowException"}
+{"/rva":666128,"/size":0,"/vaddr":6443117072,"@id":"_IProvideMultipleClassInfoStubVtbl"}
+{"/rva":140620,"/size":76,"/vaddr":6442591564,"@id":"_RTC_Terminate"}
+{"/procedure_size":12,"/rva":5248,"/size":12,"/vaddr":6442456192,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/procedure_size":69,"/rva":10960,"/size":69,"/vaddr":6442461904,"@id":"wil::details_abi::SemaphoreValue::TryGetPointer"}

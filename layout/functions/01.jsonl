@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":293768,"/size":1508,"@id":"?AddFuncDesc@TYPE_DATA@@QEAAJIPEAUtagFUNCDESC@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106736,"/size":32,"@id":"?AddRef@CPTCompUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255552,"/size":208,"@id":"?BindDefnProjLevelStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219480,"/size":528,"@id":"?GetStorage@GenericTypeLibOLE@@QEAAJKPEAPEAUIStorage@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538488,"/size":284,"@id":"?GetTypeInfoOfGuid@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118500,"/size":1386,"@id":"?Map64To32@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565712,"/size":64,"@id":"?UM371@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569360,"/size":64,"@id":"?UM422@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576592,"/size":64,"@id":"?UM524@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583952,"/size":64,"@id":"?UM628@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599184,"/size":64,"@id":"?UM842@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606608,"/size":64,"@id":"?UM947@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628020,"/size":36,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@PEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143488,"/size":16,"@id":"CStdStubBuffer_QueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610496,"/size":64,"@id":"UnivGetIDsOfNames"}

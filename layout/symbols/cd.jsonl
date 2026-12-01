@@ -1,0 +1,22 @@
+{"/rva":746608,"/size":0,"/vaddr":6443197552,"@id":"??_C@_1EO@HACNIACA@?$AA?$HL?$AA0?$AA0?$AA0?$AA2?$AA0?$AA4?$AA3?$AA0?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA?9@"}
+{"/rva":804560,"/size":0,"/vaddr":6443255504,"@id":"??_R0?AVCAtlException@ATL@@@8"}
+{"/rva":104112,"/size":32,"/vaddr":6442555056,"@id":"?AddRef@GTLibStream@@UEAAKXZ"}
+{"/rva":352596,"/size":392,"/vaddr":6442803540,"@id":"?AdjustElemDescrs@ElemInfoTable@@QEAAXKIH@Z"}
+{"/rva":280404,"/size":84,"/vaddr":6442731348,"@id":"?PdfntbindSemiDeclared@DYN_TYPEROOT@@QEAAJPEAPEAVDEFN_TYPEBIND@@@Z"}
+{"/rva":490812,"/size":496,"/vaddr":6442941756,"@id":"?ProxyGetTypeInfo@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@IKPEAPEAUITypeInfo@@2@Z"}
+{"/rva":493200,"/size":296,"/vaddr":6442944144,"@id":"?SysKind@CPDDispImpl@@UEAAJXZ"}
+{"/rva":550544,"/size":64,"/vaddr":6443001488,"@id":"?UM156@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":569488,"/size":64,"/vaddr":6443020432,"@id":"?UM424@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":583248,"/size":64,"/vaddr":6443034192,"@id":"?UM618@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":597264,"/size":64,"/vaddr":6443048208,"@id":"?UM815@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":41,"/rva":447440,"/size":41,"/vaddr":6442898384,"@id":"AdjustTime"}
+{"/procedure_size":5,"/rva":630128,"/size":5,"/vaddr":6443081072,"@id":"CLIPFORMAT_UserUnmarshal_XFG"}
+{"/rva":722696,"/size":0,"/vaddr":6443173640,"@id":"IID_IPersist"}
+{"/rva":39344,"/size":3344,"/vaddr":6442490288,"@id":"VariantChangeTypeEx"}
+{"/rva":696520,"/size":0,"/vaddr":6443147464,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":695792,"/size":0,"/vaddr":6443146736,"@id":"__imp_NdrStubForwardingFunction"}
+{"/rva":697248,"/size":0,"/vaddr":6443148192,"@id":"__imp__o_ceil"}
+{"/rva":697352,"/size":0,"/vaddr":6443148296,"@id":"__imp__o_wcstoul"}
+{"/rva":143009,"/size":18,"/vaddr":6442593953,"@id":"__imp_load_OleSavePictureFileExt"}
+{"/rva":753896,"/size":0,"/vaddr":6443204840,"@id":"__real@c30a36e2eb1c432d"}
+{"/procedure_size":16,"/rva":5216,"/size":16,"/vaddr":6442456160,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

@@ -1,0 +1,11 @@
+{"/rva":710224,"/size":0,"/vaddr":6443161168,"@id":"??_C@_11LOCGONAA@@"}
+{"/rva":742016,"/size":0,"/vaddr":6443192960,"@id":"??_R4type_info@@6B@"}
+{"/rva":269920,"/size":352,"/vaddr":6442720864,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
+{"/rva":106000,"/size":32,"/vaddr":6442556944,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
+{"/rva":592080,"/size":64,"/vaddr":6443043024,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":391464,"/size":1324,"/vaddr":6442842408,"@id":"BRECORD_UserUnmarshal"}
+{"/rva":710384,"/size":0,"/vaddr":6443161328,"@id":"IID_CTypeInfo2"}
+{"/rva":371856,"/size":64,"/vaddr":6442822800,"@id":"VarCyFix"}
+{"/rva":468240,"/size":144,"/vaddr":6442919184,"@id":"VarFormatDateTime"}
+{"/rva":777576,"/size":0,"/vaddr":6443228520,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":698152,"/size":0,"/vaddr":6443149096,"@id":"__imp_RtlLookupFunctionEntry"}

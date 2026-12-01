@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":541072,"/size":108,"@id":"?Connect@CStubTypeComp@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510192,"/size":128,"@id":"?Create@CProxTypeLib@@SAPEAUIUnknown@@PEAU2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422508,"/size":596,"@id":"?DispUDT@@YAHPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299820,"/size":228,"@id":"?GetDynTypeBindOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAVDYN_TYPEBIND@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249072,"/size":64,"@id":"?Release@GTLibStream@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283312,"/size":96,"@id":"?SetVersion@GEN_DTINFO@@UEAAJGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561488,"/size":64,"@id":"?UM311@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574480,"/size":64,"@id":"?UM495@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598032,"/size":64,"@id":"?UM826@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603472,"/size":64,"@id":"?UM902@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607760,"/size":64,"@id":"?UM963@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632832,"/size":144,"@id":"ITypeInfo_RemoteGetDllEntry_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406272,"/size":32,"@id":"VarR4FromI8"}

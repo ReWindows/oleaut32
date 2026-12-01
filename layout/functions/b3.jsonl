@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":284512,"/size":72,"@id":"?ConvertBstrToAInPlace@@YAJPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81564,"/size":350,"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527088,"/size":304,"@id":"?GetCustData@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351884,"/size":144,"@id":"?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554576,"/size":64,"@id":"?UM213@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564816,"/size":64,"@id":"?UM359@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622552,"/size":52,"@id":"DispUnmarshalHresult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66976,"/size":288,"@id":"DllGetClassObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441160,"/size":104,"@id":"HWND_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631280,"/size":87,"@id":"STGMEDIUM_UserUnmarshal_XFG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95312,"/size":64,"@id":"SafeArrayGetLBound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407040,"/size":16,"@id":"VarUI1FromDate"}

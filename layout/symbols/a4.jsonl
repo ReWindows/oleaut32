@@ -1,0 +1,17 @@
+{"/rva":723000,"/size":0,"/vaddr":6443173944,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
+{"/rva":105952,"/size":32,"/vaddr":6442556896,"@id":"?AddRef@CTypeLib2@@UEAAKXZ"}
+{"/rva":284740,"/size":172,"/vaddr":6442735684,"@id":"?ConvertStringToW@@YAJPEBDPEAPEAG@Z"}
+{"/rva":337536,"/size":144,"/vaddr":6442788480,"@id":"?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z"}
+{"/rva":236644,"/size":308,"/vaddr":6442687588,"@id":"?ErrOpenFile@@YAJPEBGPEAHPEAG@Z"}
+{"/rva":289712,"/size":392,"/vaddr":6442740656,"@id":"?SetTableSize@GENPROJ_BINDNAME_TABLE@@IEAAJI@Z"}
+{"/rva":557456,"/size":64,"/vaddr":6443008400,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":559056,"/size":64,"/vaddr":6443010000,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":585552,"/size":64,"/vaddr":6443036496,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":169,"/rva":124196,"/size":169,"/vaddr":6442575140,"@id":"HEAP::Trim"}
+{"/rva":79600,"/size":44,"/vaddr":6442530544,"@id":"LoadRegTypeLib"}
+{"/rva":400188,"/size":372,"/vaddr":6442851132,"@id":"MapHalfWidth"}
+{"/rva":372032,"/size":336,"/vaddr":6442822976,"@id":"VarCyMul"}
+{"/rva":477200,"/size":208,"/vaddr":6442928144,"@id":"VarMonthName"}
+{"/rva":408560,"/size":96,"/vaddr":6442859504,"@id":"VarUI8FromDisp"}
+{"/rva":696784,"/size":0,"/vaddr":6443147728,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":653488,"/size":0,"/vaddr":6443104432,"@id":"_dcomoa_StubVtblList"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":245956,"/size":172,"@id":"??1GTLibStream@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288384,"/size":172,"@id":"?AddQgpbinddesc@GENPROJ_BINDNAME_TABLE@@IEAAXPEAUGENPROJ_BIND_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114056,"/size":83,"@id":"?FastRegCreateKey@@YAJPEAUHKEY__@@PEBGPEAPEAU1@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105856,"/size":16,"@id":"?GetCbSizeVft@DEFN_TYPEBIND@@UEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80476,"/size":522,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384400,"/size":148,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562832,"/size":64,"@id":"?UM330@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567504,"/size":64,"@id":"?UM397@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570960,"/size":64,"@id":"?UM445@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572816,"/size":64,"@id":"?UM471@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575184,"/size":64,"@id":"?UM504@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407904,"/size":64,"@id":"VarUI2FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142577,"/size":18,"@id":"__imp_load_StdTypesRegisterServer"}

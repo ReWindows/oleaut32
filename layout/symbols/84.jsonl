@@ -1,0 +1,27 @@
+{"/rva":675408,"/size":0,"/vaddr":6443126352,"@id":"??_7CPDProxImpl@@6B@"}
+{"/rva":672568,"/size":0,"/vaddr":6443123512,"@id":"??_7CTypeInfo2@@6BITypeInfo2@@@"}
+{"/rva":751568,"/size":0,"/vaddr":6443202512,"@id":"??_C@_0BN@IBCFMPON@SF_ERROR?5not?5a?5valid?5sfType?4@"}
+{"/rva":241820,"/size":176,"/vaddr":6442692764,"@id":"?CompareHimptypes@@YAJQEAVTYPE_DATA@@I0IPEAH@Z"}
+{"/rva":251728,"/size":128,"/vaddr":6442702672,"@id":"?GenerateSortKey@NAMMGR@@QEAAJXZ"}
+{"/rva":628880,"/size":32,"/vaddr":6443079824,"@id":"?GetConnectionInterface@GEN_CONNECTIONPOINT@@UEAAJPEAU_GUID@@@Z"}
+{"/rva":499872,"/size":64,"/vaddr":6442950816,"@id":"?GetDocumentation@CPTITypeInfoImpl@@UEAAJJPEAPEAG0PEAK0@Z"}
+{"/rva":106288,"/size":32,"/vaddr":6442557232,"@id":"?GetMarshalSizeMax@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
+{"/rva":492816,"/size":224,"/vaddr":6442943760,"@id":"?QueryInterface@CPDUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":106416,"/size":0,"/vaddr":6442557360,"@id":"?Release@CStubRecordInfo@@UEAAKXZ"}
+{"/rva":412528,"/size":144,"/vaddr":6442863472,"@id":"?ReleaseInvokeArgs@CDispTypeInfo@@AEAAXPEAUtagINVOKEARGS@@@Z"}
+{"/rva":227464,"/size":40,"/vaddr":6442678408,"@id":"?SetLibId@GenericTypeLibOLE@@QEAAJPEAG@Z"}
+{"/rva":548752,"/size":64,"/vaddr":6442999696,"@id":"?UM130@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":553744,"/size":64,"/vaddr":6443004688,"@id":"?UM201@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":605968,"/size":64,"/vaddr":6443056912,"@id":"?UM938@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":608400,"/size":64,"/vaddr":6443059344,"@id":"?UM972@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":140096,"/size":20,"/vaddr":6442591040,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/rva":11780,"/size":92,"/vaddr":6442462724,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/rva":812272,"/size":0,"/vaddr":6443263216,"@id":"?g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification@@3P6AJP6AXPEAX@Z0PEA_KPEAPEAX@ZEA"}
+{"/procedure_size":165,"/rva":44880,"/size":165,"/vaddr":6442495824,"@id":"ReleaseResources"}
+{"/rva":402000,"/size":96,"/vaddr":6442852944,"@id":"VarBstrFromDisp"}
+{"/rva":404848,"/size":32,"/vaddr":6442855792,"@id":"VarI2FromUI8"}
+{"/rva":697096,"/size":0,"/vaddr":6443148040,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
+{"/rva":753904,"/size":0,"/vaddr":6443204848,"@id":"__real@c3d0000000000000"}
+{"/rva":806968,"/size":0,"/vaddr":6443257912,"@id":"__scrt_native_startup_lock"}
+{"/rva":653040,"/size":0,"/vaddr":6443103984,"@id":"dcomoc_ProxyFileInfo"}
+{"/procedure_size":44,"/rva":5152,"/size":44,"/vaddr":6442456096,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

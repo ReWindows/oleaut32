@@ -1,0 +1,25 @@
+{"/rva":675544,"/size":0,"/vaddr":6443126488,"@id":"??_7CPEVUnkImpl@@6B@"}
+{"/rva":255296,"/size":60,"/vaddr":6442706240,"@id":"??_GGENPROJ_TYPEBIND@@UEAAPEAXI@Z"}
+{"/rva":253652,"/size":280,"/vaddr":6442704596,"@id":"?AddChunkToFreeList@BLK_MGR@@AEAAXII@Z"}
+{"/rva":75192,"/size":224,"/vaddr":6442526136,"@id":"?FExistsRegisteredTypelib@@YAHPEAUHKEY__@@PEBGPEAPEBG@Z"}
+{"/rva":217808,"/size":856,"/vaddr":6442668752,"@id":"?GetDocumentation@GenericTypeLibOLE@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/rva":104544,"/size":0,"/vaddr":6442555488,"@id":"?LockRegion@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":66524,"/size":0,"/vaddr":6442517468,"@id":"?ProxyStubCLSIDOfInterface@@YAJAEBU_GUID@@PEAU1@@Z"}
+{"/rva":304304,"/size":108,"/vaddr":6442755248,"@id":"?SetFuncDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/rva":560848,"/size":64,"/vaddr":6443011792,"@id":"?UM302@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":561552,"/size":64,"/vaddr":6443012496,"@id":"?UM312@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":575696,"/size":64,"/vaddr":6443026640,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":129088,"/size":0,"/vaddr":6442580032,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
+{"/procedure_size":56,"/rva":447624,"/size":56,"/vaddr":6442898568,"@id":"AdjustUDSTime"}
+{"/procedure_size":154,"/rva":129088,"/size":154,"/vaddr":6442580032,"@id":"CTypeInfo2::UpdateInfoDefOfName"}
+{"/rva":636704,"/size":64,"/vaddr":6443087648,"@id":"IPersistMemory_Load_Proxy"}
+{"/rva":637792,"/size":224,"/vaddr":6443088736,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
+{"/rva":639180,"/size":196,"/vaddr":6443090124,"@id":"ITypeInfo_GetTypeAttr_Stub"}
+{"/rva":639648,"/size":16,"/vaddr":6443090592,"@id":"ITypeInfo_ReleaseVarDesc_Proxy"}
+{"/procedure_size":42,"/rva":25600,"/size":42,"/vaddr":6442476544,"@id":"SafeBuffer::Read<unsigned int>"}
+{"/rva":404112,"/size":32,"/vaddr":6442855056,"@id":"VarI1FromR4"}
+{"/rva":406848,"/size":32,"/vaddr":6442857792,"@id":"VarR8FromUI2"}
+{"/rva":777320,"/size":0,"/vaddr":6443228264,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
+{"/rva":777704,"/size":0,"/vaddr":6443228648,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":697872,"/size":0,"/vaddr":6443148816,"@id":"__imp_ObjectStublessClient13"}
+{"/procedure_size":208,"/rva":139600,"/size":208,"/vaddr":6442590544,"@id":"__scrt_initialize_thread_safe_statics"}

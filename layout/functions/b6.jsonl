@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":105744,"/size":16,"@id":"?BindTypeDefnProjLevelStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104960,"/size":16,"@id":"?GetDocumentation@STL_TYPEINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112928,"/size":193,"@id":"?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351664,"/size":36,"@id":"?SetLibFlags@CTypeLib2@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549712,"/size":64,"@id":"?UM144@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568592,"/size":64,"@id":"?UM411@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575120,"/size":64,"@id":"?UM503@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450920,"/size":822,"@id":"IsBuddhistYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632016,"/size":5,"@id":"VARIANT_UserMarshal_XFG#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408656,"/size":32,"@id":"VarUI8FromI1"}

@@ -1,0 +1,24 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":309572,"/size":272,"@id":"??0DYN_TYPEMEMBERS@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61952,"/size":936,"@id":"??1CTypeLib2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63404,"/size":24,"@id":"??3@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121120,"/size":910,"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267360,"/size":480,"@id":"?AddImplType@GEN_DTINFO@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420240,"/size":1468,"@id":"?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249932,"/size":60,"@id":"?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480720,"/size":80,"@id":"?Disconnect@CPriv@CProxUniv@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278848,"/size":32,"@id":"?IsReady@GEN_DTINFO@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105216,"/size":48,"@id":"?NotReady@GEN_DTINFO@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105392,"/size":16,"@id":"?SetFuncAndParamNames@STL_TYPEINFO@@UEAAJIPEAPEADI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106032,"/size":32,"@id":"?SetHelpStringContext@CTypeLib2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546576,"/size":64,"@id":"?UM1021@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551056,"/size":64,"@id":"?UM163@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555408,"/size":64,"@id":"?UM225@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589584,"/size":64,"@id":"?UM707@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593040,"/size":64,"@id":"?UM756@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228168,"/size":136,"@id":"?UnAddTypeEntry@GenericTypeLibOLE@@IEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124372,"/size":1145,"@id":"?WriteLibHeader@CTypeLib2@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440528,"/size":80,"@id":"CLIPFORMAT_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241584,"/size":140,"@id":"RegisterTypeLibForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4704,"/size":224,"@id":"_dcomoc_IID_Lookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626498,"/size":30,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141588,"/size":88,"@id":"swprintf_s"}
