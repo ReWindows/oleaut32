@@ -14,3 +14,4 @@
 {"@id":"VarI4FromDisp","symbol_ids":["VarI4FromDisp"]}
 {"@id":"VectorFromBstr","symbol_ids":["VectorFromBstr"]}
 {"@id":"__imp_load_GetActiveObjectExt","symbol_ids":["__imp_load_GetActiveObjectExt"]}
+{"@id":"__imp_load_StringFromIID","symbol_ids":["__imp_load_StringFromIID"]}
