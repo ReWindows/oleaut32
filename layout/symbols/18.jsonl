@@ -1,14 +1,14 @@
-{"/rva":327136,"/size":12,"/vaddr":6442778080,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
+{"/rva":327088,"/size":12,"/vaddr":6442778032,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
 {"/rva":681952,"/size":0,"/vaddr":6443132896,"@id":"??_7DYN_TYPEROOT@@6B@"}
 {"/rva":727832,"/size":0,"/vaddr":6443178776,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
 {"/rva":270112,"/size":0,"/vaddr":6442721056,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
-{"/rva":538656,"/size":352,"/vaddr":6442989600,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
+{"/rva":537728,"/size":352,"/vaddr":6442988672,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
 {"/rva":132960,"/size":840,"/vaddr":6442583904,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/rva":585312,"/size":64,"/vaddr":6443036256,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":589152,"/size":64,"/vaddr":6443040096,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":592544,"/size":64,"/vaddr":6443043488,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":597472,"/size":64,"/vaddr":6443048416,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":611232,"/size":64,"/vaddr":6443062176,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":584384,"/size":64,"/vaddr":6443035328,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":588224,"/size":64,"/vaddr":6443039168,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":591616,"/size":64,"/vaddr":6443042560,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":596544,"/size":64,"/vaddr":6443047488,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":610304,"/size":64,"/vaddr":6443061248,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":727864,"/size":0,"/vaddr":6443178808,"@id":"IID_ITypeChangeEvents"}
 {"/rva":713912,"/size":0,"/vaddr":6443164856,"@id":"__imp__ultow_s"}
-{"/procedure_size":4,"/rva":656320,"/size":4,"/vaddr":6443107264,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
+{"/procedure_size":4,"/rva":654656,"/size":4,"/vaddr":6443105600,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
