@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114480,"/size":716,"@id":"#ordinal501"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563288,"/size":28,"@id":"??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349992,"/size":72,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471428,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339472,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599744,"/size":64,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610176,"/size":64,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612480,"/size":64,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622336,"/size":64,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219312,"/size":384,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503940,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679744,"/size":32,"@id":"DispCheckICall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226524,"/size":68,"@id":"TlbIndexOfParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320548,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680958,"/size":30,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324572,"/size":84,"@id":"sscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564040,"/size":28,"@id":"??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349912,"/size":72,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472292,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339392,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600496,"/size":64,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610928,"/size":64,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613232,"/size":64,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623088,"/size":64,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219376,"/size":384,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504764,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680496,"/size":32,"@id":"DispCheckICall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226508,"/size":68,"@id":"TlbIndexOfParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320468,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681710,"/size":30,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324492,"/size":84,"@id":"sscanf_s"}
