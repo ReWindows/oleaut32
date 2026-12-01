@@ -1,14 +1,14 @@
-{"/rva":327200,"/size":12,"/vaddr":6442778144,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
-{"/rva":681952,"/size":0,"/vaddr":6443132896,"@id":"??_7DYN_TYPEROOT@@6B@"}
-{"/rva":727832,"/size":0,"/vaddr":6443178776,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
-{"/rva":270208,"/size":0,"/vaddr":6442721152,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
-{"/rva":538576,"/size":352,"/vaddr":6442989520,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
+{"/rva":327424,"/size":12,"/vaddr":6442778368,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
+{"/rva":686048,"/size":0,"/vaddr":6443136992,"@id":"??_7DYN_TYPEROOT@@6B@"}
+{"/rva":731928,"/size":0,"/vaddr":6443182872,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
+{"/rva":264400,"/size":0,"/vaddr":6442715344,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":539888,"/size":352,"/vaddr":6442990832,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
 {"/rva":132960,"/size":840,"/vaddr":6442583904,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/rva":585232,"/size":64,"/vaddr":6443036176,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":589072,"/size":64,"/vaddr":6443040016,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":592464,"/size":64,"/vaddr":6443043408,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":597392,"/size":64,"/vaddr":6443048336,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":611152,"/size":64,"/vaddr":6443062096,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":727864,"/size":0,"/vaddr":6443178808,"@id":"IID_ITypeChangeEvents"}
-{"/rva":713904,"/size":0,"/vaddr":6443164848,"@id":"__imp__ultow_s"}
-{"/procedure_size":4,"/rva":656656,"/size":4,"/vaddr":6443107600,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
+{"/rva":586544,"/size":64,"/vaddr":6443037488,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":590384,"/size":64,"/vaddr":6443041328,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":593776,"/size":64,"/vaddr":6443044720,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":598704,"/size":64,"/vaddr":6443049648,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":612464,"/size":64,"/vaddr":6443063408,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":731960,"/size":0,"/vaddr":6443182904,"@id":"IID_ITypeChangeEvents"}
+{"/rva":718000,"/size":0,"/vaddr":6443168944,"@id":"__imp__ultow_s"}
+{"/procedure_size":4,"/rva":657968,"/size":4,"/vaddr":6443108912,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
