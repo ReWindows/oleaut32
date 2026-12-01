@@ -1,18 +1,18 @@
-{"/rva":493700,"/size":124,"/vaddr":6442944644,"@id":"?Create@CProxTypeComp@@SAPEAUIUnknown@@PEAU2@@Z"}
-{"/rva":187588,"/size":68,"/vaddr":6442638532,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
-{"/rva":523072,"/size":48,"/vaddr":6442974016,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":525712,"/size":48,"/vaddr":6442976656,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530656,"/size":48,"/vaddr":6442981600,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":543760,"/size":48,"/vaddr":6442994704,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":544576,"/size":48,"/vaddr":6442995520,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":560032,"/size":48,"/vaddr":6443010976,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":565744,"/size":48,"/vaddr":6443016688,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":493668,"/size":124,"/vaddr":6442944612,"@id":"?Create@CProxTypeComp@@SAPEAUIUnknown@@PEAU2@@Z"}
+{"/rva":187556,"/size":68,"/vaddr":6442638500,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
+{"/rva":523040,"/size":48,"/vaddr":6442973984,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525680,"/size":48,"/vaddr":6442976624,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530624,"/size":48,"/vaddr":6442981568,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":543728,"/size":48,"/vaddr":6442994672,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":544544,"/size":48,"/vaddr":6442995488,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":560000,"/size":48,"/vaddr":6443010944,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":565712,"/size":48,"/vaddr":6443016656,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":46640,"/size":0,"/vaddr":6442497584,"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z"}
-{"/rva":373104,"/size":128,"/vaddr":6442824048,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
-{"/rva":380048,"/size":16,"/vaddr":6442830992,"@id":"LPSAFEARRAY_UserMarshal"}
+{"/rva":373072,"/size":128,"/vaddr":6442824016,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/rva":380016,"/size":16,"/vaddr":6442830960,"@id":"LPSAFEARRAY_UserMarshal"}
 {"/procedure_size":49,"/rva":100016,"/size":49,"/vaddr":6442550960,"@id":"RefCountMap<void * __ptr64>::Get"}
-{"/rva":382816,"/size":160,"/vaddr":6442833760,"@id":"VarBstrFromI2"}
-{"/rva":651088,"/size":0,"/vaddr":6443102032,"@id":"__imp_OutputDebugStringW"}
-{"/rva":294992,"/size":204,"/vaddr":6442745936,"@id":"_mbsrchr"}
+{"/rva":382784,"/size":160,"/vaddr":6442833728,"@id":"VarBstrFromI2"}
+{"/rva":651040,"/size":0,"/vaddr":6443101984,"@id":"__imp_OutputDebugStringW"}
+{"/rva":294960,"/size":204,"/vaddr":6442745904,"@id":"_mbsrchr"}
 {"/rva":766928,"/size":0,"/vaddr":6443217872,"@id":"g_rgchLeadByteTable"}
 {"/procedure_size":25,"/rva":5520,"/size":25,"/vaddr":6442456464,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
