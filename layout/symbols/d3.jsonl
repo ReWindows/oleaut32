@@ -1,0 +1,21 @@
+{"/rva":278612,"/size":160,"/vaddr":6442729556,"@id":"?AllocFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
+{"/rva":248000,"/size":504,"/vaddr":6442698944,"@id":"?BindType@CDefnTypeComp@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
+{"/rva":354000,"/size":128,"/vaddr":6442804944,"@id":"?FullDiv64By32@@YAKPEA_KK@Z"}
+{"/rva":372752,"/size":256,"/vaddr":6442823696,"@id":"?GetNames@CDispTypeInfo@@UEAAJJPEAPEAGIPEAI@Z"}
+{"/rva":96032,"/size":0,"/vaddr":6442546976,"@id":"?GetRefTypeInfo@STL_TYPEINFO@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":205768,"/size":60,"/vaddr":6442656712,"@id":"?IsSimpleType@@YAHW4TYPEDESCKIND@@@Z"}
+{"/rva":487280,"/size":16,"/vaddr":6442938224,"@id":"?Release@CPTLibProxImpl@@UEAAKXZ"}
+{"/rva":461408,"/size":289,"/vaddr":6442912352,"@id":"?SafeArray_RetrieveRecordSize@@YAIPEAKAEAVSafeBuffer@@H@Z"}
+{"/rva":513968,"/size":48,"/vaddr":6442964912,"@id":"?UM1011@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520928,"/size":48,"/vaddr":6442971872,"@id":"?UM221@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521936,"/size":48,"/vaddr":6442972880,"@id":"?UM240@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":536960,"/size":48,"/vaddr":6442987904,"@id":"?UM523@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":537488,"/size":48,"/vaddr":6442988432,"@id":"?UM533@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":561632,"/size":48,"/vaddr":6443012576,"@id":"?UM987@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":696864,"/size":0,"/vaddr":6443147808,"@id":"?g_rgcbAlignment@@3QBDB"}
+{"/procedure_size":1313,"/rva":69380,"/size":1313,"/vaddr":6442520324,"@id":"GetTypeInfoOfIIDFwd"}
+{"/procedure_size":354,"/rva":52400,"/size":354,"/vaddr":6442503344,"@id":"ProxyStubCLSIDOfInterface"}
+{"/rva":363808,"/size":32,"/vaddr":6442814752,"@id":"VarBoolFromR8"}
+{"/rva":112944,"/size":100,"/vaddr":6442563888,"@id":"__GSHandlerCheckCommon"}
+{"/procedure_size":142,"/rva":380672,"/size":142,"/vaddr":6442831616,"@id":"nDays2HM"}
+{"/procedure_size":45,"/rva":448992,"/size":45,"/vaddr":6442899936,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}

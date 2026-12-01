@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":329432,"/size":48,"@id":"?DeleteMemberName@CTypeLib2@@QEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280900,"/size":96,"@id":"?HfdefnOfHmember@TYPE_DATA@@QEBAIKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72624,"/size":277,"@id":"?Invoke@CUnivStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318192,"/size":288,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530624,"/size":48,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553424,"/size":48,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588016,"/size":96,"@id":"IEnumConnections_Next_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566252,"/size":238,"@id":"SafeArrayReadDataAndRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363776,"/size":32,"@id":"VarBoolFromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370528,"/size":16,"@id":"VarUI8FromDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111149,"/size":18,"@id":"__imp_load_HPALETTE_UserFreeExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111257,"/size":18,"@id":"__imp_load_OleTranslateColorExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110130,"/size":12,"@id":"_crt_atexit"}

@@ -1,0 +1,18 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":7868,"/size":120,"@id":"??$_Insert_at@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@AEAU?$pair@QEAGH@1@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303712,"/size":288,"@id":"?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332068,"/size":128,"@id":"?AddVarDescr@ElemInfoTable@@QEAAJIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499024,"/size":344,"@id":"?GetFuncCustData@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386848,"/size":32,"@id":"?GetSize@CRecordInfo@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502388,"/size":128,"@id":"?GetTypeKind@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388176,"/size":100,"@id":"?IsMatchingType@CRecordInfo@@UEAAHPEAUIRecordInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265488,"/size":60,"@id":"?UHelpContextOfEncoding@TYPE_DATA@@QEAAKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519920,"/size":48,"@id":"?UM202@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521792,"/size":48,"@id":"?UM238@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525584,"/size":48,"@id":"?UM30@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535568,"/size":48,"@id":"?UM498@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536096,"/size":48,"@id":"?UM507@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250888,"/size":248,"@id":"?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418836,"/size":268,"@id":"GetImperialEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112192,"/size":16,"@id":"NdrProxyForwardingFunction13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114848,"/size":5,"@id":"`dynamic atexit destructor for 'BstrRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109998,"/size":12,"@id":"memset"}

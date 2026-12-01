@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":254216,"/size":1544,"@id":"?AddFuncDesc@TYPE_DATA@@QEAAJIPEAUtagFUNCDESC@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96960,"/size":32,"@id":"?AddRef@CPTCompUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218288,"/size":192,"@id":"?BindDefnProjLevelStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181288,"/size":460,"@id":"?GetStorage@GenericTypeLibOLE@@QEAAJKPEAPEAUIStorage@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507180,"/size":252,"@id":"?GetTypeInfoOfGuid@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297704,"/size":1964,"@id":"?Map64To32@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528848,"/size":48,"@id":"?UM371@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531584,"/size":48,"@id":"?UM422@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537008,"/size":48,"@id":"?UM524@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542528,"/size":48,"@id":"?UM628@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553952,"/size":48,"@id":"?UM842@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559520,"/size":48,"@id":"?UM947@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579772,"/size":36,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@PEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111808,"/size":16,"@id":"CStdStubBuffer_QueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562432,"/size":64,"@id":"UnivGetIDsOfNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449104,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}

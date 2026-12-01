@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":439016,"/size":128,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245692,"/size":64,"@id":"?ConvertStringFree@@YAXPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477860,"/size":396,"@id":"?GetVariantProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@K1PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513440,"/size":48,"@id":"?UM1001@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532496,"/size":48,"@id":"?UM43@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545888,"/size":48,"@id":"?UM691@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101140,"/size":56,"@id":"IsKorea"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111888,"/size":16,"@id":"ObjectStublessClient4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402704,"/size":96,"@id":"OleCreatePropertyFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370208,"/size":32,"@id":"VarUI4FromI4"}

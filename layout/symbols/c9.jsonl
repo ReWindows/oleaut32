@@ -1,0 +1,16 @@
+{"/rva":623152,"/size":0,"/vaddr":6443074096,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
+{"/rva":331132,"/size":136,"/vaddr":6442782076,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
+{"/rva":540896,"/size":48,"/vaddr":6442991840,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":545840,"/size":48,"/vaddr":6442996784,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":551456,"/size":48,"/vaddr":6443002400,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":553808,"/size":48,"/vaddr":6443004752,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":561824,"/size":48,"/vaddr":6443012768,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":562112,"/size":48,"/vaddr":6443013056,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":91504,"/size":0,"/vaddr":6442542448,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/rva":672312,"/size":0,"/vaddr":6443123256,"@id":"CLSID_GlobalOptions"}
+{"/rva":379488,"/size":64,"/vaddr":6442830432,"@id":"GetAltMonthNames"}
+{"/rva":684016,"/size":0,"/vaddr":6443134960,"@id":"IID_IFontDisp"}
+{"/rva":370272,"/size":16,"/vaddr":6442821216,"@id":"VarUI4FromR4"}
+{"/rva":110704,"/size":139,"/vaddr":6442561648,"@id":"__imp_load_ReadStorageProperties"}
+{"/procedure_size":5,"/rva":114832,"/size":5,"/vaddr":6442565776,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":320,"/rva":14688,"/size":320,"/vaddr":6442465632,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire"}

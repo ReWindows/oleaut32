@@ -1,0 +1,18 @@
+{"@id":"??$_Insert_at@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@AEAU?$pair@QEAGH@1@1@Z","symbol_ids":["??$_Insert_at@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@AEAU?$pair@QEAGH@1@1@Z","std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_at<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>"]}
+{"@id":"?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z","symbol_ids":["?AddRefTypeInfo@CTypeInfo2@@UEAAJPEAUITypeInfo@@PEAK@Z"]}
+{"@id":"?AddVarDescr@ElemInfoTable@@QEAAJIPEAK@Z","symbol_ids":["?AddVarDescr@ElemInfoTable@@QEAAJIPEAK@Z"]}
+{"@id":"?GetFuncCustData@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetFuncCustData@CStubTypeInfo@@QEAAJXZ"]}
+{"@id":"?GetSize@CRecordInfo@@UEAAJPEAK@Z","symbol_ids":["?GetSize@CRecordInfo@@UEAAJPEAK@Z"]}
+{"@id":"?GetTypeKind@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetTypeKind@CStubTypeInfo@@QEAAJXZ"]}
+{"@id":"?IsMatchingType@CRecordInfo@@UEAAHPEAUIRecordInfo@@@Z","symbol_ids":["?IsMatchingType@CRecordInfo@@UEAAHPEAUIRecordInfo@@@Z"]}
+{"@id":"?UHelpContextOfEncoding@TYPE_DATA@@QEAAKG@Z","symbol_ids":["?UHelpContextOfEncoding@TYPE_DATA@@QEAAKG@Z"]}
+{"@id":"?UM202@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM202@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM238@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM238@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM30@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM30@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM498@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM498@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM507@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM507@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"]}
+{"@id":"GetImperialEra","symbol_ids":["GetImperialEra"]}
+{"@id":"NdrProxyForwardingFunction13","symbol_ids":["NdrProxyForwardingFunction13"]}
+{"@id":"`dynamic atexit destructor for 'BstrRefCounts''","symbol_ids":["`dynamic atexit destructor for 'BstrRefCounts''"]}
+{"@id":"memset","symbol_ids":["memset"]}

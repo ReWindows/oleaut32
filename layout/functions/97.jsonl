@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":93580,"/size":63,"@id":"??1?$RefCountMap@PEAX@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383152,"/size":88,"@id":"?CanPack@?$LinearCookieSegManager@$0BN@@@AEAAHAEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468296,"/size":56,"@id":"?DoReleaseDanglingParamDesc@@YAXPEAUtagPARAMDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262292,"/size":300,"@id":"?GetTypeInfoOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAUITypeInfo@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114000,"/size":16,"@id":"?Release@CRecordInfo@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534848,"/size":48,"@id":"?UM484@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547232,"/size":48,"@id":"?UM716@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327744,"/size":180,"@id":"?UpdateNameBindingInfo@CTypeLib2@@QEAAXKPEAUNameEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290220,"/size":228,"@id":"_mbschr"}

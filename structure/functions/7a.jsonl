@@ -1,0 +1,14 @@
+{"@id":"??_EDYN_TYPEBIND@@UEAAPEAXI@Z","symbol_ids":["??_EDYN_TYPEBIND@@UEAAPEAXI@Z","??_GDYN_TYPEBIND@@UEAAPEAXI@Z"]}
+{"@id":"?AllocTypeDescOfTypeDefn@TYPE_DATA@@QEAAJIHPEAUtagTYPEDESC@@@Z","symbol_ids":["?AllocTypeDescOfTypeDefn@TYPE_DATA@@QEAAJIHPEAUtagTYPEDESC@@@Z"]}
+{"@id":"?Decrement@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z","symbol_ids":["?Decrement@?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAAHPEAUtagSAFEARRAY@@@Z","RefCountMap<tagSAFEARRAY * __ptr64>::Decrement"]}
+{"@id":"?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z","symbol_ids":["?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"]}
+{"@id":"?UM425@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM425@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM506@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM506@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"BSTR_UserFree64","symbol_ids":["BSTR_UserFree64"]}
+{"@id":"OcxDllRegisterServer","symbol_ids":["OcxDllRegisterServer"]}
+{"@id":"SafeArrayAccessData","symbol_ids":["SafeArrayAccessData"]}
+{"@id":"VarI1FromDate","symbol_ids":["VarI1FromDate"]}
+{"@id":"VarI2FromUI2","symbol_ids":["VarI2FromUI2"]}
+{"@id":"VarI8FromUI8","symbol_ids":["VarI8FromUI8"]}
+{"@id":"VariantClear","symbol_ids":["VariantClear"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$20"]}

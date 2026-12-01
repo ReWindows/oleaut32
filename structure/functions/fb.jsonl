@@ -1,0 +1,11 @@
+{"@id":"??_GCProxDisp@@AEAAPEAXI@Z","symbol_ids":["??_GCProxDisp@@AEAAPEAXI@Z"]}
+{"@id":"?AddRef@CTypeLib2@@WBA@EAAKXZ","symbol_ids":["?AddRef@CTypeLib2@@WBA@EAAKXZ"]}
+{"@id":"?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z","symbol_ids":["?GetHRefOfRecordInfo@CRecordInfo@@UEAAJPEAUIRecordInfo@@PEAK@Z"]}
+{"@id":"?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?SetImplTypeCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
+{"@id":"?UM233@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM233@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM383@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM383@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM659@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM659@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM960@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM960@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"IUnknown_AddRef_Proxy","symbol_ids":["IUnknown_AddRef_Proxy"]}
+{"@id":"NdrStubForwardingFunction","symbol_ids":["NdrStubForwardingFunction"]}
+{"@id":"VarDecFromDisp","symbol_ids":["VarDecFromDisp"]}

@@ -1,0 +1,23 @@
+{"/rva":626384,"/size":0,"/vaddr":6443077328,"@id":"??_7CPEVUnkImpl@@6B@"}
+{"/rva":218048,"/size":60,"/vaddr":6442668992,"@id":"??_GGENPROJ_TYPEBIND@@UEAAPEAXI@Z"}
+{"/rva":216340,"/size":288,"/vaddr":6442667284,"@id":"?AddChunkToFreeList@BLK_MGR@@AEAAXII@Z"}
+{"/rva":72908,"/size":192,"/vaddr":6442523852,"@id":"?FExistsRegisteredTypelib@@YAHPEAUHKEY__@@PEBGPEAPEBG@Z"}
+{"/rva":179712,"/size":840,"/vaddr":6442630656,"@id":"?GetDocumentation@GenericTypeLibOLE@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/rva":96016,"/size":0,"/vaddr":6442546960,"@id":"?LockRegion@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":52400,"/size":0,"/vaddr":6442503344,"@id":"?ProxyStubCLSIDOfInterface@@YAJAEBU_GUID@@PEAU1@@Z"}
+{"/rva":264680,"/size":104,"/vaddr":6442715624,"@id":"?SetFuncDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/rva":525200,"/size":48,"/vaddr":6442976144,"@id":"?UM302@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525728,"/size":48,"/vaddr":6442976672,"@id":"?UM312@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":536336,"/size":48,"/vaddr":6442987280,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":318672,"/size":176,"/vaddr":6442769616,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
+{"/procedure_size":54,"/rva":408308,"/size":54,"/vaddr":6442859252,"@id":"AdjustUDSTime"}
+{"/rva":588192,"/size":48,"/vaddr":6443039136,"@id":"IPersistMemory_Load_Proxy"}
+{"/rva":589216,"/size":208,"/vaddr":6443040160,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
+{"/rva":590452,"/size":172,"/vaddr":6443041396,"@id":"ITypeInfo_GetTypeAttr_Stub"}
+{"/rva":479360,"/size":16,"/vaddr":6442930304,"@id":"ITypeInfo_ReleaseVarDesc_Proxy"}
+{"/procedure_size":41,"/rva":23648,"/size":41,"/vaddr":6442474592,"@id":"SafeBuffer::Read<unsigned int>"}
+{"/rva":366448,"/size":16,"/vaddr":6442817392,"@id":"VarI1FromR4"}
+{"/rva":369072,"/size":32,"/vaddr":6442820016,"@id":"VarR8FromUI2"}
+{"/rva":732584,"/size":0,"/vaddr":6443183528,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":648704,"/size":0,"/vaddr":6443099648,"@id":"__imp_ObjectStublessClient13"}
+{"/procedure_size":304,"/rva":107216,"/size":304,"/vaddr":6442558160,"@id":"__scrt_initialize_thread_safe_statics"}

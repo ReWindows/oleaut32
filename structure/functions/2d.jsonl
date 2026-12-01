@@ -1,0 +1,10 @@
+{"@id":"?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z","symbol_ids":["?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z"]}
+{"@id":"?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?Release@CProxyWrapper@@UEAAKXZ","symbol_ids":["?Release@CProxyWrapper@@UEAAKXZ"]}
+{"@id":"?UM634@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM634@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM664@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM664@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z","symbol_ids":["?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"]}
+{"@id":"GetRegGuidsFromTypeLib","symbol_ids":["GetRegGuidsFromTypeLib"]}
+{"@id":"STGMEDIUM_UserSize","symbol_ids":["STGMEDIUM_UserSize"]}
+{"@id":"SysAllocStringByteLen","symbol_ids":["SysAllocStringByteLen"]}

@@ -1,0 +1,18 @@
+{"/rva":673168,"/size":0,"/vaddr":6443124112,"@id":"??_C@_0BP@IKPJGMBG@internal?2sdk?2inc?2wil?2staging?4h?$AA@"}
+{"/rva":693144,"/size":0,"/vaddr":6443144088,"@id":"??_C@_1DE@PJILEKKC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAO?$AAL?$AAE?$AAA?$AAU?$AAT?$AA?$AA@"}
+{"/rva":96864,"/size":0,"/vaddr":6442547808,"@id":"?AddRef@CPSupErrProxImpl@@UEAAKXZ"}
+{"/rva":235152,"/size":448,"/vaddr":6442686096,"@id":"?GetImpMgr@DYN_TYPEROOT@@QEAAJPEAPEAVIMPMGR@@@Z"}
+{"/rva":386944,"/size":208,"/vaddr":6442837888,"@id":"?GrowByChunk@?$LinearCookieSegManager@$0BN@@@AEAAHXZ"}
+{"/rva":187120,"/size":28,"/vaddr":6442638064,"@id":"?ReleaseTLibAttr@GenericTypeLibOLE@@UEAAXPEAUtagTLIBATTR@@@Z"}
+{"/rva":518432,"/size":48,"/vaddr":6442969376,"@id":"?UM174@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530864,"/size":48,"/vaddr":6442981808,"@id":"?UM409@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":549920,"/size":48,"/vaddr":6443000864,"@id":"?UM767@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":555488,"/size":48,"/vaddr":6443006432,"@id":"?UM871@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":766872,"/size":0,"/vaddr":6443217816,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
+{"/rva":766816,"/size":0,"/vaddr":6443217760,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/procedure_size":2212,"/rva":36048,"/size":2212,"/vaddr":6442486992,"@id":"CTypeInfo2::Invoke"}
+{"/procedure_size":507,"/rva":564840,"/size":507,"/vaddr":6443015784,"@id":"SafeArrayRead"}
+{"/rva":648376,"/size":0,"/vaddr":6443099320,"@id":"__imp__o___std_exception_copy"}
+{"/rva":113287,"/size":12,"/vaddr":6442564231,"@id":"wcscmp"}
+{"/procedure_size":255,"/rva":102296,"/size":255,"/vaddr":6442553240,"@id":"wil::details_abi::SemaphoreValue::GetValueFromSemaphore"}
+{"/procedure_size":5,"/rva":96768,"/size":5,"/vaddr":6442547712,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}

@@ -1,0 +1,21 @@
+{"/rva":256824,"/size":692,"/vaddr":6442707768,"@id":"?AllocConstValOfVariant@TYPE_DATA@@AEAAJPEAUtagVARIANT@@I@Z"}
+{"/rva":231124,"/size":412,"/vaddr":6442682068,"@id":"?Create@GEN_DTINFO@@SAJPEAPEAV1@W4tagTYPEKIND@@HW4ACCESS@@W4tagSYSKIND@@@Z"}
+{"/rva":69380,"/size":0,"/vaddr":6442520324,"@id":"?GetTypeInfoOfIIDFwd@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@H@Z"}
+{"/rva":502860,"/size":320,"/vaddr":6442953804,"@id":"?GetVarDesc@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":262592,"/size":104,"/vaddr":6442713536,"@id":"?GetVarDesc@TYPE_DATA@@QEAAJIPEAPEAUtagVARDESC@@@Z"}
+{"/rva":224672,"/size":160,"/vaddr":6442675616,"@id":"?Init@DOCSTR_MGR@@QEAAJXZ"}
+{"/rva":280996,"/size":148,"/vaddr":6442731940,"@id":"?Init@TYPE_DATA@@QEAAJPEAVSHEAP_MGR@@PEAVDYN_TYPEROOT@@@Z"}
+{"/rva":586208,"/size":236,"/vaddr":6443037152,"@id":"?InvokeStubPostCheck@@YAJJPEAUtagDISPPARAMS@@PEAUtagEXCEPINFO@@PEAGIPEAIPEAUtagVARIANT@@@Z"}
+{"/rva":34736,"/size":0,"/vaddr":6442485680,"@id":"?ReleaseFuncDesc@CTypeInfo2@@UEAAXPEAUtagFUNCDESC@@@Z"}
+{"/rva":96016,"/size":0,"/vaddr":6442546960,"@id":"?Stat@FileLockBytes@@UEAAJPEAUtagSTATSTG@@K@Z"}
+{"/rva":532016,"/size":48,"/vaddr":6442982960,"@id":"?UM430@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":552080,"/size":48,"/vaddr":6443003024,"@id":"?UM807@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":552944,"/size":48,"/vaddr":6443003888,"@id":"?UM823@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":41,"/rva":22652,"/size":41,"/vaddr":6442473596,"@id":"GETOADIGIT"}
+{"/rva":110620,"/size":0,"/vaddr":6442561564,"@id":"IsHPALETTE_UserSizeExtPresent"}
+{"/rva":110620,"/size":0,"/vaddr":6442561564,"@id":"IsHWND_UserFreeExtPresent"}
+{"/rva":18464,"/size":912,"/vaddr":6442469408,"@id":"LPSAFEARRAY_Unmarshal"}
+{"/procedure_size":71,"/rva":41128,"/size":71,"/vaddr":6442492072,"@id":"SysFreeStringImpl"}
+{"/rva":366704,"/size":16,"/vaddr":6442817648,"@id":"VarUI2FromBool"}
+{"/rva":649032,"/size":0,"/vaddr":6443099976,"@id":"__imp_ObjectStublessClient6"}
+{"/procedure_size":100,"/rva":9588,"/size":100,"/vaddr":6442460532,"@id":"std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::erase"}

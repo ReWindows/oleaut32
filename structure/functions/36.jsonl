@@ -1,0 +1,13 @@
+{"@id":"?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ","symbol_ids":["?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ","?AddRef@CPSFactory@@UEAAKXZ","?AddRef@CStubRecordInfo@@UEAAKXZ","?AddRef@CStubRecordInfoCF@@UEAAKXZ","?Release@CPSFactory@@UEAAKXZ","?Release@CStubRecordInfo@@UEAAKXZ","?Release@CStubRecordInfoCF@@UEAAKXZ","DllCanUnloadNow","_get_startup_argv_mode"]}
+{"@id":"?GetVarCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z","symbol_ids":["?GetVarCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"]}
+{"@id":"?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z","symbol_ids":["?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z"]}
+{"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z","symbol_ids":["?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"]}
+{"@id":"?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"]}
+{"@id":"?Release@CStubTypeLib@@UEAAKXZ","symbol_ids":["?Release@CStubTypeLib@@UEAAKXZ"]}
+{"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"]}
+{"@id":"?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z","symbol_ids":["?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z"]}
+{"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM679@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM949@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ","symbol_ids":["?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ","?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@XZ"]}
+{"@id":"__scrt_uninitialize_crt","symbol_ids":["__scrt_uninitialize_crt"]}
+{"@id":"capture_previous_context","symbol_ids":["capture_previous_context"]}

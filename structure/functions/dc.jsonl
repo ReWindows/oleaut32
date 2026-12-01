@@ -1,0 +1,10 @@
+{"@id":"?GetImpMgr@DYN_TYPEROOT@@QEAAJPEAPEAVIMPMGR@@@Z","symbol_ids":["?GetImpMgr@DYN_TYPEROOT@@QEAAJPEAPEAVIMPMGR@@@Z"]}
+{"@id":"?GrowByChunk@?$LinearCookieSegManager@$0BN@@@AEAAHXZ","symbol_ids":["?GrowByChunk@?$LinearCookieSegManager@$0BN@@@AEAAHXZ"]}
+{"@id":"?ReleaseTLibAttr@GenericTypeLibOLE@@UEAAXPEAUtagTLIBATTR@@@Z","symbol_ids":["?ReleaseTLibAttr@GenericTypeLibOLE@@UEAAXPEAUtagTLIBATTR@@@Z"]}
+{"@id":"?UM174@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM174@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM409@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM409@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM767@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM767@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM871@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM871@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"SafeArrayRead","symbol_ids":["SafeArrayRead"]}
+{"@id":"wcscmp","symbol_ids":["wcscmp"]}
+{"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get","symbol_ids":["wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"]}
