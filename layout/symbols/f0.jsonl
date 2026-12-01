@@ -1,16 +1,16 @@
-{"/rva":458956,"/size":116,"/vaddr":6442909900,"@id":"?Create@CProxTypeComp@@SAPEAUIUnknown@@PEAU2@@Z"}
-{"/rva":203868,"/size":68,"/vaddr":6442654812,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
-{"/rva":487600,"/size":48,"/vaddr":6442938544,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":490240,"/size":48,"/vaddr":6442941184,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":495184,"/size":48,"/vaddr":6442946128,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":508288,"/size":48,"/vaddr":6442959232,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":509104,"/size":48,"/vaddr":6442960048,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524560,"/size":48,"/vaddr":6442975504,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530272,"/size":48,"/vaddr":6442981216,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":458972,"/size":116,"/vaddr":6442909916,"@id":"?Create@CProxTypeComp@@SAPEAUIUnknown@@PEAU2@@Z"}
+{"/rva":203884,"/size":68,"/vaddr":6442654828,"@id":"?IsNameInCache@GenericTypeLibOLE@@QEBAHIK@Z"}
+{"/rva":487632,"/size":48,"/vaddr":6442938576,"@id":"?UM17@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":490272,"/size":48,"/vaddr":6442941216,"@id":"?UM22@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":495216,"/size":48,"/vaddr":6442946160,"@id":"?UM323@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":508320,"/size":48,"/vaddr":6442959264,"@id":"?UM56@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":509136,"/size":48,"/vaddr":6442960080,"@id":"?UM585@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":524592,"/size":48,"/vaddr":6442975536,"@id":"?UM875@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530304,"/size":48,"/vaddr":6442981248,"@id":"?UM982@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":52032,"/size":0,"/vaddr":6442502976,"@id":"?_SafeArrayDestroyData@@YAJPEAUtagSAFEARRAY@@H@Z"}
 {"/rva":7296,"/size":16,"/vaddr":6442458240,"@id":"LPSAFEARRAY_UserMarshal"}
 {"/procedure_size":49,"/rva":9184,"/size":49,"/vaddr":6442460128,"@id":"RefCountMap<void * __ptr64>::Get"}
-{"/rva":363088,"/size":160,"/vaddr":6442814032,"@id":"VarBstrFromI2"}
+{"/rva":363104,"/size":160,"/vaddr":6442814048,"@id":"VarBstrFromI2"}
 {"/rva":609848,"/size":0,"/vaddr":6443060792,"@id":"__imp_OutputDebugStringW"}
-{"/rva":305964,"/size":168,"/vaddr":6442756908,"@id":"_mbsrchr"}
+{"/rva":305980,"/size":168,"/vaddr":6442756924,"@id":"_mbsrchr"}
 {"/rva":722688,"/size":0,"/vaddr":6443173632,"@id":"g_rgchLeadByteTable"}
