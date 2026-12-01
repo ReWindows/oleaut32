@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":132864,"/size":16,"@id":"?EndDepIteration@GEN_DTINFO@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134672,"/size":16,"@id":"?EndDepIteration@GEN_DTINFO@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211208,"/size":112,"@id":"?Read@NAMMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275376,"/size":24,"@id":"?Release@DYN_TYPEMEMBERS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494512,"/size":48,"@id":"?UM116@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512416,"/size":48,"@id":"?UM454@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520768,"/size":48,"@id":"?UM610@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521008,"/size":48,"@id":"?UM615@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537136,"/size":48,"@id":"?UM918@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275344,"/size":24,"@id":"?Release@DYN_TYPEMEMBERS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494544,"/size":48,"@id":"?UM116@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512448,"/size":48,"@id":"?UM454@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520800,"/size":48,"@id":"?UM610@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521040,"/size":48,"@id":"?UM615@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537168,"/size":48,"@id":"?UM918@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352400,"/size":192,"@id":"VarBstrFromI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411008,"/size":80,"@id":"VarI2FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355728,"/size":16,"@id":"VarI8FromUI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127264,"/size":36,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559277,"/size":27,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357968,"/size":16,"@id":"VarI8FromUI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129072,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559309,"/size":27,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::catch$0"}
