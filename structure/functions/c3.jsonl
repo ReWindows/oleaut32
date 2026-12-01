@@ -11,5 +11,5 @@
 {"@id":"?UM602@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM602@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM942@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM942@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?Write@BLK_MGR@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@BLK_MGR@@QEAAJPEAVSTREAM@@@Z"]}
-{"@id":"DispatchReset","symbol_ids":["DispatchReset"]}
 {"@id":"SysAllocStringLen","symbol_ids":["SysAllocStringLen"]}
+{"@id":"_execute_onexit_table","symbol_ids":["_execute_onexit_table","_o__execute_onexit_table"]}

@@ -6,5 +6,5 @@
 {"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","symbol_ids":["?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","ElemInfoTable::VerifyPropFuncs"]}
 {"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
 {"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
-{"@id":"__DllMainCRTStartup$filt$0","symbol_ids":["__DllMainCRTStartup$filt$0"]}
-{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"]}
+{"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
+{"@id":"sscanf_s","symbol_ids":["sscanf_s"]}

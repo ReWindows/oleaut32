@@ -3,11 +3,9 @@
 {"@id":"?UM135@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM135@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM228@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM228@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM880@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?_Inside@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAA_NPEBD@Z","symbol_ids":["?_Inside@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@IEAA_NPEBD@Z"]}
 {"@id":"CLIPFORMAT_UserMarshal","symbol_ids":["CLIPFORMAT_UserMarshal"]}
 {"@id":"IPersistMemory_RemoteSave_Thunk","symbol_ids":["IPersistMemory_RemoteSave_Thunk"]}
 {"@id":"SafeArrayRedim","symbol_ids":["SafeArrayRedim"]}
 {"@id":"StripDirsFromEnd","symbol_ids":["StripDirsFromEnd"]}
 {"@id":"UnRegisterTypeLib","symbol_ids":["UnRegisterTypeLib"]}
 {"@id":"VarFormatFromTokens","symbol_ids":["VarFormatFromTokens"]}
-{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0"]}

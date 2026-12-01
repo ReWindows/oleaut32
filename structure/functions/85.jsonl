@@ -1,4 +1,5 @@
 {"@id":"??0GenericTypeLibOLE@@IEAA@XZ","symbol_ids":["??0GenericTypeLibOLE@@IEAA@XZ"]}
+{"@id":"??_U@YAPEAX_K@Z","symbol_ids":["??_U@YAPEAX_K@Z"]}
 {"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z","symbol_ids":["?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"]}
 {"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"]}
 {"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z","symbol_ids":["?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"]}
@@ -6,11 +7,8 @@
 {"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM352@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM92@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?VariantVtOfHtdefn@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@HPEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z","symbol_ids":["?VariantVtOfHtdefn@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@HPEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"]}
-{"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z","symbol_ids":["?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z","?insert@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAUtagSAFEARRAY@@H@2@@Z","?insert@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAXH@2@@Z"]}
 {"@id":"ITypeLib_GetLibAttr_Proxy","symbol_ids":["ITypeLib_GetLibAttr_Proxy"]}
 {"@id":"OleCreateFontIndirect","symbol_ids":["OleCreateFontIndirect"]}
 {"@id":"VarCyAbs","symbol_ids":["VarCyAbs"]}
 {"@id":"VarCyMulI4","symbol_ids":["VarCyMulI4"]}
 {"@id":"VarUI1FromI4","symbol_ids":["VarUI1FromI4","VarUI1FromUI4"]}
-{"@id":"`std::_String_base::_Xlen'::`1'::dtor$0","symbol_ids":["`std::_String_base::_Xlen'::`1'::dtor$0","`std::_String_base::_Xran'::`1'::dtor$0"]}
-{"@id":"fmod","symbol_ids":["fmod"]}

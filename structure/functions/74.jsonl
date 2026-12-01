@@ -2,7 +2,7 @@
 {"@id":"?Div128By96@@YAKPEAK0@Z","symbol_ids":["?Div128By96@@YAKPEAK0@Z"]}
 {"@id":"?FindName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z","symbol_ids":["?FindName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"]}
 {"@id":"?OaGetEnv@@YAPEADPEBD@Z","symbol_ids":["?OaGetEnv@@YAPEADPEBD@Z"]}
-{"@id":"?ParseFormatString@@YAJPEAGHPEAEHHHK@Z","symbol_ids":["?ParseFormatString@@YAJPEAGHPEAEHHHK@Z"]}
+{"@id":"?ParseFormatString@@YAJPEAGHPEAEHHHK@Z","symbol_ids":["?ParseFormatString@@YAJPEAGHPEAEHHHK@Z","ParseFormatString"]}
 {"@id":"?Release@CPEVUnkImpl@@UEAAKXZ","symbol_ids":["?Release@CPEVUnkImpl@@UEAAKXZ"]}
 {"@id":"?Release@CPTIProxImpl@@UEAAKXZ","symbol_ids":["?Release@CPTIProxImpl@@UEAAKXZ"]}
 {"@id":"?ShieldActivated@@YAHXZ","symbol_ids":["?ShieldActivated@@YAHXZ"]}
@@ -21,4 +21,3 @@
 {"@id":"VarCmp","symbol_ids":["VarCmp"]}
 {"@id":"VarNot","symbol_ids":["VarNot"]}
 {"@id":"VarR4FromUI4","symbol_ids":["VarR4FromUI4"]}
-{"@id":"__DllMainCRTStartup$filt$2","symbol_ids":["__DllMainCRTStartup$filt$2"]}

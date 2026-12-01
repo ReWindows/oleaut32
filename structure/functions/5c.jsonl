@@ -18,4 +18,4 @@
 {"@id":"VARIANT_UserUnmarshal","symbol_ids":["VARIANT_UserUnmarshal"]}
 {"@id":"VarI2FromI8","symbol_ids":["VarI2FromI8"]}
 {"@id":"VarUI2FromDate","symbol_ids":["VarUI2FromDate"]}
-{"@id":"_onexit$fin$0","symbol_ids":["_onexit$fin$0"]}
+{"@id":"__stdio_common_vswprintf_s","symbol_ids":["__stdio_common_vswprintf_s","_o___stdio_common_vswprintf_s"]}

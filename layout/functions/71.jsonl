@@ -1,11 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":482156,"/size":144,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296800,"/size":68,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516432,"/size":48,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517488,"/size":48,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527376,"/size":48,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528384,"/size":48,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538224,"/size":48,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540144,"/size":48,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215672,"/size":312,"@id":"LoadTypeLib1LockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140320,"/size":16,"@id":"NdrOleFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565375,"/size":12,"@id":"`RefCountMap<unsigned short * __ptr64>::Decrement'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460920,"/size":144,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282092,"/size":68,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493392,"/size":48,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494448,"/size":48,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504336,"/size":48,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505344,"/size":48,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515184,"/size":48,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517104,"/size":48,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204532,"/size":284,"@id":"LoadTypeLib1LockBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127904,"/size":16,"@id":"NdrOleFree"}

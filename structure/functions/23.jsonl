@@ -12,3 +12,4 @@
 {"@id":"IsImperialEra","symbol_ids":["IsImperialEra"]}
 {"@id":"SafeArrayPtrOfIndex","symbol_ids":["SafeArrayPtrOfIndex"]}
 {"@id":"VarR4FromDate","symbol_ids":["VarR4FromDate"]}
+{"@id":"__local_stdio_scanf_options","symbol_ids":["__local_stdio_scanf_options"]}

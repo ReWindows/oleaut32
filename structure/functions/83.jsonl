@@ -19,3 +19,4 @@
 {"@id":"CLIPFORMAT_UserFree","symbol_ids":["CLIPFORMAT_UserFree"]}
 {"@id":"RegisterTypeLibForUser","symbol_ids":["RegisterTypeLibForUser"]}
 {"@id":"_dcomoc_IID_Lookup","symbol_ids":["_dcomoc_IID_Lookup"]}
+{"@id":"swprintf_s","symbol_ids":["swprintf_s"]}

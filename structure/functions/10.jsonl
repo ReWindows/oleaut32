@@ -6,5 +6,5 @@
 {"@id":"MakeAbsolutePath","symbol_ids":["MakeAbsolutePath"]}
 {"@id":"ObjectStublessClient20","symbol_ids":["ObjectStublessClient20"]}
 {"@id":"SysStringByteLen","symbol_ids":["SysStringByteLen"]}
-{"@id":"_CRT_INIT","symbol_ids":["_CRT_INIT"]}
+{"@id":"__acrt_initialize","symbol_ids":["__acrt_initialize","__acrt_thread_attach","__acrt_thread_detach","__acrt_uninitialize","__acrt_uninitialize_critical","__scrt_stub_for_acrt_initialize","__scrt_stub_for_acrt_thread_attach","__scrt_stub_for_acrt_thread_detach","__scrt_stub_for_acrt_uninitialize","__scrt_stub_for_acrt_uninitialize_critical","__vcrt_initialize","__vcrt_thread_attach","__vcrt_thread_detach","__vcrt_uninitialize","__vcrt_uninitialize_critical"]}
 {"@id":"__imp_load_HPALETTE_UserMarshalExt","symbol_ids":["__imp_load_HPALETTE_UserMarshalExt"]}

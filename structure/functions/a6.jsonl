@@ -15,5 +15,4 @@
 {"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM64@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM81@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"VarRound","symbol_ids":["VarRound"]}
-{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0"]}
-{"@id":"pow","symbol_ids":["pow"]}
+{"@id":"__local_stdio_printf_options","symbol_ids":["__local_stdio_printf_options"]}

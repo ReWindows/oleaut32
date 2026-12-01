@@ -12,3 +12,4 @@
 {"@id":"LoadRegTypeLibIsolated","symbol_ids":["LoadRegTypeLibIsolated"]}
 {"@id":"VarDecCmp","symbol_ids":["VarDecCmp"]}
 {"@id":"VarR8FromI4","symbol_ids":["VarR8FromI4"]}
+{"@id":"__scrt_dllmain_uninitialize_c","symbol_ids":["__scrt_dllmain_uninitialize_c"]}

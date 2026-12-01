@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 10 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 9 member(s).
 class DOCFILE_STREAM {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -29,9 +29,6 @@ public:
     // Symbol: ?Write@DOCFILE_STREAM@@UEAAJPEBXK@Z
     virtual long Write(void const *, unsigned long);
 protected:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FillBuffer@DOCFILE_STREAM@@IEAAJXZ
-    long FillBuffer();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FlushBuffer@DOCFILE_STREAM@@IEAAJXZ
     long FlushBuffer();

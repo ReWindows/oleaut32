@@ -1,4 +1,3 @@
-{"@id":"??_GCProxTypeInfo@@QEAAPEAXI@Z","symbol_ids":["??_GCProxTypeInfo@@QEAAPEAXI@Z"]}
 {"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z","symbol_ids":["?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"]}
 {"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z","symbol_ids":["?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"]}
 {"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ","symbol_ids":["?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"]}
@@ -9,4 +8,3 @@
 {"@id":"VarCyInt","symbol_ids":["VarCyInt"]}
 {"@id":"VarUI8FromDec","symbol_ids":["VarUI8FromDec"]}
 {"@id":"__delayLoadHelper2","symbol_ids":["__delayLoadHelper2"]}
-{"@id":"pre_c_init","symbol_ids":["pre_c_init"]}

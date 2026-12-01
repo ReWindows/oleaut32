@@ -9,3 +9,4 @@
 {"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM953@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"ITypeLib2_GetLibStatistics_Proxy","symbol_ids":["ITypeLib2_GetLibStatistics_Proxy"]}
 {"@id":"VarI8FromStr","symbol_ids":["VarI8FromStr"]}
+{"@id":"__scrt_initialize_default_local_stdio_options","symbol_ids":["__scrt_initialize_default_local_stdio_options"]}

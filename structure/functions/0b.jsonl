@@ -13,5 +13,3 @@
 {"@id":"?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"]}
 {"@id":"GetImperialEra","symbol_ids":["GetImperialEra"]}
 {"@id":"NdrProxyForwardingFunction13","symbol_ids":["NdrProxyForwardingFunction13"]}
-{"@id":"`dynamic atexit destructor for 'BstrRefCounts''","symbol_ids":["`dynamic atexit destructor for 'BstrRefCounts''"]}
-{"@id":"memset","symbol_ids":["memset"]}

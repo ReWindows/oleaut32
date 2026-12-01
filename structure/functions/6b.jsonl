@@ -1,5 +1,3 @@
-{"@id":"??0CCriticalSection@ATL@@QEAA@XZ","symbol_ids":["??0CCriticalSection@ATL@@QEAA@XZ"]}
-{"@id":"?BSTR_ValidateBuffer@@YAXPEAKPEAEH@Z","symbol_ids":["?BSTR_ValidateBuffer@@YAXPEAKPEAEH@Z"]}
 {"@id":"?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z","symbol_ids":["?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z"]}
 {"@id":"?OpenLongFileW@@YAHPEBGPEAU_OFLONGSTRUCTW@@I@Z","symbol_ids":["?OpenLongFileW@@YAHPEBGPEAU_OFLONGSTRUCTW@@I@Z"]}
 {"@id":"?ProxyInvoke@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@JAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","symbol_ids":["?ProxyInvoke@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@JAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"]}
@@ -9,3 +7,4 @@
 {"@id":"?UM640@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM640@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM800@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM800@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
+{"@id":"dllmain_crt_dispatch","symbol_ids":["dllmain_crt_dispatch"]}

@@ -9,3 +9,4 @@
 {"@id":"SafeArraySetIID","symbol_ids":["SafeArraySetIID"]}
 {"@id":"VarCyAdd","symbol_ids":["VarCyAdd"]}
 {"@id":"__imp_load_STGMEDIUM_UserSizeExt","symbol_ids":["__imp_load_STGMEDIUM_UserSizeExt"]}
+{"@id":"_cexit","symbol_ids":["_cexit","_o__cexit"]}

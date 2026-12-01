@@ -1,4 +1,3 @@
-{"@id":"??_Eout_of_range@std@@UEAAPEAXI@Z","symbol_ids":["??_Eout_of_range@std@@UEAAPEAXI@Z","??_Gout_of_range@std@@UEAAPEAXI@Z"]}
 {"@id":"?AddNameToTable@GENPROJ_TYPEBIND@@QEAAJPEADIH@Z","symbol_ids":["?AddNameToTable@GENPROJ_TYPEBIND@@QEAAJPEADIH@Z"]}
 {"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ","symbol_ids":["?AddRef@CStdDispUnkImpl@@UEAAKXZ"]}
 {"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ","symbol_ids":["?AddRef@STL_TYPEINFO@@W7EAAKXZ"]}
@@ -13,4 +12,5 @@
 {"@id":"?UM353@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM353@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"AllocInvokeArgs","symbol_ids":["AllocInvokeArgs"]}
 {"@id":"UnivQueryInterface","symbol_ids":["UnivQueryInterface"]}
-{"@id":"_XcptFilter","symbol_ids":["_XcptFilter"]}
+{"@id":"_initialize_onexit_table","symbol_ids":["_initialize_onexit_table","_o__initialize_onexit_table"]}
+{"@id":"`dllmain_crt_process_detach'::`1'::fin$0","symbol_ids":["`dllmain_crt_process_detach'::`1'::fin$0"]}

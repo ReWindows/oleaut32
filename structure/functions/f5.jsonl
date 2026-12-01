@@ -14,4 +14,4 @@
 {"@id":"ObjectStublessClient6","symbol_ids":["ObjectStublessClient6"]}
 {"@id":"VarI2FromBool","symbol_ids":["VarI2FromBool","VarUI2FromBool"]}
 {"@id":"VarUI2FromI1","symbol_ids":["VarUI2FromI1"]}
-{"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''","symbol_ids":["`dynamic initializer for 'SafeArrayDataRefCounts''"]}
+{"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}

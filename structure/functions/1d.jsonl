@@ -7,3 +7,4 @@
 {"@id":"?UM580@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM580@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"TypedescReadOrWrite","symbol_ids":["TypedescReadOrWrite"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
+{"@id":"__scrt_acquire_startup_lock","symbol_ids":["__scrt_acquire_startup_lock"]}

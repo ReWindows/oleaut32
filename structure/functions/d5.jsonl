@@ -12,5 +12,4 @@
 {"@id":"?_Confirm@SafeBuffer@@QEAAXH@Z","symbol_ids":["?_Confirm@SafeBuffer@@QEAAXH@Z","SafeBuffer::_Confirm"]}
 {"@id":"CStdStubBuffer_Release","symbol_ids":["CStdStubBuffer_Release"]}
 {"@id":"LPSAFEARRAY_Size","symbol_ids":["LPSAFEARRAY_Size"]}
-{"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
 {"@id":"__imp_load_StdTypesGetClassObject","symbol_ids":["__imp_load_StdTypesGetClassObject"]}

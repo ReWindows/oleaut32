@@ -45,7 +45,7 @@ private:
     // Symbol: ?CreateSubTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@0PEAPEAU2@@Z
     long CreateSubTree(HUFFMAN_TREE_MEM *, HUFFMAN_TREE_MEM *, HUFFMAN_TREE_MEM * *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetNthBit@DOCSTR_MGR@@AEAA?AW4HCODE@@IPEAE@Z
+    // Symbol: ?GetNthBit@DOCSTR_MGR@@AEAA?AW4_HCODE@@IPEAE@Z
     int GetNthBit(unsigned int, unsigned char *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetWord@DOCSTR_MGR@@AEAAJPEAXPEAEPEAIPEADH@Z
@@ -57,7 +57,7 @@ private:
     // Symbol: ?ReleaseHuffmanTree@DOCSTR_MGR@@AEAAXPEAUHUFFMAN_TREE_MEM@@@Z
     void ReleaseHuffmanTree(HUFFMAN_TREE_MEM *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4HCODE@@@Z
+    // Symbol: ?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4_HCODE@@@Z
     void SetNthBit(unsigned int, unsigned char *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TraverseHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@PEAEI@Z

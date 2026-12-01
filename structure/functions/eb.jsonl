@@ -4,7 +4,9 @@
 {"@id":"?IndexFirstOfHlnam@DYN_BINDNAME_TABLE@@QEBAII@Z","symbol_ids":["?IndexFirstOfHlnam@DYN_BINDNAME_TABLE@@QEBAII@Z"]}
 {"@id":"?IsDBCS@@YAHK@Z","symbol_ids":["?IsDBCS@@YAHK@Z","IsDBCS"]}
 {"@id":"?QueryInterface@CRecordInfo@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CRecordInfo@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?Release@COleAutomationPSFactory@@UEAAKXZ","symbol_ids":["?Release@COleAutomationPSFactory@@UEAAKXZ"]}
 {"@id":"?SetHelpFileName@GenericTypeLibOLE@@UEAAJPEAG@Z","symbol_ids":["?SetHelpFileName@GenericTypeLibOLE@@UEAAJPEAG@Z"]}
+{"@id":"?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4_HCODE@@@Z","symbol_ids":["?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4_HCODE@@@Z"]}
 {"@id":"?Trim@BLK_MGR@@AEAAJPEAI@Z","symbol_ids":["?Trim@BLK_MGR@@AEAAJPEAI@Z"]}
 {"@id":"?UM431@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM431@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM604@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM604@@YAJPEAVCProxUniv@@ZZ"]}
