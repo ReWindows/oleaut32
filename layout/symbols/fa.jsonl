@@ -1,8 +1,8 @@
 {"/rva":495824,"/size":48,"/vaddr":6442946768,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
 {"/rva":525264,"/size":528,"/vaddr":6442976208,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
-{"/rva":393728,"/size":56,"/vaddr":6442844672,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/rva":394296,"/size":56,"/vaddr":6442845240,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
 {"/rva":423264,"/size":48,"/vaddr":6442874208,"@id":"?Release@CStdDisp@@UEAAKXZ"}
-{"/rva":288944,"/size":176,"/vaddr":6442739888,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/rva":289504,"/size":176,"/vaddr":6442740448,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
 {"/rva":557440,"/size":64,"/vaddr":6443008384,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":581824,"/size":64,"/vaddr":6443032768,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":612928,"/size":64,"/vaddr":6443063872,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}

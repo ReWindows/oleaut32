@@ -1,11 +1,11 @@
-{"/rva":754192,"/size":0,"/vaddr":6443205136,"@id":"??_C@_1BG@JJLDIMLB@?$AAI?$AAT?$AAy?$AAp?$AAe?$AAI?$AAn?$AAf?$AAo?$AA2@"}
+{"/rva":754112,"/size":0,"/vaddr":6443205056,"@id":"??_C@_1BG@JJLDIMLB@?$AAI?$AAT?$AAy?$AAp?$AAe?$AAI?$AAn?$AAf?$AAo?$AA2@"}
 {"/rva":725872,"/size":0,"/vaddr":6443176816,"@id":"??_C@_1EC@JIJBPKFM@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
-{"/rva":280224,"/size":584,"/vaddr":6442731168,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/rva":280784,"/size":584,"/vaddr":6442731728,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
 {"/rva":512144,"/size":368,"/vaddr":6442963088,"@id":"?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z"}
 {"/rva":124608,"/size":32,"/vaddr":6442575552,"@id":"?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
-{"/rva":285296,"/size":196,"/vaddr":6442736240,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/rva":285856,"/size":196,"/vaddr":6442736800,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
 {"/rva":631040,"/size":96,"/vaddr":6443081984,"@id":"?QueryInterface@CStreamOnBuffer@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":260396,"/size":228,"/vaddr":6442711340,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
+{"/rva":260956,"/size":228,"/vaddr":6442711900,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
 {"/rva":553024,"/size":64,"/vaddr":6443003968,"@id":"?UM100@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":568576,"/size":64,"/vaddr":6443019520,"@id":"?UM309@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":584256,"/size":64,"/vaddr":6443035200,"@id":"?UM52@@YAJPEAVCProxUniv@@ZZ"}
@@ -19,4 +19,4 @@
 {"/rva":617472,"/size":64,"/vaddr":6443068416,"@id":"?UM998@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":576,"/rva":532024,"/size":576,"/vaddr":6442982968,"@id":"DispatchNext"}
 {"/rva":416592,"/size":32,"/vaddr":6442867536,"@id":"VarR8FromUI4"}
-{"/rva":729632,"/size":0,"/vaddr":6443180576,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
+{"/rva":729712,"/size":0,"/vaddr":6443180656,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}

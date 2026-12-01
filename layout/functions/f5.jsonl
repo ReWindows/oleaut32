@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115748,"/size":60,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544852,"/size":212,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21352,"/size":988,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254600,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255160,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122592,"/size":16,"@id":"?Revert@GTLibStorage@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571072,"/size":64,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609280,"/size":64,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}

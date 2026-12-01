@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327276,"/size":128,"@id":"?AppendMbrVarDefn@TYPE_DATA@@AEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327836,"/size":128,"@id":"?AppendMbrVarDefn@TYPE_DATA@@AEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125184,"/size":16,"@id":"?LockRegion@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113828,"/size":188,"@id":"?MarkAllForReLayout@CTypeLib2@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438032,"/size":240,"@id":"?Marshal@CRecordInfo@@UEAAJPEAXK0KPEAEPEAK@Z"}

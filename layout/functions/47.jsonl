@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168832,"/size":80,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168832,"/size":64,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633804,"/size":40,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124112,"/size":16,"@id":"?BindType@DEFN_TYPEBIND@@UEAAJKPEADI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25320,"/size":266,"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z"}

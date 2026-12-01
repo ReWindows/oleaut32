@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71428,"/size":543,"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223104,"/size":424,"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244464,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223664,"/size":424,"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245024,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504560,"/size":80,"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249756,"/size":196,"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319404,"/size":428,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393840,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350864,"/size":288,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250316,"/size":196,"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319964,"/size":428,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394408,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351424,"/size":288,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576128,"/size":64,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590080,"/size":64,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594240,"/size":64,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}

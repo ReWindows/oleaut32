@@ -1,7 +1,7 @@
 {"/rva":751608,"/size":0,"/vaddr":6443202552,"@id":"??_C@_0M@DJBECLOA@BreakOnLoad@"}
-{"/rva":297664,"/size":64,"/vaddr":6442748608,"@id":"??_GDYN_TYPEBIND@@UEAAPEAXI@Z"}
+{"/rva":298224,"/size":64,"/vaddr":6442749168,"@id":"??_GDYN_TYPEBIND@@UEAAPEAXI@Z"}
 {"/rva":55584,"/size":0,"/vaddr":6442506528,"@id":"?FreeCachedMem@APP_DATA@@QEAAXPEAXK@Z"}
-{"/rva":346560,"/size":608,"/vaddr":6442797504,"@id":"?GetDocumentation2@CTypeInfo2@@UEAAJJKPEAPEAGPEAK0@Z"}
+{"/rva":347120,"/size":608,"/vaddr":6442798064,"@id":"?GetDocumentation2@CTypeInfo2@@UEAAJJKPEAPEAGPEAK0@Z"}
 {"/rva":521824,"/size":400,"/vaddr":6442972768,"@id":"?GetTypeInfoType@CPTLibTypeLibImpl@@UEAAJIPEAW4tagTYPEKIND@@@Z"}
 {"/rva":714264,"/size":0,"/vaddr":6443165208,"@id":"?HELPDIR@Constants@Catalog@Com@@3QBGB"}
 {"/rva":496368,"/size":112,"/vaddr":6442947312,"@id":"?Invoke@CPDDispImpl@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}

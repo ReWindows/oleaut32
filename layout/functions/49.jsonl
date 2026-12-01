@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":609152,"/size":64,"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639024,"/size":80,"@id":"IPersistMemory_RemoteSave_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68288,"/size":616,"@id":"SafeArrayRedim"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246636,"/size":114,"@id":"StripDirsFromEnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240128,"/size":144,"@id":"UnRegisterTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247196,"/size":114,"@id":"StripDirsFromEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240688,"/size":144,"@id":"UnRegisterTypeLib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474960,"/size":8528,"@id":"VarFormatFromTokens"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166152,"/size":20,"@id":"__imp_load_CoReleaseMarshalData"}

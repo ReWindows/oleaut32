@@ -11,5 +11,5 @@
 {"/procedure_size":462,"/rva":85600,"/size":462,"/vaddr":6442536544,"@id":"RegOpenOtherKeyExW"}
 {"/rva":700752,"/size":0,"/vaddr":6443151696,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":701920,"/size":0,"/vaddr":6443152864,"@id":"__imp_ObjectStublessClient26"}
-{"/rva":731024,"/size":0,"/vaddr":6443181968,"@id":"__real@4146924100000000"}
+{"/rva":731104,"/size":0,"/vaddr":6443182048,"@id":"__real@4146924100000000"}
 {"/rva":659456,"/size":0,"/vaddr":6443110400,"@id":"dcomoff_ProxyFileInfo"}

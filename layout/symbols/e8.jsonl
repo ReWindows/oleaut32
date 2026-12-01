@@ -1,10 +1,10 @@
-{"/rva":243340,"/size":12,"/vaddr":6442694284,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
+{"/rva":243900,"/size":12,"/vaddr":6442694844,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
 {"/rva":6584,"/size":80,"/vaddr":6442457528,"@id":"?BeginInitialize@InitOnceHolder@@QEAA_NPEAT_RTL_RUN_ONCE@@@Z"}
-{"/rva":352784,"/size":1344,"/vaddr":6442803728,"@id":"?Bind@CTypeLib2@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/rva":353344,"/size":1344,"/vaddr":6442804288,"@id":"?Bind@CTypeLib2@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
 {"/rva":67548,"/size":0,"/vaddr":6442518492,"@id":"?GetTypeInfoOfInfoDef@CTypeLib2@@QEAAJKPEAPEAVCTypeInfo2@@@Z"}
 {"/rva":459412,"/size":44,"/vaddr":6442910356,"@id":"?IsIntOverflow@@YAHHH@Z"}
-{"/rva":257368,"/size":108,"/vaddr":6442708312,"@id":"?Realloc@BLK_DESC@@QEAAJK@Z"}
-{"/rva":351856,"/size":224,"/vaddr":6442802800,"@id":"?SetVarDocString@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/rva":257928,"/size":108,"/vaddr":6442708872,"@id":"?Realloc@BLK_DESC@@QEAAJK@Z"}
+{"/rva":352416,"/size":224,"/vaddr":6442803360,"@id":"?SetVarDocString@CTypeInfo2@@UEAAJIPEAG@Z"}
 {"/rva":554176,"/size":64,"/vaddr":6443005120,"@id":"?UM104@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":554688,"/size":64,"/vaddr":6443005632,"@id":"?UM111@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":571392,"/size":64,"/vaddr":6443022336,"@id":"?UM349@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,9 +13,9 @@
 {"/rva":598400,"/size":64,"/vaddr":6443049344,"@id":"?UM729@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":606720,"/size":64,"/vaddr":6443057664,"@id":"?UM846@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":811464,"/size":0,"/vaddr":6443262408,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
-{"/procedure_size":152,"/rva":186154,"/size":152,"/vaddr":6442637098,"@id":"CreateRealStub"}
+{"/procedure_size":152,"/rva":186714,"/size":152,"/vaddr":6442637658,"@id":"CreateRealStub"}
 {"/rva":108076,"/size":84,"/vaddr":6442559020,"@id":"ErrPackDate"}
-{"/rva":737104,"/size":0,"/vaddr":6443188048,"@id":"IID_IFontEventsDisp"}
+{"/rva":737184,"/size":0,"/vaddr":6443188128,"@id":"IID_IFontEventsDisp"}
 {"/rva":642992,"/size":96,"/vaddr":6443093936,"@id":"ITypeComp_BindType_Proxy"}
 {"/rva":448656,"/size":144,"/vaddr":6442899600,"@id":"OleLoadPictureEx"}
 {"/rva":451008,"/size":880,"/vaddr":6442901952,"@id":"VarCyFromDec"}

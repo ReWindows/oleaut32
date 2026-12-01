@@ -1,12 +1,12 @@
-{"/rva":253076,"/size":172,"/vaddr":6442704020,"@id":"??1GTLibStream@@IEAA@XZ"}
+{"/rva":253636,"/size":172,"/vaddr":6442704580,"@id":"??1GTLibStream@@IEAA@XZ"}
 {"/rva":714896,"/size":0,"/vaddr":6443165840,"@id":"??_C@_0BB@JOOKBAMN@OAPERUSERTLIBREG@"}
-{"/rva":754356,"/size":0,"/vaddr":6443205300,"@id":"??_C@_15FEFLCNCJ@?$AA1?$AA6@"}
-{"/rva":754256,"/size":0,"/vaddr":6443205200,"@id":"??_C@_1EO@DCNDNDL@?$AA?$HL?$AA0?$AA0?$AA0?$AA2?$AA0?$AA4?$AA1?$AA1?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA?9@"}
-{"/rva":295628,"/size":164,"/vaddr":6442746572,"@id":"?AddQgpbinddesc@GENPROJ_BINDNAME_TABLE@@IEAAXPEAUGENPROJ_BIND_DESC@@@Z"}
+{"/rva":754276,"/size":0,"/vaddr":6443205220,"@id":"??_C@_15FEFLCNCJ@?$AA1?$AA6@"}
+{"/rva":754176,"/size":0,"/vaddr":6443205120,"@id":"??_C@_1EO@DCNDNDL@?$AA?$HL?$AA0?$AA0?$AA0?$AA2?$AA0?$AA4?$AA1?$AA1?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA?9@"}
+{"/rva":296188,"/size":164,"/vaddr":6442747132,"@id":"?AddQgpbinddesc@GENPROJ_BINDNAME_TABLE@@IEAAXPEAUGENPROJ_BIND_DESC@@@Z"}
 {"/rva":134380,"/size":0,"/vaddr":6442585324,"@id":"?FastRegCreateKey@@YAJPEAUHKEY__@@PEBGPEAPEAU1@K@Z"}
 {"/rva":124128,"/size":16,"/vaddr":6442575072,"@id":"?GetCbSizeVft@DEFN_TYPEBIND@@UEAAGXZ"}
 {"/rva":91888,"/size":876,"/vaddr":6442542832,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
-{"/rva":395240,"/size":156,"/vaddr":6442846184,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":395808,"/size":156,"/vaddr":6442846752,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":570112,"/size":64,"/vaddr":6443021056,"@id":"?UM330@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":574784,"/size":64,"/vaddr":6443025728,"@id":"?UM397@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":578240,"/size":64,"/vaddr":6443029184,"@id":"?UM445@@YAJPEAVCProxUniv@@ZZ"}
@@ -20,3 +20,4 @@
 {"/rva":660256,"/size":0,"/vaddr":6443111200,"@id":"_IPropertyPageProxyVtbl"}
 {"/rva":860232,"/size":0,"/vaddr":6443311176,"@id":"__imp_CoGetMalloc"}
 {"/rva":166449,"/size":18,"/vaddr":6442617393,"@id":"__imp_load_StdTypesRegisterServer"}
+{"/rva":816128,"/size":0,"/vaddr":6443267072,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}

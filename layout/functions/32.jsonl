@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":502604,"/size":64,"@id":"??1CPTIProxImpl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282176,"/size":144,"@id":"?GetNextDepTypeInfo@GEN_DTINFO@@UEAAJPEAPEAVDYNTYPEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282736,"/size":144,"@id":"?GetNextDepTypeInfo@GEN_DTINFO@@UEAAJPEAPEAVDYNTYPEINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527184,"/size":32,"@id":"?QueryInterface@CPSupErrProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555520,"/size":64,"@id":"?UM123@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564992,"/size":64,"@id":"?UM258@@YAJPEAVCProxUniv@@ZZ"}

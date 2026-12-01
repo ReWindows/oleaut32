@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":243340,"/size":12,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243900,"/size":12,"@id":"??$verify_hresult@J@wil@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6584,"/size":80,"@id":"?BeginInitialize@InitOnceHolder@@QEAA_NPEAT_RTL_RUN_ONCE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352784,"/size":1344,"@id":"?Bind@CTypeLib2@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353344,"/size":1344,"@id":"?Bind@CTypeLib2@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67548,"/size":312,"@id":"?GetTypeInfoOfInfoDef@CTypeLib2@@QEAAJKPEAPEAVCTypeInfo2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459412,"/size":44,"@id":"?IsIntOverflow@@YAHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257368,"/size":108,"@id":"?Realloc@BLK_DESC@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351856,"/size":224,"@id":"?SetVarDocString@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257928,"/size":108,"@id":"?Realloc@BLK_DESC@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352416,"/size":224,"@id":"?SetVarDocString@CTypeInfo2@@UEAAJIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554176,"/size":64,"@id":"?UM104@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554688,"/size":64,"@id":"?UM111@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571392,"/size":64,"@id":"?UM349@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":593152,"/size":64,"@id":"?UM655@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598400,"/size":64,"@id":"?UM729@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606720,"/size":64,"@id":"?UM846@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186154,"/size":152,"@id":"CreateRealStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186714,"/size":152,"@id":"CreateRealStub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108076,"/size":84,"@id":"ErrPackDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642992,"/size":96,"@id":"ITypeComp_BindType_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448656,"/size":144,"@id":"OleLoadPictureEx"}

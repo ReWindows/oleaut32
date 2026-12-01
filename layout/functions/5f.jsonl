@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":495688,"/size":80,"@id":"??1CPDProxImpl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341528,"/size":860,"@id":"?AddressOfModuleFunc@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAUtagFuncDescr@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342088,"/size":860,"@id":"?AddressOfModuleFunc@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAUtagFuncDescr@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636080,"/size":32,"@id":"?EnumConnectionPoints@GEN_CPCONTAINER@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339320,"/size":472,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392184,"/size":268,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339880,"/size":472,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392752,"/size":268,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75672,"/size":200,"@id":"?ReleaseAppData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123696,"/size":16,"@id":"?SetFuncHelpContext@STL_TYPEINFO@@UEAAJIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552384,"/size":64,"@id":"?UM1000@@YAJPEAVCProxUniv@@ZZ"}
