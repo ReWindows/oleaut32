@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":511472,"/size":48,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418832,"/size":64,"@id":"VarCyFromI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368864,"/size":64,"@id":"VarUI2FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137332,"/size":60,"@id":"_RTC_Initialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137364,"/size":60,"@id":"_RTC_Initialize"}

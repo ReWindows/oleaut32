@@ -12,7 +12,7 @@
 {"/rva":517808,"/size":48,"/vaddr":6442968752,"@id":"?UM729@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":524048,"/size":48,"/vaddr":6442974992,"@id":"?UM846@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":131,"/rva":7000,"/size":131,"/vaddr":6442457944,"@id":"CreateRealStub"}
-{"/rva":111920,"/size":80,"/vaddr":6442562864,"@id":"ErrPackDate"}
+{"/rva":111952,"/size":80,"/vaddr":6442562896,"@id":"ErrPackDate"}
 {"/rva":646832,"/size":0,"/vaddr":6443097776,"@id":"IID_IFontEventsDisp"}
 {"/rva":556768,"/size":80,"/vaddr":6443007712,"@id":"ITypeComp_BindType_Proxy"}
 {"/rva":400496,"/size":144,"/vaddr":6442851440,"@id":"OleLoadPictureEx"}

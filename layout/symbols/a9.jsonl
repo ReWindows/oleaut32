@@ -1,10 +1,10 @@
 {"/rva":648504,"/size":0,"/vaddr":6443099448,"@id":"??_C@_0BE@IDCAMPBD@IPropertyNotifySink?$AA@"}
 {"/rva":238292,"/size":844,"/vaddr":6442689236,"@id":"?BindProjLevel@GENPROJ_TYPEBIND@@QEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
 {"/rva":296936,"/size":64,"/vaddr":6442747880,"@id":"?FreeTypeDefn@TYPE_DATA@@QEAAXI@Z"}
-{"/rva":75932,"/size":32,"/vaddr":6442526876,"@id":"?NeedTrailingPadding@@YAHPEAK@Z"}
+{"/rva":75964,"/size":32,"/vaddr":6442526908,"@id":"?NeedTrailingPadding@@YAHPEAK@Z"}
 {"/rva":235780,"/size":120,"/vaddr":6442686724,"@id":"?Read@BLK_MGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":103504,"/size":0,"/vaddr":6442554448,"@id":"?ReadTextLine@DOCFILE_STREAM@@UEAAJPEADI@Z"}
-{"/rva":103504,"/size":0,"/vaddr":6442554448,"@id":"?SetSize@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@@Z"}
+{"/rva":103536,"/size":0,"/vaddr":6442554480,"@id":"?ReadTextLine@DOCFILE_STREAM@@UEAAJPEADI@Z"}
+{"/rva":103536,"/size":0,"/vaddr":6442554480,"@id":"?SetSize@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@@Z"}
 {"/rva":488576,"/size":48,"/vaddr":6442939520,"@id":"?UM179@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":505136,"/size":48,"/vaddr":6442956080,"@id":"?UM491@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":509840,"/size":48,"/vaddr":6442960784,"@id":"?UM57@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,10 +14,10 @@
 {"/rva":282364,"/size":140,"/vaddr":6442733308,"@id":"?UpdateADocString@TYPE_DATA@@QEAAJPEAVDOCSTR_MGR@@IPEAI@Z"}
 {"/rva":32176,"/size":0,"/vaddr":6442483120,"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z"}
 {"/rva":651960,"/size":0,"/vaddr":6443102904,"@id":"?dsR4Max@@3TDBLSTRUCT@@B"}
-{"/rva":193456,"/size":276,"/vaddr":6442644400,"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"}
+{"/rva":193452,"/size":276,"/vaddr":6442644396,"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"}
 {"/rva":375872,"/size":768,"/vaddr":6442826816,"@id":"DllRegisterServer"}
 {"/rva":55568,"/size":160,"/vaddr":6442506512,"@id":"SysReleaseString"}
 {"/rva":577520,"/size":0,"/vaddr":6443028464,"@id":"_IFontProxyVtbl"}
 {"/rva":610352,"/size":0,"/vaddr":6443061296,"@id":"__imp_GetCurrentProcess"}
 {"/rva":610568,"/size":0,"/vaddr":6443061512,"@id":"__imp_RegEnumKeyExA"}
-{"/rva":137984,"/size":6,"/vaddr":6442588928,"@id":"_o__initialize_narrow_environment"}
+{"/rva":138016,"/size":6,"/vaddr":6442588960,"@id":"_o__initialize_narrow_environment"}

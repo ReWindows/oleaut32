@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":531776,"/size":48,"@id":"?UM991@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400032,"/size":80,"@id":"HWND_UserSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555312,"/size":32,"@id":"IAdviseSinkEx_OnSave_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101680,"/size":64,"@id":"SysReAllocString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101712,"/size":64,"@id":"SysReAllocString"}

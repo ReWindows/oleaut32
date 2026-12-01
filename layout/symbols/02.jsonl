@@ -9,8 +9,8 @@
 {"/procedure_size":301,"/rva":21192,"/size":301,"/vaddr":6442472136,"@id":"HEAP::FixInfoDef"}
 {"/rva":647624,"/size":0,"/vaddr":6443098568,"@id":"IID_IProvideMultipleClassInfo"}
 {"/rva":13824,"/size":140,"/vaddr":6442464768,"@id":"IsCharType"}
-{"/rva":139552,"/size":16,"/vaddr":6442590496,"@id":"ObjectStublessClient22"}
+{"/rva":139584,"/size":16,"/vaddr":6442590528,"@id":"ObjectStublessClient22"}
 {"/rva":570656,"/size":0,"/vaddr":6443021600,"@id":"_ITypeInfoStubVtbl"}
-{"/rva":141272,"/size":152,"/vaddr":6442592216,"@id":"__GSHandlerCheck_SEH"}
-{"/rva":103552,"/size":16,"/vaddr":6442554496,"@id":"_guard_check_icall_nop"}
+{"/rva":141304,"/size":152,"/vaddr":6442592248,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":103584,"/size":16,"/vaddr":6442554528,"@id":"_guard_check_icall_nop"}
 {"/rva":306708,"/size":152,"/vaddr":6442757652,"@id":"_mbscmp"}

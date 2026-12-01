@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":401324,"/size":52,"@id":"?_SafeArrayFreeData@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67020,"/size":38,"@id":"FFullyQualified"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555392,"/size":32,"@id":"IAdviseSinkEx_OnViewStatusChange_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112196,"/size":116,"@id":"VerifyLcid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141792,"/size":48,"@id":"__guard_ss_verify_failure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138771,"/size":12,"@id":"__imp_load_STGMEDIUM_UserMarshalExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112228,"/size":116,"@id":"VerifyLcid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141824,"/size":48,"@id":"__guard_ss_verify_failure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138803,"/size":12,"@id":"__imp_load_STGMEDIUM_UserMarshalExt"}

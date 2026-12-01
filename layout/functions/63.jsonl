@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540756,"/size":1296,"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548404,"/size":76,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342304,"/size":224,"@id":"VarCat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141424,"/size":82,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141456,"/size":82,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547918,"/size":12,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$2"}

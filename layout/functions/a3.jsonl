@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":517328,"/size":48,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520448,"/size":48,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523760,"/size":48,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139312,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100448,"/size":112,"@id":"VarBstrFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139344,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100480,"/size":112,"@id":"VarBstrFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367232,"/size":96,"@id":"VarR4FromDisp"}

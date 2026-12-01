@@ -8,5 +8,5 @@
 {"/rva":13964,"/size":52,"/vaddr":6442464908,"@id":"IsTaiwan"}
 {"/rva":362976,"/size":0,"/vaddr":6442813920,"@id":"VarBoolFromI4"}
 {"/rva":572928,"/size":0,"/vaddr":6443023872,"@id":"_IQuickActivateProxyVtbl"}
-{"/rva":707192,"/size":0,"/vaddr":6443158136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
+{"/rva":707176,"/size":0,"/vaddr":6443158120,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
 {"/rva":638368,"/size":0,"/vaddr":6443089312,"@id":"__xmm@00000000ffffffff0000000000000000"}

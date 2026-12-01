@@ -1,10 +1,10 @@
 {"/rva":12032,"/size":92,"/vaddr":6442462976,"@id":"??$_Buynode@AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAG@2@V?$tuple@$$V@2@@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAG@1@$$QEAV?$tuple@$$V@1@@Z"}
 {"/rva":647808,"/size":0,"/vaddr":6443098752,"@id":"??_C@_0P@BFIPPGPL@IPersistMemory?$AA@"}
-{"/rva":466768,"/size":96,"/vaddr":6442917712,"@id":"?Connect@CStubTypeInfo@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":466688,"/size":96,"/vaddr":6442917632,"@id":"?Connect@CStubTypeInfo@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":440768,"/size":96,"/vaddr":6442891712,"@id":"?GetAllParamCustData@CPTITypeInfoImpl@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
 {"/rva":329440,"/size":944,"/vaddr":6442780384,"@id":"?GetDocumentation2Helper@CTypeLib2@@QEAAJKKKKPEAPEAGPEAK0@Z"}
 {"/rva":223196,"/size":52,"/vaddr":6442674140,"@id":"?GetLibIdKind@@YA?AW4LIBIDKIND@@PEAG@Z"}
-{"/rva":477760,"/size":208,"/vaddr":6442928704,"@id":"?GetTypeInfoType@CStubTypeLib@@QEAAJXZ"}
+{"/rva":477680,"/size":208,"/vaddr":6442928624,"@id":"?GetTypeInfoType@CStubTypeLib@@QEAAJXZ"}
 {"/rva":239444,"/size":76,"/vaddr":6442690388,"@id":"?Init@GENPROJ_TYPEBIND@@QEAAJPEAVSHEAP_MGR@@@Z"}
 {"/rva":486944,"/size":48,"/vaddr":6442937888,"@id":"?UM148@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":498032,"/size":48,"/vaddr":6442948976,"@id":"?UM358@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,7 +15,7 @@
 {"/rva":548404,"/size":76,"/vaddr":6442999348,"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"}
 {"/procedure_size":64,"/rva":405432,"/size":64,"/vaddr":6442856376,"@id":"ChinaDigit"}
 {"/rva":551920,"/size":48,"/vaddr":6443002864,"@id":"IAdviseSinkEx_RemoteOnClose_Thunk"}
-{"/rva":96740,"/size":92,"/vaddr":6442547684,"@id":"InitMbString"}
+{"/rva":96772,"/size":92,"/vaddr":6442547716,"@id":"InitMbString"}
 {"/rva":369744,"/size":16,"/vaddr":6442820688,"@id":"VarUI8FromUI4"}
 {"/rva":573088,"/size":0,"/vaddr":6443024032,"@id":"_IAdviseSinkExStubVtbl"}
 {"/rva":766048,"/size":0,"/vaddr":6443216992,"@id":"__imp_HWND_UserMarshalExt"}

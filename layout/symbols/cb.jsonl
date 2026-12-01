@@ -5,7 +5,7 @@
 {"/rva":373696,"/size":64,"/vaddr":6442824640,"@id":"?GetIDsOfNames@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z"}
 {"/rva":234132,"/size":160,"/vaddr":6442685076,"@id":"?IsName@NAMMGR@@QEAAJPEADKPEAH@Z"}
 {"/rva":428560,"/size":192,"/vaddr":6442879504,"@id":"?QueryInterface@CPriv@CProxUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":112964,"/size":76,"/vaddr":6442563908,"@id":"?SetTypeInfoName@CTypeInfo2@@QEAAXPEAVInfoDef@@KPEAUNameEntry@@@Z"}
+{"/rva":112996,"/size":76,"/vaddr":6442563940,"@id":"?SetTypeInfoName@CTypeInfo2@@QEAAXPEAVInfoDef@@KPEAUNameEntry@@@Z"}
 {"/rva":484496,"/size":48,"/vaddr":6442935440,"@id":"?UM1023@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":489488,"/size":48,"/vaddr":6442940432,"@id":"?UM196@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":492608,"/size":48,"/vaddr":6442943552,"@id":"?UM255@@YAJPEAVCProxUniv@@ZZ"}
@@ -20,10 +20,10 @@
 {"/rva":542836,"/size":144,"/vaddr":6442993780,"@id":"?Win16ScodeFromWin32Scode@@YAJJ@Z"}
 {"/procedure_size":448,"/rva":41696,"/size":448,"/vaddr":6442492640,"@id":"CTypeInfo2::GetTypeAttr"}
 {"/rva":552160,"/size":48,"/vaddr":6443003104,"@id":"IAdviseSinkEx_RemoteOnViewStatusChange_Thunk"}
-{"/rva":139600,"/size":16,"/vaddr":6442590544,"@id":"ObjectStublessClient18"}
+{"/rva":139632,"/size":16,"/vaddr":6442590576,"@id":"ObjectStublessClient18"}
 {"/rva":366720,"/size":0,"/vaddr":6442817664,"@id":"VarI8FromI2"}
 {"/rva":60176,"/size":1148,"/vaddr":6442511120,"@id":"VarNumFromParseNum"}
 {"/rva":423296,"/size":244,"/vaddr":6442874240,"@id":"VarWeekdayName"}
 {"/rva":610968,"/size":0,"/vaddr":6443061912,"@id":"__imp__o__wtol"}
-{"/rva":138699,"/size":12,"/vaddr":6442589643,"@id":"__imp_load_RegisterActiveObjectExt"}
-{"/procedure_size":27,"/rva":142568,"/size":27,"/vaddr":6442593512,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$55"}
+{"/rva":138731,"/size":12,"/vaddr":6442589675,"@id":"__imp_load_RegisterActiveObjectExt"}
+{"/procedure_size":27,"/rva":142600,"/size":27,"/vaddr":6442593544,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$55"}

@@ -1,4 +1,4 @@
-{"/rva":479888,"/size":0,"/vaddr":6442930832,"@id":"?CountRefs@CStubDisp@@UEAAKXZ"}
+{"/rva":479808,"/size":0,"/vaddr":6442930752,"@id":"?CountRefs@CStubDisp@@UEAAKXZ"}
 {"/rva":460112,"/size":64,"/vaddr":6442911056,"@id":"?Disconnect@CPTLibProxImpl@@UEAAXXZ"}
 {"/rva":440100,"/size":428,"/vaddr":6442891044,"@id":"?FuncdescWrite@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
 {"/rva":384680,"/size":136,"/vaddr":6442835624,"@id":"?GetRpcTypeMarshal@@YAJPEAUITypeInfo@@PEAPEAUITypeMarshal@@@Z"}

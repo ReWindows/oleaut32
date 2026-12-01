@@ -1,6 +1,6 @@
 {"/rva":195516,"/size":76,"/vaddr":6442646460,"@id":"??I?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAPEAPEAUHKEY__@@XZ"}
-{"/rva":119976,"/size":0,"/vaddr":6442570920,"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z"}
-{"/rva":480032,"/size":80,"/vaddr":6442930976,"@id":"?Disconnect@CStubTypeLib@@UEAAXXZ"}
+{"/rva":120008,"/size":0,"/vaddr":6442570952,"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z"}
+{"/rva":479952,"/size":80,"/vaddr":6442930896,"@id":"?Disconnect@CStubTypeLib@@UEAAXXZ"}
 {"/rva":318848,"/size":80,"/vaddr":6442769792,"@id":"?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
 {"/rva":384496,"/size":80,"/vaddr":6442835440,"@id":"?GetName@CRecordInfo@@UEAAJPEAPEAG@Z"}
 {"/rva":35872,"/size":0,"/vaddr":6442486816,"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
@@ -10,9 +10,9 @@
 {"/rva":486560,"/size":48,"/vaddr":6442937504,"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":647680,"/size":0,"/vaddr":6443098624,"@id":"IID_IPicture2"}
 {"/rva":532464,"/size":96,"/vaddr":6442983408,"@id":"UnivInvoke"}
-{"/rva":101104,"/size":132,"/vaddr":6442552048,"@id":"VarUI4FromStr"}
+{"/rva":101136,"/size":132,"/vaddr":6442552080,"@id":"VarUI4FromStr"}
 {"/rva":580496,"/size":0,"/vaddr":6443031440,"@id":"_IPropertyPageSiteStubVtbl"}
 {"/rva":716832,"/size":0,"/vaddr":6443167776,"@id":"_ITypeInfo2ProxyVtbl"}
 {"/rva":609688,"/size":0,"/vaddr":6443060632,"@id":"__imp_CreateProxyFromTypeInfo"}
 {"/rva":610480,"/size":0,"/vaddr":6443061424,"@id":"__imp_RegQueryInfoKeyA"}
-{"/procedure_size":32,"/rva":142739,"/size":32,"/vaddr":6442593683,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$42"}
+{"/procedure_size":32,"/rva":142771,"/size":32,"/vaddr":6442593715,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$42"}

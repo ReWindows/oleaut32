@@ -1,8 +1,8 @@
 {"/rva":195592,"/size":24,"/vaddr":6442646536,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":379768,"/size":152,"/vaddr":6442830712,"@id":"??1CRecordInfo@@QEAA@XZ"}
-{"/rva":119724,"/size":0,"/vaddr":6442570668,"@id":"?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z"}
+{"/rva":119756,"/size":0,"/vaddr":6442570700,"@id":"?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z"}
 {"/rva":382928,"/size":688,"/vaddr":6442833872,"@id":"?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z"}
-{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?GetTypeKind@GENPROJ_TYPEBIND@@UEAA?AW4tagTYPEKIND@@XZ"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"?GetTypeKind@GENPROJ_TYPEBIND@@UEAA?AW4tagTYPEKIND@@XZ"}
 {"/rva":33812,"/size":60,"/vaddr":6442484756,"@id":"?IndexOfName@ElemInfoTable@@QEAAIKI@Z"}
 {"/rva":27408,"/size":64,"/vaddr":6442478352,"@id":"?ReleaseTLibAttr@CTypeLib2@@UEAAXPEAUtagTLIBATTR@@@Z"}
 {"/rva":518144,"/size":48,"/vaddr":6442969088,"@id":"?UM735@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,12 +11,12 @@
 {"/rva":530048,"/size":48,"/vaddr":6442980992,"@id":"?UM959@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530192,"/size":48,"/vaddr":6442981136,"@id":"?UM961@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":377064,"/size":204,"/vaddr":6442828008,"@id":"BaseYearOf2DigitYear"}
-{"/rva":141584,"/size":176,"/vaddr":6442592528,"@id":"DispCallFuncAmd64"}
+{"/rva":141616,"/size":176,"/vaddr":6442592560,"@id":"DispCallFuncAmd64"}
 {"/rva":362960,"/size":0,"/vaddr":6442813904,"@id":"VarBoolFromI1"}
 {"/rva":365712,"/size":48,"/vaddr":6442816656,"@id":"VarI1FromStr"}
 {"/rva":418800,"/size":32,"/vaddr":6442869744,"@id":"VarR8FromCy"}
-{"/rva":707132,"/size":0,"/vaddr":6443158076,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
+{"/rva":707116,"/size":0,"/vaddr":6443158060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":609976,"/size":0,"/vaddr":6443060920,"@id":"__imp_CreateFileW"}
 {"/rva":765968,"/size":0,"/vaddr":6443216912,"@id":"__imp_MonikerLoadTypeLib"}
 {"/rva":609656,"/size":0,"/vaddr":6443060600,"@id":"__imp_NdrStubCall2"}
-{"/rva":137924,"/size":6,"/vaddr":6442588868,"@id":"_initterm"}
+{"/rva":137956,"/size":6,"/vaddr":6442588900,"@id":"_initterm"}

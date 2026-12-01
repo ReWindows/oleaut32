@@ -1,7 +1,7 @@
 {"/rva":11404,"/size":0,"/vaddr":6442462348,"@id":"??$_Insert_hint@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@1@AEAU?$pair@QEAGH@1@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@@Z"}
 {"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"??_Eexception@std@@UEAAPEAXI@Z"}
 {"/rva":21192,"/size":0,"/vaddr":6442472136,"@id":"?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z"}
-{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?Flush@FileLockBytesMemory@@UEAAJXZ"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"?Flush@FileLockBytesMemory@@UEAAJXZ"}
 {"/rva":461040,"/size":304,"/vaddr":6442911984,"@id":"?InterfaceSupportsErrorInfo@CPSupErrSupImpl@@UEAAJAEBU_GUID@@@Z"}
 {"/rva":449872,"/size":0,"/vaddr":6442900816,"@id":"?QueryInterface@CPSupErrSupImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":429964,"/size":52,"/vaddr":6442880908,"@id":"?TryInvokeCall@@YAJPEAVCProxUniv@@PEAUIStream@@J@Z"}
@@ -11,7 +11,7 @@
 {"/rva":508448,"/size":48,"/vaddr":6442959392,"@id":"?UM553@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":518384,"/size":48,"/vaddr":6442969328,"@id":"?UM73@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":261904,"/size":16,"/vaddr":6442712848,"@id":"?Write@GEN_DTINFO@@UEAAJXZ"}
-{"/rva":99712,"/size":176,"/vaddr":6442550656,"@id":"VARIANT_UserFree"}
+{"/rva":99744,"/size":176,"/vaddr":6442550688,"@id":"VARIANT_UserFree"}
 {"/rva":421280,"/size":240,"/vaddr":6442872224,"@id":"VarFormat"}
 {"/rva":366608,"/size":16,"/vaddr":6442817552,"@id":"VarI8FromDate"}
 {"/rva":351296,"/size":384,"/vaddr":6442802240,"@id":"VarMod"}

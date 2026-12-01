@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":536056,"/size":238,"@id":"SafeArrayReadDataAndRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362896,"/size":32,"@id":"VarBoolFromR4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369440,"/size":16,"@id":"VarUI8FromDate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138855,"/size":12,"@id":"__imp_load_HPALETTE_UserFreeExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138927,"/size":12,"@id":"__imp_load_OleTranslateColorExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137972,"/size":6,"@id":"_crt_atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138887,"/size":12,"@id":"__imp_load_HPALETTE_UserFreeExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138959,"/size":12,"@id":"__imp_load_OleTranslateColorExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138004,"/size":6,"@id":"_crt_atexit"}

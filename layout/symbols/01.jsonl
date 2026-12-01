@@ -1,11 +1,11 @@
 {"/rva":627712,"/size":0,"/vaddr":6443078656,"@id":"??_C@_1BA@LIACFDLB@?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":271148,"/size":1456,"/vaddr":6442722092,"@id":"?AddFuncDesc@TYPE_DATA@@QEAAJIPEAUtagFUNCDESC@@PEAI@Z"}
-{"/rva":104112,"/size":0,"/vaddr":6442555056,"@id":"?AddRef@CPTCompUnkImpl@@UEAAKXZ"}
+{"/rva":104144,"/size":0,"/vaddr":6442555088,"@id":"?AddRef@CPTCompUnkImpl@@UEAAKXZ"}
 {"/rva":236656,"/size":192,"/vaddr":6442687600,"@id":"?BindDefnProjLevelStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
 {"/rva":202804,"/size":456,"/vaddr":6442653748,"@id":"?GetStorage@GenericTypeLibOLE@@QEAAJKPEAPEAUIStorage@@@Z"}
-{"/rva":477512,"/size":248,"/vaddr":6442928456,"@id":"?GetTypeInfoOfGuid@CStubTypeLib@@QEAAJXZ"}
+{"/rva":477432,"/size":248,"/vaddr":6442928376,"@id":"?GetTypeInfoOfGuid@CStubTypeLib@@QEAAJXZ"}
 {"/rva":310772,"/size":1768,"/vaddr":6442761716,"@id":"?Map64To32@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
-{"/rva":103504,"/size":0,"/vaddr":6442554448,"@id":"?SetSchema@GEN_DTINFO@@UEAAJPEAG@Z"}
+{"/rva":103536,"/size":0,"/vaddr":6442554480,"@id":"?SetSchema@GEN_DTINFO@@UEAAJPEAG@Z"}
 {"/rva":498752,"/size":48,"/vaddr":6442949696,"@id":"?UM371@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501488,"/size":48,"/vaddr":6442952432,"@id":"?UM422@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":506912,"/size":48,"/vaddr":6442957856,"@id":"?UM524@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,7 +13,7 @@
 {"/rva":523856,"/size":48,"/vaddr":6442974800,"@id":"?UM842@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":529424,"/size":48,"/vaddr":6442980368,"@id":"?UM947@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":722360,"/size":0,"/vaddr":6443173304,"@id":"?g_bProcessShutdown@@3HA"}
-{"/rva":139376,"/size":16,"/vaddr":6442590320,"@id":"CStdStubBuffer_QueryInterface"}
+{"/rva":139408,"/size":16,"/vaddr":6442590352,"@id":"CStdStubBuffer_QueryInterface"}
 {"/procedure_size":864,"/rva":26540,"/size":864,"/vaddr":6442477484,"@id":"CTypeLib2::GetTypeInfoOfInfoRef"}
 {"/rva":646912,"/size":0,"/vaddr":6443097856,"@id":"IID_IPersistPropertyBag"}
 {"/rva":532336,"/size":64,"/vaddr":6442983280,"@id":"UnivGetIDsOfNames"}

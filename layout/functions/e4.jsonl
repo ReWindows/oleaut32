@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461360,"/size":176,"@id":"?QueryInterface@CPSupErrUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391120,"/size":48,"@id":"?RecordInit@CRecordInfo@@UEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260464,"/size":64,"@id":"?SetHelpContext@GEN_DTINFO@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450768,"/size":592,"@id":"?TypedescRead@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450800,"/size":592,"@id":"?TypedescRead@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486368,"/size":48,"@id":"?UM137@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406464,"/size":464,"@id":"DayOfNNN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133728,"/size":275,"@id":"dllmain_crt_process_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133760,"/size":275,"@id":"dllmain_crt_process_attach"}

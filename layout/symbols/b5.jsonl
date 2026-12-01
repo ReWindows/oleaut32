@@ -2,7 +2,7 @@
 {"/rva":327520,"/size":240,"/vaddr":6442778464,"@id":"?BindType@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
 {"/rva":287516,"/size":240,"/vaddr":6442738460,"@id":"?BuildBindNameTable@DYN_TYPEMEMBERS@@QEAAJXZ"}
 {"/rva":194864,"/size":492,"/vaddr":6442645808,"@id":"?FieldClear@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK@Z"}
-{"/rva":460352,"/size":16,"/vaddr":6442911296,"@id":"?Release@CPTCompProxImpl@@UEAAKXZ"}
+{"/rva":460384,"/size":16,"/vaddr":6442911328,"@id":"?Release@CPTCompProxImpl@@UEAAKXZ"}
 {"/rva":507248,"/size":48,"/vaddr":6442958192,"@id":"?UM530@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":507344,"/size":48,"/vaddr":6442958288,"@id":"?UM532@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":511232,"/size":48,"/vaddr":6442962176,"@id":"?UM605@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,11 +10,11 @@
 {"/rva":244828,"/size":204,"/vaddr":6442695772,"@id":"?Write@DOCSTR_MGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":261920,"/size":224,"/vaddr":6442712864,"@id":"?WriteFixed@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
 {"/rva":627272,"/size":0,"/vaddr":6443078216,"@id":"CLSID_OldFont"}
-{"/rva":139856,"/size":16,"/vaddr":6442590800,"@id":"ObjectStublessClient9"}
+{"/rva":139888,"/size":16,"/vaddr":6442590832,"@id":"ObjectStublessClient9"}
 {"/procedure_size":51,"/rva":11048,"/size":51,"/vaddr":6442461992,"@id":"RefCountMap<unsigned short * __ptr64>::Get"}
 {"/rva":365184,"/size":64,"/vaddr":6442816128,"@id":"VarDateFromUI2"}
 {"/rva":8800,"/size":400,"/vaddr":6442459744,"@id":"VarDecFromR8"}
 {"/rva":367696,"/size":32,"/vaddr":6442818640,"@id":"VarR4FromUI2"}
 {"/rva":368992,"/size":32,"/vaddr":6442819936,"@id":"VarUI2FromUI4"}
-{"/rva":706952,"/size":0,"/vaddr":6443157896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
-{"/procedure_size":383,"/rva":81980,"/size":383,"/vaddr":6442532924,"@id":"wil::GetFailureLogString"}
+{"/rva":706936,"/size":0,"/vaddr":6443157880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/procedure_size":383,"/rva":82012,"/size":383,"/vaddr":6442532956,"@id":"wil::GetFailureLogString"}

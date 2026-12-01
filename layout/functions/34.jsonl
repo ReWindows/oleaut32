@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430564,"/size":368,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374240,"/size":16,"@id":"CreateStdDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559552,"/size":144,"@id":"ITypeLib_GetLibAttr_Stub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140096,"/size":16,"@id":"IUnknown_Release_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140128,"/size":16,"@id":"IUnknown_Release_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365648,"/size":64,"@id":"VarI1FromR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367456,"/size":64,"@id":"VarR4FromR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369088,"/size":80,"@id":"VarUI4FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135880,"/size":24,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135912,"/size":24,"@id":"__scrt_dllmain_crt_thread_detach"}

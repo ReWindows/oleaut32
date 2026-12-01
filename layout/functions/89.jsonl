@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373456,"/size":20,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":189,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468388,"/size":480,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468308,"/size":480,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547600,"/size":277,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243312,"/size":612,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520880,"/size":48,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}

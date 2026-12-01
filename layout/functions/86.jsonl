@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295920,"/size":160,"@id":"?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245032,"/size":120,"@id":"?FlushBuffer@DOCFILE_STREAM@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477968,"/size":400,"@id":"?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477888,"/size":400,"@id":"?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11216,"/size":36,"@id":"?Lock@CCritSecLock@ATL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544064,"/size":112,"@id":"?ResetBuffer@CStreamOnBuffer@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544176,"/size":144,"@id":"?ResizeBuffer@CStreamOnBuffer@@UEAAJK@Z"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527648,"/size":48,"@id":"?UM913@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528320,"/size":48,"@id":"?UM926@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531824,"/size":48,"@id":"?UM992@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101904,"/size":112,"@id":"VarBstrFromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101936,"/size":112,"@id":"VarBstrFromUI8"}

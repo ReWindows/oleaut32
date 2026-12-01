@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266076,"/size":184,"@id":"?AddNameToTable@GENPROJ_BINDNAME_TABLE@@QEAAJIIHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26296,"/size":56,"@id":"?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301084,"/size":1716,"@id":"?GetInvokeArgs@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagVARIANT@@PEAXPEAPEAUINVOKEARGS@@PEAIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194356,"/size":144,"@id":"?HnameOfStrWIfExists@CTypeLib2@@QEAAJPEAGKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194352,"/size":144,"@id":"?HnameOfStrWIfExists@CTypeLib2@@QEAAJPEAGKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284524,"/size":136,"@id":"?Init@IMPMGR@@QEAAJPEAVSHEAP_MGR@@PEAVBLK_DESC@@1PEAVDYN_TYPEROOT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390304,"/size":80,"@id":"?QueryInterface@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323408,"/size":112,"@id":"?SetHelpContext@CTypeInfo2@@UEAAJK@Z"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516032,"/size":48,"@id":"?UM696@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20576,"/size":48,"@id":"?UninitLoadInfo@@YAXPEAULoadInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399728,"/size":80,"@id":"HPALETTE_UserSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139536,"/size":16,"@id":"NdrProxyForwardingFunction8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135840,"/size":40,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139568,"/size":16,"@id":"NdrProxyForwardingFunction8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135872,"/size":40,"@id":"__scrt_dllmain_crt_thread_attach"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283464,"/size":396,"@id":"?CheckRemainingDep@IMPMGR@@QEAAJPEAW4DEPEND_KIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81980,"/size":383,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82012,"/size":383,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446928,"/size":272,"@id":"?GetTypeComp@CPTITypeInfoImpl@@UEAAJPEAPEAUITypeComp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289808,"/size":248,"@id":"?Init@DYN_TYPEMEMBERS@@QEAAJPEAVSHEAP_MGR@@PEAVDYN_TYPEROOT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96044,"/size":83,"@id":"?IsUIAccessToken@@YAJPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96076,"/size":83,"@id":"?IsUIAccessToken@@YAJPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16768,"/size":80,"@id":"?QueryInterface@CPSFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46784,"/size":236,"@id":"?Release@CTypeInfo2@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325744,"/size":192,"@id":"?SetVarHelpStringContext@CTypeInfo2@@UEAAJIK@Z"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":504560,"/size":48,"@id":"?UM480@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508400,"/size":48,"@id":"?UM552@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558128,"/size":68,"@id":"ITypeInfo_GetFuncDesc_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139920,"/size":16,"@id":"NdrProxyForwardingFunction9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139952,"/size":16,"@id":"NdrProxyForwardingFunction9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403872,"/size":32,"@id":"VarDecFromUI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369600,"/size":32,"@id":"VarUI8FromI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138843,"/size":12,"@id":"__imp_load_HWND_UserSizeExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138012,"/size":6,"@id":"_o__seh_filter_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138875,"/size":12,"@id":"__imp_load_HWND_UserSizeExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138044,"/size":6,"@id":"_o__seh_filter_dll"}

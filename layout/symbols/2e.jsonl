@@ -8,10 +8,10 @@
 {"/rva":524528,"/size":48,"/vaddr":6442975472,"@id":"?UM855@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":203,"/rva":33608,"/size":203,"/vaddr":6442484552,"@id":"ElemInfoTable::ComputeSysSpecificOvfts"}
 {"/rva":552368,"/size":0,"/vaddr":6443003312,"@id":"IEnumConnectionPoints_RemoteNext_Thunk"}
-{"/procedure_size":2986,"/rva":130552,"/size":2986,"/vaddr":6442581496,"@id":"ParseFormatString"}
+{"/procedure_size":2986,"/rva":130584,"/size":2986,"/vaddr":6442581528,"@id":"ParseFormatString"}
 {"/rva":365376,"/size":48,"/vaddr":6442816320,"@id":"VarI1FromCy"}
 {"/rva":725460,"/size":0,"/vaddr":6443176404,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmxlivUxlnUlovzfgDCUgbkvoryCUlyquivUznwGEUgoryCkxsOlyq@typelib2"}
 {"/rva":766080,"/size":0,"/vaddr":6443217024,"@id":"__imp_OleCreatePropertyFrameIndirectExt"}
 {"/rva":611112,"/size":0,"/vaddr":6443062056,"@id":"__imp_wcschr"}
 {"/rva":718688,"/size":0,"/vaddr":6443169632,"@id":"__scrt_ucrt_dll_is_in_use"}
-{"/rva":141518,"/size":6,"/vaddr":6442592462,"@id":"memcmp"}
+{"/rva":141550,"/size":6,"/vaddr":6442592494,"@id":"memcmp"}

@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400832,"/size":128,"@id":"OleLoadPicturePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418208,"/size":32,"@id":"VarCyFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368240,"/size":80,"@id":"VarUI1FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139271,"/size":12,"@id":"__imp_load_SxsOleAut32MapIIDToProxyStubCLSID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138651,"/size":12,"@id":"__imp_load_WriteStorageProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139303,"/size":12,"@id":"__imp_load_SxsOleAut32MapIIDToProxyStubCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138683,"/size":12,"@id":"__imp_load_WriteStorageProperties"}

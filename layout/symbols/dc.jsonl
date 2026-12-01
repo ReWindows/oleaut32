@@ -1,5 +1,5 @@
 {"/rva":656264,"/size":0,"/vaddr":6443107208,"@id":"??_C@_1DE@PJILEKKC@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAO?$AAL?$AAE?$AAA?$AAU?$AAT?$AA?$AA@"}
-{"/rva":103904,"/size":0,"/vaddr":6442554848,"@id":"?AddRef@CPSupErrProxImpl@@UEAAKXZ"}
+{"/rva":103936,"/size":0,"/vaddr":6442554880,"@id":"?AddRef@CPSupErrProxImpl@@UEAAKXZ"}
 {"/rva":252732,"/size":452,"/vaddr":6442703676,"@id":"?GetImpMgr@DYN_TYPEROOT@@QEAAJPEAPEAVIMPMGR@@@Z"}
 {"/rva":384904,"/size":208,"/vaddr":6442835848,"@id":"?GrowByChunk@?$LinearCookieSegManager@$0BN@@@AEAAHXZ"}
 {"/rva":208320,"/size":24,"/vaddr":6442659264,"@id":"?ReleaseTLibAttr@GenericTypeLibOLE@@UEAAXPEAUtagTLIBATTR@@@Z"}
@@ -11,4 +11,4 @@
 {"/procedure_size":1970,"/rva":35872,"/size":1970,"/vaddr":6442486816,"@id":"CTypeInfo2::Invoke"}
 {"/procedure_size":507,"/rva":534672,"/size":507,"/vaddr":6442985616,"@id":"SafeArrayRead"}
 {"/rva":611232,"/size":0,"/vaddr":6443062176,"@id":"__imp__o___std_exception_copy"}
-{"/rva":141506,"/size":6,"/vaddr":6442592450,"@id":"wcscmp"}
+{"/rva":141538,"/size":6,"/vaddr":6442592482,"@id":"wcscmp"}

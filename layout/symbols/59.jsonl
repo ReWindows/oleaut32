@@ -1,9 +1,9 @@
 {"/rva":232188,"/size":176,"/vaddr":6442683132,"@id":"?AddEntry@NAMMGR@@AEAAXI@Z"}
-{"/rva":470468,"/size":340,"/vaddr":6442921412,"@id":"?GetImplTypeCustData@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":470388,"/size":340,"/vaddr":6442921332,"@id":"?GetImplTypeCustData@CStubTypeInfo@@QEAAJXZ"}
 {"/rva":256568,"/size":272,"/vaddr":6442707512,"@id":"?Init@DYN_TYPEROOT@@QEAAJPEAVGEN_DTINFO@@IIHW4ACCESS@@W4tagTYPEKIND@@W4tagSYSKIND@@@Z"}
 {"/rva":550828,"/size":104,"/vaddr":6443001772,"@id":"?Init@GEN_CONNECTIONPOINT@@QEAAJPEAVGEN_CPCONTAINER@@AEBU_GUID@@@Z"}
-{"/rva":95832,"/size":0,"/vaddr":6442546776,"@id":"?IsUserHiveOK@@YAJPEAXPEAH@Z"}
-{"/rva":108792,"/size":0,"/vaddr":6442559736,"@id":"?SafeGetLocaleInfoPooled@@YAJPEAUtagDATEINFO@@KPEAPEAGPEAH@Z"}
+{"/rva":95864,"/size":0,"/vaddr":6442546808,"@id":"?IsUserHiveOK@@YAJPEAXPEAH@Z"}
+{"/rva":108824,"/size":0,"/vaddr":6442559768,"@id":"?SafeGetLocaleInfoPooled@@YAJPEAUtagDATEINFO@@KPEAPEAGPEAH@Z"}
 {"/rva":490448,"/size":48,"/vaddr":6442941392,"@id":"?UM214@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501728,"/size":48,"/vaddr":6442952672,"@id":"?UM427@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":506384,"/size":48,"/vaddr":6442957328,"@id":"?UM514@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,8 +14,8 @@
 {"/rva":366704,"/size":16,"/vaddr":6442817648,"@id":"VarI8FromI1"}
 {"/rva":570320,"/size":0,"/vaddr":6443021264,"@id":"_IEnumVARIANTStubVtbl"}
 {"/rva":582288,"/size":0,"/vaddr":6443033232,"@id":"_IOleUndoManagerStubVtbl"}
-{"/rva":693736,"/size":0,"/vaddr":6443144680,"@id":"_TI2?AVbad_alloc@std@@"}
+{"/rva":693720,"/size":0,"/vaddr":6443144664,"@id":"_TI2?AVbad_alloc@std@@"}
 {"/rva":609704,"/size":0,"/vaddr":6443060648,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":610528,"/size":0,"/vaddr":6443061472,"@id":"__imp_RegEnumValueW"}
-{"/rva":136144,"/size":224,"/vaddr":6442587088,"@id":"__scrt_initialize_onexit_tables"}
-{"/rva":138006,"/size":6,"/vaddr":6442588950,"@id":"_register_onexit_function"}
+{"/rva":136176,"/size":224,"/vaddr":6442587120,"@id":"__scrt_initialize_onexit_tables"}
+{"/rva":138038,"/size":6,"/vaddr":6442588982,"@id":"_register_onexit_function"}
