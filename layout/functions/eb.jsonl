@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":281488,"/size":24,"@id":"?AddRef@DYN_TYPEMEMBERS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495800,"/size":268,"@id":"?CreateInstance@CStubTypeInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475584,"/size":336,"@id":"?GetTypeFlags@CPTITypeInfoImpl@@UEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264520,"/size":52,"@id":"?IndexFirstOfHlnam@DYN_BINDNAME_TABLE@@QEBAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281472,"/size":24,"@id":"?AddRef@DYN_TYPEMEMBERS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495784,"/size":268,"@id":"?CreateInstance@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475568,"/size":336,"@id":"?GetTypeFlags@CPTITypeInfoImpl@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264504,"/size":52,"@id":"?IndexFirstOfHlnam@DYN_BINDNAME_TABLE@@QEBAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28776,"/size":31,"@id":"?IsDBCS@@YAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126800,"/size":16,"@id":"?QueryInterface@CRecordInfo@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389056,"/size":48,"@id":"?Release@COleAutomationPSFactory@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197184,"/size":240,"@id":"?SetHelpFileName@GenericTypeLibOLE@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237172,"/size":224,"@id":"?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4_HCODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228148,"/size":220,"@id":"?Trim@BLK_MGR@@AEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538144,"/size":64,"@id":"?UM431@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550432,"/size":64,"@id":"?UM604@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556192,"/size":64,"@id":"?UM686@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222444,"/size":108,"@id":"?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608896,"/size":64,"@id":"ITypeLib_ReleaseTLibAttr_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122640,"/size":12,"@id":"SetErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377696,"/size":64,"@id":"VarDateFromI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125004,"/size":20,"@id":"__imp_load_CoCreateInstanceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593804,"/size":12,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<tagSAFEARRAY * const &>,std::tuple<> >'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126832,"/size":16,"@id":"?QueryInterface@CRecordInfo@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389040,"/size":48,"@id":"?Release@COleAutomationPSFactory@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197168,"/size":240,"@id":"?SetHelpFileName@GenericTypeLibOLE@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237156,"/size":224,"@id":"?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4_HCODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228132,"/size":220,"@id":"?Trim@BLK_MGR@@AEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538128,"/size":64,"@id":"?UM431@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550416,"/size":64,"@id":"?UM604@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556176,"/size":64,"@id":"?UM686@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222428,"/size":108,"@id":"?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608880,"/size":64,"@id":"ITypeLib_ReleaseTLibAttr_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122672,"/size":12,"@id":"SetErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377680,"/size":64,"@id":"VarDateFromI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125036,"/size":20,"@id":"__imp_load_CoCreateInstanceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593788,"/size":12,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<tagSAFEARRAY * const &>,std::tuple<> >'::`1'::dtor$4"}

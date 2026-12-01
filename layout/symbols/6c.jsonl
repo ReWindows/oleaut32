@@ -1,9 +1,9 @@
-{"/rva":119284,"/size":0,"/vaddr":6442570228,"@id":"??3@YAXPEAX_K@Z"}
-{"/rva":465760,"/size":0,"/vaddr":6442916704,"@id":"?Disconnect@CPEVProxImpl@@UEAAXXZ"}
-{"/rva":186164,"/size":924,"/vaddr":6442637108,"@id":"?FindMembers@GenericTypeLibOLE@@QEAAJPEADKPEAPEAUITypeInfo@@PEAJPEAG@Z"}
-{"/rva":526176,"/size":64,"/vaddr":6442977120,"@id":"?UM262@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":537376,"/size":64,"/vaddr":6442988320,"@id":"?UM420@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":414256,"/size":96,"/vaddr":6442865200,"@id":"HPALETTE_UserUnmarshal"}
+{"/rva":119316,"/size":0,"/vaddr":6442570260,"@id":"??3@YAXPEAX_K@Z"}
+{"/rva":465744,"/size":0,"/vaddr":6442916688,"@id":"?Disconnect@CPEVProxImpl@@UEAAXXZ"}
+{"/rva":186148,"/size":924,"/vaddr":6442637092,"@id":"?FindMembers@GenericTypeLibOLE@@QEAAJPEADKPEAPEAUITypeInfo@@PEAJPEAG@Z"}
+{"/rva":526160,"/size":64,"/vaddr":6442977104,"@id":"?UM262@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":537360,"/size":64,"/vaddr":6442988304,"@id":"?UM420@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":414240,"/size":96,"/vaddr":6442865184,"@id":"HPALETTE_UserUnmarshal"}
 {"/rva":701568,"/size":0,"/vaddr":6443152512,"@id":"IID_IFont"}
 {"/rva":701392,"/size":0,"/vaddr":6443152336,"@id":"IID_IQuickActivate"}
 {"/rva":664096,"/size":0,"/vaddr":6443115040,"@id":"__imp__register_onexit_function"}
