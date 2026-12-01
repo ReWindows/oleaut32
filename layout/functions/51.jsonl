@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237616,"/size":500,"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29916,"/size":148,"@id":"?Realloc@HEAP@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355636,"/size":164,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577088,"/size":64,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608384,"/size":64,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577104,"/size":64,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608400,"/size":64,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358424,"/size":1248,"@id":"?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244112,"/size":36,"@id":"SafeArraySetIID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473120,"/size":48,"@id":"VarCyAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473136,"/size":48,"@id":"VarCyAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325493,"/size":18,"@id":"__imp_load_STGMEDIUM_UserSizeExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323726,"/size":12,"@id":"_cexit"}

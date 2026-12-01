@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":457456,"/size":296,"@id":"?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457472,"/size":296,"@id":"?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":620,"@id":"?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97532,"/size":248,"@id":"?Destroy@CTypeInfo2@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398280,"/size":408,"@id":"?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z"}
@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295060,"/size":76,"@id":"?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406720,"/size":16,"@id":"?Release@STL_TYPEINFO@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412240,"/size":92,"@id":"?SetModified@STL_TYPEINFO@@QEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573376,"/size":64,"@id":"?UM183@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583168,"/size":64,"@id":"?UM322@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592384,"/size":64,"@id":"?UM452@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596160,"/size":64,"@id":"?UM505@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606400,"/size":64,"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618496,"/size":64,"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469776,"/size":528,"@id":"VarRound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573392,"/size":64,"@id":"?UM183@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583184,"/size":64,"@id":"?UM322@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592400,"/size":64,"@id":"?UM452@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596176,"/size":64,"@id":"?UM505@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606416,"/size":64,"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618512,"/size":64,"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469792,"/size":528,"@id":"VarRound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318836,"/size":16,"@id":"__local_stdio_printf_options"}

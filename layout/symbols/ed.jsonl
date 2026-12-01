@@ -1,16 +1,16 @@
 {"/rva":99604,"/size":40,"/vaddr":6442550548,"@id":"??0CCritSecLock@ATL@@QEAA@AEAU_RTL_CRITICAL_SECTION@@_N@Z"}
 {"/rva":728752,"/size":0,"/vaddr":6443179696,"@id":"??_C@_1BC@IFJOCMDA@?$AA?2?$AAF?$AAo?$AAr?$AAw?$AAa?$AAr?$AAd@"}
-{"/rva":507680,"/size":112,"/vaddr":6442958624,"@id":"?Connect@CPriv@CProxUniv@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/rva":571520,"/size":64,"/vaddr":6443022464,"@id":"?UM157@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":572032,"/size":64,"/vaddr":6443022976,"@id":"?UM164@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":579904,"/size":64,"/vaddr":6443030848,"@id":"?UM276@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":590528,"/size":64,"/vaddr":6443041472,"@id":"?UM426@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":592768,"/size":64,"/vaddr":6443043712,"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":646624,"/size":48,"/vaddr":6443097568,"@id":"IAdviseSinkEx_RemoteOnSave_Thunk"}
+{"/rva":507696,"/size":112,"/vaddr":6442958640,"@id":"?Connect@CPriv@CProxUniv@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/rva":571536,"/size":64,"/vaddr":6443022480,"@id":"?UM157@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":572048,"/size":64,"/vaddr":6443022992,"@id":"?UM164@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":579920,"/size":64,"/vaddr":6443030864,"@id":"?UM276@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":590544,"/size":64,"/vaddr":6443041488,"@id":"?UM426@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":592784,"/size":64,"/vaddr":6443043728,"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":646640,"/size":48,"/vaddr":6443097584,"@id":"IAdviseSinkEx_RemoteOnSave_Thunk"}
 {"/procedure_size":23,"/rva":355532,"/size":23,"/vaddr":6442806476,"@id":"StringValidateDestA"}
 {"/rva":218912,"/size":240,"/vaddr":6442669856,"@id":"VarR8FromDec"}
 {"/rva":318272,"/size":28,"/vaddr":6442769216,"@id":"VarR8FromI2"}
-{"/rva":791832,"/size":0,"/vaddr":6443242776,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":791808,"/size":0,"/vaddr":6443242752,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":678240,"/size":0,"/vaddr":6443129184,"@id":"_IPropertyPageSiteProxyVtbl"}
 {"/rva":674640,"/size":0,"/vaddr":6443125584,"@id":"_dcomoff_InterfaceNamesList"}
-{"/procedure_size":12,"/rva":653798,"/size":12,"/vaddr":6443104742,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":653062,"/size":12,"/vaddr":6443104006,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$2"}
