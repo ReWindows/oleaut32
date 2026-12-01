@@ -1,0 +1,14 @@
+{"@id":"?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z","symbol_ids":["?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z","HEAP::FixInfoDef"]}
+{"@id":"?InterfaceSupportsErrorInfo@CPSupErrSupImpl@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?InterfaceSupportsErrorInfo@CPSupErrSupImpl@@UEAAJAEBU_GUID@@@Z"]}
+{"@id":"?TryInvokeCall@@YAJPEAVCProxUniv@@PEAUIStream@@J@Z","symbol_ids":["?TryInvokeCall@@YAJPEAVCProxUniv@@PEAUIStream@@J@Z"]}
+{"@id":"?UM128@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM128@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM178@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM178@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM418@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM418@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM553@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM553@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM73@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM73@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?Write@GEN_DTINFO@@UEAAJXZ","symbol_ids":["?Write@GEN_DTINFO@@UEAAJXZ"]}
+{"@id":"VARIANT_UserFree","symbol_ids":["VARIANT_UserFree"]}
+{"@id":"VarFormat","symbol_ids":["VarFormat"]}
+{"@id":"VarI8FromDate","symbol_ids":["VarI8FromDate"]}
+{"@id":"VarMod","symbol_ids":["VarMod"]}
+{"@id":"VarUI1FromI8","symbol_ids":["VarUI1FromI8","VarUI1FromUI8"]}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":439936,"/size":112,"@id":"?GetParamCustData@CPTITypeInfoImpl@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25508,"/size":220,"@id":"?IsAutomationCLSID@@YAHAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196864,"/size":144,"@id":"?Read@GenericTypeLibOLE@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474192,"/size":76,"@id":"?Release@CStubTypeComp@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481200,"/size":48,"@id":"?UM151@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491040,"/size":48,"@id":"?UM338@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496656,"/size":48,"@id":"?UM443@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497808,"/size":48,"@id":"?UM465@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284300,"/size":940,"@id":"?UpdateNameCacheOfBaseClass@DYN_TYPEMEMBERS@@IEAAJPEAUITypeInfo@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412688,"/size":86,"@id":"DaysInYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330000,"/size":496,"@id":"VarFix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":304,"@id":"_dcomoff_IID_Lookup"}

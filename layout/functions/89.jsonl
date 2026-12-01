@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":366768,"/size":24,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24688,"/size":189,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462444,"/size":468,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231832,"/size":620,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514944,"/size":48,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306500,"/size":76,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81056,"/size":236,"@id":"SysReAllocStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362912,"/size":64,"@id":"VarUI8FromR8"}

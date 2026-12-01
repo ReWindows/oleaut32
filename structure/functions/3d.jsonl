@@ -1,0 +1,12 @@
+{"@id":"?GetAllVarCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllVarCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"]}
+{"@id":"?SetItemCustomData@CTypeLib2@@QEAAJAEBU_GUID@@PEAUtagVARIANT@@PEAK@Z","symbol_ids":["?SetItemCustomData@CTypeLib2@@QEAAJAEBU_GUID@@PEAUtagVARIANT@@PEAK@Z"]}
+{"@id":"?SetReadWriteFlags@HEAP@@QEAAXPEAVCTypeLib2@@@Z","symbol_ids":["?SetReadWriteFlags@HEAP@@QEAAXPEAVCTypeLib2@@@Z","HEAP::SetReadWriteFlags"]}
+{"@id":"?UM168@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM168@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM248@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM248@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM348@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM348@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM775@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM775@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM785@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM785@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z","symbol_ids":["?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z"]}
+{"@id":"GDMY2nDays","symbol_ids":["GDMY2nDays"]}
+{"@id":"IEnumOleUndoUnits_Next_Proxy","symbol_ids":["IEnumOleUndoUnits_Next_Proxy"]}
+{"@id":"ITypeInfo_CreateInstance_Proxy","symbol_ids":["ITypeInfo_CreateInstance_Proxy"]}

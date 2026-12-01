@@ -1,0 +1,15 @@
+{"/rva":639488,"/size":0,"/vaddr":6443090432,"@id":"??_C@_0BK@MDCOIHMI@IOleInPlaceSiteWindowless?$AA@"}
+{"/rva":366768,"/size":24,"/vaddr":6442817712,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
+{"/rva":24688,"/size":0,"/vaddr":6442475632,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/rva":462444,"/size":468,"/vaddr":6442913388,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":231832,"/size":620,"/vaddr":6442682776,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
+{"/rva":514944,"/size":48,"/vaddr":6442965888,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":306500,"/size":76,"/vaddr":6442757444,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/rva":125480,"/size":0,"/vaddr":6442576424,"@id":"IsSTGMEDIUM_UserFreeExtPresent"}
+{"/rva":81056,"/size":236,"/vaddr":6442532000,"@id":"SysReAllocStringLen"}
+{"/rva":362912,"/size":64,"/vaddr":6442813856,"@id":"VarUI8FromR8"}
+{"/rva":565856,"/size":0,"/vaddr":6443016800,"@id":"_ITypeLib2StubVtbl"}
+{"/rva":694608,"/size":0,"/vaddr":6443145552,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":605680,"/size":0,"/vaddr":6443056624,"@id":"__imp_SetLastError"}
+{"/rva":606536,"/size":0,"/vaddr":6443057480,"@id":"__imp__o__purecall"}
+{"/rva":628320,"/size":0,"/vaddr":6443079264,"@id":"__sz_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}

@@ -1,0 +1,14 @@
+{"/rva":33072,"/size":128,"/vaddr":6442484016,"@id":"?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z"}
+{"/rva":413012,"/size":412,"/vaddr":6442863956,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
+{"/rva":377424,"/size":272,"/vaddr":6442828368,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
+{"/rva":184284,"/size":164,"/vaddr":6442635228,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
+{"/rva":35152,"/size":0,"/vaddr":6442486096,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
+{"/rva":27892,"/size":0,"/vaddr":6442478836,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/rva":482112,"/size":48,"/vaddr":6442933056,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":498720,"/size":48,"/vaddr":6442949664,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":523824,"/size":48,"/vaddr":6442974768,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":549408,"/size":80,"/vaddr":6443000352,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
+{"/rva":360240,"/size":352,"/vaddr":6442811184,"@id":"VarI8FromStr"}
+{"/rva":606664,"/size":0,"/vaddr":6443057608,"@id":"__imp__o_iswspace"}
+{"/rva":123048,"/size":36,"/vaddr":6442573992,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/rva":602608,"/size":0,"/vaddr":6443053552,"@id":"g_rgfdescElemdesc"}

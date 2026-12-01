@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":248944,"/size":112,"@id":"?SetFuncHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478656,"/size":48,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501072,"/size":48,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518400,"/size":48,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521808,"/size":48,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250432,"/size":192,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99296,"/size":40,"@id":"IsolateFilename"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127984,"/size":16,"@id":"NdrStubCall2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127296,"/size":16,"@id":"ObjectStublessClient12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424768,"/size":1400,"@id":"ProxyMethod"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212080,"/size":256,"@id":"QueryPathOfRegTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8096,"/size":172,"@id":"VarBstrFromR4"}

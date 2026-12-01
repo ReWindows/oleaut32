@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":287560,"/size":452,"@id":"?AllocVardefnPredeclared@TYPE_DATA@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300076,"/size":552,"@id":"?GetSysSpecificSizeAlignOfTypedescr@CTypeInfo2@@QEAAJTHTYPE@@PEAK1W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83372,"/size":46,"@id":"?ISOADIGIT@@YAHKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41524,"/size":56,"@id":"?ReadNames@CTypeLib2@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423168,"/size":324,"@id":"?ReleaseMarshalBuffer@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479184,"/size":48,"@id":"?UM113@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483504,"/size":48,"@id":"?UM195@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494736,"/size":48,"@id":"?UM407@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499680,"/size":48,"@id":"?UM4@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504768,"/size":48,"@id":"?UM596@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534952,"/size":1292,"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335376,"/size":208,"@id":"VarCat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128352,"/size":88,"@id":"__chkstk"}

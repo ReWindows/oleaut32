@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":311056,"/size":144,"@id":"?DeleteVarDesc@CTypeInfo2@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434164,"/size":56,"@id":"?DoReleaseTypeAttr@@YAXPEAUtagTYPEATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254800,"/size":96,"@id":"?GetContainingTypeLib@STL_TYPEINFO@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474144,"/size":48,"@id":"?IsIIDSupported@CStubTypeComp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20540,"/size":135,"@id":"?ReleaseProcessData@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454588,"/size":328,"@id":"?SysKind@CPTCompTypeCompImpl@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478608,"/size":48,"@id":"?UM102@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480288,"/size":48,"@id":"?UM134@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519552,"/size":48,"@id":"?UM873@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222944,"/size":96,"@id":"?Write@NAMMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109344,"/size":32,"@id":"VarDateFromUdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350464,"/size":16,"@id":"VarDecSub"}

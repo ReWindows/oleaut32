@@ -1,0 +1,13 @@
+{"/rva":617328,"/size":0,"/vaddr":6443068272,"@id":"??_C@_1CE@FPICHNDO@?$AA?2?$AAP?$AAr?$AAo?$AAx?$AAy?$AAS?$AAt?$AAu?$AAb?$AAC?$AAl?$AAs?$AAi?$AAd?$AA3?$AA2?$AA?$AA@"}
+{"/rva":616336,"/size":0,"/vaddr":6443067280,"@id":"??_C@_1DE@JGIELEOI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAO?$AAl?$AAe?$AAA?$AAu?$AAt?$AA?$AA@"}
+{"/rva":238880,"/size":640,"/vaddr":6442689824,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/rva":68288,"/size":96,"/vaddr":6442519232,"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"}
+{"/rva":276628,"/size":100,"/vaddr":6442727572,"@id":"?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z"}
+{"/rva":197008,"/size":268,"/vaddr":6442647952,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
+{"/rva":452000,"/size":32,"/vaddr":6442902944,"@id":"?Release@CPTLibTypeLibImpl@@UEAAKXZ"}
+{"/rva":128032,"/size":0,"/vaddr":6442578976,"@id":"?SetTypeFlags@STL_TYPEINFO@@UEAAJI@Z"}
+{"/rva":492240,"/size":48,"/vaddr":6442943184,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":494784,"/size":48,"/vaddr":6442945728,"@id":"?UM408@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":514656,"/size":48,"/vaddr":6442965600,"@id":"?UM781@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":236,"/rva":474640,"/size":236,"/vaddr":6442925584,"@id":"DispatchInterfaceSupportsErrorInfo"}
+{"/rva":8512,"/size":96,"/vaddr":6442459456,"@id":"OleCreatePictureIndirect"}

@@ -1,0 +1,13 @@
+{"/rva":14832,"/size":0,"/vaddr":6442465776,"@id":"?AddRef@CStubRecordInfo@@UEAAKXZ"}
+{"/rva":13596,"/size":0,"/vaddr":6442464540,"@id":"?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z"}
+{"/rva":240304,"/size":56,"/vaddr":6442691248,"@id":"?GetDynTypeMembers@GEN_DTINFO@@UEAAJPEAPEAVDYN_TYPEMEMBERS@@@Z"}
+{"/rva":450080,"/size":48,"/vaddr":6442901024,"@id":"?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ"}
+{"/rva":261756,"/size":44,"/vaddr":6442712700,"@id":"?HdefnOfIndex@DYN_BINDNAME_TABLE@@QEBAII@Z"}
+{"/rva":246208,"/size":620,"/vaddr":6442697152,"@id":"?LayOut@GEN_DTINFO@@UEAAJXZ"}
+{"/rva":216304,"/size":164,"/vaddr":6442667248,"@id":"?Open@GTLibStream@@SAJPEAUILockBytes@@KKPEAPEAUIStream@@@Z"}
+{"/rva":451392,"/size":208,"/vaddr":6442902336,"@id":"?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":128032,"/size":0,"/vaddr":6442578976,"@id":"?SetAlignment@STL_TYPEINFO@@UEAAJG@Z"}
+{"/rva":317344,"/size":368,"/vaddr":6442768288,"@id":"?SetTypeFlags@CTypeInfo2@@UEAAJI@Z"}
+{"/rva":501168,"/size":48,"/vaddr":6442952112,"@id":"?UM528@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":361392,"/size":48,"/vaddr":6442812336,"@id":"VarR8FromUI8"}
+{"/rva":605512,"/size":0,"/vaddr":6443056456,"@id":"__imp_CoGetClassObject"}

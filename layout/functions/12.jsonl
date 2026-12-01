@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":129616,"/size":16,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229108,"/size":212,"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427424,"/size":84,"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6500,"/size":80,"@id":"?Div96By32@@YAKPEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99164,"/size":124,"@id":"?InitializeUserCalendars@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302944,"/size":192,"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484992,"/size":48,"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493200,"/size":48,"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500544,"/size":48,"@id":"?UM516@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475200,"/size":20,"@id":"CStdStubBuffer2_Release"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355340,"/size":133,"@id":"ConvUI8FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415280,"/size":288,"@id":"VarFormatCurrency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412448,"/size":48,"@id":"VarR4FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130400,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}

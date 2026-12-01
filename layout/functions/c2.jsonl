@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44264,"/size":56,"@id":"??_GCTypeLib2@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468848,"/size":76,"@id":"?Disconnect@CStubDisp@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223836,"/size":164,"@id":"?HfreechunkOfCbSize@BLK_MGR@@AEAAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443424,"/size":400,"@id":"?ParamdescRead@@YAJPEAUIStream@@PEAUtagPARAMDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385920,"/size":192,"@id":"?Size@CRecordInfo@@UEAAJPEAXK0PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304968,"/size":176,"@id":"?Trim@HEAP@@AEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480048,"/size":48,"@id":"?UM12@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496416,"/size":48,"@id":"?UM439@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511152,"/size":48,"@id":"?UM715@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513120,"/size":48,"@id":"?UM752@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519792,"/size":48,"@id":"?UM878@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127872,"/size":16,"@id":"ObjectStublessClient25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122040,"/size":104,"@id":"__raise_securityfailure"}

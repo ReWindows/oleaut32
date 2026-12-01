@@ -1,0 +1,14 @@
+{"/rva":647248,"/size":0,"/vaddr":6443098192,"@id":"??_C@_17CALBLIFC@?$AAd?$AAi?$AAr?$AA?$AA@"}
+{"/rva":651504,"/size":0,"/vaddr":6443102448,"@id":"??_C@_17IPOEPGAA@?$AA?$CK?$AA?2?$AAG?$AA?$AA@"}
+{"/rva":235408,"/size":0,"/vaddr":6442686352,"@id":"??_ESTL_TYPEINFO@@MEAAPEAXI@Z"}
+{"/rva":129984,"/size":0,"/vaddr":6442580928,"@id":"?AddRef@CPEVProxImpl@@UEAAKXZ"}
+{"/rva":130016,"/size":0,"/vaddr":6442580960,"@id":"?AddRef@CPTCompProxImpl@@UEAAKXZ"}
+{"/rva":327328,"/size":124,"/vaddr":6442778272,"@id":"?DeleteAllNames@ElemInfoTable@@QEAAXPEAVCTypeLib2@@@Z"}
+{"/rva":268968,"/size":160,"/vaddr":6442719912,"@id":"?GetEncodedHelpContext@TYPE_DATA@@QEAAJKPEAG@Z"}
+{"/rva":378128,"/size":120,"/vaddr":6442829072,"@id":"?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z"}
+{"/rva":105248,"/size":128,"/vaddr":6442556192,"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z"}
+{"/rva":498576,"/size":48,"/vaddr":6442949520,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":115,"/rva":55696,"/size":115,"/vaddr":6442506640,"@id":"CTypeInfo2::MakeDual"}
+{"/rva":31008,"/size":764,"/vaddr":6442481952,"@id":"LoadTypeLibEx"}
+{"/rva":77904,"/size":288,"/vaddr":6442528848,"@id":"SystemTimeToVariantTime"}
+{"/rva":361168,"/size":32,"/vaddr":6442812112,"@id":"VarR8FromI1"}

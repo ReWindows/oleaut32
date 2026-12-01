@@ -1,0 +1,12 @@
+{"@id":"??_EDYN_TYPEBIND@@UEAAPEAXI@Z","symbol_ids":["??_EDYN_TYPEBIND@@UEAAPEAXI@Z","??_GDYN_TYPEBIND@@UEAAPEAXI@Z"]}
+{"@id":"?AllocTypeDescOfTypeDefn@TYPE_DATA@@QEAAJIHPEAUtagTYPEDESC@@@Z","symbol_ids":["?AllocTypeDescOfTypeDefn@TYPE_DATA@@QEAAJIHPEAUtagTYPEDESC@@@Z"]}
+{"@id":"?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z","symbol_ids":["?Remove@HashTable@@QEAAPEAVCRecordInfo@@AEBU_GUID@@@Z"]}
+{"@id":"?UM425@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM425@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM506@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM506@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"BSTR_UserFree64","symbol_ids":["BSTR_UserFree64"]}
+{"@id":"OcxDllRegisterServer","symbol_ids":["OcxDllRegisterServer"]}
+{"@id":"SafeArrayAccessData","symbol_ids":["SafeArrayAccessData"]}
+{"@id":"VarI1FromDate","symbol_ids":["VarI1FromDate"]}
+{"@id":"VarI2FromUI2","symbol_ids":["VarI2FromUI2"]}
+{"@id":"VarI8FromUI8","symbol_ids":["VarI8FromUI8"]}
+{"@id":"VariantClear","symbol_ids":["VariantClear"]}

@@ -1,0 +1,12 @@
+{"/rva":308448,"/size":840,"/vaddr":6442759392,"@id":"?BindHname@CTypeInfo2@@QEAAJPEAGKKGHPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/rva":276180,"/size":304,"/vaddr":6442727124,"@id":"?HimptypeAlloc@IMPMGR@@AEAAJPEAG@Z"}
+{"/rva":451360,"/size":0,"/vaddr":6442902304,"@id":"?QueryInterface@CPTCompTypeCompImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":273640,"/size":108,"/vaddr":6442724584,"@id":"?SetVarDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/rva":508368,"/size":48,"/vaddr":6442959312,"@id":"?UM663@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516144,"/size":48,"/vaddr":6442967088,"@id":"?UM809@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520944,"/size":48,"/vaddr":6442971888,"@id":"?UM89@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525120,"/size":48,"/vaddr":6442976064,"@id":"?UM978@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":268,"/rva":210664,"/size":268,"/vaddr":6442661608,"@id":"RegisterInterfaceWorker"}
+{"/rva":82544,"/size":704,"/vaddr":6442533488,"@id":"VARIANT_UserUnmarshal64"}
+{"/rva":575248,"/size":0,"/vaddr":6443026192,"@id":"_IPicture2StubVtbl"}
+{"/rva":607352,"/size":0,"/vaddr":6443058296,"@id":"__imp_WdtpInterfacePointer_UserUnmarshal"}

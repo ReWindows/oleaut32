@@ -1,0 +1,9 @@
+{"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z","symbol_ids":["?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z","ElemInfoTable::AddFuncDescr"]}
+{"@id":"?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z"]}
+{"@id":"?GetName@CRecordInfo@@UEAAJPEAPEAG@Z","symbol_ids":["?GetName@CRecordInfo@@UEAAJPEAPEAG@Z"]}
+{"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","symbol_ids":["?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","CTypeInfo2::Invoke"]}
+{"@id":"?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z","symbol_ids":["?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z"]}
+{"@id":"?UM136@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM136@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM140@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"UnivInvoke","symbol_ids":["UnivInvoke"]}
+{"@id":"VarUI4FromStr","symbol_ids":["VarUI4FromStr"]}

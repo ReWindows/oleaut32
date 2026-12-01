@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":217792,"/size":92,"@id":"?Seek@GTLibStream@@UEAAJT_LARGE_INTEGER@@KPEAT_ULARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105168,"/size":80,"@id":"?SetGuid@CTypeLib2@@UEAAJAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484704,"/size":48,"@id":"?UM218@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521664,"/size":48,"@id":"?UM912@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537364,"/size":164,"@id":"DispMarshalInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14656,"/size":80,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358400,"/size":64,"@id":"VarDateFromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362256,"/size":48,"@id":"VarUI4FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274852,"/size":316,"@id":"oWNetGetConnection"}

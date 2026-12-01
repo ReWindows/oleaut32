@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":128928,"/size":16,"@id":"?AddRef@CDispTypeInfo@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234304,"/size":240,"@id":"?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478128,"/size":48,"@id":"?UM1015@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495360,"/size":48,"@id":"?UM419@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525744,"/size":48,"@id":"?UM98@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127168,"/size":16,"@id":"CStdStubBuffer_AddRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542096,"/size":64,"@id":"IAdviseSinkEx_RemoteOnRename_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14284,"/size":92,"@id":"ReleaseInvokeArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121040,"/size":29,"@id":"initialize_msvcrt_compatibility"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398592,"/size":48,"@id":"wmemset"}

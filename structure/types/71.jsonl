@@ -1,0 +1,1 @@
+{"@id":"CTypeInfo2","confidence":"certain","evidence_symbol":"?AllocCTypeInfo2@CTypeLib2@@QEAAJPEAPEAVCTypeInfo2@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CTypeInfo2","size":88,"source":"pe-allocation-vftable-dataflow"}
