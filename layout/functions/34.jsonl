@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353140,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353036,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154440,"/size":280,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360940,"/size":252,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622672,"/size":64,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542596,"/size":368,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360828,"/size":252,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593968,"/size":64,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513892,"/size":368,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316048,"/size":12,"@id":"CreateStdDispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679344,"/size":144,"@id":"ITypeLib_GetLibAttr_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650640,"/size":144,"@id":"ITypeLib_GetLibAttr_Stub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327024,"/size":16,"@id":"IUnknown_Release_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506200,"/size":80,"@id":"IsArabic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681378,"/size":26,"@id":"LPSAFEARRAY_UserMarshal64$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477496,"/size":80,"@id":"IsArabic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652674,"/size":26,"@id":"LPSAFEARRAY_UserMarshal64$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318784,"/size":64,"@id":"VarI1FromR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291968,"/size":64,"@id":"VarR4FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508976,"/size":64,"@id":"VarUI4FromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480272,"/size":64,"@id":"VarUI4FromDisp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320440,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5856,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
