@@ -1,14 +1,10 @@
-{"@id":"#ordinal501","symbol_ids":["#ordinal501","GetHelpDir"]}
-{"@id":"??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z","symbol_ids":["??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z"]}
-{"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z","symbol_ids":["?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"]}
-{"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ","symbol_ids":["?Release@GenericTypeLibOLE@@W7EAAKXZ"]}
-{"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM153@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM301@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM334@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM473@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","symbol_ids":["?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"]}
-{"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
-{"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
-{"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
-{"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1","`RefCountMap<void *>::Increment'::`1'::dtor$1"]}
-{"@id":"sscanf_s","symbol_ids":["sscanf_s"]}
+{"@id":"#ordinal501","symbol_ids":["#ordinal501"]}
+{"@id":"sub_00001130","symbol_ids":["sub_00001130"]}
+{"@id":"sub_000628D0","symbol_ids":["sub_000628D0"]}
+{"@id":"sub_000673C4","symbol_ids":["sub_000673C4"]}
+{"@id":"sub_0006CDF8","symbol_ids":["sub_0006CDF8"]}
+{"@id":"sub_0007A780","symbol_ids":["sub_0007A780"]}
+{"@id":"sub_00082F30","symbol_ids":["sub_00082F30"]}
+{"@id":"sub_0008A920","symbol_ids":["sub_0008A920"]}
+{"@id":"sub_0009DCA8","symbol_ids":["sub_0009DCA8"]}
+{"@id":"sub_0009F880","symbol_ids":["sub_0009F880"]}

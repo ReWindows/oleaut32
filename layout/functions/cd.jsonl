@@ -1,11 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":268000,"/size":432,"@id":"?AdjustElemDescrs@ElemInfoTable@@QEAAXKIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408824,"/size":96,"@id":"?PdfntbindSemiDeclared@DYN_TYPEROOT@@QEAAJPEAPEAVDEFN_TYPEBIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520528,"/size":468,"@id":"?ProxyGetTypeInfo@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@IKPEAPEAUITypeInfo@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522720,"/size":296,"@id":"?SysKind@CPDDispImpl@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574992,"/size":64,"@id":"?UM156@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593936,"/size":64,"@id":"?UM424@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607696,"/size":64,"@id":"?UM618@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621712,"/size":64,"@id":"?UM815@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90464,"/size":9104,"@id":"VariantChangeTypeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323345,"/size":18,"@id":"__imp_load_OleSavePictureFileExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6032,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90448,"/size":9057,"@id":"VariantChangeTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59120,"/size":181,"@id":"sub_0000E6F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250160,"/size":40,"@id":"sub_0003D130"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299728,"/size":60,"@id":"sub_000492D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386360,"/size":815,"@id":"sub_0005E538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391140,"/size":162,"@id":"sub_0005F7E4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409072,"/size":32,"@id":"sub_00063DF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571632,"/size":51,"@id":"sub_0008B8F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580656,"/size":51,"@id":"sub_0008DC30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586672,"/size":51,"@id":"sub_0008F3B0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597040,"/size":51,"@id":"sub_00091C30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627056,"/size":51,"@id":"sub_00099170"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630192,"/size":51,"@id":"sub_00099DB0"}

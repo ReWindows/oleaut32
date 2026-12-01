@@ -1,16 +1,9 @@
-{"@id":"??0COleAutomationPSFactory@@QEAA@XZ","symbol_ids":["??0COleAutomationPSFactory@@QEAA@XZ"]}
-{"@id":"?FindIndexOfHlnam@DYN_BINDNAME_TABLE@@IEBAIII@Z","symbol_ids":["?FindIndexOfHlnam@DYN_BINDNAME_TABLE@@IEBAIII@Z"]}
-{"@id":"?FindTextNam@NAMMGR@@AEAAIPEBDIHPEAHH@Z","symbol_ids":["?FindTextNam@NAMMGR@@AEAAIPEBDIHPEAHH@Z"]}
-{"@id":"?GetLibAttr@GenericTypeLibOLE@@UEAAJPEAPEAUtagTLIBATTR@@@Z","symbol_ids":["?GetLibAttr@GenericTypeLibOLE@@UEAAJPEAPEAUtagTLIBATTR@@@Z"]}
-{"@id":"?ProxyGetTypeInfoCount@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@PEAI@Z","symbol_ids":["?ProxyGetTypeInfoCount@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@PEAI@Z"]}
-{"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJPEAUIStorage@@@Z","symbol_ids":["?SaveAllChanges@GenericTypeLibOLE@@UEAAJPEAUIStorage@@@Z"]}
-{"@id":"?UM687@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM687@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM723@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM723@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM772@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM772@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM9@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM9@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?Write@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z"]}
-{"@id":"IDispatch_Invoke_Stub","symbol_ids":["IDispatch_Invoke_Stub"]}
-{"@id":"ITypeLib2_RemoteGetDocumentation2_Thunk","symbol_ids":["ITypeLib2_RemoteGetDocumentation2_Thunk"]}
 {"@id":"VarBstrCmp","symbol_ids":["VarBstrCmp"]}
 {"@id":"VarI4FromStr","symbol_ids":["VarI4FromStr"]}
-{"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"]}
+{"@id":"sub_0003D020","symbol_ids":["sub_0003D020"]}
+{"@id":"sub_000651EC","symbol_ids":["sub_000651EC"]}
+{"@id":"sub_00082AE0","symbol_ids":["sub_00082AE0"]}
+{"@id":"sub_00086C78","symbol_ids":["sub_00086C78"]}
+{"@id":"sub_0008B2F0","symbol_ids":["sub_0008B2F0"]}
+{"@id":"sub_00093FB0","symbol_ids":["sub_00093FB0"]}
+{"@id":"sub_0009EE70","symbol_ids":["sub_0009EE70"]}

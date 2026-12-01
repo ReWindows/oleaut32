@@ -1,9 +1,6 @@
-{"@id":"#ordinal504","symbol_ids":["#ordinal504","LoadRegTypeLibInternal"]}
-{"@id":"?GetTypeInfo@CTypeLib2@@UEAAJIPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfo@CTypeLib2@@UEAAJIPEAPEAUITypeInfo@@@Z"]}
-{"@id":"?UM669@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM669@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM676@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM676@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM93@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM93@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"CLEANLOCALSTORAGE_UserMarshal","symbol_ids":["CLEANLOCALSTORAGE_UserMarshal"]}
-{"@id":"CLIPFORMAT_UserUnmarshal","symbol_ids":["CLIPFORMAT_UserUnmarshal"]}
+{"@id":"#ordinal504","symbol_ids":["#ordinal504"]}
 {"@id":"CreateTypeLib2","symbol_ids":["CreateTypeLib2","OACreateTypeLib2"]}
-{"@id":"DispUnmarshalInterface","symbol_ids":["DispUnmarshalInterface"]}
+{"@id":"sub_0004F1A0","symbol_ids":["sub_0004F1A0"]}
+{"@id":"sub_000888D0","symbol_ids":["sub_000888D0"]}
+{"@id":"sub_0008BE70","symbol_ids":["sub_0008BE70"]}
+{"@id":"sub_0009B200","symbol_ids":["sub_0009B200"]}
