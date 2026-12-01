@@ -6,4 +6,5 @@
 {"@id":"CStdStubBuffer_AddRef","symbol_ids":["CStdStubBuffer_AddRef"]}
 {"@id":"IAdviseSinkEx_RemoteOnRename_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnRename_Thunk"]}
 {"@id":"ReleaseInvokeArgs","symbol_ids":["ReleaseInvokeArgs"]}
+{"@id":"initialize_msvcrt_compatibility","symbol_ids":["initialize_msvcrt_compatibility"]}
 {"@id":"wmemset","symbol_ids":["wmemset"]}

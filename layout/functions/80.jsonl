@@ -1,9 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":550032,"/size":176,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442880,"/size":16,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221088,"/size":160,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221248,"/size":80,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313744,"/size":112,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497552,"/size":48,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528560,"/size":48,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531296,"/size":48,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531488,"/size":48,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550128,"/size":176,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443024,"/size":16,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221200,"/size":160,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221360,"/size":80,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313856,"/size":112,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497648,"/size":48,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528656,"/size":48,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531392,"/size":48,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531584,"/size":48,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220584,"/size":280,"@id":"IsDispatchType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406416,"/size":806,"@id":"MonthNumOfMonthName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121008,"/size":5,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}

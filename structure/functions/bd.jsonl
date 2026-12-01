@@ -3,8 +3,8 @@
 {"@id":"?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z","symbol_ids":["?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z"]}
 {"@id":"?GetNames@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetNames@CStubTypeInfo@@QEAAJXZ"]}
 {"@id":"?Release@CDefnTypeComp@@UEAAKXZ","symbol_ids":["?Release@CDefnTypeComp@@UEAAKXZ"]}
-{"@id":"?SuspendImpersonate@@YAJPEAPEAX@Z","symbol_ids":["?SuspendImpersonate@@YAJPEAPEAX@Z"]}
-{"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z","symbol_ids":["?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z"]}
+{"@id":"?SuspendImpersonate@@YAJPEAPEAX@Z","symbol_ids":["?SuspendImpersonate@@YAJPEAPEAX@Z","SuspendImpersonate"]}
+{"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z","symbol_ids":["?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z","CTypeInfo2::SysSpecificLayOut"]}
 {"@id":"?UM131@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM131@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM170@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM170@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM270@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM270@@YAJPEAVCProxUniv@@ZZ"]}
@@ -17,3 +17,4 @@
 {"@id":"ITypeLib2_GetDocumentation2_Proxy","symbol_ids":["ITypeLib2_GetDocumentation2_Proxy"]}
 {"@id":"SafeArrayDestroyDescriptor","symbol_ids":["SafeArrayDestroyDescriptor"]}
 {"@id":"VarDecAdd","symbol_ids":["VarDecAdd"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$124","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$124"]}

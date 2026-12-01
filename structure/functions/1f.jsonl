@@ -1,5 +1,5 @@
-{"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","symbol_ids":["??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"]}
-{"@id":"?InitProcessData@@YAJXZ","symbol_ids":["?InitProcessData@@YAJXZ"]}
+{"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","symbol_ids":["??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","RefCountMap<tagSAFEARRAY * __ptr64>::~RefCountMap<tagSAFEARRAY * __ptr64>"]}
+{"@id":"?InitProcessData@@YAJXZ","symbol_ids":["?InitProcessData@@YAJXZ","InitProcessData"]}
 {"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z","symbol_ids":["?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"]}
 {"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ","symbol_ids":["?Release@CStdDispUnkImpl@@UEAAKXZ"]}

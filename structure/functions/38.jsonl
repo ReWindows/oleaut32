@@ -9,5 +9,6 @@
 {"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM868@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z","symbol_ids":["?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"]}
+{"@id":"RegisterInterface","symbol_ids":["RegisterInterface"]}
 {"@id":"VarI4FromCy","symbol_ids":["VarI4FromCy"]}
 {"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary","symbol_ids":["__imp_load_SxsOleAut32RedirectTypeLibrary"]}

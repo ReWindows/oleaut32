@@ -5,5 +5,7 @@
 {"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM657@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM789@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"CStdStubBuffer_DebugServerRelease","symbol_ids":["CStdStubBuffer_DebugServerRelease"]}
+{"@id":"DayOfMN","symbol_ids":["DayOfMN"]}
+{"@id":"GetIntegerI8","symbol_ids":["GetIntegerI8"]}
 {"@id":"NdrpRegisterInterface","symbol_ids":["NdrpRegisterInterface"]}
 {"@id":"VarOr","symbol_ids":["VarOr"]}

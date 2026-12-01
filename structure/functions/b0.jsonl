@@ -9,7 +9,9 @@
 {"@id":"?UM91@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM91@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM968@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM968@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"CreateErrorInfo","symbol_ids":["CreateErrorInfo"]}
+{"@id":"HardTypeCheck","symbol_ids":["HardTypeCheck"]}
 {"@id":"ITypeLib_IsName_Proxy","symbol_ids":["ITypeLib_IsName_Proxy"]}
+{"@id":"IsRepublicEra","symbol_ids":["IsRepublicEra"]}
 {"@id":"LPSAFEARRAY_UserFree","symbol_ids":["LPSAFEARRAY_UserFree"]}
 {"@id":"VarCyFromUI1","symbol_ids":["VarCyFromUI1"]}
 {"@id":"VarCySub","symbol_ids":["VarCySub"]}

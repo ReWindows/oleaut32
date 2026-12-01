@@ -1,5 +1,5 @@
 {"@id":"?AddNameToTable@GENPROJ_BINDNAME_TABLE@@QEAAJIIHH@Z","symbol_ids":["?AddNameToTable@GENPROJ_BINDNAME_TABLE@@QEAAJIIHH@Z"]}
-{"@id":"?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z","symbol_ids":["?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z"]}
+{"@id":"?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z","symbol_ids":["?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z","CTypeLib2::DeleteCTypeInfo2"]}
 {"@id":"?GetInvokeArgs@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagVARIANT@@PEAXPEAPEAUINVOKEARGS@@PEAIH@Z","symbol_ids":["?GetInvokeArgs@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagVARIANT@@PEAXPEAPEAUINVOKEARGS@@PEAIH@Z"]}
 {"@id":"?HnameOfStrWIfExists@CTypeLib2@@QEAAJPEAGKPEAK@Z","symbol_ids":["?HnameOfStrWIfExists@CTypeLib2@@QEAAJPEAGKPEAK@Z"]}
 {"@id":"?Init@IMPMGR@@QEAAJPEAVSHEAP_MGR@@PEAVBLK_DESC@@1PEAVDYN_TYPEROOT@@@Z","symbol_ids":["?Init@IMPMGR@@QEAAJPEAVSHEAP_MGR@@PEAVBLK_DESC@@1PEAVDYN_TYPEROOT@@@Z"]}
