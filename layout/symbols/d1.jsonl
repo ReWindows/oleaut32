@@ -1,15 +1,15 @@
 {"/rva":643184,"/size":0,"/vaddr":6443094128,"@id":"??_C@_0BG@KDDIDCFI@ReleaseMarshalBuffers?$AA@"}
 {"/rva":636072,"/size":0,"/vaddr":6443087016,"@id":"??_C@_1BC@IFJOCMDA@?$AA?2?$AAF?$AAo?$AAr?$AAw?$AAa?$AAr?$AAd?$AA?$AA@"}
-{"/rva":446068,"/size":148,"/vaddr":6442897012,"@id":"?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
-{"/rva":378576,"/size":56,"/vaddr":6442829520,"@id":"?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z"}
-{"/rva":481104,"/size":80,"/vaddr":6442932048,"@id":"?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":510320,"/size":48,"/vaddr":6442961264,"@id":"?UM462@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":528896,"/size":48,"/vaddr":6442979840,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":529184,"/size":48,"/vaddr":6442980128,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":446084,"/size":148,"/vaddr":6442897028,"@id":"?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
+{"/rva":378608,"/size":56,"/vaddr":6442829552,"@id":"?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z"}
+{"/rva":480976,"/size":80,"/vaddr":6442931920,"@id":"?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":510336,"/size":48,"/vaddr":6442961280,"@id":"?UM462@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528912,"/size":48,"/vaddr":6442979856,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529200,"/size":48,"/vaddr":6442980144,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":737644,"/size":0,"/vaddr":6443188588,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":124376,"/size":0,"/vaddr":6442575320,"@id":"IsHWND_UserUnmarshalExtPresent"}
-{"/rva":125936,"/size":16,"/vaddr":6442576880,"@id":"NdrProxyForwardingFunction3"}
-{"/procedure_size":42,"/rva":35500,"/size":42,"/vaddr":6442486444,"@id":"SafeBuffer::Read<unsigned __int64>"}
+{"/rva":124600,"/size":0,"/vaddr":6442575544,"@id":"IsHWND_UserUnmarshalExtPresent"}
+{"/rva":126160,"/size":16,"/vaddr":6442577104,"@id":"NdrProxyForwardingFunction3"}
+{"/procedure_size":42,"/rva":35724,"/size":42,"/vaddr":6442486668,"@id":"SafeBuffer::Read<unsigned __int64>"}
 {"/rva":618888,"/size":0,"/vaddr":6443069832,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":619848,"/size":0,"/vaddr":6443070792,"@id":"__imp_ObjectStublessClient26"}
 {"/rva":646032,"/size":0,"/vaddr":6443096976,"@id":"__real@4146924100000000"}
