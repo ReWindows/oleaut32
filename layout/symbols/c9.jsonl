@@ -1,15 +1,15 @@
 {"/rva":639464,"/size":0,"/vaddr":6443090408,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
-{"/rva":703112,"/size":0,"/vaddr":6443154056,"@id":"??_C@_0BE@GBHPJPDJ@IPersistPropertyBag@"}
-{"/rva":341760,"/size":136,"/vaddr":6442792704,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
-{"/rva":548768,"/size":64,"/vaddr":6442999712,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":555360,"/size":64,"/vaddr":6443006304,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":562848,"/size":64,"/vaddr":6443013792,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":565984,"/size":64,"/vaddr":6443016928,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":576672,"/size":64,"/vaddr":6443027616,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":577056,"/size":64,"/vaddr":6443028000,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":703144,"/size":0,"/vaddr":6443154088,"@id":"??_C@_0BE@GBHPJPDJ@IPersistPropertyBag@"}
+{"/rva":342720,"/size":136,"/vaddr":6442793664,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
+{"/rva":549888,"/size":64,"/vaddr":6443000832,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":556480,"/size":64,"/vaddr":6443007424,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":563968,"/size":64,"/vaddr":6443014912,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":567104,"/size":64,"/vaddr":6443018048,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":577792,"/size":64,"/vaddr":6443028736,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":578176,"/size":64,"/vaddr":6443029120,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":688248,"/size":0,"/vaddr":6443139192,"@id":"CLSID_GlobalOptions"}
-{"/rva":390208,"/size":64,"/vaddr":6442841152,"@id":"GetAltMonthNames"}
-{"/rva":701536,"/size":0,"/vaddr":6443152480,"@id":"IID_IFontDisp"}
-{"/rva":380944,"/size":16,"/vaddr":6442831888,"@id":"VarUI4FromR4"}
-{"/rva":118092,"/size":139,"/vaddr":6442569036,"@id":"__imp_load_ReadStorageProperties"}
-{"/procedure_size":12,"/rva":121740,"/size":12,"/vaddr":6442572684,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
+{"/rva":391328,"/size":64,"/vaddr":6442842272,"@id":"GetAltMonthNames"}
+{"/rva":701568,"/size":0,"/vaddr":6443152512,"@id":"IID_IFontDisp"}
+{"/rva":382064,"/size":16,"/vaddr":6442833008,"@id":"VarUI4FromR4"}
+{"/rva":122252,"/size":139,"/vaddr":6442573196,"@id":"__imp_load_ReadStorageProperties"}
+{"/procedure_size":12,"/rva":126076,"/size":12,"/vaddr":6442577020,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
