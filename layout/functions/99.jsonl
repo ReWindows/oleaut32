@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":252444,"/size":316,"@id":"?GetLibIdOfTypeLib@@YAJPEAUITypeLib@@PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366416,"/size":48,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445536,"/size":108,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248640,"/size":64,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199980,"/size":128,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493520,"/size":48,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511664,"/size":48,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137824,"/size":16,"@id":"NdrProxyForwardingFunction12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132732,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545329,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252588,"/size":316,"@id":"?GetLibIdOfTypeLib@@YAJPEAUITypeLib@@PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366528,"/size":48,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445712,"/size":108,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248784,"/size":64,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200092,"/size":128,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493664,"/size":48,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511808,"/size":48,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137936,"/size":16,"@id":"NdrProxyForwardingFunction12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132844,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545473,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$4"}
