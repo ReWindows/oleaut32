@@ -2,16 +2,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9680,"/size":112,"@id":"?AddRef@CTypeInfo2@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298704,"/size":48,"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215276,"/size":52,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563988,"/size":172,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564036,"/size":172,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56560,"/size":1776,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377004,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588816,"/size":64,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627024,"/size":64,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377036,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588864,"/size":64,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627072,"/size":64,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27408,"/size":1520,"@id":"CoerceArg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295216,"/size":256,"@id":"DosDateTimeToVariantTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324544,"/size":16,"@id":"ObjectStublessClient17"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324464,"/size":16,"@id":"ObjectStublessClient6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482144,"/size":16,"@id":"VarI2FromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482192,"/size":16,"@id":"VarI2FromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315760,"/size":32,"@id":"VarUI2FromI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322788,"/size":18,"@id":"__imp_load_CoMarshalInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5504,"/size":62,"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''"}
