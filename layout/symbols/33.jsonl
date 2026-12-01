@@ -1,16 +1,16 @@
 {"/rva":6240,"/size":0,"/vaddr":6442457184,"@id":"??$_Try_emplace@AEBQEAG$$V@?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@_N@1@AEBQEAG@Z"}
 {"/rva":161244,"/size":52,"/vaddr":6442612188,"@id":"??1FileLockBytes@@IEAA@XZ"}
-{"/rva":347048,"/size":56,"/vaddr":6442797992,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
-{"/rva":521168,"/size":400,"/vaddr":6442972112,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
-{"/rva":505772,"/size":44,"/vaddr":6442956716,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
+{"/rva":347960,"/size":56,"/vaddr":6442798904,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
+{"/rva":522432,"/size":400,"/vaddr":6442973376,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
+{"/rva":507036,"/size":44,"/vaddr":6442957980,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
 {"/rva":74164,"/size":56,"/vaddr":6442525108,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
-{"/rva":179536,"/size":32,"/vaddr":6442630480,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
-{"/rva":242000,"/size":508,"/vaddr":6442692944,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
-{"/rva":623856,"/size":64,"/vaddr":6443074800,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":180448,"/size":32,"/vaddr":6442631392,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
+{"/rva":242912,"/size":508,"/vaddr":6442693856,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
+{"/rva":625120,"/size":64,"/vaddr":6443076064,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":823960,"/size":0,"/vaddr":6443274904,"@id":"?pCache@CVtableSizeCache@@0PEAUVtableSize@1@EA"}
 {"/rva":126496,"/size":0,"/vaddr":6442577440,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
-{"/rva":393072,"/size":112,"/vaddr":6442844016,"@id":"VarCyInt"}
+{"/rva":394016,"/size":112,"/vaddr":6442844960,"@id":"VarCyInt"}
 {"/rva":130384,"/size":112,"/vaddr":6442581328,"@id":"VarUI8FromDec"}
 {"/rva":118400,"/size":68,"/vaddr":6442569344,"@id":"__delayLoadHelper2"}
-{"/rva":771856,"/size":0,"/vaddr":6443222800,"@id":"__real@bed845c8a0ce5129"}
+{"/rva":771872,"/size":0,"/vaddr":6443222816,"@id":"__real@bed845c8a0ce5129"}
 {"/procedure_size":29,"/rva":7480,"/size":29,"/vaddr":6442458424,"@id":"throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> >::allocate"}

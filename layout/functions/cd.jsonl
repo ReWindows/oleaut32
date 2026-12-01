@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368520,"/size":388,"@id":"?AdjustElemDescrs@ElemInfoTable@@QEAAXKIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297020,"/size":84,"@id":"?PdfntbindSemiDeclared@DYN_TYPEROOT@@QEAAJPEAPEAVDEFN_TYPEBIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508268,"/size":496,"@id":"?ProxyGetTypeInfo@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@IKPEAPEAUITypeInfo@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510656,"/size":296,"@id":"?SysKind@CPDDispImpl@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568368,"/size":64,"@id":"?UM156@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587312,"/size":64,"@id":"?UM424@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601072,"/size":64,"@id":"?UM618@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615088,"/size":64,"@id":"?UM815@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195120,"/size":41,"@id":"AdjustTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648224,"/size":96,"@id":"CLIPFORMAT_UserUnmarshal_XFG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369464,"/size":388,"@id":"?AdjustElemDescrs@ElemInfoTable@@QEAAXKIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297932,"/size":84,"@id":"?PdfntbindSemiDeclared@DYN_TYPEROOT@@QEAAJPEAPEAVDEFN_TYPEBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509532,"/size":496,"@id":"?ProxyGetTypeInfo@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@IKPEAPEAUITypeInfo@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511920,"/size":296,"@id":"?SysKind@CPDDispImpl@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569632,"/size":64,"@id":"?UM156@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588576,"/size":64,"@id":"?UM424@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602336,"/size":64,"@id":"?UM618@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616352,"/size":64,"@id":"?UM815@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196032,"/size":41,"@id":"AdjustTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649488,"/size":96,"@id":"CLIPFORMAT_UserUnmarshal_XFG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47744,"/size":7872,"@id":"VariantChangeTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168609,"/size":18,"@id":"__imp_load_OleSavePictureFileExt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6016,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}
