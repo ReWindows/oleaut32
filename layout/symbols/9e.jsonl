@@ -1,7 +1,7 @@
 {"/rva":604368,"/size":0,"/vaddr":6443055312,"@id":"??_7CDefnTypeComp@@6B@"}
 {"/rva":590896,"/size":0,"/vaddr":6443041840,"@id":"??_7FileLockBytesMemory@@6B@"}
 {"/rva":639048,"/size":0,"/vaddr":6443089992,"@id":"??_C@_0BA@LDCEBFPP@IOleControlSite?$AA@"}
-{"/rva":554560,"/size":0,"/vaddr":6443005504,"@id":"??_Elength_error@std@@UEAAPEAXI@Z"}
+{"/rva":554608,"/size":0,"/vaddr":6443005552,"@id":"??_Elength_error@std@@UEAAPEAXI@Z"}
 {"/rva":177076,"/size":188,"/vaddr":6442628020,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
 {"/rva":439856,"/size":96,"/vaddr":6442890800,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/procedure_size":134,"/rva":8248,"/size":134,"/vaddr":6442459192,"@id":"ElemInfoTable::GetFuncIndexOfElemInvkind"}

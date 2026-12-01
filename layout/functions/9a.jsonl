@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":259344,"/size":160,"@id":"?GetEncodedHelpContext@TYPE_DATA@@QEAAJKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372736,"/size":140,"@id":"?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105904,"/size":128,"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511392,"/size":48,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511440,"/size":48,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63504,"/size":708,"@id":"LoadTypeLibEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17504,"/size":288,"@id":"SystemTimeToVariantTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355360,"/size":32,"@id":"VarR8FromI1"}

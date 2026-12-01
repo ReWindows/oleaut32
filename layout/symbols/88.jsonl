@@ -7,16 +7,16 @@
 {"/rva":303440,"/size":432,"/vaddr":6442754384,"@id":"?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/rva":372288,"/size":176,"/vaddr":6442823232,"@id":"?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z"}
 {"/rva":31208,"/size":0,"/vaddr":6442482152,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
-{"/rva":561708,"/size":136,"/vaddr":6443012652,"@id":"?IsUserHiveOK@@YAJPEAH@Z"}
+{"/rva":561756,"/size":136,"/vaddr":6443012700,"@id":"?IsUserHiveOK@@YAJPEAH@Z"}
 {"/rva":429836,"/size":140,"/vaddr":6442880780,"@id":"?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z"}
 {"/rva":8608,"/size":112,"/vaddr":6442459552,"@id":"?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":542520,"/size":476,"/vaddr":6442993464,"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/rva":523824,"/size":48,"/vaddr":6442974768,"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":534000,"/size":48,"/vaddr":6442984944,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":542568,"/size":476,"/vaddr":6442993512,"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/rva":523872,"/size":48,"/vaddr":6442974816,"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":534048,"/size":48,"/vaddr":6442984992,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":194,"/rva":30192,"/size":194,"/vaddr":6442481136,"@id":"CTypeInfo2::GetRefTypeOfImplType"}
 {"/rva":98320,"/size":76,"/vaddr":6442549264,"@id":"OleTranslateColor"}
 {"/rva":93088,"/size":32,"/vaddr":6442544032,"@id":"SysStringLen"}
 {"/rva":572704,"/size":32,"/vaddr":6443023648,"@id":"VariantInit"}
 {"/procedure_size":35,"/rva":122502,"/size":35,"/vaddr":6442573446,"@id":"__DllMainCRTStartup$fin$8"}
 {"/rva":578352,"/size":0,"/vaddr":6443029296,"@id":"__imp_OpenProcessToken"}
-{"/procedure_size":12,"/rva":558711,"/size":12,"/vaddr":6443009655,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":558759,"/size":12,"/vaddr":6443009703,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert'::`1'::dtor$0"}

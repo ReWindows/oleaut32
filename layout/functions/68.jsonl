@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":279664,"/size":384,"@id":"?FreeFuncDefn@TYPE_DATA@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425172,"/size":40,"@id":"?IsValidDate@@YAJN@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306448,"/size":160,"@id":"?SetAlignment@CTypeInfo2@@UEAAJG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498768,"/size":48,"@id":"?UM241@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518256,"/size":48,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528576,"/size":48,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498816,"/size":48,"@id":"?UM241@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518304,"/size":48,"@id":"?UM608@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528624,"/size":48,"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24768,"/size":752,"@id":"DispCallFunc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324496,"/size":198,"@id":"GetValuePropOfDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82664,"/size":56,"@id":"GetWrapperPSFactory_Imp"}

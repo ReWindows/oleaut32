@@ -2,9 +2,9 @@
 {"/rva":108196,"/size":92,"/vaddr":6442559140,"@id":"?ConvertStringFree@@YAXPEAD@Z"}
 {"/rva":452820,"/size":412,"/vaddr":6442903764,"@id":"?GetVariantProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@K1PEAUtagVARIANT@@@Z"}
 {"/rva":730912,"/size":0,"/vaddr":6443181856,"@id":"?SafeArrayDataRefCounts@@3V?$RefCountMap@PEAX@@A"}
-{"/rva":490224,"/size":48,"/vaddr":6442941168,"@id":"?UM1001@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":509280,"/size":48,"/vaddr":6442960224,"@id":"?UM43@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":522672,"/size":48,"/vaddr":6442973616,"@id":"?UM691@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":490272,"/size":48,"/vaddr":6442941216,"@id":"?UM1001@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":509328,"/size":48,"/vaddr":6442960272,"@id":"?UM43@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":522720,"/size":48,"/vaddr":6442973664,"@id":"?UM691@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":101,"/rva":110488,"/size":101,"/vaddr":6442561432,"@id":"ElemInfoTable::ProcessElemMatch"}
 {"/rva":11124,"/size":56,"/vaddr":6442462068,"@id":"IsKorea"}
 {"/rva":115484,"/size":0,"/vaddr":6442566428,"@id":"IsOleLoadPictureFileExtPresent"}

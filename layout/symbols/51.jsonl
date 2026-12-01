@@ -4,8 +4,8 @@
 {"/rva":292524,"/size":520,"/vaddr":6442743468,"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ"}
 {"/rva":108132,"/size":0,"/vaddr":6442559076,"@id":"?Realloc@HEAP@@QEAAJK@Z"}
 {"/rva":114064,"/size":0,"/vaddr":6442565008,"@id":"?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z"}
-{"/rva":498480,"/size":48,"/vaddr":6442949424,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":521952,"/size":48,"/vaddr":6442972896,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":498528,"/size":48,"/vaddr":6442949472,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":522000,"/size":48,"/vaddr":6442972944,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":187972,"/size":1748,"/vaddr":6442638916,"@id":"?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
 {"/rva":591296,"/size":0,"/vaddr":6443042240,"@id":"CLSID_PSDispatch"}
 {"/rva":96880,"/size":36,"/vaddr":6442547824,"@id":"SafeArraySetIID"}

@@ -2,8 +2,8 @@
 {"/rva":441120,"/size":0,"/vaddr":6442892064,"@id":"?Disconnect@CPEVProxImpl@@UEAAXXZ"}
 {"/rva":175596,"/size":980,"/vaddr":6442626540,"@id":"?FindMembers@GenericTypeLibOLE@@QEAAJPEADKPEAPEAUITypeInfo@@PEAJPEAG@Z"}
 {"/rva":221752,"/size":224,"/vaddr":6442672696,"@id":"?SetNthBit@DOCSTR_MGR@@AEAAXIPEAEW4HCODE@@@Z"}
-{"/rva":499872,"/size":48,"/vaddr":6442950816,"@id":"?UM262@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":508272,"/size":48,"/vaddr":6442959216,"@id":"?UM420@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499920,"/size":48,"/vaddr":6442950864,"@id":"?UM262@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":508320,"/size":48,"/vaddr":6442959264,"@id":"?UM420@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":388896,"/size":96,"/vaddr":6442839840,"@id":"HPALETTE_UserUnmarshal"}
 {"/rva":630144,"/size":0,"/vaddr":6443081088,"@id":"IID_IFont"}
 {"/rva":624800,"/size":0,"/vaddr":6443075744,"@id":"IID_IQuickActivate"}
