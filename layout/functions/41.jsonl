@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":299828,"/size":728,"@id":"?ConstDataFromVariant@CTypeLib2@@QEAAJPEAUtagVARIANT@@PEATHCONST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258656,"/size":56,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258748,"/size":136,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198416,"/size":144,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525568,"/size":48,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553776,"/size":64,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102416,"/size":460,"@id":"OpenClassesRootKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346752,"/size":80,"@id":"VarR4CmpR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549203,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556064,"/size":12,"@id":"??1?$ComPtr@UIServerSecurityInternal@@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299956,"/size":728,"@id":"?ConstDataFromVariant@CTypeLib2@@QEAAJPEAUtagVARIANT@@PEATHCONST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258784,"/size":56,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258876,"/size":136,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198544,"/size":144,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525744,"/size":48,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553952,"/size":64,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102512,"/size":460,"@id":"OpenClassesRootKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346880,"/size":80,"@id":"VarR4CmpR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549379,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}

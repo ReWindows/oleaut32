@@ -1,16 +1,16 @@
 {"/rva":568752,"/size":0,"/vaddr":6443019696,"@id":"??_7CDefnTypeComp@@6B@"}
 {"/rva":565504,"/size":0,"/vaddr":6443016448,"@id":"??_7FileLockBytesMemory@@6B@"}
-{"/rva":649992,"/size":0,"/vaddr":6443100936,"@id":"??_C@_0BA@LDCEBFPP@IOleControlSite?$AA@"}
-{"/rva":190676,"/size":188,"/vaddr":6442641620,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
-{"/rva":435760,"/size":32,"/vaddr":6442886704,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":650248,"/size":0,"/vaddr":6443101192,"@id":"??_C@_0BA@LDCEBFPP@IOleControlSite?$AA@"}
+{"/rva":190804,"/size":188,"/vaddr":6442641748,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
+{"/rva":435888,"/size":32,"/vaddr":6442886832,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/procedure_size":134,"/rva":8736,"/size":134,"/vaddr":6442459680,"@id":"ElemInfoTable::GetFuncIndexOfElemInvkind"}
-{"/rva":649304,"/size":0,"/vaddr":6443100248,"@id":"IID_IPointerInactive"}
-{"/rva":80624,"/size":144,"/vaddr":6442531568,"@id":"SafeArrayAllocDescriptor"}
-{"/rva":363120,"/size":48,"/vaddr":6442814064,"@id":"VarUI1FromCy"}
-{"/rva":363296,"/size":0,"/vaddr":6442814240,"@id":"VarUI1FromI2"}
-{"/rva":146000,"/size":32,"/vaddr":6442596944,"@id":"__imp_load_HWND_UserUnmarshalExt"}
-{"/procedure_size":32,"/rva":549371,"/size":32,"/vaddr":6443000315,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$0"}
-{"/procedure_size":7,"/rva":544625,"/size":7,"/vaddr":6442995569,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$20"}
-{"/procedure_size":7,"/rva":544639,"/size":7,"/vaddr":6442995583,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$22"}
-{"/procedure_size":109,"/rva":141672,"/size":109,"/vaddr":6442592616,"@id":"capture_current_context"}
-{"/rva":725328,"/size":0,"/vaddr":6443176272,"@id":"g_pfnThrowPlatformException"}
+{"/rva":649560,"/size":0,"/vaddr":6443100504,"@id":"IID_IPointerInactive"}
+{"/rva":80688,"/size":144,"/vaddr":6442531632,"@id":"SafeArrayAllocDescriptor"}
+{"/rva":363248,"/size":48,"/vaddr":6442814192,"@id":"VarUI1FromCy"}
+{"/rva":363424,"/size":0,"/vaddr":6442814368,"@id":"VarUI1FromI2"}
+{"/rva":146096,"/size":32,"/vaddr":6442597040,"@id":"__imp_load_HWND_UserUnmarshalExt"}
+{"/procedure_size":32,"/rva":549547,"/size":32,"/vaddr":6443000491,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$0"}
+{"/procedure_size":7,"/rva":544801,"/size":7,"/vaddr":6442995745,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$20"}
+{"/procedure_size":7,"/rva":544815,"/size":7,"/vaddr":6442995759,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$22"}
+{"/procedure_size":109,"/rva":141768,"/size":109,"/vaddr":6442592712,"@id":"capture_current_context"}
+{"/rva":725344,"/size":0,"/vaddr":6443176288,"@id":"g_pfnThrowPlatformException"}
