@@ -1,14 +1,14 @@
-{"/rva":287668,"/size":56,"/vaddr":6442738612,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
-{"/rva":459696,"/size":368,"/vaddr":6442910640,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
-{"/rva":445928,"/size":40,"/vaddr":6442896872,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
-{"/rva":78908,"/size":56,"/vaddr":6442529852,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
-{"/rva":128176,"/size":16,"/vaddr":6442579120,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
-{"/rva":185232,"/size":480,"/vaddr":6442636176,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
-{"/rva":543408,"/size":48,"/vaddr":6442994352,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":287700,"/size":56,"/vaddr":6442738644,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
+{"/rva":459728,"/size":368,"/vaddr":6442910672,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
+{"/rva":445960,"/size":40,"/vaddr":6442896904,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
+{"/rva":78940,"/size":56,"/vaddr":6442529884,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
+{"/rva":128208,"/size":16,"/vaddr":6442579152,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
+{"/rva":185264,"/size":480,"/vaddr":6442636208,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
+{"/rva":543440,"/size":48,"/vaddr":6442994384,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":741536,"/size":0,"/vaddr":6443192480,"@id":"?pCache@CVtableSizeCache@@0PEAUVtableSize@1@EA"}
-{"/rva":109696,"/size":0,"/vaddr":6442560640,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
-{"/rva":350688,"/size":112,"/vaddr":6442801632,"@id":"VarCyInt"}
-{"/rva":405584,"/size":128,"/vaddr":6442856528,"@id":"VarUI8FromDec"}
-{"/rva":107248,"/size":60,"/vaddr":6442558192,"@id":"__delayLoadHelper2"}
+{"/rva":109728,"/size":0,"/vaddr":6442560672,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
+{"/rva":350720,"/size":112,"/vaddr":6442801664,"@id":"VarCyInt"}
+{"/rva":405616,"/size":128,"/vaddr":6442856560,"@id":"VarUI8FromDec"}
+{"/rva":107280,"/size":60,"/vaddr":6442558224,"@id":"__delayLoadHelper2"}
 {"/rva":687024,"/size":0,"/vaddr":6443137968,"@id":"__real@bed845c8a0ce5129"}
 {"/procedure_size":28,"/rva":8156,"/size":28,"/vaddr":6442459100,"@id":"throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> >::allocate"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":446432,"/size":32,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473216,"/size":480,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373232,"/size":32,"@id":"?Release@CStdDisp@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240880,"/size":176,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501504,"/size":48,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519792,"/size":48,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543120,"/size":48,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396064,"/size":208,"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18084,"/size":92,"@id":"IsDBCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401072,"/size":128,"@id":"OleLoadPictureFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562897,"/size":12,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446464,"/size":32,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473248,"/size":480,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373264,"/size":32,"@id":"?Release@CStdDisp@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240912,"/size":176,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501536,"/size":48,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519824,"/size":48,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543152,"/size":48,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396096,"/size":208,"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18100,"/size":92,"@id":"IsDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401104,"/size":128,"@id":"OleLoadPictureFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562929,"/size":12,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}
