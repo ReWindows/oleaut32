@@ -11,14 +11,14 @@ public:
     // Symbol: ?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z
     static unsigned long FixInfoDef(unsigned long, unsigned long, int, int, void *, InfodefOffsetsPatched * *, long *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?FreeChunk@HEAP@@QEAAXKK@Z
+    void FreeChunk(unsigned long, unsigned long);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z
     long Map32To64(CTypeLib2*, HEAP *, unsigned long *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Map64To32@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z
     long Map64To32(CTypeLib2*, HEAP *, unsigned long *, unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?QtrOfHandle@HEAP@@QEBAPEAEK@Z
-    unsigned char * QtrOfHandle(unsigned long) const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReadHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z
     long ReadHeader(CTypeLib2*);
@@ -48,9 +48,9 @@ private:
     // Symbol: ?AllocChunk2@HEAP@@AEAAJPEAKKK@Z
     long AllocChunk2(unsigned long *, unsigned long, unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Trim@HEAP@@AEAAJXZ
-    long Trim();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?Trim@HEAP@@AEAAJPEAK@Z
     long Trim(unsigned long *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Trim@HEAP@@AEAAJXZ
+    long Trim();
 };

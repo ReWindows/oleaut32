@@ -1,6 +1,5 @@
 {"@id":"?BindDefnCur@DYN_TYPEBIND@@QEAAJHKIW4ACCESS@@PEAVEXBIND@@@Z","symbol_ids":["?BindDefnCur@DYN_TYPEBIND@@QEAAJHKIW4ACCESS@@PEAVEXBIND@@@Z"]}
 {"@id":"?BindType@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z","symbol_ids":["?BindType@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"]}
-{"@id":"?BuildBindNameTable@DYN_TYPEMEMBERS@@QEAAJXZ","symbol_ids":["?BuildBindNameTable@DYN_TYPEMEMBERS@@QEAAJXZ"]}
 {"@id":"?FieldClear@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK@Z","symbol_ids":["?FieldClear@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK@Z"]}
 {"@id":"?Release@CPTCompProxImpl@@UEAAKXZ","symbol_ids":["?Release@CPTCompProxImpl@@UEAAKXZ"]}
 {"@id":"?UM530@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM530@@YAJPEAVCProxUniv@@ZZ"]}
@@ -13,4 +12,3 @@
 {"@id":"VarDateFromUI2","symbol_ids":["VarDateFromUI2"]}
 {"@id":"VarDecFromR8","symbol_ids":["VarDecFromR8"]}
 {"@id":"VarR4FromUI2","symbol_ids":["VarR4FromUI2"]}
-{"@id":"VarUI2FromUI4","symbol_ids":["VarUI2FromUI4"]}

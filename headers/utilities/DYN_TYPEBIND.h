@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 20 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 22 member(s).
 class DYN_TYPEBIND {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddInternalRef@DYN_TYPEBIND@@QEAAXXZ
+    void AddInternalRef();
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@DYN_TYPEBIND@@UEAAXXZ
     virtual void AddRef();
@@ -25,6 +28,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BindTypeDefnStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z
     virtual long BindTypeDefnStr(char *, unsigned int, int, EXBIND *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?BuildBindNameTable@DYN_TYPEBIND@@QEAAJXZ
+    long BuildBindNameTable();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAlignment@DYN_TYPEBIND@@UEAAGXZ
     virtual unsigned short GetAlignment();

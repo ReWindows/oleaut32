@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 20 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 21 member(s).
 class CPTLibTypeLibImpl {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CPTLibTypeLibImpl@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CPTLibTypeLibImpl@@QEAA@PEAVCProxTypeLib@@@Z
+    CPTLibTypeLibImpl(CProxTypeLib *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoGetTypeInfoCount@CPTLibTypeLibImpl@@QEAAJPEAI@Z
     long DoGetTypeInfoCount(unsigned int *);

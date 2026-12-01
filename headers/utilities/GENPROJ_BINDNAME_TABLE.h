@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 13 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 12 member(s).
 class GENPROJ_BINDNAME_TABLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z
     unsigned int IndexOfHlnam(unsigned int) const;
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Init@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSHEAP_MGR@@PEAVNAMMGR@@@Z
-    long Init(SHEAP_MGR *, NAMMGR *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@GENPROJ_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z
     long Read(STREAM *);

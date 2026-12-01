@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 73 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 71 member(s).
 class GenericTypeLibOLE {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Add@GenericTypeLibOLE@@QEAAJPEAVGEN_DTINFO@@PEAG@Z
     long Add(GEN_DTINFO *, unsigned short *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AddNameToCache@GenericTypeLibOLE@@QEAAJIK@Z
-    long AddNameToCache(unsigned int, unsigned long);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@GenericTypeLibOLE@@UEAAKXZ
     virtual unsigned long AddRef();
@@ -177,6 +174,9 @@ protected:
     // Symbol: ?QszOfHsz@GenericTypeLibOLE@@IEAAPEAGI@Z
     unsigned short * QszOfHsz(unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?QtrOfHChunk@GenericTypeLibOLE@@IEAAPEAXI@Z
+    void * QtrOfHChunk(unsigned int);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?Read@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z
     long Read(STREAM *);
     // Category: Method | Source: PDB Internal
@@ -191,18 +191,12 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ResetHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z
     long ResetHsz(unsigned short *, unsigned int *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetDirectory@GenericTypeLibOLE@@IEAAJPEAGH@Z
-    long SetDirectory(unsigned short *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnAddTypeEntry@GenericTypeLibOLE@@IEAAXI@Z
     void UnAddTypeEntry(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z
     long Write(STREAM *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Write@GenericTypeLibOLE@@IEAAJXZ
-    long Write();
     // Category: Method | Source: PDB Internal
     // Symbol: ?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z
     long WriteString(STREAM *, unsigned int);

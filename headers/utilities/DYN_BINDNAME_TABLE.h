@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 13 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 10 member(s).
 class DYN_BINDNAME_TABLE {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AddHdefn@DYN_BINDNAME_TABLE@@QEAAXI@Z
-    void AddHdefn(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HdefnOfIndex@DYN_BINDNAME_TABLE@@QEBAII@Z
     unsigned int HdefnOfIndex(unsigned int) const;
@@ -17,14 +14,8 @@ public:
     // Symbol: ?IndexNextOfHlnam@DYN_BINDNAME_TABLE@@QEBAIII@Z
     unsigned int IndexNextOfHlnam(unsigned int, unsigned int) const;
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Read@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z
-    long Read(STREAM *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseTable@DYN_BINDNAME_TABLE@@QEAAXXZ
     void ReleaseTable();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Write@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z
-    long Write(STREAM *);
 protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindIndexOfHlnam@DYN_BINDNAME_TABLE@@IEBAIII@Z

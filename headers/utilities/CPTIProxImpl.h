@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 7 member(s).
 class CPTIProxImpl {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CPTIProxImpl@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CPTIProxImpl@@QEAA@PEAVCProxTypeInfo@@@Z
+    CPTIProxImpl(CProxTypeInfo *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Connect@CPTIProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z
     virtual long Connect(IRpcChannelBuffer *);

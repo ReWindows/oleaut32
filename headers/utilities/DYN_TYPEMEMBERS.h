@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 28 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 24 member(s).
 class DYN_TYPEMEMBERS {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlignmentTdesckind@DYN_TYPEMEMBERS@@QEAAGW4TYPEDESCKIND@@@Z
     unsigned short AlignmentTdesckind(int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?BuildBindNameTable@DYN_TYPEMEMBERS@@QEAAJXZ
-    long BuildBindNameTable();
     // Category: Method | Source: PDB Internal
     // Symbol: ?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z
     long BuildNameCache(unsigned int);
@@ -49,15 +46,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?MakeLaidOut@DYN_TYPEMEMBERS@@UEAAJXZ
     virtual long MakeLaidOut();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Read@DYN_TYPEMEMBERS@@QEAAJPEAVSTREAM@@@Z
-    long Read(STREAM *);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@DYN_TYPEMEMBERS@@UEAAXXZ
     virtual void Release();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Write@DYN_TYPEMEMBERS@@QEAAJPEAVSTREAM@@@Z
-    long Write(STREAM *);
 protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocHmembers@DYN_TYPEMEMBERS@@IEAAJXZ
@@ -71,9 +62,6 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LayoutBases@DYN_TYPEMEMBERS@@IEAAJW4tagTYPEKIND@@PEAI1@Z
     long LayoutBases(int, unsigned int *, unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LayoutDataMembers@DYN_TYPEMEMBERS@@IEAAJW4tagTYPEKIND@@PEAI1I@Z
-    long LayoutDataMembers(int, unsigned int *, unsigned int *, unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LayoutMembers@DYN_TYPEMEMBERS@@IEAAJXZ
     long LayoutMembers();

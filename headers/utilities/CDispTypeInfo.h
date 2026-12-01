@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 28 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 29 member(s).
 class CDispTypeInfo {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddressOfMember@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z
     virtual long AddressOfMember(long, int, void * *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CDispTypeInfo@@QEAA@XZ
+    CDispTypeInfo();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@CDispTypeInfo@@SAJW4tagTYPEKIND@@PEAUtagINTERFACEDATA@@KPEAPEAUITypeInfo@@@Z
     static long Create(int, tagINTERFACEDATA *, unsigned long, ITypeInfo * *);

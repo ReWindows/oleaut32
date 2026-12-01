@@ -1,15 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176744,"/size":19,"@id":"<lambda_0b8918c8d591a6fb6e3d6c9ae74901e1>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643072,"/size":208,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511504,"/size":32,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159728,"/size":169,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161184,"/size":60,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360880,"/size":112,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574624,"/size":64,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615968,"/size":64,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619616,"/size":64,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619872,"/size":64,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649584,"/size":80,"@id":"HPALETTE_UserFree_XFG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267812,"/size":369,"@id":"IsDispatchType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472372,"/size":859,"@id":"MonthNumOfMonthName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430416,"/size":32,"@id":"VarUI8FromUI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181776,"/size":12,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638112,"/size":192,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514464,"/size":16,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375296,"/size":192,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375488,"/size":60,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458048,"/size":112,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571280,"/size":64,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612624,"/size":64,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616272,"/size":64,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616528,"/size":64,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275168,"/size":286,"@id":"IsDispatchType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497536,"/size":950,"@id":"MonthNumOfMonthName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647232,"/size":12,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}

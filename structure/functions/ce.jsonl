@@ -6,5 +6,6 @@
 {"@id":"?Release@STL_TYPEINFO@@UEAAKXZ","symbol_ids":["?Release@STL_TYPEINFO@@UEAAKXZ"]}
 {"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
 {"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM776@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"ChinaUnit","symbol_ids":["ChinaUnit"]}
 {"@id":"SafeArrayPutElement","symbol_ids":["SafeArrayPutElement"]}
 {"@id":"`dllmain_crt_process_detach'::`1'::fin$1","symbol_ids":["`dllmain_crt_process_detach'::`1'::fin$1"]}

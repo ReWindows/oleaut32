@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 18 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 19 member(s).
 class DYN_TYPEROOT {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,6 +19,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetImpMgr@DYN_TYPEROOT@@QEAAJPEAPEAVIMPMGR@@@Z
     long GetImpMgr(IMPMGR * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetNamMgr@DYN_TYPEROOT@@QEAAJPEAPEAVNAMMGR@@@Z
+    long GetNamMgr(NAMMGR * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Init@DYN_TYPEROOT@@QEAAJPEAVGEN_DTINFO@@IIHW4ACCESS@@W4tagTYPEKIND@@W4tagSYSKIND@@@Z
     long Init(GEN_DTINFO *, unsigned int, unsigned int, int, int, int, int);

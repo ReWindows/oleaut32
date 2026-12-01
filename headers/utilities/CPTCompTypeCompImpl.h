@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 7 member(s).
 class CPTCompTypeCompImpl {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -13,6 +13,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z
     virtual long BindType(unsigned short *, unsigned long, ITypeInfo * *, ITypeComp * *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CPTCompTypeCompImpl@@QEAA@PEAVCProxTypeComp@@@Z
+    CPTCompTypeCompImpl(CProxTypeComp *);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CPTCompTypeCompImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);

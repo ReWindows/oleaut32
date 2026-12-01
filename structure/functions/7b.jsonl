@@ -1,4 +1,3 @@
-{"@id":"??0?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","symbol_ids":["??0?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"]}
 {"@id":"?BstrWOfHlnam@NAMMGR@@QEBAJIPEAPEAG@Z","symbol_ids":["?BstrWOfHlnam@NAMMGR@@QEBAJIPEAPEAG@Z"]}
 {"@id":"?IsName@CStubTypeLib@@QEAAJXZ","symbol_ids":["?IsName@CStubTypeLib@@QEAAJXZ"]}
 {"@id":"?UM139@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM139@@YAJPEAVCProxUniv@@ZZ"]}
@@ -12,4 +11,4 @@
 {"@id":"DefaultEraYearToGregYear","symbol_ids":["DefaultEraYearToGregYear"]}
 {"@id":"DispGetParam","symbol_ids":["DispGetParam"]}
 {"@id":"IEnumVARIANT_Next_Proxy","symbol_ids":["IEnumVARIANT_Next_Proxy"]}
-{"@id":"VarI8FromUI4","symbol_ids":["VarI8FromUI4"]}
+{"@id":"VarI8FromUI4","symbol_ids":["VarI8FromUI4","VarUI8FromUI4"]}

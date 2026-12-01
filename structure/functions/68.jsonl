@@ -1,6 +1,5 @@
 {"@id":"?Create@CProxUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAU2@@Z","symbol_ids":["?Create@CProxUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAU2@@Z"]}
 {"@id":"?FreeFuncDefn@TYPE_DATA@@QEAAXI@Z","symbol_ids":["?FreeFuncDefn@TYPE_DATA@@QEAAXI@Z"]}
-{"@id":"?GetImplTypeFlags@STL_TYPEINFO@@UEAAJIPEAH@Z","symbol_ids":["?GetImplTypeFlags@STL_TYPEINFO@@UEAAJIPEAH@Z"]}
 {"@id":"?IsValidDate@@YAJN@Z","symbol_ids":["?IsValidDate@@YAJN@Z"]}
 {"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
 {"@id":"?SetAlignment@CTypeInfo2@@UEAAJG@Z","symbol_ids":["?SetAlignment@CTypeInfo2@@UEAAJG@Z"]}
@@ -9,6 +8,7 @@
 {"@id":"?UM801@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM801@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"DispCallFunc","symbol_ids":["DispCallFunc"]}
 {"@id":"GetValuePropOfDispatch","symbol_ids":["GetValuePropOfDispatch"]}
+{"@id":"GetWrapperPSFactory_Imp","symbol_ids":["GetWrapperPSFactory_Imp"]}
 {"@id":"MemZalloc","symbol_ids":["MemZalloc"]}
 {"@id":"VarUI2FromI2","symbol_ids":["VarUI2FromI2"]}
 {"@id":"__imp_load_OleCreateFontIndirectExt","symbol_ids":["__imp_load_OleCreateFontIndirectExt"]}

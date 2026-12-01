@@ -1,5 +1,6 @@
+{"@id":"??0CPriv@CProxUniv@@QEAA@XZ","symbol_ids":["??0CPriv@CProxUniv@@QEAA@XZ"]}
 {"@id":"?ConvertBstrToAInPlace@@YAJPEAPEAD@Z","symbol_ids":["?ConvertBstrToAInPlace@@YAJPEAPEAD@Z"]}
-{"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z","symbol_ids":["?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z","CDateInfo::Create"]}
+{"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z","symbol_ids":["?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"]}
 {"@id":"?GetCustData@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetCustData@CStubTypeInfo@@QEAAJXZ"]}
 {"@id":"?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z","symbol_ids":["?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z"]}
 {"@id":"?UM213@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM213@@YAJPEAVCProxUniv@@ZZ"]}
@@ -7,6 +8,5 @@
 {"@id":"DispUnmarshalHresult","symbol_ids":["DispUnmarshalHresult"]}
 {"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject"]}
 {"@id":"HWND_UserUnmarshal","symbol_ids":["HWND_UserUnmarshal"]}
-{"@id":"STGMEDIUM_UserUnmarshal_XFG","symbol_ids":["STGMEDIUM_UserUnmarshal_XFG"]}
 {"@id":"SafeArrayGetLBound","symbol_ids":["SafeArrayGetLBound"]}
 {"@id":"VarUI1FromDate","symbol_ids":["VarUI1FromDate"]}

@@ -50,9 +50,6 @@ public:
     // Symbol: ?GetTypeInfo@CStubTypeLib@@QEAAJXZ
     long GetTypeInfo();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ
-    long GetTypeInfoCount();
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetTypeInfoOfGuid@CStubTypeLib@@QEAAJXZ
     long GetTypeInfoOfGuid();
     // Category: Accessor | Source: PDB Internal
@@ -76,4 +73,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SysKind@CStubTypeLib@@QEAAJXZ
     long SysKind();
+private:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CStubTypeLib@@AEAA@XZ
+    CStubTypeLib();
 };

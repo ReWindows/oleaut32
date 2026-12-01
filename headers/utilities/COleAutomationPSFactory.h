@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 7 member(s).
 class COleAutomationPSFactory {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@COleAutomationPSFactory@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0COleAutomationPSFactory@@QEAA@XZ
+    COleAutomationPSFactory();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Create@COleAutomationPSFactory@@SAPEAUIPSFactoryBuffer@@XZ
     static IPSFactoryBuffer * Create();

@@ -1,12 +1,10 @@
-{"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
 {"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_MSRC106852RegressionFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_MSRC106852RegressionFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z","symbol_ids":["?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"]}
-{"@id":"?LockServer@CStubRecordInfoCF@@UEAAJH@Z","symbol_ids":["?LockServer@CStubRecordInfoCF@@UEAAJH@Z"]}
+{"@id":"?QueryInterface@DYNTYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@DYNTYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM384@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM909@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM924@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"BRECORD_UserSize","symbol_ids":["BRECORD_UserSize"]}
 {"@id":"ObjectStublessClient15","symbol_ids":["ObjectStublessClient15"]}
-{"@id":"VarBoolFromI2","symbol_ids":["VarBoolFromI2"]}
+{"@id":"VarBoolFromI2","symbol_ids":["VarBoolFromI2","VarBoolFromUI2"]}
 {"@id":"VariantTimeToDosDateTime","symbol_ids":["VariantTimeToDosDateTime"]}

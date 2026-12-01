@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 55 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 46 member(s).
 class TYPE_DATA {
 public:
     // Category: Method | Source: PDB Internal
@@ -50,9 +50,6 @@ public:
     // Symbol: ?GetFuncDefnForDoc@TYPE_DATA@@QEAAII@Z
     unsigned int GetFuncDefnForDoc(unsigned int);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetFuncDesc@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z
-    long GetFuncDesc(unsigned int, tagFUNCDESC * *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFuncDescOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z
     long GetFuncDescOfHfdefn(unsigned int, tagFUNCDESC * *);
     // Category: Accessor | Source: PDB Internal
@@ -65,14 +62,14 @@ public:
     // Symbol: ?GetTypeInfoOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAUITypeInfo@@PEAI@Z
     long GetTypeInfoOfHvdefn(unsigned int, ITypeInfo * *, unsigned int *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetVarDesc@TYPE_DATA@@QEAAJIPEAPEAUtagVARDESC@@@Z
-    long GetVarDesc(unsigned int, tagVARDESC * *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetVarDescOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAUtagVARDESC@@@Z
     long GetVarDescOfHvdefn(unsigned int, tagVARDESC * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HdefnOfHmember@TYPE_DATA@@QEAAIKPEAI@Z
     unsigned int HdefnOfHmember(unsigned long, unsigned int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?HfdefnFirstOfHlnam@TYPE_DATA@@QEAAIIPEAW4tagINVOKEKIND@@@Z
+    unsigned int HfdefnFirstOfHlnam(unsigned int, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HfdefnNextOfHlnam@TYPE_DATA@@QEAAIIIPEAW4tagINVOKEKIND@@@Z
     unsigned int HfdefnNextOfHlnam(unsigned int, unsigned int, int *);
@@ -104,26 +101,8 @@ public:
     // Symbol: ?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z
     long SetFuncAndParamNamesOfHfdefn(unsigned int, unsigned short * *, unsigned int);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetFuncDocString@TYPE_DATA@@QEAAJIPEAD@Z
-    long SetFuncDocString(unsigned int, char *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetFuncHelpContext@TYPE_DATA@@QEAAJIK@Z
-    long SetFuncHelpContext(unsigned int, unsigned long);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetTypeDefnAlias@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@@Z
-    long SetTypeDefnAlias(tagTYPEDESC *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetVarDocString@TYPE_DATA@@QEAAJIPEAD@Z
-    long SetVarDocString(unsigned int, char *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z
-    long SetVarHelpContext(unsigned int, unsigned long);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetVarName@TYPE_DATA@@QEAAJIPEAD@Z
     long SetVarName(unsigned int, char *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?SizeofConstVal@TYPE_DATA@@QEAAIPEAVVAR_DEFN@@I@Z
-    unsigned int SizeofConstVal(VAR_DEFN *, unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?StringOfHchunk@TYPE_DATA@@QEAAJIPEAPEAD@Z
     long StringOfHchunk(unsigned int, char * *);
@@ -156,14 +135,8 @@ private:
     // Symbol: ?AllocMbrVarDefn@TYPE_DATA@@AEAAJPEAGI@Z
     long AllocMbrVarDefn(unsigned short *, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocTypeDefn@TYPE_DATA@@AEAAJIQEAW4TYPEDESCKIND@@PEAG@Z
-    long AllocTypeDefn(unsigned int, int * const, unsigned short *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z
     long AllocVirtualFuncDefn(unsigned short *, unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AppendMbrVarDefn@TYPE_DATA@@AEAAXI@Z
-    void AppendMbrVarDefn(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HchunkOfString@TYPE_DATA@@AEAAJPEADPEAI@Z
     long HchunkOfString(char *, unsigned int *);

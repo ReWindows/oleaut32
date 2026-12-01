@@ -1,5 +1,5 @@
-{"@id":"?BstrOfHname@CTypeLib2@@QEAAJKPEAPEAG@Z","symbol_ids":["?BstrOfHname@CTypeLib2@@QEAAJKPEAPEAG@Z","CTypeLib2::BstrOfHname"]}
-{"@id":"?GetLibAttr@CTypeLib2@@UEAAJPEAPEAUtagTLIBATTR@@@Z","symbol_ids":["?GetLibAttr@CTypeLib2@@UEAAJPEAPEAUtagTLIBATTR@@@Z","CTypeLib2::GetLibAttr"]}
+{"@id":"?BstrOfHname@CTypeLib2@@QEAAJKPEAPEAG@Z","symbol_ids":["?BstrOfHname@CTypeLib2@@QEAAJKPEAPEAG@Z"]}
+{"@id":"?GetLibAttr@CTypeLib2@@UEAAJPEAPEAUtagTLIBATTR@@@Z","symbol_ids":["?GetLibAttr@CTypeLib2@@UEAAJPEAPEAUtagTLIBATTR@@@Z"]}
 {"@id":"?GetVarIndexOfMemId@CPTITypeInfoImpl@@UEAAJJPEAI@Z","symbol_ids":["?GetVarIndexOfMemId@CPTITypeInfoImpl@@UEAAJJPEAI@Z"]}
 {"@id":"?InterlockedRestoreRefCnt@@YAHPEAK0@Z","symbol_ids":["?InterlockedRestoreRefCnt@@YAHPEAK0@Z"]}
 {"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"]}

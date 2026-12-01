@@ -1,7 +1,6 @@
 {"@id":"??0GenericTypeLibOLE@@IEAA@XZ","symbol_ids":["??0GenericTypeLibOLE@@IEAA@XZ"]}
 {"@id":"??_U@YAPEAX_K@Z","symbol_ids":["??_U@YAPEAX_K@Z"]}
 {"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z","symbol_ids":["?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_920801593@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_920801593@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z","symbol_ids":["?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"]}
 {"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z","symbol_ids":["?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"]}
 {"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM175@@YAJPEAVCProxUniv@@ZZ"]}
@@ -11,8 +10,6 @@
 {"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"ITypeLib_GetLibAttr_Proxy","symbol_ids":["ITypeLib_GetLibAttr_Proxy"]}
 {"@id":"OleCreateFontIndirect","symbol_ids":["OleCreateFontIndirect"]}
-{"@id":"VarBoolFromUI4","symbol_ids":["VarBoolFromUI4"]}
 {"@id":"VarCyAbs","symbol_ids":["VarCyAbs"]}
 {"@id":"VarCyMulI4","symbol_ids":["VarCyMulI4"]}
-{"@id":"VarUI1FromI4","symbol_ids":["VarUI1FromI4"]}
-{"@id":"_tlgDefineProvider_annotation__Tlgg_hOleAut32TraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hOleAut32TraceLoggingProviderProv"]}
+{"@id":"VarUI1FromI4","symbol_ids":["VarUI1FromI4","VarUI1FromUI4"]}

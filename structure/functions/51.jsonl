@@ -1,14 +1,11 @@
-{"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
+{"@id":"??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z","symbol_ids":["??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z"]}
 {"@id":"?GetAlignment@DYN_TYPEBIND@@UEAAGXZ","symbol_ids":["?GetAlignment@DYN_TYPEBIND@@UEAAGXZ"]}
 {"@id":"?GetRefTypeInfo@GEN_DTINFO@@UEAAJKPEAPEAUITypeInfo@@@Z","symbol_ids":["?GetRefTypeInfo@GEN_DTINFO@@UEAAJKPEAPEAUITypeInfo@@@Z"]}
-{"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ","symbol_ids":["?MakeWriteable@CTypeLib2@@QEAAJXZ","CTypeLib2::MakeWriteable"]}
-{"@id":"?Realloc@HEAP@@QEAAJK@Z","symbol_ids":["?Realloc@HEAP@@QEAAJK@Z","HEAP::Realloc"]}
-{"@id":"?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z","symbol_ids":["?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z"]}
+{"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ","symbol_ids":["?MakeWriteable@CTypeLib2@@QEAAJXZ"]}
+{"@id":"?Realloc@HEAP@@QEAAJK@Z","symbol_ids":["?Realloc@HEAP@@QEAAJK@Z"]}
 {"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM236@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM678@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z","symbol_ids":["?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_920801593@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_920801593@@@details@wil@@QEAA_NXZ"]}
-{"@id":"?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"SafeArraySetIID","symbol_ids":["SafeArraySetIID"]}
 {"@id":"VarCyAdd","symbol_ids":["VarCyAdd"]}
 {"@id":"__imp_load_STGMEDIUM_UserSizeExt","symbol_ids":["__imp_load_STGMEDIUM_UserSizeExt"]}

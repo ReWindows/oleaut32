@@ -1,4 +1,3 @@
-{"@id":"??$reset@PEAGX@?$unique_ptr@$$BY0A@GU?$default_delete@$$BY0A@G@std@@@std@@QEAAXPEAG@Z","symbol_ids":["??$reset@PEAGX@?$unique_ptr@$$BY0A@GU?$default_delete@$$BY0A@G@std@@@std@@QEAAXPEAG@Z"]}
 {"@id":"??_EGENPROJ_TYPEBIND@@UEAAPEAXI@Z","symbol_ids":["??_EGENPROJ_TYPEBIND@@UEAAPEAXI@Z","??_GGENPROJ_TYPEBIND@@UEAAPEAXI@Z"]}
 {"@id":"?AllocMbrVarDefn@TYPE_DATA@@AEAAJPEAGI@Z","symbol_ids":["?AllocMbrVarDefn@TYPE_DATA@@AEAAJPEAGI@Z"]}
 {"@id":"?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z","symbol_ids":["?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z"]}
@@ -6,8 +5,8 @@
 {"@id":"?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEBGPEAGHK@Z","symbol_ids":["?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEBGPEAGHK@Z"]}
 {"@id":"?GetNames@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetNames@CStubTypeInfo@@QEAAJXZ"]}
 {"@id":"?Release@CDefnTypeComp@@UEAAKXZ","symbol_ids":["?Release@CDefnTypeComp@@UEAAKXZ"]}
-{"@id":"?SuspendImpersonate@@YAJPEAPEAX@Z","symbol_ids":["?SuspendImpersonate@@YAJPEAPEAX@Z","SuspendImpersonate"]}
-{"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z","symbol_ids":["?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z","CTypeInfo2::SysSpecificLayOut"]}
+{"@id":"?SuspendImpersonate@@YAJPEAPEAX@Z","symbol_ids":["?SuspendImpersonate@@YAJPEAPEAX@Z"]}
+{"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z","symbol_ids":["?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z"]}
 {"@id":"?UM131@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM131@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM170@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM170@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM270@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM270@@YAJPEAVCProxUniv@@ZZ"]}

@@ -1,5 +1,5 @@
 {"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SubscriptionList@details_abi@wil@@QEAA@XZ"]}
-{"@id":"?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z","symbol_ids":["?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z","HEAP::FixInfoDef"]}
+{"@id":"?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z","symbol_ids":["?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z"]}
 {"@id":"?InterfaceSupportsErrorInfo@CPSupErrSupImpl@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?InterfaceSupportsErrorInfo@CPSupErrSupImpl@@UEAAJAEBU_GUID@@@Z"]}
 {"@id":"?TryInvokeCall@@YAJPEAVCProxUniv@@PEAUIStream@@J@Z","symbol_ids":["?TryInvokeCall@@YAJPEAVCProxUniv@@PEAUIStream@@J@Z"]}
 {"@id":"?UM128@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM128@@YAJPEAVCProxUniv@@ZZ"]}
@@ -12,4 +12,4 @@
 {"@id":"VarFormat","symbol_ids":["VarFormat"]}
 {"@id":"VarI8FromDate","symbol_ids":["VarI8FromDate"]}
 {"@id":"VarMod","symbol_ids":["VarMod"]}
-{"@id":"VarUI1FromI8","symbol_ids":["VarUI1FromI8"]}
+{"@id":"VarUI1FromI8","symbol_ids":["VarUI1FromI8","VarUI1FromUI8"]}

@@ -2,10 +2,12 @@
 {"@id":"??_ECDispStubWrapper@@UEAAPEAXI@Z","symbol_ids":["??_ECDispStubWrapper@@UEAAPEAXI@Z","??_GCDispStubWrapper@@UEAAPEAXI@Z"]}
 {"@id":"?IsDualDispinterface@GEN_DTINFO@@QEAAHXZ","symbol_ids":["?IsDualDispinterface@GEN_DTINFO@@QEAAHXZ"]}
 {"@id":"?ReleasePublicResources@GEN_DTINFO@@UEAAXXZ","symbol_ids":["?ReleasePublicResources@GEN_DTINFO@@UEAAXXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_RequireValidatedTypeLibForPp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_RequireValidatedTypeLibForPp@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z","symbol_ids":["?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"]}
+{"@id":"?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z","symbol_ids":["?Return_NtStatus@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z"]}
 {"@id":"?SaveOrCopyChanges@GenericTypeLibOLE@@QEAAJPEAUIStorage@@H@Z","symbol_ids":["?SaveOrCopyChanges@GenericTypeLibOLE@@QEAAJPEAUIStorage@@H@Z"]}
 {"@id":"?SetTypeFlags@GEN_DTINFO@@UEAAJI@Z","symbol_ids":["?SetTypeFlags@GEN_DTINFO@@UEAAJI@Z"]}
-{"@id":"?ULongMult_RpcRaiseIfFailed@@YAXKKPEAK@Z","symbol_ids":["?ULongMult_RpcRaiseIfFailed@@YAXKKPEAK@Z","ULongMult_RpcRaiseIfFailed"]}
+{"@id":"?ULongMult_RpcRaiseIfFailed@@YAXKKPEAK@Z","symbol_ids":["?ULongMult_RpcRaiseIfFailed@@YAXKKPEAK@Z"]}
 {"@id":"?UM1006@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1006@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM155@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM155@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM494@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM494@@YAJPEAVCProxUniv@@ZZ"]}
@@ -16,4 +18,4 @@
 {"@id":"VarBoolFromStr","symbol_ids":["VarBoolFromStr"]}
 {"@id":"VarBstrFromUI1","symbol_ids":["VarBstrFromUI1"]}
 {"@id":"VarTokenizeFormatString","symbol_ids":["VarTokenizeFormatString"]}
-{"@id":"VarUI2FromI8","symbol_ids":["VarUI2FromI8"]}
+{"@id":"VarUI2FromI8","symbol_ids":["VarUI2FromI8","VarUI2FromUI8"]}

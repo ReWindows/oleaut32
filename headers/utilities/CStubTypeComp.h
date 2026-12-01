@@ -20,9 +20,6 @@ public:
     // Symbol: ?CountRefs@CStubTypeComp@@UEAAKXZ
     virtual unsigned long CountRefs();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@CStubTypeComp@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z
-    static long Create(IUnknown *, IRpcStubBuffer * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z
     virtual long DebugServerQueryInterface(void * *);
     // Category: Method | Source: PDB Internal
@@ -46,4 +43,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SysKind@CStubTypeComp@@QEAAJXZ
     long SysKind();
+private:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CStubTypeComp@@AEAA@XZ
+    CStubTypeComp();
 };

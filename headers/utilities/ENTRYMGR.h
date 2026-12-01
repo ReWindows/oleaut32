@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 5 member(s).
 class ENTRYMGR {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocDllentrydefnByName@ENTRYMGR@@QEAAJIPEADPEAI@Z
-    long AllocDllentrydefnByName(unsigned int, char *, unsigned int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DllEntryNameOfHchunk@ENTRYMGR@@QEAAJIPEADI@Z
     long DllEntryNameOfHchunk(unsigned int, char *, unsigned int);
@@ -16,9 +13,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z
     long Read(STREAM *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z
-    long Write(STREAM *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1ENTRYMGR@@QEAA@XZ
+    ~ENTRYMGR();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocDllentrydefn@ENTRYMGR@@AEAAJPEAIIH@Z

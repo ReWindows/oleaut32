@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 8 member(s).
 class GEN_CPCONTAINER {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddConnectionPoint@GEN_CPCONTAINER@@QEAAJPEAVGEN_CONNECTIONPOINT@@@Z
+    long AddConnectionPoint(GEN_CONNECTIONPOINT *);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@GEN_CPCONTAINER@@UEAAKXZ
     virtual unsigned long AddRef();
@@ -22,4 +25,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveConnectionPoint@GEN_CPCONTAINER@@QEAAJPEAVGEN_CONNECTIONPOINT@@@Z
     long RemoveConnectionPoint(GEN_CONNECTIONPOINT *);
+private:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0GEN_CPCONTAINER@@AEAA@XZ
+    GEN_CPCONTAINER();
 };

@@ -1,3 +1,4 @@
+{"@id":"??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z","symbol_ids":["??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z"]}
 {"@id":"??1TYPE_DATA@@QEAA@XZ","symbol_ids":["??1TYPE_DATA@@QEAA@XZ"]}
 {"@id":"?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z","symbol_ids":["?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z"]}
 {"@id":"?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
@@ -10,4 +11,3 @@
 {"@id":"NdrProxyForwardingFunction5","symbol_ids":["NdrProxyForwardingFunction5"]}
 {"@id":"UnRegisterTypeLibForUser","symbol_ids":["UnRegisterTypeLibForUser"]}
 {"@id":"VarUI2FromDec","symbol_ids":["VarUI2FromDec"]}
-{"@id":"VarUI4FromUI2","symbol_ids":["VarUI4FromUI2"]}

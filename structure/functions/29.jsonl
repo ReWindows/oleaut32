@@ -1,8 +1,8 @@
-{"@id":"?CreateProxy@CPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z","symbol_ids":["?CreateProxy@CPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z","CPSFactory::CreateProxy"]}
+{"@id":"?CreateProxy@CPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z","symbol_ids":["?CreateProxy@CPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z"]}
 {"@id":"?GetInsensitiveCompTbl@@YAXKW4tagSYSKIND@@PEAD@Z","symbol_ids":["?GetInsensitiveCompTbl@@YAXKW4tagSYSKIND@@PEAD@Z"]}
 {"@id":"?HfdefnNextOfHlnam@TYPE_DATA@@QEAAIIIPEAW4tagINVOKEKIND@@@Z","symbol_ids":["?HfdefnNextOfHlnam@TYPE_DATA@@QEAAIIIPEAW4tagINVOKEKIND@@@Z"]}
-{"@id":"?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"]}
 {"@id":"?Release@CRecordInfo@@WBI@EAAKXZ","symbol_ids":["?Release@CRecordInfo@@WBI@EAAKXZ"]}
+{"@id":"?ReleaseLibrary@@YAXPEAUHINSTANCE__@@@Z","symbol_ids":["?ReleaseLibrary@@YAXPEAUHINSTANCE__@@@Z"]}
 {"@id":"?SearchScale@@YAHKKH@Z","symbol_ids":["?SearchScale@@YAHKKH@Z"]}
 {"@id":"?UM303@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM303@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM34@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM34@@YAJPEAVCProxUniv@@ZZ"]}

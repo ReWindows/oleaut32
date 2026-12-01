@@ -1,7 +1,6 @@
 {"@id":"?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z","symbol_ids":["?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"]}
 {"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z","symbol_ids":["?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"]}
-{"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z","symbol_ids":["?SetSchema@CTypeInfo2@@UEAAJPEAG@Z","?SetSchema@GEN_DTINFO@@UEAAJPEAG@Z"]}
 {"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z","symbol_ids":["?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"]}
 {"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z","symbol_ids":["?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"]}
 {"@id":"?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z","symbol_ids":["?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z"]}

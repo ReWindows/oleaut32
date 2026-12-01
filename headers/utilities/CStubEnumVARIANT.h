@@ -14,9 +14,6 @@ public:
     // Symbol: ?CountRefs@CStubEnumVARIANT@@UEAAKXZ
     virtual unsigned long CountRefs();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Create@CStubEnumVARIANT@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z
-    static long Create(IUnknown *, IRpcStubBuffer * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?DebugServerQueryInterface@CStubEnumVARIANT@@UEAAJPEAPEAX@Z
     virtual long DebugServerQueryInterface(void * *);
     // Category: Method | Source: PDB Internal
@@ -37,4 +34,8 @@ public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?Release@CStubEnumVARIANT@@UEAAKXZ
     virtual unsigned long Release();
+private:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CStubEnumVARIANT@@AEAA@XZ
+    CStubEnumVARIANT();
 };

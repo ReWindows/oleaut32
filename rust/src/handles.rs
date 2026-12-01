@@ -101,15 +101,6 @@ pub struct CPTLibUnkImpl { _opaque: [u8; 0] }
 pub struct CProxDisp { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CProxEnumVARIANT { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CProxSupportErrorInfo { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CProxTypeComp { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CProxTypeInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -189,6 +180,9 @@ pub struct DOCFILE_STREAM { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct DOCSTR_MGR { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct DYNTYPEINFO { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct DYN_BINDNAME_TABLE { _opaque: [u8; 0] }
@@ -278,9 +272,6 @@ pub struct MBR_VAR_DEFN { _opaque: [u8; 0] }
 pub struct Map64To32 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_ICallLocalityInfo { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IPackagedComProxyStubCatalogInternal { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -291,9 +282,6 @@ pub struct Microsoft_WRL_ComPtr_struct_ITypeLib { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_ITypeLibCatalogInternal { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Wrappers_HString { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NAMMGR { _opaque: [u8; 0] }
@@ -327,6 +315,9 @@ pub struct SafeBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TLIBKEY { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct TYPEINFO { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TYPE_DATA { _opaque: [u8; 0] }

@@ -1,10 +1,8 @@
 {"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
-{"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByRef@$0BA@@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByRef@$0BA@@@@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByRef@$0BA@@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByRef@$0BA@@@@Z"]}
 {"@id":"?AtlThrowImpl@ATL@@YAXJ@Z","symbol_ids":["?AtlThrowImpl@ATL@@YAXJ@Z"]}
-{"@id":"?BindType@DEFN_TYPEBIND@@UEAAJKPEADI@Z","symbol_ids":["?BindType@DEFN_TYPEBIND@@UEAAJKPEADI@Z"]}
-{"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z","symbol_ids":["?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z","ElemInfoTable::ComputeSysSpecificOvfts"]}
-{"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z","symbol_ids":["?ConvertBstrToA@@YAJPEAGPEAPEAD@Z","ConvertBstrToA"]}
-{"@id":"?GetDllEntry@STL_TYPEINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z","symbol_ids":["?GetDllEntry@STL_TYPEINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"]}
+{"@id":"?BuildBindNameTable@DYN_TYPEBIND@@QEAAJXZ","symbol_ids":["?BuildBindNameTable@DYN_TYPEBIND@@QEAAJXZ"]}
+{"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z","symbol_ids":["?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z"]}
+{"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z","symbol_ids":["?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"]}
 {"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z","symbol_ids":["?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"]}
 {"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z","symbol_ids":["?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"]}
 {"@id":"?UM230@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM230@@YAJPEAVCProxUniv@@ZZ"]}
@@ -13,3 +11,4 @@
 {"@id":"DispatchClone","symbol_ids":["DispatchClone"]}
 {"@id":"NdrOleAllocate","symbol_ids":["NdrOleAllocate"]}
 {"@id":"VarCyFromStr","symbol_ids":["VarCyFromStr"]}
+{"@id":"_Init_thread_wait_v2","symbol_ids":["_Init_thread_wait_v2"]}

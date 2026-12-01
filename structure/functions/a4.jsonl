@@ -1,3 +1,4 @@
+{"@id":"??0CPSupErrProxImpl@@QEAA@PEAVCProxSupportErrorInfo@@@Z","symbol_ids":["??0CPSupErrProxImpl@@QEAA@PEAVCProxSupportErrorInfo@@@Z"]}
 {"@id":"?AddRef@CTypeLib2@@UEAAKXZ","symbol_ids":["?AddRef@CTypeLib2@@UEAAKXZ"]}
 {"@id":"?ConvertStringToW@@YAJPEBDPEAPEAG@Z","symbol_ids":["?ConvertStringToW@@YAJPEBDPEAPEAG@Z"]}
 {"@id":"?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z","symbol_ids":["?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z"]}
@@ -8,6 +9,7 @@
 {"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM650@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"LoadRegTypeLib","symbol_ids":["LoadRegTypeLib"]}
 {"@id":"MapHalfWidth","symbol_ids":["MapHalfWidth"]}
+{"@id":"TraceTypeLibMonikerFallback","symbol_ids":["TraceTypeLibMonikerFallback"]}
 {"@id":"VarCyMul","symbol_ids":["VarCyMul"]}
 {"@id":"VarMonthName","symbol_ids":["VarMonthName"]}
 {"@id":"VarUI8FromDisp","symbol_ids":["VarUI8FromDisp"]}

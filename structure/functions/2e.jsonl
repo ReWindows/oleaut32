@@ -6,6 +6,6 @@
 {"@id":"?UM749@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM749@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM84@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM84@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM855@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM855@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"IEnumConnectionPoints_RemoteNext_Thunk","symbol_ids":["IEnumConnectionPoints_RemoteNext_Thunk"]}
+{"@id":"IEnumConnectionPoints_RemoteNext_Thunk","symbol_ids":["IEnumConnectionPoints_RemoteNext_Thunk","IEnumConnections_RemoteNext_Thunk"]}
 {"@id":"VarI1FromCy","symbol_ids":["VarI1FromCy"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

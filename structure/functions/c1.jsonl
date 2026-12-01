@@ -1,4 +1,3 @@
-{"@id":"!=","symbol_ids":["!="]}
 {"@id":"??1CPEVProxImpl@@QEAA@XZ","symbol_ids":["??1CPEVProxImpl@@QEAA@XZ"]}
 {"@id":"?CbSizeChunkTrue@BLK_MGR@@AEBAII@Z","symbol_ids":["?CbSizeChunkTrue@BLK_MGR@@AEBAII@Z"]}
 {"@id":"?Connect@CStubSupportErrorInfo@@UEAAJPEAUIUnknown@@@Z","symbol_ids":["?Connect@CStubSupportErrorInfo@@UEAAJPEAUIUnknown@@@Z"]}
@@ -14,4 +13,3 @@
 {"@id":"ITypeLib_RemoteFindName_Thunk","symbol_ids":["ITypeLib_RemoteFindName_Thunk"]}
 {"@id":"VarI4FromR4","symbol_ids":["VarI4FromR4"]}
 {"@id":"VarUI4FromDate","symbol_ids":["VarUI4FromDate"]}
-{"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<void *>::Increment'::`1'::dtor$2"]}

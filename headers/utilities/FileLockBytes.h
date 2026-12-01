@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 11 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 12 member(s).
 class FileLockBytes {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -35,6 +35,9 @@ public:
     // Symbol: ?WriteAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEBXKPEAK@Z
     virtual long WriteAt(_ULARGE_INTEGER, void const *, unsigned long, unsigned long *);
 protected:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0FileLockBytes@@IEAA@XZ
+    FileLockBytes();
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1FileLockBytes@@IEAA@XZ
     ~FileLockBytes();

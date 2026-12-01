@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 88 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 90 member(s).
 class CTypeLib2 {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -47,11 +47,20 @@ public:
     // Symbol: ?CreateTypeInfo@CTypeLib2@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z
     virtual long CreateTypeInfo(unsigned short *, int, ICreateTypeInfo * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?DeleteCTypeInfo2@CTypeLib2@@QEAAXPEAVCTypeInfo2@@@Z
-    void DeleteCTypeInfo2(CTypeInfo2*);
+    // Symbol: ?DeleteMemberName@CTypeLib2@@QEAAXK@Z
+    void DeleteMemberName(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z
     virtual long DeleteTypeInfo(unsigned short *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureInfoBasesReadable@CTypeLib2@@QEAAJXZ
+    long EnsureInfoBasesReadable();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureStringsReadable@CTypeLib2@@QEAAJXZ
+    long EnsureStringsReadable();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?EnsureTypeDescrsReadable@CTypeLib2@@QEAAJXZ
+    long EnsureTypeDescrsReadable();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindAllNamesSlowly@CTypeLib2@@QEAAJPEAGKKPEAPEAUITypeInfo@@PEAJ0@Z
     long FindAllNamesSlowly(unsigned short *, unsigned long, unsigned long, ITypeInfo * *, long *, unsigned short *);
@@ -113,9 +122,6 @@ public:
     // Symbol: ?GetTypeInfoType@CTypeLib2@@UEAAJIPEAW4tagTYPEKIND@@@Z
     virtual long GetTypeInfoType(unsigned int, int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?HnameOfStrAIfExists@CTypeLib2@@QEBAKPEADPEAI1@Z
-    unsigned long HnameOfStrAIfExists(char *, unsigned int *, unsigned int *) const;
-    // Category: Method | Source: PDB Internal
     // Symbol: ?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z
     unsigned long HnameOfStrAIfExistsWithHashVal(char *, unsigned long, unsigned int *);
     // Category: Method | Source: PDB Internal
@@ -127,9 +133,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HstringOfStr@CTypeLib2@@QEAAJPEAGPEAK@Z
     long HstringOfStr(unsigned short *, unsigned long *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?InfoDefOfIndex@CTypeLib2@@QEAAJIPEAK@Z
-    long InfoDefOfIndex(unsigned int, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitGuidTable@CTypeLib2@@QEAAJXZ
     long InitGuidTable();
@@ -151,6 +154,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?MakeWriteable@CTypeLib2@@QEAAJXZ
     long MakeWriteable();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PGuid@CTypeLib2@@QEAAPEBU_GUID@@K@Z
+    _GUID const * PGuid(unsigned long);
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?QueryInterface@CTypeLib2@@UEAAJAEBU_GUID@@PEAPEAX@Z
     virtual long QueryInterface(_GUID const &, void * *);

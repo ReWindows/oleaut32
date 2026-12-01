@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 18 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 15 member(s).
 class NAMMGR {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BstrWOfHlnam@NAMMGR@@QEBAJIPEAPEAG@Z
     long BstrWOfHlnam(unsigned int, unsigned short * *) const;
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?GenerateSortKey@NAMMGR@@QEAAJXZ
-    long GenerateSortKey();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetHgnamOfStrLhash@NAMMGR@@QEAAJPEADKPEAK@Z
     long GetHgnamOfStrLhash(char *, unsigned long, unsigned long *);
@@ -41,17 +38,11 @@ public:
     // Symbol: ?IsName@NAMMGR@@QEAAJPEADKPEAH@Z
     long IsName(char *, unsigned long, int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Read@NAMMGR@@QEAAJPEAVSTREAM@@@Z
-    long Read(STREAM *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?StrOfHlnam@NAMMGR@@QEBAJIPEADI@Z
-    long StrOfHlnam(unsigned int, char *, unsigned int) const;
-    // Category: Method | Source: PDB Internal
     // Symbol: ?StriEq@NAMMGR@@QEAAHPEBD0@Z
     int StriEq(char const *, char const *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Write@NAMMGR@@QEAAJPEAVSTREAM@@@Z
-    long Write(STREAM *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1NAMMGR@@QEAA@XZ
+    ~NAMMGR();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddEntry@NAMMGR@@AEAAXI@Z

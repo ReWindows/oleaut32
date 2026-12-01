@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 9 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 10 member(s).
 class CPDDispImpl {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CPDDispImpl@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CPDDispImpl@@QEAA@PEAVCProxDisp@@@Z
+    CPDDispImpl(CProxDisp *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetIDsOfNames@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z
     virtual long GetIDsOfNames(_GUID const &, unsigned short * *, unsigned int, unsigned long, long *);

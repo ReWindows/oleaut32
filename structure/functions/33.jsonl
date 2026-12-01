@@ -1,6 +1,7 @@
-{"@id":"??$_Try_emplace@AEBQEAG$$V@?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@_N@1@AEBQEAG@Z","symbol_ids":["??$_Try_emplace@AEBQEAG$$V@?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@_N@1@AEBQEAG@Z","std::map<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> > >::_Try_emplace<unsigned short * const &>"]}
+{"@id":"??$_Try_emplace@AEBQEAG$$V@?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@_N@1@AEBQEAG@Z","symbol_ids":["??$_Try_emplace@AEBQEAG$$V@?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@AEAA?AU?$pair@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@std@@_N@1@AEBQEAG@Z"]}
 {"@id":"??1FileLockBytes@@IEAA@XZ","symbol_ids":["??1FileLockBytes@@IEAA@XZ"]}
 {"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z","symbol_ids":["?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"]}
+{"@id":"?GetDispProperty@@YAJPEAUIDispatch@@KGPEAUtagVARIANT@@@Z","symbol_ids":["?GetDispProperty@@YAJPEAUIDispatch@@KGPEAUtagVARIANT@@@Z"]}
 {"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z","symbol_ids":["?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"]}
 {"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ","symbol_ids":["?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"]}
 {"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ","symbol_ids":["?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"]}

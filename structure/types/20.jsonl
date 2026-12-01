@@ -1,1 +1,0 @@
-{"@id":"CStubTypeComp","confidence":"certain","evidence_symbol":"?Create@CStubTypeComp@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CStubTypeComp","size":48,"source":"pe-allocation-vftable-dataflow"}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 57 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 56 member(s).
 class CRecordInfo {
 public:
     // Category: Method | Source: PDB Internal
@@ -142,7 +142,4 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnmarshalInterface@CRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z
     virtual long UnmarshalInterface(IStream *, _GUID const &, void * *);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CRecordInfo@@QEAA@XZ
-    ~CRecordInfo();
 };

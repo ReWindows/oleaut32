@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 7 member(s).
 class CPSupErrProxImpl {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CPSupErrProxImpl@@UEAAKXZ
     virtual unsigned long AddRef();
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CPSupErrProxImpl@@QEAA@PEAVCProxSupportErrorInfo@@@Z
+    CPSupErrProxImpl(CProxSupportErrorInfo *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Connect@CPSupErrProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z
     virtual long Connect(IRpcChannelBuffer *);

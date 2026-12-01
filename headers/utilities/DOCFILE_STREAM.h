@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 9 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 8 member(s).
 class DOCFILE_STREAM {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Open@DOCFILE_STREAM@@SAJPEAPEAUIStorage@@0HPEAGW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z
     static long Open(IStorage * *, IStorage * *, int, unsigned short *, int, STREAM * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Open@DOCFILE_STREAM@@SAJPEAPEAUIStorage@@0PEAVGenericTypeLibOLE@@IHPEAGW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z
-    static long Open(IStorage * *, IStorage * *, GenericTypeLibOLE *, unsigned int, int, unsigned short *, int, STREAM * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z
     virtual long Read(void *, unsigned long);

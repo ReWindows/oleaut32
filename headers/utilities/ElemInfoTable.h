@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 24 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 23 member(s).
 class ElemInfoTable {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,9 +22,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z
     long ComputeSysSpecificOvfts(unsigned long *, int, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DeleteAllNames@ElemInfoTable@@QEAAXPEAVCTypeLib2@@@Z
-    void DeleteAllNames(CTypeLib2*);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteElemDescr@ElemInfoTable@@QEAAXPEAVCTypeLib2@@I@Z
     void DeleteElemDescr(CTypeLib2*, unsigned int);
@@ -55,6 +52,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?IndexOfName@ElemInfoTable@@QEAAIKI@Z
     unsigned int IndexOfName(unsigned long, unsigned int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsBad64BitLayout@ElemInfoTable@@QEAAHPEAVInfoDef@@@Z
+    int IsBad64BitLayout(InfoDef *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Layout@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUITypeInfo@@G@Z
     long Layout(CTypeLib2*, ITypeInfo *, unsigned short);
@@ -64,9 +64,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LookupVarDescr@ElemInfoTable@@QEAAJIPEAK@Z
     long LookupVarDescr(unsigned int, unsigned long *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z
-    long ProcessElemMatch(unsigned int, unsigned int, tagFuncDescr * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@ElemInfoTable@@QEAAJPEAVCTypeLib2@@H@Z
     long Read(CTypeLib2*, int);

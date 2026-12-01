@@ -1,1 +1,0 @@
-{"@id":"CDispTypeInfo","confidence":"certain","evidence_symbol":"?Create@CDispTypeInfo@@SAJW4tagTYPEKIND@@PEAUtagINTERFACEDATA@@KPEAPEAUITypeInfo@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CDispTypeInfo","size":32,"source":"pe-allocation-vftable-dataflow"}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 17 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 18 member(s).
 class GTLibStream {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -53,6 +53,9 @@ public:
     // Symbol: ?Write@GTLibStream@@UEAAJPEBXKPEAK@Z
     virtual long Write(void const *, unsigned long, unsigned long *);
 protected:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0GTLibStream@@IEAA@XZ
+    GTLibStream();
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1GTLibStream@@IEAA@XZ
     ~GTLibStream();

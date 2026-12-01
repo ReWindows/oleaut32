@@ -1,9 +1,8 @@
 {"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"]}
 {"@id":"?AllocCaches@GENPROJ_BINDNAME_TABLE@@IEAAJII@Z","symbol_ids":["?AllocCaches@GENPROJ_BINDNAME_TABLE@@IEAAJII@Z"]}
 {"@id":"?BindDefnStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z","symbol_ids":["?BindDefnStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z"]}
-{"@id":"?Clone@CStreamOnBuffer@@UEAAJPEAPEAUIStream@@@Z","symbol_ids":["?Clone@CStreamOnBuffer@@UEAAJPEAPEAUIStream@@@Z"]}
 {"@id":"?GetFuncIndexOfMemId@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAI@Z","symbol_ids":["?GetFuncIndexOfMemId@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"]}
-{"@id":"?GetSafeArrayDiscr@@YA?AW4tagSF_TYPE@@PEAUtagSAFEARRAY@@PEAK@Z","symbol_ids":["?GetSafeArrayDiscr@@YA?AW4tagSF_TYPE@@PEAUtagSAFEARRAY@@PEAK@Z","GetSafeArrayDiscr"]}
+{"@id":"?GetSafeArrayDiscr@@YA?AW4tagSF_TYPE@@PEAUtagSAFEARRAY@@PEAK@Z","symbol_ids":["?GetSafeArrayDiscr@@YA?AW4tagSF_TYPE@@PEAUtagSAFEARRAY@@PEAK@Z"]}
 {"@id":"?QueryInterface@CPTIUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPTIUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UM304@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM304@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM370@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM370@@YAJPEAVCProxUniv@@ZZ"]}

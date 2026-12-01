@@ -1,15 +1,14 @@
 {"@id":"#ordinal501","symbol_ids":["#ordinal501","GetHelpDir"]}
+{"@id":"??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z","symbol_ids":["??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z"]}
 {"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z","symbol_ids":["?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"]}
 {"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ","symbol_ids":["?Release@GenericTypeLibOLE@@W7EAAKXZ"]}
 {"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM153@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM301@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM334@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM473@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","symbol_ids":["?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","ElemInfoTable::VerifyPropFuncs"]}
+{"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","symbol_ids":["?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"]}
 {"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
-{"@id":"IEnumConnections_RemoteNext_Thunk","symbol_ids":["IEnumConnections_RemoteNext_Thunk"]}
-{"@id":"ITypeInfo_ReleaseTypeAttr_Proxy","symbol_ids":["ITypeInfo_ReleaseTypeAttr_Proxy"]}
 {"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
 {"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
-{"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"]}
+{"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1","`RefCountMap<void *>::Increment'::`1'::dtor$1"]}
 {"@id":"sscanf_s","symbol_ids":["sscanf_s"]}

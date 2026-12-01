@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 5 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 6 member(s).
 class BLK_DESC {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Write@BLK_DESC@@QEAAJPEAVSTREAM@@@Z
     long Write(STREAM *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1BLK_DESC@@QEAA@XZ
+    ~BLK_DESC();
 };
