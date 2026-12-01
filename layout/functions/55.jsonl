@@ -1,12 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68460,"/size":120,"@id":"?Create@OLE_TYPEMGR@@SAJPEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417164,"/size":408,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381760,"/size":272,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191880,"/size":156,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23344,"/size":3152,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72872,"/size":220,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485904,"/size":48,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502512,"/size":48,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527616,"/size":48,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556912,"/size":64,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364672,"/size":352,"@id":"VarI8FromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128272,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417276,"/size":408,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381872,"/size":272,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191960,"/size":156,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23344,"/size":3138,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72920,"/size":217,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485968,"/size":48,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502576,"/size":48,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527680,"/size":48,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556976,"/size":64,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364816,"/size":352,"@id":"VarI8FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128320,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":15,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

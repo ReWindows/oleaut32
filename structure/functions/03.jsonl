@@ -7,6 +7,8 @@
 {"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM272@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM591@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM860@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"SafeArrayReadData","symbol_ids":["SafeArrayReadData"]}
 {"@id":"SysFreeString","symbol_ids":["SysFreeString"]}
 {"@id":"VarUI4FromI2","symbol_ids":["VarUI4FromI2"]}
 {"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}
+{"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''","symbol_ids":["`dynamic initializer for 'SafeArrayDescriptorRefCounts''"]}

@@ -8,7 +8,7 @@
 {"@id":"?UM699@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM699@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM906@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM906@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM97@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM97@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?Variant_ValidateBuffer@@YAXPEAKPEAEH@Z","symbol_ids":["?Variant_ValidateBuffer@@YAXPEAKPEAEH@Z"]}
+{"@id":"?Variant_ValidateBuffer@@YAXPEAKPEAEH@Z","symbol_ids":["?Variant_ValidateBuffer@@YAXPEAKPEAEH@Z","Variant_ValidateBuffer"]}
 {"@id":"ITypeLib_RemoteFindName_Thunk","symbol_ids":["ITypeLib_RemoteFindName_Thunk"]}
 {"@id":"VarI4FromR4","symbol_ids":["VarI4FromR4"]}
 {"@id":"VarUI4FromDate","symbol_ids":["VarUI4FromDate"]}

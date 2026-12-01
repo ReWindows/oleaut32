@@ -5,3 +5,5 @@
 {"@id":"?SetHelpContext@GEN_DTINFO@@UEAAJK@Z","symbol_ids":["?SetHelpContext@GEN_DTINFO@@UEAAJK@Z"]}
 {"@id":"?TypedescRead@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z","symbol_ids":["?TypedescRead@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"]}
 {"@id":"?UM137@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM137@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"DayOfNNN","symbol_ids":["DayOfNNN"]}
+{"@id":"dllmain_crt_process_attach","symbol_ids":["dllmain_crt_process_attach"]}

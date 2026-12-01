@@ -7,3 +7,4 @@
 {"@id":"?UM458@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM458@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"IAdviseSinkEx_RemoteOnSave_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnSave_Thunk"]}
 {"@id":"VarR8FromDec","symbol_ids":["VarR8FromDec"]}
+{"@id":"wil::details::ScopeExitFn<<lambda_c4689ab4b4b3ceb37ce7de9e4035bc3e> >::~ScopeExitFn<<lambda_c4689ab4b4b3ceb37ce7de9e4035bc3e> >","symbol_ids":["wil::details::ScopeExitFn<<lambda_c4689ab4b4b3ceb37ce7de9e4035bc3e> >::~ScopeExitFn<<lambda_c4689ab4b4b3ceb37ce7de9e4035bc3e> >"]}

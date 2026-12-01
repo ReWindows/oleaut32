@@ -8,5 +8,6 @@
 {"@id":"?UM273@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM273@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM283@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM283@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM537@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM537@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"RenderTime","symbol_ids":["RenderTime"]}
 {"@id":"VarBoolFromDec","symbol_ids":["VarBoolFromDec"]}
 {"@id":"VarDecInt","symbol_ids":["VarDecInt"]}

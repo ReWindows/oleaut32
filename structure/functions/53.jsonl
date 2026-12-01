@@ -1,4 +1,4 @@
-{"@id":"??1InitOnceHolder@@QEAA@XZ","symbol_ids":["??1InitOnceHolder@@QEAA@XZ"]}
+{"@id":"??1InitOnceHolder@@QEAA@XZ","symbol_ids":["??1InitOnceHolder@@QEAA@XZ","InitOnceHolder::~InitOnceHolder"]}
 {"@id":"?Create@GDTINFO_CP@@SAPEAV1@XZ","symbol_ids":["?Create@GDTINFO_CP@@SAPEAV1@XZ"]}
 {"@id":"?Free@BLK_MGR@@QEAAXXZ","symbol_ids":["?Free@BLK_MGR@@QEAAXXZ"]}
 {"@id":"?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z","symbol_ids":["?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z"]}
@@ -11,3 +11,4 @@
 {"@id":"NdrProxyForwardingFunction14","symbol_ids":["NdrProxyForwardingFunction14"]}
 {"@id":"VarDecNeg","symbol_ids":["VarDecNeg"]}
 {"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid","symbol_ids":["__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54"]}

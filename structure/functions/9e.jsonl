@@ -4,3 +4,4 @@
 {"@id":"VarUI1FromCy","symbol_ids":["VarUI1FromCy"]}
 {"@id":"VarUI1FromI2","symbol_ids":["VarUI1FromI2","VarUI1FromUI2"]}
 {"@id":"__imp_load_HWND_UserUnmarshalExt","symbol_ids":["__imp_load_HWND_UserUnmarshalExt"]}
+{"@id":"capture_current_context","symbol_ids":["capture_current_context"]}

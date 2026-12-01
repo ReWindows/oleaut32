@@ -1,4 +1,4 @@
-{"@id":"??$Read@G@SafeBuffer@@QEAAGXZ","symbol_ids":["??$Read@G@SafeBuffer@@QEAAGXZ"]}
+{"@id":"??$Read@G@SafeBuffer@@QEAAGXZ","symbol_ids":["??$Read@G@SafeBuffer@@QEAAGXZ","SafeBuffer::Read<unsigned short>"]}
 {"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z","symbol_ids":["?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM10@@YAJPEAVCProxUniv@@ZZ"]}
