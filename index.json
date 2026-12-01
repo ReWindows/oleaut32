@@ -659,6 +659,18 @@
       "first_windows": "10.0.18362.116",
       "key": "2412476448-6E99A8C5E479F8CE98924F37192A6277-1",
       "sha256": "b6c7e9c537924952ad0d4ce97f777a4be51e228899c75a9aa5c69eb6bf21c2bb"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.18362.295",
+      "key": "2367015092-D7683EBA9601BE2BA8051F252C9E5D10-1",
+      "sha256": "5cb74bbc0147a98532b3b7a5d43cdd7fad4c1c87a2c5c6ebc59b3563f4b99722"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.18362.535",
+      "key": "2868175985-B66E966301172C4C0C81DDE592A17C30-1",
+      "sha256": "3cc94e1d1b54b6e3be774c1fb91e5e41840ea8edf8a5991aadf3cda5158d0f76"
     }
   ],
   "format": 2,
