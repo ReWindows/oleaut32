@@ -5,12 +5,12 @@
 {"/rva":460544,"/size":192,"/vaddr":6442911488,"@id":"?SetTypeDescAlias@CTypeInfo2@@UEAAJPEAUtagTYPEDESC@@@Z"}
 {"/rva":369988,"/size":60,"/vaddr":6442820932,"@id":"?SwapElementIndex@@YAXPEAKPEAIII@Z"}
 {"/rva":8852,"/size":456,"/vaddr":6442459796,"@id":"?TokenizeSection@@YA_JPEAEHH@Z"}
-{"/rva":580480,"/size":64,"/vaddr":6443031424,"@id":"?UM299@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":587520,"/size":64,"/vaddr":6443038464,"@id":"?UM399@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":597568,"/size":64,"/vaddr":6443048512,"@id":"?UM53@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":598208,"/size":64,"/vaddr":6443049152,"@id":"?UM549@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":614912,"/size":64,"/vaddr":6443065856,"@id":"?UM784@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":622336,"/size":64,"/vaddr":6443073280,"@id":"?UM889@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":579168,"/size":64,"/vaddr":6443030112,"@id":"?UM299@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":586208,"/size":64,"/vaddr":6443037152,"@id":"?UM399@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":596256,"/size":64,"/vaddr":6443047200,"@id":"?UM53@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":596896,"/size":64,"/vaddr":6443047840,"@id":"?UM549@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":613600,"/size":64,"/vaddr":6443064544,"@id":"?UM784@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":621024,"/size":64,"/vaddr":6443071968,"@id":"?UM889@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":818480,"/size":0,"/vaddr":6443269424,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_56775829@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_56775829@@@details@3@XZ@4V453@A"}
 {"/rva":815936,"/size":0,"/vaddr":6443266880,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/rva":303216,"/size":144,"/vaddr":6442754160,"@id":"BSTR_UserMarshal64"}
@@ -25,6 +25,6 @@
 {"/rva":710600,"/size":0,"/vaddr":6443161544,"@id":"__imp_NdrProxyForwardingFunction4"}
 {"/rva":709520,"/size":0,"/vaddr":6443160464,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":814264,"/size":0,"/vaddr":6443265208,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
-{"/rva":757780,"/size":0,"/vaddr":6443208724,"@id":"g_wszNull"}
+{"/rva":757764,"/size":0,"/vaddr":6443208708,"@id":"g_wszNull"}
 {"/rva":14744,"/size":296,"/vaddr":6442465688,"@id":"wmemchr"}
 {"/rva":708504,"/size":0,"/vaddr":6443159448,"@id":"RPCRT4_NULL_THUNK_DATA"}
