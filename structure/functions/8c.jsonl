@@ -1,3 +1,4 @@
+{"@id":"??0exception@@QEAA@AEBV0@@Z","symbol_ids":["??0exception@@QEAA@AEBV0@@Z"]}
 {"@id":"?AddRef@CDefnTypeComp@@UEAAKXZ","symbol_ids":["?AddRef@CDefnTypeComp@@UEAAKXZ","?AddRef@CPriv@CProxUniv@@UEAAKXZ","?AddRef@CStubUniv@@UEAAKXZ"]}
 {"@id":"?GetRsrcDirEntry@@YAJHKPEAGKPEAU_IMAGE_RESOURCE_DIRECTORY_ENTRY@@@Z","symbol_ids":["?GetRsrcDirEntry@@YAJHKPEAGKPEAU_IMAGE_RESOURCE_DIRECTORY_ENTRY@@@Z","GetRsrcDirEntry"]}
 {"@id":"?QueryInterface@CPTIProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPTIProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
@@ -14,3 +15,4 @@
 {"@id":"VarCyFromDisp","symbol_ids":["VarCyFromDisp"]}
 {"@id":"VarUI8FromStr","symbol_ids":["VarUI8FromStr"]}
 {"@id":"_IPropertyBag_Read_Proxy","symbol_ids":["_IPropertyBag_Read_Proxy"]}
+{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$2"]}

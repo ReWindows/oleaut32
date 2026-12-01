@@ -3,6 +3,7 @@
 {"@id":"?UM55@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM55@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM648@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM648@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?VardescWrite@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z","symbol_ids":["?VardescWrite@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"]}
+{"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@V312@@Z","symbol_ids":["?erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@V312@@Z","?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@V312@@Z","?erase@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@V312@@Z"]}
 {"@id":"UnivAddRef","symbol_ids":["UnivAddRef"]}
 {"@id":"VarFormatNumber","symbol_ids":["VarFormatNumber"]}
 {"@id":"VarI8FromDisp","symbol_ids":["VarI8FromDisp"]}

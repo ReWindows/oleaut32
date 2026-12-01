@@ -12,3 +12,4 @@
 {"@id":"VariantChangeType","symbol_ids":["VariantChangeType"]}
 {"@id":"__imp_load_CLIPFORMAT_UserMarshalExt","symbol_ids":["__imp_load_CLIPFORMAT_UserMarshalExt"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
+{"@id":"_lock","symbol_ids":["_lock"]}

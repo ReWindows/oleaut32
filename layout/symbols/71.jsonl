@@ -1,12 +1,13 @@
-{"/rva":636048,"/size":0,"/vaddr":6443086992,"@id":"??_C@_0BB@FEIMFBPD@IConnectionPoint?$AA@"}
-{"/rva":481052,"/size":144,"/vaddr":6442931996,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
-{"/rva":296576,"/size":68,"/vaddr":6442747520,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
-{"/rva":515520,"/size":48,"/vaddr":6442966464,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":516576,"/size":48,"/vaddr":6442967520,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":526464,"/size":48,"/vaddr":6442977408,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":527472,"/size":48,"/vaddr":6442978416,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":537312,"/size":48,"/vaddr":6442988256,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":539232,"/size":48,"/vaddr":6442990176,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":136572,"/size":0,"/vaddr":6442587516,"@id":"IsOleLoadPictureExtPresent"}
-{"/rva":215432,"/size":312,"/vaddr":6442666376,"@id":"LoadTypeLib1LockBytes"}
-{"/rva":138992,"/size":16,"/vaddr":6442589936,"@id":"NdrOleFree"}
+{"/rva":649472,"/size":0,"/vaddr":6443100416,"@id":"??_C@_0BB@FEIMFBPD@IConnectionPoint?$AA@"}
+{"/rva":481964,"/size":144,"/vaddr":6442932908,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
+{"/rva":296784,"/size":68,"/vaddr":6442747728,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
+{"/rva":516384,"/size":48,"/vaddr":6442967328,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517440,"/size":48,"/vaddr":6442968384,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527328,"/size":48,"/vaddr":6442978272,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528336,"/size":48,"/vaddr":6442979280,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":538176,"/size":48,"/vaddr":6442989120,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":540096,"/size":48,"/vaddr":6442991040,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":137468,"/size":0,"/vaddr":6442588412,"@id":"IsOleLoadPictureExtPresent"}
+{"/rva":215656,"/size":312,"/vaddr":6442666600,"@id":"LoadTypeLib1LockBytes"}
+{"/rva":139888,"/size":16,"/vaddr":6442590832,"@id":"NdrOleFree"}
+{"/procedure_size":12,"/rva":565351,"/size":12,"/vaddr":6443016295,"@id":"`RefCountMap<unsigned short * __ptr64>::Decrement'::`1'::dtor$0"}

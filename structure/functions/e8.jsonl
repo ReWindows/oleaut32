@@ -1,3 +1,4 @@
+{"@id":"?BeginInitialize@InitOnceHolder@@QEAA_NPEAT_RTL_RUN_ONCE@@@Z","symbol_ids":["?BeginInitialize@InitOnceHolder@@QEAA_NPEAT_RTL_RUN_ONCE@@@Z"]}
 {"@id":"?Bind@CTypeLib2@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z","symbol_ids":["?Bind@CTypeLib2@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"]}
 {"@id":"?GetTypeInfoOfInfoDef@CTypeLib2@@QEAAJKPEAPEAVCTypeInfo2@@@Z","symbol_ids":["?GetTypeInfoOfInfoDef@CTypeLib2@@QEAAJKPEAPEAVCTypeInfo2@@@Z","CTypeLib2::GetTypeInfoOfInfoDef"]}
 {"@id":"?IsIntOverflow@@YAHHH@Z","symbol_ids":["?IsIntOverflow@@YAHHH@Z"]}
@@ -10,6 +11,7 @@
 {"@id":"?UM655@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM655@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM729@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM729@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM846@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM846@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Doraise@logic_error@std@@MEBAXXZ","symbol_ids":["?_Doraise@logic_error@std@@MEBAXXZ"]}
 {"@id":"CreateRealStub","symbol_ids":["CreateRealStub"]}
 {"@id":"ErrPackDate","symbol_ids":["ErrPackDate"]}
 {"@id":"ITypeComp_BindType_Proxy","symbol_ids":["ITypeComp_BindType_Proxy"]}

@@ -1,5 +1,6 @@
 {"@id":"?DebugServerQueryInterface@CStubDisp@@UEAAJPEAPEAX@Z","symbol_ids":["?DebugServerQueryInterface@CStubDisp@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubEnumVARIANT@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubSupportErrorInfo@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubTypeInfo@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubTypeLib@@UEAAJPEAPEAX@Z"]}
 {"@id":"?InvalidateNameCache@GenericTypeLibOLE@@QEAAXI@Z","symbol_ids":["?InvalidateNameCache@GenericTypeLibOLE@@QEAAXI@Z"]}
+{"@id":"?Release@GEN_CPCONTAINER@@UEAAKXZ","symbol_ids":["?Release@GEN_CPCONTAINER@@UEAAKXZ"]}
 {"@id":"?UM1012@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1012@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM281@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM281@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"MakeAbsolutePath","symbol_ids":["MakeAbsolutePath"]}

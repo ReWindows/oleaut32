@@ -17,3 +17,4 @@
 {"@id":"VarBstrFromUI2","symbol_ids":["VarBstrFromUI2"]}
 {"@id":"VarDateFromR4","symbol_ids":["VarDateFromR4"]}
 {"@id":"VarIdiv","symbol_ids":["VarIdiv"]}
+{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"]}
