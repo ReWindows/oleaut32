@@ -1,0 +1,13 @@
+{"@id":"?DoGetTypeInfoCount@CPTLibTypeLibImpl@@QEAAJPEAI@Z","symbol_ids":["?DoGetTypeInfoCount@CPTLibTypeLibImpl@@QEAAJPEAI@Z"]}
+{"@id":"?EnsureInfoBasesReadable@CTypeLib2@@QEAAJXZ","symbol_ids":["?EnsureInfoBasesReadable@CTypeLib2@@QEAAJXZ"]}
+{"@id":"?GetVarCustData@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetVarCustData@CStubTypeInfo@@QEAAJXZ"]}
+{"@id":"?ResetHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z","symbol_ids":["?ResetHsz@GenericTypeLibOLE@@IEAAJPEAGPEAI@Z"]}
+{"@id":"?UM1005@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1005@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM172@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM172@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM211@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM211@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM463@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM463@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"SafeArrayLock","symbol_ids":["SafeArrayLock"]}
+{"@id":"SafeArrayUnlock","symbol_ids":["SafeArrayUnlock"]}
+{"@id":"VarDecRound","symbol_ids":["VarDecRound"]}
+{"@id":"_o_pow","symbol_ids":["_o_pow","pow"]}
+{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$16","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$16"]}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":107200,"/size":16,"@id":"?AddRef@CTypeLib2@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445376,"/size":688,"@id":"?GetDllEntry@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555136,"/size":144,"@id":"?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85392,"/size":400,"@id":"?RegOpenOtherKeyEx@@YAJPEAUHKEY__@@PEBGKKPEAPEAU1@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504384,"/size":48,"@id":"?UM412@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524064,"/size":48,"@id":"?UM782@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524256,"/size":48,"@id":"?UM786@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96004,"/size":175,"@id":"AppendAmPm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397360,"/size":262,"@id":"DayOfMNN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356560,"/size":64,"@id":"VarI2FromR8"}

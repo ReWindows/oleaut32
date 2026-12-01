@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5520,"/size":161,"@id":"??$_Try_emplace@AEBQEAG$$V@?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@std@@_N@1@AEBQEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170904,"/size":92,"@id":"?AddNameToCache@GenericTypeLibOLE@@QEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200988,"/size":548,"@id":"?LHashValOfDBCSName@@YAKW4tagSYSKIND@@KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512544,"/size":48,"@id":"?UM566@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513792,"/size":48,"@id":"?UM58@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527376,"/size":48,"@id":"?UM844@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527808,"/size":48,"@id":"?UM852@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355968,"/size":48,"@id":"VarI1FromI2"}

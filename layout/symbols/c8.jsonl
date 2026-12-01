@@ -1,0 +1,19 @@
+{"/rva":635928,"/size":0,"/vaddr":6443086872,"@id":"??_C@_0O@BHINHMIC@OACACHEPARAMS?$AA@"}
+{"/rva":447072,"/size":80,"/vaddr":6442898016,"@id":"?GetFuncCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":301680,"/size":192,"/vaddr":6442752624,"@id":"?GetFuncIndexOfMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"}
+{"/rva":245700,"/size":44,"/vaddr":6442696644,"@id":"?IndexNextOfHlnam@DYN_BINDNAME_TABLE@@QEBAIII@Z"}
+{"/rva":91632,"/size":0,"/vaddr":6442542576,"@id":"?SetTypeDescAlias@STL_TYPEINFO@@UEAAJPEAUtagTYPEDESC@@@Z"}
+{"/rva":487680,"/size":48,"/vaddr":6442938624,"@id":"?UM1019@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":496224,"/size":48,"/vaddr":6442947168,"@id":"?UM259@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":214916,"/size":96,"/vaddr":6442665860,"@id":"?Write@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":551940,"/size":0,"/vaddr":6443002884,"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@PEAU32@@Z"}
+{"/procedure_size":317,"/rva":65368,"/size":317,"/vaddr":6442516312,"@id":"CTypeLib2::GetTypeInfoOfInfoDef"}
+{"/rva":654512,"/size":0,"/vaddr":6443105456,"@id":"IID_IEnumConnectionPoints"}
+{"/rva":562256,"/size":224,"/vaddr":6443013200,"@id":"ITypeInfo_GetDocumentation_Proxy"}
+{"/rva":395136,"/size":16,"/vaddr":6442846080,"@id":"VarDecFromDate"}
+{"/rva":106456,"/size":32,"/vaddr":6442557400,"@id":"__GSHandlerCheck"}
+{"/rva":619024,"/size":0,"/vaddr":6443069968,"@id":"__imp_WindowsGetStringRawBuffer"}
+{"/rva":619432,"/size":0,"/vaddr":6443070376,"@id":"__imp__o___stdio_common_vswprintf_s"}
+{"/rva":104783,"/size":12,"/vaddr":6442555727,"@id":"__imp_load_HWND_UserMarshalExt"}
+{"/rva":106184,"/size":0,"/vaddr":6442557128,"@id":"__scrt_stub_for_acrt_uninitialize_critical"}
+{"/procedure_size":32,"/rva":550385,"/size":32,"/vaddr":6443001329,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52"}

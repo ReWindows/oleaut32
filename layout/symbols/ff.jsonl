@@ -1,0 +1,15 @@
+{"/rva":643368,"/size":0,"/vaddr":6443094312,"@id":"??_C@_00CNPNBAHC@?$AA@"}
+{"/rva":483792,"/size":0,"/vaddr":6442934736,"@id":"?CountRefs@CStubTypeInfo@@UEAAKXZ"}
+{"/rva":322644,"/size":60,"/vaddr":6442773588,"@id":"?DeleteVarDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
+{"/rva":204384,"/size":96,"/vaddr":6442655328,"@id":"?Read@GTLibStream@@UEAAJPEAXKPEAK@Z"}
+{"/rva":461296,"/size":112,"/vaddr":6442912240,"@id":"?Release@CPTLibUnkImpl@@UEAAKXZ"}
+{"/rva":219712,"/size":184,"/vaddr":6442670656,"@id":"?TraverseHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@PEAEI@Z"}
+{"/rva":528096,"/size":48,"/vaddr":6442979040,"@id":"?UM858@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531552,"/size":48,"/vaddr":6442982496,"@id":"?UM922@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":346728,"/size":220,"/vaddr":6442797672,"@id":"BRECORD_UserFree"}
+{"/procedure_size":150,"/rva":89412,"/size":150,"/vaddr":6442540356,"@id":"BstrFromRgbData"}
+{"/rva":9392,"/size":32,"/vaddr":6442460336,"@id":"DispGetIDsOfNames"}
+{"/rva":104440,"/size":0,"/vaddr":6442555384,"@id":"IsGetActiveObjectExtPresent"}
+{"/rva":341232,"/size":112,"/vaddr":6442792176,"@id":"VarDecCmpR8"}
+{"/rva":674368,"/size":0,"/vaddr":6443125312,"@id":"__real@c1e0000000000000"}
+{"/rva":619552,"/size":0,"/vaddr":6443070496,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}

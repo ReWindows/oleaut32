@@ -1,0 +1,20 @@
+{"/rva":635072,"/size":0,"/vaddr":6443086016,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
+{"/rva":547088,"/size":176,"/vaddr":6442998032,"@id":"?Call@CStreamOnBuffer@@UEAAJXZ"}
+{"/rva":439920,"/size":16,"/vaddr":6442890864,"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":206448,"/size":160,"/vaddr":6442657392,"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z"}
+{"/rva":206608,"/size":80,"/vaddr":6442657552,"@id":"?Release@FileLockBytes@@UEAAKXZ"}
+{"/rva":305984,"/size":112,"/vaddr":6442756928,"@id":"?SetHelpStringContext@CTypeInfo2@@UEAAJK@Z"}
+{"/rva":494544,"/size":48,"/vaddr":6442945488,"@id":"?UM227@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525552,"/size":48,"/vaddr":6442976496,"@id":"?UM80@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528288,"/size":48,"/vaddr":6442979232,"@id":"?UM861@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528480,"/size":48,"/vaddr":6442979424,"@id":"?UM865@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":280,"/rva":205832,"/size":280,"/vaddr":6442656776,"@id":"IsDispatchType"}
+{"/rva":104440,"/size":0,"/vaddr":6442555384,"@id":"IsHPALETTE_UserFreeExtPresent"}
+{"/procedure_size":811,"/rva":402996,"/size":811,"/vaddr":6442853940,"@id":"MonthNumOfMonthName"}
+{"/rva":357840,"/size":32,"/vaddr":6442808784,"@id":"VarR4FromI2"}
+{"/rva":360464,"/size":16,"/vaddr":6442811408,"@id":"VarUI8FromUI1"}
+{"/rva":774400,"/size":0,"/vaddr":6443225344,"@id":"__imp_HPALETTE_UserMarshalExt"}
+{"/rva":619176,"/size":0,"/vaddr":6443070120,"@id":"__imp__seh_filter_dll"}
+{"/rva":104530,"/size":0,"/vaddr":6442555474,"@id":"__tailMerge_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
+{"/rva":674448,"/size":0,"/vaddr":6443125392,"@id":"__xmm@00000015000000120000000f0000000d"}
+{"/procedure_size":5,"/rva":108192,"/size":5,"/vaddr":6442559136,"@id":"`dynamic atexit destructor for 'SafeArrayDataRefCounts''"}

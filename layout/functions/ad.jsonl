@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":91808,"/size":16,"@id":"?AddRef@CStreamOnBuffer@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478844,"/size":252,"@id":"?GetAllCustData@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447152,"/size":448,"@id":"?GetFuncDesc@CPTITypeInfoImpl@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253232,"/size":720,"@id":"?GetFuncDescOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302288,"/size":96,"@id":"?GetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69736,"/size":56,"@id":"?IndexOfMemid@ElemInfoTable@@QEAAIJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285772,"/size":748,"@id":"?InitNew@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281156,"/size":108,"@id":"?Read@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308912,"/size":132,"@id":"?SetVersion@CTypeInfo2@@UEAAJGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530928,"/size":48,"@id":"?UM910@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556080,"/size":48,"@id":"IAdviseSinkEx_RemoteOnDataChange_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558000,"/size":128,"@id":"ITypeLib_RemoteGetDocumentation_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86128,"/size":48,"@id":"SafeArrayUnaccessData"}

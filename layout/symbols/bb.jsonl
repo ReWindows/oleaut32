@@ -1,0 +1,22 @@
+{"/rva":169372,"/size":36,"/vaddr":6442620316,"@id":"??1CCritSecLock@ATL@@QEAA@XZ"}
+{"/rva":726688,"/size":0,"/vaddr":6443177632,"@id":"??_R0?AVtype_info@@@8"}
+{"/rva":202720,"/size":268,"/vaddr":6442653664,"@id":"?CreateStream@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z"}
+{"/rva":220608,"/size":92,"/vaddr":6442671552,"@id":"?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z"}
+{"/rva":480812,"/size":76,"/vaddr":6442931756,"@id":"?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ"}
+{"/rva":364496,"/size":128,"/vaddr":6442815440,"@id":"?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/rva":261648,"/size":80,"/vaddr":6442712592,"@id":"?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z"}
+{"/rva":91536,"/size":0,"/vaddr":6442542480,"@id":"?SetMops@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/rva":492336,"/size":48,"/vaddr":6442943280,"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":506640,"/size":48,"/vaddr":6442957584,"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":523584,"/size":48,"/vaddr":6442974528,"@id":"?UM773@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":635488,"/size":0,"/vaddr":6443086432,"@id":"CLSID_PSTypeComp"}
+{"/rva":105936,"/size":16,"/vaddr":6442556880,"@id":"ObjectStublessClient16"}
+{"/rva":410000,"/size":32,"/vaddr":6442860944,"@id":"VarCyFromI2"}
+{"/rva":355040,"/size":32,"/vaddr":6442805984,"@id":"VarCyFromUI2"}
+{"/rva":355584,"/size":0,"/vaddr":6442806528,"@id":"VarDateFromUI1"}
+{"/rva":715508,"/size":0,"/vaddr":6443166452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":103048,"/size":8,"/vaddr":6442553992,"@id":"__crt_debugger_hook"}
+{"/rva":618040,"/size":0,"/vaddr":6443068984,"@id":"__imp_CLSIDFromString"}
+{"/rva":674264,"/size":0,"/vaddr":6443125208,"@id":"__real@41effffffff00000"}
+{"/procedure_size":32,"/rva":550037,"/size":32,"/vaddr":6443000981,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52"}
+{"/procedure_size":133,"/rva":369928,"/size":133,"/vaddr":6442820872,"@id":"nDays2HD"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":470160,"/size":136,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265564,"/size":60,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502752,"/size":48,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503808,"/size":48,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513696,"/size":48,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514704,"/size":48,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524544,"/size":48,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526464,"/size":48,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187696,"/size":288,"@id":"LoadTypeLib1LockBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106080,"/size":16,"@id":"NdrOleFree"}

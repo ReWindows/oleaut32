@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":231788,"/size":28,"@id":"?Hdllentrydefn@FUNC_DEFN@@QEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246480,"/size":156,"@id":"?ReadSz@STREAM@@QEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235888,"/size":112,"@id":"?SetTypeDescAlias@GEN_DTINFO@@UEAAJPEAUtagTYPEDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309044,"/size":44,"@id":"?TypeChangePrologName@CTypeInfo2@@QEAAJW4tagCHANGEKIND@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508512,"/size":48,"@id":"?UM490@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529344,"/size":48,"@id":"?UM881@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534432,"/size":48,"@id":"?UM977@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36928,"/size":113,"@id":"?_SafeArrayReleaseDescriptor@@YAXPEAUtagSAFEARRAY@@_NK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552112,"/size":204,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392560,"/size":76,"@id":"STGMEDIUM_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103964,"/size":12,"@id":"__scrt_is_ucrt_dll_in_use"}

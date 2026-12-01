@@ -1,0 +1,11 @@
+{"@id":"?DebugServerQueryInterface@CStubDisp@@UEAAJPEAPEAX@Z","symbol_ids":["?DebugServerQueryInterface@CStubDisp@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubEnumVARIANT@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubSupportErrorInfo@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubTypeInfo@@UEAAJPEAPEAX@Z","?DebugServerQueryInterface@CStubTypeLib@@UEAAJPEAPEAX@Z"]}
+{"@id":"?InvalidateNameCache@GenericTypeLibOLE@@QEAAXI@Z","symbol_ids":["?InvalidateNameCache@GenericTypeLibOLE@@QEAAXI@Z"]}
+{"@id":"?Release@GEN_CPCONTAINER@@UEAAKXZ","symbol_ids":["?Release@GEN_CPCONTAINER@@UEAAKXZ"]}
+{"@id":"?UM1012@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1012@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM281@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM281@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ","symbol_ids":["?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ","?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@XZ"]}
+{"@id":"MakeAbsolutePath","symbol_ids":["MakeAbsolutePath"]}
+{"@id":"ObjectStublessClient20","symbol_ids":["ObjectStublessClient20"]}
+{"@id":"SysStringByteLen","symbol_ids":["SysStringByteLen"]}
+{"@id":"__acrt_initialize","symbol_ids":["__acrt_initialize","__acrt_thread_attach","__acrt_thread_detach","__acrt_uninitialize","__acrt_uninitialize_critical","__scrt_stub_for_acrt_initialize","__scrt_stub_for_acrt_thread_attach","__scrt_stub_for_acrt_thread_detach","__scrt_stub_for_acrt_uninitialize","__scrt_stub_for_acrt_uninitialize_critical","__vcrt_initialize","__vcrt_thread_attach","__vcrt_thread_detach","__vcrt_uninitialize","__vcrt_uninitialize_critical"]}
+{"@id":"__imp_load_HPALETTE_UserMarshalExt","symbol_ids":["__imp_load_HPALETTE_UserMarshalExt"]}

@@ -1,0 +1,16 @@
+{"/rva":663312,"/size":0,"/vaddr":6443114256,"@id":"??_C@_1BA@JIMOJMKC@?$AAs?$AAt?$AAd?$AAo?$AAl?$AAe?$AA2?$AA?$AA@"}
+{"/rva":293856,"/size":736,"/vaddr":6442744800,"@id":"?AddImplType@CTypeInfo2@@UEAAJIK@Z"}
+{"/rva":475456,"/size":184,"/vaddr":6442926400,"@id":"?GetRefTypeOfImplType@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":176864,"/size":96,"/vaddr":6442627808,"@id":"?GetTypeInfoOfGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/rva":91632,"/size":0,"/vaddr":6442542576,"@id":"?ReleaseMarshalData@CStubRecordInfo@@UEAAJPEAUIStream@@@Z"}
+{"/rva":502320,"/size":48,"/vaddr":6442953264,"@id":"?UM374@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":506736,"/size":48,"/vaddr":6442957680,"@id":"?UM457@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515088,"/size":48,"/vaddr":6442966032,"@id":"?UM613@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520656,"/size":48,"/vaddr":6442971600,"@id":"?UM718@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520992,"/size":48,"/vaddr":6442971936,"@id":"?UM724@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":6256,"/size":76,"/vaddr":6442457200,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@AEBQEAG@Z"}
+{"/rva":730640,"/size":0,"/vaddr":6443181584,"@id":"?g_GetEnvVarBuffer@@3PADA"}
+{"/rva":395040,"/size":48,"/vaddr":6442845984,"@id":"VarDecFromBool"}
+{"/rva":357328,"/size":16,"/vaddr":6442808272,"@id":"VarI8FromR4"}
+{"/rva":618488,"/size":0,"/vaddr":6443069432,"@id":"__imp_GetCurrencyFormatW"}
+{"/rva":618976,"/size":0,"/vaddr":6443069920,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

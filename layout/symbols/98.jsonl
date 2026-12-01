@@ -1,0 +1,24 @@
+{"/rva":663632,"/size":0,"/vaddr":6443114576,"@id":"??_C@_0M@DJBECLOA@BreakOnLoad?$AA@"}
+{"/rva":296476,"/size":132,"/vaddr":6442747420,"@id":"?AllocVardescPredeclared@CTypeInfo2@@QEAAJPEAPEAUtagVARDESC@@@Z"}
+{"/rva":239760,"/size":848,"/vaddr":6442690704,"@id":"?Bind@CDefnTypeComp@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/rva":455536,"/size":76,"/vaddr":6442906480,"@id":"?Connect@CPTLibProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/rva":220100,"/size":152,"/vaddr":6442671044,"@id":"?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z"}
+{"/rva":245584,"/size":36,"/vaddr":6442696528,"@id":"?GetTypeInfo@DYN_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z"}
+{"/rva":463472,"/size":16,"/vaddr":6442914416,"@id":"?QueryInterface@CPTCompProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":91824,"/size":16,"/vaddr":6442542768,"@id":"?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z"}
+{"/rva":492624,"/size":48,"/vaddr":6442943568,"@id":"?UM190@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":492720,"/size":48,"/vaddr":6442943664,"@id":"?UM192@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":493440,"/size":48,"/vaddr":6442944384,"@id":"?UM206@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512160,"/size":48,"/vaddr":6442963104,"@id":"?UM559@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517104,"/size":48,"/vaddr":6442968048,"@id":"?UM651@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520464,"/size":48,"/vaddr":6442971408,"@id":"?UM714@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":42256,"/size":240,"/vaddr":6442493200,"@id":"SysAllocString"}
+{"/rva":352864,"/size":960,"/vaddr":6442803808,"@id":"VarBstrFromCy"}
+{"/rva":590144,"/size":0,"/vaddr":6443041088,"@id":"_IOleParentUndoUnitStubVtbl"}
+{"/rva":715548,"/size":0,"/vaddr":6443166492,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":619680,"/size":0,"/vaddr":6443070624,"@id":"__imp_ObjectStublessClient12"}
+{"/rva":619464,"/size":0,"/vaddr":6443070408,"@id":"__imp__errno"}
+{"/rva":619136,"/size":0,"/vaddr":6443070080,"@id":"__imp__o__itoa_s"}
+{"/rva":102116,"/size":76,"/vaddr":6442553060,"@id":"__scrt_initialize_crt"}
+{"/procedure_size":25,"/rva":4928,"/size":25,"/vaddr":6442455872,"@id":"`dynamic initializer for 'BstrRefCounts''"}
+{"/rva":702328,"/size":0,"/vaddr":6443153272,"@id":"ext-ms-win-ole32-oleautomation-l1-1-0_NULL_THUNK_DATA_DLN"}

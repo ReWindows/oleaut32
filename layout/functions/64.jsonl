@@ -1,0 +1,21 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":480608,"/size":204,"@id":"?GetTypeInfo@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537596,"/size":500,"@id":"?MarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92432,"/size":16,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303616,"/size":144,"@id":"?SetCustData@CTypeInfo2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490320,"/size":48,"@id":"?UM147@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496464,"/size":48,"@id":"?UM263@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507888,"/size":48,"@id":"?UM479@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510000,"/size":48,"@id":"?UM518@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516864,"/size":48,"@id":"?UM647@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518352,"/size":48,"@id":"?UM675@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292236,"/size":40,"@id":"?WriteHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559584,"/size":64,"@id":"IClassFactory2_CreateInstanceLic_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557600,"/size":48,"@id":"ITypeInfo_RemoteGetTypeAttr_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563536,"/size":208,"@id":"ITypeLib_FindName_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365048,"/size":64,"@id":"IndexOfParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107920,"/size":26,"@id":"LPSAFEARRAY_Marshal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105328,"/size":16,"@id":"ObjectStublessClient5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96180,"/size":632,"@id":"RenderDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535824,"/size":48,"@id":"UnivGetTypeInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550385,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258208,"/size":144,"@id":"oOpenFile"}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":172060,"/size":56,"@id":"?DeleteHsz@GenericTypeLibOLE@@IEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191044,"/size":196,"@id":"?FastRegSetValueEx@@YAJPEAUHKEY__@@PEBGK1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312864,"/size":48,"@id":"?GetAllCustData@CTypeLib2@@UEAAJPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300160,"/size":480,"@id":"?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375392,"/size":160,"@id":"?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47872,"/size":1050,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89372,"/size":40,"@id":"?InternalRelease@?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553248,"/size":128,"@id":"?IsUserHiveOK@@YAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430892,"/size":136,"@id":"?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486608,"/size":80,"@id":"?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538604,"/size":428,"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520368,"/size":48,"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530544,"/size":48,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90736,"/size":80,"@id":"OleTranslateColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84384,"/size":32,"@id":"SysStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566368,"/size":32,"@id":"VariantInit"}

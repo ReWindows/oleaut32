@@ -1,0 +1,21 @@
+{"@id":"?GetTypeInfo@CStubTypeLib@@QEAAJXZ","symbol_ids":["?GetTypeInfo@CStubTypeLib@@QEAAJXZ"]}
+{"@id":"?MarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z","symbol_ids":["?MarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"]}
+{"@id":"?RecordFailFast@details@wil@@YAHJ@Z","symbol_ids":["?RecordFailFast@details@wil@@YAHJ@Z"]}
+{"@id":"?SetCustData@CTypeInfo2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?SetCustData@CTypeInfo2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
+{"@id":"?UM147@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM147@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM263@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM263@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM479@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM479@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM518@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM518@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM647@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM647@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM675@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM675@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?WriteHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z","symbol_ids":["?WriteHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z"]}
+{"@id":"IClassFactory2_CreateInstanceLic_Proxy","symbol_ids":["IClassFactory2_CreateInstanceLic_Proxy"]}
+{"@id":"ITypeInfo_RemoteGetTypeAttr_Thunk","symbol_ids":["ITypeInfo_RemoteGetTypeAttr_Thunk"]}
+{"@id":"ITypeLib_FindName_Proxy","symbol_ids":["ITypeLib_FindName_Proxy"]}
+{"@id":"IndexOfParam","symbol_ids":["IndexOfParam"]}
+{"@id":"LPSAFEARRAY_Marshal$fin$0","symbol_ids":["LPSAFEARRAY_Marshal$fin$0"]}
+{"@id":"ObjectStublessClient5","symbol_ids":["ObjectStublessClient5"]}
+{"@id":"RenderDate","symbol_ids":["RenderDate"]}
+{"@id":"UnivGetTypeInfo","symbol_ids":["UnivGetTypeInfo"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52","`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$52"]}
+{"@id":"oOpenFile","symbol_ids":["oOpenFile"]}

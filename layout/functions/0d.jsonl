@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":259388,"/size":220,"@id":"?GetHimptype@IMPMGR@@QEAAJPEAUITypeInfo@@W4DEPEND_KIND@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494016,"/size":48,"@id":"?UM217@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500592,"/size":48,"@id":"?UM341@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506160,"/size":48,"@id":"?UM446@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506304,"/size":48,"@id":"?UM449@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512784,"/size":48,"@id":"?UM570@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524640,"/size":48,"@id":"?UM793@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535296,"/size":48,"@id":"?UM993@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281860,"/size":120,"@id":"?Write@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351040,"/size":128,"@id":"CLEANLOCALSTORAGE_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352064,"/size":56,"@id":"DispFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391200,"/size":64,"@id":"HWND_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535872,"/size":16,"@id":"UnivGetTypeInfoCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356544,"/size":16,"@id":"VarI2FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326704,"/size":240,"@id":"VarR8Round"}

@@ -1,0 +1,16 @@
+{"/rva":204728,"/size":348,"/vaddr":6442655672,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/rva":512064,"/size":48,"/vaddr":6442963008,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526992,"/size":48,"/vaddr":6442977936,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":667232,"/size":0,"/vaddr":6443118176,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
+{"/procedure_size":129,"/rva":73792,"/size":129,"/vaddr":6442524736,"@id":"ErrOpen"}
+{"/rva":104440,"/size":0,"/vaddr":6442555384,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
+{"/rva":104440,"/size":0,"/vaddr":6442555384,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
+{"/rva":105568,"/size":16,"/vaddr":6442556512,"@id":"ObjectStublessClient3"}
+{"/rva":13232,"/size":656,"/vaddr":6442464176,"@id":"SafeArrayCreate"}
+{"/rva":582736,"/size":0,"/vaddr":6443033680,"@id":"_IPersistMemoryProxyVtbl"}
+{"/rva":619200,"/size":0,"/vaddr":6443070144,"@id":"__imp__o__ultow_s"}
+{"/rva":619232,"/size":0,"/vaddr":6443070176,"@id":"__imp__o__wmakepath_s"}
+{"/rva":102096,"/size":20,"/vaddr":6442553040,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/rva":104104,"/size":0,"/vaddr":6442555048,"@id":"_o_floor"}
+{"/procedure_size":29,"/rva":551489,"/size":29,"/vaddr":6443002433,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
+{"/rva":618248,"/size":0,"/vaddr":6443069192,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

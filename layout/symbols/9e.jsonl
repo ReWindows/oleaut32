@@ -1,0 +1,12 @@
+{"/rva":572944,"/size":0,"/vaddr":6443023888,"@id":"??_7CDefnTypeComp@@6B@"}
+{"/rva":569760,"/size":0,"/vaddr":6443020704,"@id":"??_7FileLockBytesMemory@@6B@"}
+{"/rva":655496,"/size":0,"/vaddr":6443106440,"@id":"??_C@_0BA@LDCEBFPP@IOleControlSite?$AA@"}
+{"/rva":173496,"/size":184,"/vaddr":6442624440,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
+{"/rva":439888,"/size":32,"/vaddr":6442890832,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":654808,"/size":0,"/vaddr":6443105752,"@id":"IID_IPointerInactive"}
+{"/rva":8304,"/size":144,"/vaddr":6442459248,"@id":"SafeArrayAllocDescriptor"}
+{"/rva":358816,"/size":48,"/vaddr":6442809760,"@id":"VarUI1FromCy"}
+{"/rva":358992,"/size":0,"/vaddr":6442809936,"@id":"VarUI1FromI2"}
+{"/rva":104963,"/size":12,"/vaddr":6442555907,"@id":"__imp_load_HWND_UserUnmarshalExt"}
+{"/procedure_size":109,"/rva":101124,"/size":109,"/vaddr":6442552068,"@id":"capture_current_context"}
+{"/rva":733568,"/size":0,"/vaddr":6443184512,"@id":"g_pfnThrowPlatformException"}

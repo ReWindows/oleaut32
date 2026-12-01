@@ -1,0 +1,15 @@
+{"@id":"?CanWeRemoteIt@@YAJPEAUITypeInfo@@PEAPEAU1@PEAGPEAH@Z","symbol_ids":["?CanWeRemoteIt@@YAJPEAUITypeInfo@@PEAPEAU1@PEAGPEAH@Z"]}
+{"@id":"?GetVarIndexOfMemId@CTypeInfo2@@UEAAJJPEAI@Z","symbol_ids":["?GetVarIndexOfMemId@CTypeInfo2@@UEAAJJPEAI@Z"]}
+{"@id":"?Release@CPDDispImpl@@UEAAKXZ","symbol_ids":["?Release@CPDDispImpl@@UEAAKXZ"]}
+{"@id":"?Release@CStubUniv@@W7EAAKXZ","symbol_ids":["?Release@CStubUniv@@W7EAAKXZ"]}
+{"@id":"?UM1003@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1003@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM108@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM108@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM208@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM208@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM324@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM324@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM579@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM579@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM738@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM738@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"VarDecFromStr","symbol_ids":["VarDecFromStr"]}
+{"@id":"VariantChangeType","symbol_ids":["VariantChangeType"]}
+{"@id":"__imp_load_CLIPFORMAT_UserMarshalExt","symbol_ids":["__imp_load_CLIPFORMAT_UserMarshalExt"]}
+{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$127","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$127","`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$127"]}

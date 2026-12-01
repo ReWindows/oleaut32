@@ -1,0 +1,21 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":238880,"/size":64,"@id":"?AddRef@STL_TYPEINFO@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310800,"/size":576,"@id":"?CreateTypeInfo@CTypeLib2@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251724,"/size":444,"@id":"?EquivTypeDefnsIgnoreByRef@@YAJPEAVTYPE_DATA@@HG0HGGPEAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73792,"/size":129,"@id":"?ErrOpen@@YAJPEBGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191240,"/size":296,"@id":"?FindTypeLibUnqual@@YAJPEBGPEAULoadInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411824,"/size":188,"@id":"?GetNlsFormat@@YAXKAEAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232272,"/size":80,"@id":"?IsFunkyDispinterface@@YAJPEAVGEN_DTINFO@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256324,"/size":52,"@id":"?IsSub@FUNC_DEFN@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82436,"/size":464,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464832,"/size":16,"@id":"?Release@CPSupErrProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307760,"/size":240,"@id":"?SetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492192,"/size":48,"@id":"?UM182@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499872,"/size":48,"@id":"?UM328@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516000,"/size":48,"@id":"?UM630@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533376,"/size":48,"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90576,"/size":160,"@id":"LHashValOfNameSys"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89840,"/size":352,"@id":"VARIANT_UserMarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354560,"/size":16,"@id":"VarBstrFromUI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355488,"/size":48,"@id":"VarDateFromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338736,"/size":448,"@id":"VarIdiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107625,"/size":12,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"}

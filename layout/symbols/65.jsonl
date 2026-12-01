@@ -1,0 +1,14 @@
+{"/rva":653736,"/size":0,"/vaddr":6443104680,"@id":"??_C@_0L@NOFDMCOE@_IErrorLog?$AA@"}
+{"/rva":322512,"/size":132,"/vaddr":6442773456,"@id":"?DeleteFuncDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
+{"/rva":457072,"/size":48,"/vaddr":6442908016,"@id":"?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/rva":91536,"/size":0,"/vaddr":6442542480,"@id":"?Invoke@CPTITypeInfoImpl@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/rva":515904,"/size":48,"/vaddr":6442966848,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":523200,"/size":48,"/vaddr":6442974144,"@id":"?UM766@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528528,"/size":48,"/vaddr":6442979472,"@id":"?UM866@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":556784,"/size":96,"/vaddr":6443007728,"@id":"ITypeComp_RemoteBindType_Thunk"}
+{"/rva":395584,"/size":32,"/vaddr":6442846528,"@id":"VarDecFromUI1"}
+{"/rva":360320,"/size":32,"/vaddr":6442811264,"@id":"VarUI8FromI2"}
+{"/rva":618928,"/size":0,"/vaddr":6443069872,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":619608,"/size":0,"/vaddr":6443070552,"@id":"__imp_wcsncmp"}
+{"/rva":673888,"/size":0,"/vaddr":6443124832,"@id":"g_szNumMethods"}
+{"/procedure_size":29,"/rva":99616,"/size":29,"/vaddr":6442550560,"@id":"initialize_legacy_wide_specifiers"}
