@@ -7,6 +7,7 @@
 {"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z","symbol_ids":["?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"]}
 {"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM344@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM882@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_987910457@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_987910457@@@details@wil@@QEAA_NXZ"]}
 {"@id":"CoerceArg","symbol_ids":["CoerceArg"]}
 {"@id":"DosDateTimeToVariantTime","symbol_ids":["DosDateTimeToVariantTime"]}
 {"@id":"ObjectStublessClient17","symbol_ids":["ObjectStublessClient17"]}

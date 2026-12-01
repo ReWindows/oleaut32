@@ -1,15 +1,15 @@
-{"/rva":222748,"/size":44,"/vaddr":6442673692,"@id":"??0last_error_context@wil@@QEAA@XZ"}
-{"/rva":714752,"/size":0,"/vaddr":6443165696,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserE@"}
-{"/rva":147060,"/size":260,"/vaddr":6442598004,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3264902457@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":545488,"/size":64,"/vaddr":6442996432,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":343056,"/size":144,"/vaddr":6442794000,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
-{"/rva":557344,"/size":64,"/vaddr":6443008288,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":596064,"/size":64,"/vaddr":6443047008,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":610720,"/size":64,"/vaddr":6443061664,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":223628,"/size":44,"/vaddr":6442674572,"@id":"??0last_error_context@wil@@QEAA@XZ"}
+{"/rva":714736,"/size":0,"/vaddr":6443165680,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserE@"}
+{"/rva":147940,"/size":260,"/vaddr":6442598884,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3264902457@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":546656,"/size":64,"/vaddr":6442997600,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":343984,"/size":144,"/vaddr":6442794928,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":558512,"/size":64,"/vaddr":6443009456,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":597232,"/size":64,"/vaddr":6443048176,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":611888,"/size":64,"/vaddr":6443062832,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":811216,"/size":0,"/vaddr":6443262160,"@id":"HotPatchSpareGlobal6"}
-{"/rva":19284,"/size":60,"/vaddr":6442470228,"@id":"OaDeleteCriticalSection"}
-{"/rva":642144,"/size":528,"/vaddr":6443093088,"@id":"VariantCopy"}
+{"/rva":19252,"/size":60,"/vaddr":6442470196,"@id":"OaDeleteCriticalSection"}
+{"/rva":643312,"/size":528,"/vaddr":6443094256,"@id":"VariantCopy"}
 {"/rva":662912,"/size":0,"/vaddr":6443113856,"@id":"_IPersistStreamInitProxyVtbl"}
 {"/rva":663008,"/size":0,"/vaddr":6443113952,"@id":"_IPictureProxyVtbl"}
-{"/procedure_size":12,"/rva":626620,"/size":12,"/vaddr":6443077564,"@id":"`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":627788,"/size":12,"/vaddr":6443078732,"@id":"`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$4"}
 {"/rva":811416,"/size":0,"/vaddr":6443262360,"@id":"g_wil_details_pfnRtlSubscribeWnfStateChangeNotification"}
