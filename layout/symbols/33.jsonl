@@ -1,14 +1,14 @@
-{"/rva":287684,"/size":56,"/vaddr":6442738628,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
-{"/rva":459712,"/size":368,"/vaddr":6442910656,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
-{"/rva":445944,"/size":40,"/vaddr":6442896888,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
+{"/rva":287668,"/size":56,"/vaddr":6442738612,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
+{"/rva":459696,"/size":368,"/vaddr":6442910640,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
+{"/rva":445928,"/size":40,"/vaddr":6442896872,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
 {"/rva":78908,"/size":56,"/vaddr":6442529852,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
-{"/rva":127248,"/size":16,"/vaddr":6442578192,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
-{"/rva":185248,"/size":480,"/vaddr":6442636192,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
-{"/rva":543424,"/size":48,"/vaddr":6442994368,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":128176,"/size":16,"/vaddr":6442579120,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
+{"/rva":185232,"/size":480,"/vaddr":6442636176,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
+{"/rva":543408,"/size":48,"/vaddr":6442994352,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":741536,"/size":0,"/vaddr":6443192480,"@id":"?pCache@CVtableSizeCache@@0PEAUVtableSize@1@EA"}
-{"/rva":108768,"/size":0,"/vaddr":6442559712,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
-{"/rva":350704,"/size":112,"/vaddr":6442801648,"@id":"VarCyInt"}
-{"/rva":405600,"/size":128,"/vaddr":6442856544,"@id":"VarUI8FromDec"}
-{"/rva":106320,"/size":60,"/vaddr":6442557264,"@id":"__delayLoadHelper2"}
+{"/rva":109696,"/size":0,"/vaddr":6442560640,"@id":"ITypeInfo_LocalGetIDsOfNames_Thunk"}
+{"/rva":350688,"/size":112,"/vaddr":6442801632,"@id":"VarCyInt"}
+{"/rva":405584,"/size":128,"/vaddr":6442856528,"@id":"VarUI8FromDec"}
+{"/rva":107248,"/size":60,"/vaddr":6442558192,"@id":"__delayLoadHelper2"}
 {"/rva":687024,"/size":0,"/vaddr":6443137968,"@id":"__real@bed845c8a0ce5129"}
 {"/procedure_size":28,"/rva":8156,"/size":28,"/vaddr":6442459100,"@id":"throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> >::allocate"}

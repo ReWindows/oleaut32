@@ -1,19 +1,19 @@
 {"/rva":655824,"/size":0,"/vaddr":6443106768,"@id":"??_C@_0BG@KDDIDCFI@ReleaseMarshalBuffers@"}
 {"/rva":671080,"/size":0,"/vaddr":6443122024,"@id":"??_C@_0N@LJMECOGL@IOleUndoUnit@"}
 {"/rva":684328,"/size":0,"/vaddr":6443135272,"@id":"??_C@_1DM@GJANJKKA@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAI?$AAR@"}
-{"/rva":209276,"/size":340,"/vaddr":6442660220,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":523072,"/size":48,"/vaddr":6442974016,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":538000,"/size":48,"/vaddr":6442988944,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":209260,"/size":340,"/vaddr":6442660204,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/rva":523056,"/size":48,"/vaddr":6442974000,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":537984,"/size":48,"/vaddr":6442988928,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":680576,"/size":0,"/vaddr":6443131520,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
 {"/procedure_size":129,"/rva":67692,"/size":129,"/vaddr":6442518636,"@id":"ErrOpen"}
-{"/rva":123820,"/size":0,"/vaddr":6442574764,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
-{"/rva":123820,"/size":0,"/vaddr":6442574764,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
-{"/rva":125200,"/size":16,"/vaddr":6442576144,"@id":"ObjectStublessClient3"}
+{"/rva":124748,"/size":0,"/vaddr":6442575692,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
+{"/rva":124748,"/size":0,"/vaddr":6442575692,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
+{"/rva":126128,"/size":16,"/vaddr":6442577072,"@id":"ObjectStublessClient3"}
 {"/procedure_size":49,"/rva":100032,"/size":49,"/vaddr":6442550976,"@id":"RefCountMap<tagSAFEARRAY *>::Get"}
 {"/rva":35008,"/size":592,"/vaddr":6442485952,"@id":"SafeArrayCreate"}
 {"/rva":595024,"/size":0,"/vaddr":6443045968,"@id":"_IPersistMemoryProxyVtbl"}
 {"/rva":631472,"/size":0,"/vaddr":6443082416,"@id":"__imp__o__ultow_s"}
 {"/rva":631504,"/size":0,"/vaddr":6443082448,"@id":"__imp__o__wmakepath_s"}
-{"/rva":121188,"/size":28,"/vaddr":6442572132,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/rva":123440,"/size":0,"/vaddr":6442574384,"@id":"_o_floor"}
+{"/rva":122116,"/size":28,"/vaddr":6442573060,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/rva":124368,"/size":0,"/vaddr":6442575312,"@id":"_o_floor"}
 {"/rva":630512,"/size":0,"/vaddr":6443081456,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}
