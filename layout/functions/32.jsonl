@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":234736,"/size":144,"@id":"?GetNextDepTypeInfo@GEN_DTINFO@@UEAAJPEAPEAVDYNTYPEINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474960,"/size":16,"@id":"?QueryInterface@CPSupErrProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500080,"/size":48,"@id":"?UM123@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507184,"/size":48,"@id":"?UM258@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515056,"/size":48,"@id":"?UM406@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524128,"/size":48,"@id":"?UM577@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526144,"/size":48,"@id":"?UM614@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534928,"/size":48,"@id":"?UM77@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536992,"/size":48,"@id":"?UM818@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563097,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Buyheadnode'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235072,"/size":144,"@id":"?GetNextDepTypeInfo@GEN_DTINFO@@UEAAJPEAPEAVDYNTYPEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475472,"/size":16,"@id":"?QueryInterface@CPSupErrProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500592,"/size":48,"@id":"?UM123@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507696,"/size":48,"@id":"?UM258@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515568,"/size":48,"@id":"?UM406@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524640,"/size":48,"@id":"?UM577@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526656,"/size":48,"@id":"?UM614@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535440,"/size":48,"@id":"?UM77@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537504,"/size":48,"@id":"?UM818@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563609,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Buyheadnode'::`1'::catch$11"}

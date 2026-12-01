@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107400,"/size":53,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82048,"/size":464,"@id":"?InitProcessData@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128400,"/size":16,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281556,"/size":184,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373280,"/size":96,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501424,"/size":48,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505168,"/size":48,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542800,"/size":48,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126560,"/size":16,"@id":"ObjectStublessClient29"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128704,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buyheadnode'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111336,"/size":53,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85808,"/size":464,"@id":"?InitProcessData@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132336,"/size":16,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281892,"/size":184,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373792,"/size":96,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501936,"/size":48,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505680,"/size":48,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543312,"/size":48,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130496,"/size":16,"@id":"ObjectStublessClient29"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132640,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Buyheadnode'::`1'::catch$11"}
