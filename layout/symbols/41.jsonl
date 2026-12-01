@@ -4,8 +4,8 @@
 {"/rva":419052,"/size":52,"/vaddr":6442869996,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
 {"/rva":419144,"/size":140,"/vaddr":6442870088,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
 {"/rva":354848,"/size":192,"/vaddr":6442805792,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
-{"/rva":622608,"/size":64,"/vaddr":6443073552,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":646000,"/size":64,"/vaddr":6443096944,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
+{"/rva":622624,"/size":64,"/vaddr":6443073568,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":646016,"/size":64,"/vaddr":6443096960,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
 {"/rva":329692,"/size":0,"/vaddr":6442780636,"@id":"IsHPALETTE_UserMarshalExtPresent"}
 {"/rva":329692,"/size":0,"/vaddr":6442780636,"@id":"IsMonikerLoadTypeLibPresent"}
 {"/rva":49816,"/size":460,"/vaddr":6442500760,"@id":"OpenClassesRootKeyExW"}

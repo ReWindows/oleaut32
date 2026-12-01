@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":519640,"/size":28,"@id":"??0CPEVEnumVARIANTImpl@@QEAA@PEAVCProxEnumVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519656,"/size":28,"@id":"??0CPEVEnumVARIANTImpl@@QEAA@PEAVCProxEnumVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178336,"/size":380,"@id":"?AddChunkToFreeList@HEAP@@AEAAXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396672,"/size":16,"@id":"?AddressOfMember@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273968,"/size":144,"@id":"?Free@CRecordInfo@@UEAAJPEAX@Z"}
@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":468000,"/size":68,"@id":"?GetVarIndexOfMemid@ElemInfoTable@@QEAAJJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167264,"/size":3472,"@id":"?Init@CDateInfo@@AEAAJKKPEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279856,"/size":112,"@id":"?LoadStdole2_WithSyskind@@YAJPEAPEAUITypeLib@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645300,"/size":124,"@id":"?OkToChangeType@GDTINFO_CP@@QEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645316,"/size":124,"@id":"?OkToChangeType@GDTINFO_CP@@QEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259952,"/size":16,"@id":"?ReleaseTypeAttr@CPTITypeInfoImpl@@UEAAXPEAUtagTYPEATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17528,"/size":80,"@id":"?TypeChangeEpilog@CTypeInfo2@@QEAAJJW4tagCHANGEKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583824,"/size":64,"@id":"?UM347@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587536,"/size":64,"@id":"?UM39@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583840,"/size":64,"@id":"?UM347@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587552,"/size":64,"@id":"?UM39@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331216,"/size":16,"@id":"NdrProxyForwardingFunction11"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331024,"/size":16,"@id":"ObjectStublessClient11"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331168,"/size":16,"@id":"ObjectStublessClient23"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499360,"/size":64,"@id":"OleCreatePropertyFrameIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481760,"/size":64,"@id":"VarR4FromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499376,"/size":64,"@id":"OleCreatePropertyFrameIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481776,"/size":64,"@id":"VarR4FromUI8"}

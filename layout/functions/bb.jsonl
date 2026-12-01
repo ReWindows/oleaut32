@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280704,"/size":128,"@id":"?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239248,"/size":176,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439056,"/size":84,"@id":"?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572432,"/size":64,"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591504,"/size":64,"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614096,"/size":64,"@id":"?UM773@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572448,"/size":64,"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591520,"/size":64,"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614112,"/size":64,"@id":"?UM773@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331440,"/size":16,"@id":"ObjectStublessClient16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271712,"/size":32,"@id":"VarCyFromUI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273168,"/size":32,"@id":"VarDateFromUI1"}

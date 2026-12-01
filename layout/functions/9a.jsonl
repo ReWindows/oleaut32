@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61976,"/size":108,"@id":"??1TLIBKEY@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397584,"/size":64,"@id":"??_ESTL_TYPEINFO@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519792,"/size":32,"@id":"?AddRef@CPEVProxImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534288,"/size":32,"@id":"?AddRef@CPTCompProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519808,"/size":32,"@id":"?AddRef@CPEVProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534304,"/size":32,"@id":"?AddRef@CPTCompProxImpl@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429704,"/size":156,"@id":"?GetEncodedHelpContext@TYPE_DATA@@QEAAJKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127360,"/size":112,"@id":"?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192320,"/size":128,"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593232,"/size":64,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593248,"/size":64,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130828,"/size":68,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@AEBQEAUtagSAFEARRAY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52176,"/size":1324,"@id":"LoadTypeLibEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176944,"/size":288,"@id":"SystemTimeToVariantTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268160,"/size":32,"@id":"VarR8FromI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564528,"/size":15,"@id":"wil::scope_exit<`CDispStubWrapper::Invoke'::`30'::<lambda_2> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564544,"/size":15,"@id":"wil::scope_exit<`CDispStubWrapper::Invoke'::`30'::<lambda_2> >"}

@@ -1,5 +1,5 @@
 {"/rva":336352,"/size":84,"/vaddr":6442787296,"@id":"??_GGenericTypeLibOLE@@MEAAPEAXI@Z"}
-{"/rva":534592,"/size":0,"/vaddr":6442985536,"@id":"?Disconnect@CPTCompProxImpl@@UEAAXXZ"}
+{"/rva":534608,"/size":0,"/vaddr":6442985552,"@id":"?Disconnect@CPTCompProxImpl@@UEAAXXZ"}
 {"/rva":379184,"/size":0,"/vaddr":6442830128,"@id":"?DisconnectObject@CStubRecordInfo@@UEAAJK@Z"}
 {"/rva":462720,"/size":64,"/vaddr":6442913664,"@id":"?GetAllImplTypeCustData@CTypeInfo2@@UEAAJIPEAUtagCUSTDATA@@@Z"}
 {"/rva":281728,"/size":32,"/vaddr":6442732672,"@id":"?GetTypeKind@CTypeInfo2@@UEAAJPEAW4tagTYPEKIND@@@Z"}
@@ -8,12 +8,12 @@
 {"/rva":82428,"/size":632,"/vaddr":6442533372,"@id":"?MulPower10@@YAJPEANNH@Z"}
 {"/rva":395972,"/size":336,"/vaddr":6442846916,"@id":"?Open@DOCFILE_STREAM@@SAJPEAPEAUIStorage@@0HPEBGW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
 {"/rva":449920,"/size":336,"/vaddr":6442900864,"@id":"?Read@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":569616,"/size":64,"/vaddr":6443020560,"@id":"?UM145@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":574928,"/size":64,"/vaddr":6443025872,"@id":"?UM220@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":613008,"/size":64,"/vaddr":6443063952,"@id":"?UM758@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":615568,"/size":64,"/vaddr":6443066512,"@id":"?UM794@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":623696,"/size":64,"/vaddr":6443074640,"@id":"?UM908@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":629136,"/size":64,"/vaddr":6443080080,"@id":"?UM985@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":569632,"/size":64,"/vaddr":6443020576,"@id":"?UM145@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":574944,"/size":64,"/vaddr":6443025888,"@id":"?UM220@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":613024,"/size":64,"/vaddr":6443063968,"@id":"?UM758@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":615584,"/size":64,"/vaddr":6443066528,"@id":"?UM794@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":623712,"/size":64,"/vaddr":6443074656,"@id":"?UM908@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":629152,"/size":64,"/vaddr":6443080096,"@id":"?UM985@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":272624,"/size":180,"/vaddr":6442723568,"@id":"TlbGetErrorInfo"}
 {"/rva":789376,"/size":0,"/vaddr":6443240320,"@id":"_TI1?AVCAtlException@ATL@@"}
 {"/rva":712560,"/size":0,"/vaddr":6443163504,"@id":"__imp_GetNumberFormatW"}

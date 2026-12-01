@@ -2,15 +2,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":457412,"/size":116,"@id":"?FindIndexOfHlnam@DYN_BINDNAME_TABLE@@IEBAIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383612,"/size":320,"@id":"?FindTextNam@NAMMGR@@AEAAIPEBDIHPEAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345408,"/size":160,"@id":"?GetLibAttr@GenericTypeLibOLE@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517648,"/size":328,"@id":"?ProxyGetTypeInfoCount@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517664,"/size":328,"@id":"?ProxyGetTypeInfoCount@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356256,"/size":16,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJPEAUIStorage@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607952,"/size":64,"@id":"?UM687@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610576,"/size":64,"@id":"?UM723@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614032,"/size":64,"@id":"?UM772@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630224,"/size":64,"@id":"?UM9@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607968,"/size":64,"@id":"?UM687@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610592,"/size":64,"@id":"?UM723@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614048,"/size":64,"@id":"?UM772@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630240,"/size":64,"@id":"?UM9@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450400,"/size":308,"@id":"?Write@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219504,"/size":288,"@id":"IDispatch_Invoke_Stub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646704,"/size":112,"@id":"ITypeLib2_RemoteGetDocumentation2_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646720,"/size":112,"@id":"ITypeLib2_RemoteGetDocumentation2_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152784,"/size":216,"@id":"VarBstrCmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71712,"/size":352,"@id":"VarI4FromStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6160,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
