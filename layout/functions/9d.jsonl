@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":226768,"/size":356,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103344,"/size":16,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530160,"/size":48,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354572,"/size":1183,"@id":"BRECORD_UserUnmarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347664,"/size":64,"@id":"VarCyFix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423664,"/size":128,"@id":"VarFormatDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226784,"/size":356,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103360,"/size":16,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530176,"/size":48,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354588,"/size":1183,"@id":"BRECORD_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347680,"/size":64,"@id":"VarCyFix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423680,"/size":128,"@id":"VarFormatDateTime"}
