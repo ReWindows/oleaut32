@@ -106,3 +106,4 @@
 #include "utilities/TYPE_DEFN.h"
 #include "utilities/VAR_DEFN.h"
 #include "utilities/CCriticalSection.h"
+#include "utilities/HString.h"

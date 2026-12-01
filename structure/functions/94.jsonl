@@ -4,7 +4,6 @@
 {"@id":"?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z","symbol_ids":["?ProcessElemMatch@ElemInfoTable@@QEAAJIIPEAPEAUtagFuncDescr@@@Z","ElemInfoTable::ProcessElemMatch"]}
 {"@id":"?ProxyGetTypeInfoCount@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@PEAI@Z","symbol_ids":["?ProxyGetTypeInfoCount@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@PEAI@Z"]}
 {"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJPEAUIStorage@@@Z","symbol_ids":["?SaveAllChanges@GenericTypeLibOLE@@UEAAJPEAUIStorage@@@Z"]}
-{"@id":"?SuspendImpersonate@@YAXPEAPEAX@Z","symbol_ids":["?SuspendImpersonate@@YAXPEAPEAX@Z"]}
 {"@id":"?UM687@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM687@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM723@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM723@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM772@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM772@@YAJPEAVCProxUniv@@ZZ"]}

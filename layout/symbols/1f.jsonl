@@ -1,15 +1,15 @@
-{"/rva":85676,"/size":0,"/vaddr":6442536620,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
-{"/rva":643536,"/size":0,"/vaddr":6443094480,"@id":"??_C@_09DHGOCOJ@IFontDisp?$AA@"}
-{"/rva":96608,"/size":0,"/vaddr":6442547552,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
-{"/rva":318128,"/size":0,"/vaddr":6442769072,"@id":"?GetMops@CTypeInfo2@@UEAAJJPEAPEAG@Z"}
+{"/rva":86348,"/size":0,"/vaddr":6442537292,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
+{"/rva":643584,"/size":0,"/vaddr":6443094528,"@id":"??_C@_09DHGOCOJ@IFontDisp?$AA@"}
+{"/rva":97232,"/size":0,"/vaddr":6442548176,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
+{"/rva":318240,"/size":0,"/vaddr":6442769184,"@id":"?GetMops@CTypeInfo2@@UEAAJJPEAPEAG@Z"}
 {"/rva":11800,"/size":0,"/vaddr":6442462744,"@id":"?InitProcessData@@YAJXZ"}
-{"/rva":131600,"/size":16,"/vaddr":6442582544,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":296660,"/size":176,"/vaddr":6442747604,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":371168,"/size":96,"/vaddr":6442822112,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
-{"/rva":483904,"/size":48,"/vaddr":6442934848,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":487648,"/size":48,"/vaddr":6442938592,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":525280,"/size":48,"/vaddr":6442976224,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":545392,"/size":0,"/vaddr":6442996336,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
-{"/rva":129904,"/size":16,"/vaddr":6442580848,"@id":"ObjectStublessClient29"}
+{"/rva":132336,"/size":16,"/vaddr":6442583280,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":296772,"/size":176,"/vaddr":6442747716,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":371280,"/size":96,"/vaddr":6442822224,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
+{"/rva":484064,"/size":48,"/vaddr":6442935008,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":487808,"/size":48,"/vaddr":6442938752,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525440,"/size":48,"/vaddr":6442976384,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":545552,"/size":0,"/vaddr":6442996496,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
+{"/rva":130528,"/size":16,"/vaddr":6442581472,"@id":"ObjectStublessClient29"}
 {"/procedure_size":42,"/rva":52724,"/size":42,"/vaddr":6442503668,"@id":"SafeBuffer::Read<unsigned short>"}
 {"/rva":606240,"/size":0,"/vaddr":6443057184,"@id":"__imp_GetCurrentProcessId"}
