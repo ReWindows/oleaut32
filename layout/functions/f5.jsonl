@@ -1,20 +1,20 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12112,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78376,"/size":104,"@id":"??1FileLockBytesMemory@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":68,"@id":"?AddRef@CTypeInfo2@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551504,"/size":64,"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551536,"/size":64,"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115748,"/size":60,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544852,"/size":212,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544884,"/size":212,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21352,"/size":988,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255160,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255240,"/size":140,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122592,"/size":16,"@id":"?Revert@GTLibStorage@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571072,"/size":64,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609280,"/size":64,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571104,"/size":64,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609312,"/size":64,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35212,"/size":1592,"@id":"CoerceArg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107808,"/size":268,"@id":"DosDateTimeToVariantTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167872,"/size":16,"@id":"ObjectStublessClient17"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167792,"/size":16,"@id":"ObjectStublessClient6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414208,"/size":16,"@id":"VarI2FromBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417392,"/size":32,"@id":"VarUI2FromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414240,"/size":16,"@id":"VarI2FromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417424,"/size":32,"@id":"VarUI2FromI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166116,"/size":18,"@id":"__imp_load_CoMarshalInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5344,"/size":25,"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161228,"/size":337,"@id":"dllmain_dispatch"}

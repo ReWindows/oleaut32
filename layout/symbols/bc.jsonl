@@ -3,16 +3,17 @@
 {"/rva":730184,"/size":0,"/vaddr":6443181128,"@id":"??_C@_0BN@OLFGALEM@Buffer?5pointer?5out?5of?5bounds@"}
 {"/rva":736592,"/size":0,"/vaddr":6443187536,"@id":"??_C@_0L@NOFDMCOE@_IErrorLog@"}
 {"/rva":715592,"/size":0,"/vaddr":6443166536,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":543816,"/size":856,"/vaddr":6442994760,"@id":"?GetDocumentation@CStubTypeLib@@QEAAJK@Z"}
+{"/rva":543848,"/size":856,"/vaddr":6442994792,"@id":"?GetDocumentation@CStubTypeLib@@QEAAJK@Z"}
 {"/rva":124672,"/size":16,"/vaddr":6442575616,"@id":"?MarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/rva":168948,"/size":88,"/vaddr":6442619892,"@id":"?RecordFeatureUsage@UsageIndexes@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":125200,"/size":16,"/vaddr":6442576144,"@id":"?Revert@CStreamOnBuffer@@UEAAJXZ"}
 {"/rva":150832,"/size":0,"/vaddr":6442601776,"@id":"?SetFuncAndParamNames@CTypeInfo2@@UEAAJIPEAPEAGI@Z"}
-{"/rva":580800,"/size":64,"/vaddr":6443031744,"@id":"?UM481@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":609792,"/size":64,"/vaddr":6443060736,"@id":"?UM88@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":580832,"/size":64,"/vaddr":6443031776,"@id":"?UM481@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":609824,"/size":64,"/vaddr":6443060768,"@id":"?UM88@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":198,"/rva":133376,"/size":198,"/vaddr":6442584320,"@id":"CTypeInfo2::SetGuid"}
 {"/procedure_size":169,"/rva":158464,"/size":169,"/vaddr":6442609408,"@id":"FileLockBytes::ReadAt"}
 {"/procedure_size":684,"/rva":76604,"/size":684,"/vaddr":6442527548,"@id":"GetOffsetOfResource"}
-{"/procedure_size":26,"/rva":409472,"/size":26,"/vaddr":6442860416,"@id":"LPSAFEARRAY_UserUnmarshal64$fin$0"}
+{"/procedure_size":26,"/rva":409504,"/size":26,"/vaddr":6442860448,"@id":"LPSAFEARRAY_UserUnmarshal64$fin$0"}
 {"/procedure_size":59,"/rva":118720,"/size":59,"/vaddr":6442569664,"@id":"RefCountMap<void *>::~RefCountMap<void *>"}
 {"/procedure_size":97,"/rva":11360,"/size":97,"/vaddr":6442462304,"@id":"StringCchPrintfW"}
 {"/rva":808272,"/size":0,"/vaddr":6443259216,"@id":"_IPersistStreamInitStubVtbl"}
