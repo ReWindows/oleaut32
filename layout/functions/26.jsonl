@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":115920,"/size":44,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116880,"/size":44,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303568,"/size":144,"@id":"?DeleteVarDesc@CTypeInfo2@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450188,"/size":56,"@id":"?DoReleaseTypeAttr@@YAXPEAUtagTYPEATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241248,"/size":64,"@id":"?GetContainingTypeLib@STL_TYPEINFO@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}

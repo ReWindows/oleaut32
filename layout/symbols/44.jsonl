@@ -16,12 +16,12 @@
 {"/rva":508080,"/size":48,"/vaddr":6442959024,"@id":"?UM328@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":524208,"/size":48,"/vaddr":6442975152,"@id":"?UM630@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":541584,"/size":48,"/vaddr":6442992528,"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":117836,"/size":0,"/vaddr":6442568780,"@id":"IsRegisterActiveObjectExtPresent"}
+{"/rva":118796,"/size":0,"/vaddr":6442569740,"@id":"IsRegisterActiveObjectExtPresent"}
 {"/rva":88112,"/size":160,"/vaddr":6442539056,"@id":"LHashValOfNameSys"}
 {"/rva":11856,"/size":336,"/vaddr":6442462800,"@id":"VARIANT_UserMarshal64"}
 {"/rva":360176,"/size":16,"/vaddr":6442811120,"@id":"VarBstrFromUI2"}
 {"/rva":360960,"/size":48,"/vaddr":6442811904,"@id":"VarDateFromR4"}
 {"/rva":344736,"/size":448,"/vaddr":6442795680,"@id":"VarIdiv"}
 {"/rva":361056,"/size":32,"/vaddr":6442812000,"@id":"VarR8FromUI1"}
-{"/rva":117302,"/size":12,"/vaddr":6442568246,"@id":"_o___stdio_common_vswprintf"}
-{"/procedure_size":12,"/rva":121872,"/size":12,"/vaddr":6442572816,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"}
+{"/rva":118262,"/size":12,"/vaddr":6442569206,"@id":"_o___stdio_common_vswprintf"}
+{"/procedure_size":12,"/rva":122832,"/size":12,"/vaddr":6442573776,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"}

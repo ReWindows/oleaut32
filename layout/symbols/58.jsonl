@@ -1,6 +1,6 @@
 {"/rva":259064,"/size":76,"/vaddr":6442710008,"@id":"?PbConstVal@@YAPEAEPEAVTYPE_DATA@@PEAVVAR_DEFN@@@Z"}
-{"/rva":100864,"/size":0,"/vaddr":6442551808,"@id":"?Release@CStubRecordInfoCF@@UEAAKXZ"}
-{"/rva":101968,"/size":0,"/vaddr":6442552912,"@id":"?Stat@CStreamOnBuffer@@UEAAJPEAUtagSTATSTG@@K@Z"}
+{"/rva":101824,"/size":0,"/vaddr":6442552768,"@id":"?Release@CStubRecordInfoCF@@UEAAKXZ"}
+{"/rva":102928,"/size":0,"/vaddr":6442553872,"@id":"?Stat@CStreamOnBuffer@@UEAAJPEAUtagSTATSTG@@K@Z"}
 {"/rva":495936,"/size":48,"/vaddr":6442946880,"@id":"?UM101@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":496416,"/size":48,"/vaddr":6442947360,"@id":"?UM107@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":503952,"/size":48,"/vaddr":6442954896,"@id":"?UM24@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,4 +14,4 @@
 {"/rva":627944,"/size":0,"/vaddr":6443078888,"@id":"__imp_ObjectStublessClient15"}
 {"/rva":627512,"/size":0,"/vaddr":6443078456,"@id":"__imp__o_remove"}
 {"/rva":590624,"/size":0,"/vaddr":6443041568,"@id":"_dcomoff_StubVtblList"}
-{"/procedure_size":32,"/rva":122315,"/size":32,"/vaddr":6442573259,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":123275,"/size":32,"/vaddr":6442574219,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}

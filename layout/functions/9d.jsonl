@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":226768,"/size":356,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102384,"/size":16,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103344,"/size":16,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530160,"/size":48,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354572,"/size":1183,"@id":"BRECORD_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347664,"/size":64,"@id":"VarCyFix"}

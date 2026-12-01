@@ -1,12 +1,12 @@
-{"/rva":101968,"/size":0,"/vaddr":6442552912,"@id":"?AddressOfMember@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
+{"/rva":102928,"/size":0,"/vaddr":6442553872,"@id":"?AddressOfMember@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
 {"/rva":435492,"/size":220,"/vaddr":6442886436,"@id":"?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/rva":101712,"/size":0,"/vaddr":6442552656,"@id":"?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ"}
+{"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ"}
 {"/rva":241312,"/size":160,"/vaddr":6442692256,"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":410420,"/size":52,"/vaddr":6442861364,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
-{"/rva":101968,"/size":0,"/vaddr":6442552912,"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":102928,"/size":0,"/vaddr":6442553872,"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z"}
 {"/rva":238816,"/size":112,"/vaddr":6442689760,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
 {"/rva":549424,"/size":484,"/vaddr":6443000368,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
-{"/rva":119896,"/size":48,"/vaddr":6442570840,"@id":"?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z"}
+{"/rva":120856,"/size":48,"/vaddr":6442571800,"@id":"?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z"}
 {"/rva":496608,"/size":48,"/vaddr":6442947552,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":505152,"/size":48,"/vaddr":6442956096,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":522096,"/size":48,"/vaddr":6442973040,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
@@ -20,5 +20,5 @@
 {"/procedure_size":67,"/rva":38528,"/size":67,"/vaddr":6442489472,"@id":"_SafeArrayReleaseData"}
 {"/rva":626416,"/size":0,"/vaddr":6443077360,"@id":"__imp_CreateFileA"}
 {"/rva":782456,"/size":0,"/vaddr":6443233400,"@id":"__imp_OleCreateFontIndirectExt"}
-{"/rva":113992,"/size":28,"/vaddr":6442564936,"@id":"__report_rangecheckfailure"}
+{"/rva":114952,"/size":28,"/vaddr":6442565896,"@id":"__report_rangecheckfailure"}
 {"/procedure_size":25,"/rva":5056,"/size":25,"/vaddr":6442456000,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}

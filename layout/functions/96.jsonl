@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48944,"/size":416,"@id":"SafeArrayCreateVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400080,"/size":92,"@id":"SafeArrayDestroyData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402560,"/size":128,"@id":"VarUI1FromDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114768,"/size":40,"@id":"__scrt_uninitialize_thread_safe_statics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115728,"/size":40,"@id":"__scrt_uninitialize_thread_safe_statics"}

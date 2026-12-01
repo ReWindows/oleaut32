@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":571988,"/size":172,"@id":"ITypeInfo_GetTypeAttr_Stub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361552,"/size":16,"@id":"VarI1FromR4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364176,"/size":32,"@id":"VarR8FromUI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114448,"/size":304,"@id":"__scrt_initialize_thread_safe_statics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115408,"/size":304,"@id":"__scrt_initialize_thread_safe_statics"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":528960,"/size":48,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532080,"/size":48,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535392,"/size":48,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118960,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109824,"/size":108,"@id":"VarBstrFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119920,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110784,"/size":108,"@id":"VarBstrFromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363392,"/size":96,"@id":"VarR4FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117254,"/size":12,"@id":"__std_exception_copy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118214,"/size":12,"@id":"__std_exception_copy"}

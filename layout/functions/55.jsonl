@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":541392,"/size":48,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572608,"/size":80,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362912,"/size":336,"@id":"VarI8FromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116184,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117144,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4944,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

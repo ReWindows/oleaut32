@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169696,"/size":600,"@id":"??0GenericTypeLibOLE@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114432,"/size":16,"@id":"??_U@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115392,"/size":16,"@id":"??_U@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485712,"/size":104,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381440,"/size":64,"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278512,"/size":1232,"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"}

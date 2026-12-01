@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":508944,"/size":48,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537600,"/size":48,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31752,"/size":652,"@id":"CoerceArg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110256,"/size":268,"@id":"DosDateTimeToVariantTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119536,"/size":16,"@id":"ObjectStublessClient17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119456,"/size":16,"@id":"ObjectStublessClient6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111216,"/size":268,"@id":"DosDateTimeToVariantTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120496,"/size":16,"@id":"ObjectStublessClient17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120416,"/size":16,"@id":"ObjectStublessClient6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361808,"/size":16,"@id":"VarI2FromBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364848,"/size":32,"@id":"VarUI2FromI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5024,"/size":25,"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113232,"/size":307,"@id":"dllmain_dispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114192,"/size":307,"@id":"dllmain_dispatch"}

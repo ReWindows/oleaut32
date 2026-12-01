@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":566128,"/size":64,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":496,"@id":"LPSAFEARRAY_Marshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330864,"/size":128,"@id":"VarCyRound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118915,"/size":29,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119875,"/size":29,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}

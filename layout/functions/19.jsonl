@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527664,"/size":48,"@id":"?UM696@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194924,"/size":52,"@id":"?UninitLoadInfo@@YAXPEAULoadInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397280,"/size":80,"@id":"HPALETTE_UserSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119184,"/size":16,"@id":"NdrProxyForwardingFunction8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114968,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120144,"/size":16,"@id":"NdrProxyForwardingFunction8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115928,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}

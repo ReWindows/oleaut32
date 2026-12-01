@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":534528,"/size":48,"@id":"?UM824@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554752,"/size":152,"@id":"?Win16ScodeFromWin32Scode@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565184,"/size":48,"@id":"IAdviseSinkEx_RemoteOnViewStatusChange_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119248,"/size":16,"@id":"ObjectStublessClient18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120208,"/size":16,"@id":"ObjectStublessClient18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":924,"@id":"VarNumFromParseNum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433312,"/size":244,"@id":"VarWeekdayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118131,"/size":18,"@id":"__imp_load_RegisterActiveObjectExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119091,"/size":18,"@id":"__imp_load_RegisterActiveObjectExt"}

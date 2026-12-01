@@ -1,7 +1,7 @@
 {"/rva":652320,"/size":0,"/vaddr":6443103264,"@id":"??_C@_1FE@DHDGAGDE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAo?$AAl?$AAe?$AA3?$AA2?$AA?9?$AAo?$AAl?$AAe?$AAa?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?9?$AAl@"}
 {"/rva":244332,"/size":168,"/vaddr":6442695276,"@id":"?AllocCaches@GENPROJ_BINDNAME_TABLE@@IEAAJII@Z"}
 {"/rva":247120,"/size":172,"/vaddr":6442698064,"@id":"?BindDefnStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@PEAVEXBIND@@@Z"}
-{"/rva":101968,"/size":0,"/vaddr":6442552912,"@id":"?Clone@CStreamOnBuffer@@UEAAJPEAPEAUIStream@@@Z"}
+{"/rva":102928,"/size":0,"/vaddr":6442553872,"@id":"?Clone@CStreamOnBuffer@@UEAAJPEAPEAUIStream@@@Z"}
 {"/rva":454784,"/size":400,"/vaddr":6442905728,"@id":"?GetFuncIndexOfMemId@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAI@Z"}
 {"/rva":18160,"/size":0,"/vaddr":6442469104,"@id":"?GetSafeArrayDiscr@@YA?AW4tagSF_TYPE@@PEAUtagSAFEARRAY@@PEAK@Z"}
 {"/rva":460512,"/size":224,"/vaddr":6442911456,"@id":"?QueryInterface@CPTIUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}

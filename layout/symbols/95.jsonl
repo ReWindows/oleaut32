@@ -15,7 +15,7 @@
 {"/procedure_size":160,"/rva":477132,"/size":160,"/vaddr":6442928076,"@id":"DispatchSkip"}
 {"/rva":11040,"/size":816,"/vaddr":6442461984,"@id":"LPSAFEARRAY_UserUnmarshal64"}
 {"/rva":362640,"/size":32,"/vaddr":6442813584,"@id":"VarI4FromUI4"}
-{"/rva":722672,"/size":0,"/vaddr":6443173616,"@id":"__IMPORT_DESCRIPTOR_combase"}
+{"/rva":722656,"/size":0,"/vaddr":6443173600,"@id":"__IMPORT_DESCRIPTOR_combase"}
 {"/rva":626064,"/size":0,"/vaddr":6443077008,"@id":"__imp_IUnknown_QueryInterface_Proxy"}
 {"/rva":782600,"/size":0,"/vaddr":6443233544,"@id":"__imp_OleLoadPictureFileExt"}
 {"/rva":627704,"/size":0,"/vaddr":6443078648,"@id":"__imp___std_terminate"}

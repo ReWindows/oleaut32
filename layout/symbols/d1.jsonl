@@ -7,8 +7,8 @@
 {"/rva":533808,"/size":48,"/vaddr":6442984752,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":534096,"/size":48,"/vaddr":6442985040,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":741724,"/size":0,"/vaddr":6443192668,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":117836,"/size":0,"/vaddr":6442568780,"@id":"IsHWND_UserUnmarshalExtPresent"}
-{"/rva":119648,"/size":16,"/vaddr":6442570592,"@id":"NdrProxyForwardingFunction3"}
+{"/rva":118796,"/size":0,"/vaddr":6442569740,"@id":"IsHWND_UserUnmarshalExtPresent"}
+{"/rva":120608,"/size":16,"/vaddr":6442571552,"@id":"NdrProxyForwardingFunction3"}
 {"/procedure_size":42,"/rva":14468,"/size":42,"/vaddr":6442465412,"@id":"SafeBuffer::Read<unsigned __int64>"}
 {"/rva":627120,"/size":0,"/vaddr":6443078064,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":628056,"/size":0,"/vaddr":6443079000,"@id":"__imp_ObjectStublessClient26"}

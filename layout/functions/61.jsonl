@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213052,"/size":180,"@id":"?AddNameToTable@GENPROJ_TYPEBIND@@QEAAJPEADIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102432,"/size":32,"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121344,"/size":16,"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103392,"/size":32,"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122304,"/size":16,"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214096,"/size":520,"@id":"?BindModulesWithCaches@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491688,"/size":120,"@id":"?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79812,"/size":204,"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":509424,"/size":48,"@id":"?UM353@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37936,"/size":400,"@id":"AllocInvokeArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544224,"/size":32,"@id":"UnivQueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117386,"/size":22,"@id":"_initialize_onexit_table"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122382,"/size":28,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118346,"/size":22,"@id":"_initialize_onexit_table"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123342,"/size":28,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

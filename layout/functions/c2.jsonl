@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":97556,"/size":60,"@id":"??0?$RefCountMap@PEAG@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98516,"/size":60,"@id":"??0?$RefCountMap@PEAG@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88504,"/size":44,"@id":"??_GCTypeLib2@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472640,"/size":76,"@id":"?Disconnect@CStubDisp@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212068,"/size":164,"@id":"?HfreechunkOfCbSize@BLK_MGR@@AEAAII@Z"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":530688,"/size":48,"@id":"?UM752@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537360,"/size":48,"@id":"?UM878@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7840,"/size":68,"@id":"?_Buynode0@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119696,"/size":16,"@id":"ObjectStublessClient25"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113672,"/size":104,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120656,"/size":16,"@id":"ObjectStublessClient25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114632,"/size":104,"@id":"__raise_securityfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560081,"/size":12,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121981,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122941,"/size":37,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$11"}

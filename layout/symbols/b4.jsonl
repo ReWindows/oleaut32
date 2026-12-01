@@ -21,5 +21,5 @@
 {"/rva":399440,"/size":384,"/vaddr":6442850384,"@id":"SafeArrayCreateVectorEx"}
 {"/rva":344288,"/size":400,"/vaddr":6442795232,"@id":"VarAnd"}
 {"/rva":628528,"/size":0,"/vaddr":6443079472,"@id":"__xp_a"}
-{"/rva":117254,"/size":12,"/vaddr":6442568198,"@id":"_o___std_exception_copy"}
+{"/rva":118214,"/size":12,"/vaddr":6442569158,"@id":"_o___std_exception_copy"}
 {"/rva":737332,"/size":0,"/vaddr":6443188276,"@id":"_tls_index"}

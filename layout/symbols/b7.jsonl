@@ -1,5 +1,5 @@
 {"/rva":78312,"/size":168,"/vaddr":6442529256,"@id":"?FIsLCID@@YAHPEBG@Z"}
-{"/rva":101968,"/size":0,"/vaddr":6442552912,"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/rva":102928,"/size":0,"/vaddr":6442553872,"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/rva":206972,"/size":132,"/vaddr":6442657916,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
 {"/rva":473104,"/size":0,"/vaddr":6442924048,"@id":"?QueryInterface@CStubSupportErrorInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":237136,"/size":80,"/vaddr":6442688080,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
@@ -15,4 +15,4 @@
 {"/rva":361216,"/size":64,"/vaddr":6442812160,"@id":"VarDateFromUI8"}
 {"/rva":592840,"/size":0,"/vaddr":6443043784,"@id":"_IConnectionPointContainerProxyVtbl"}
 {"/rva":682800,"/size":0,"/vaddr":6443133744,"@id":"__real@47efffffe0000004"}
-{"/procedure_size":5,"/rva":122544,"/size":5,"/vaddr":6442573488,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}
+{"/procedure_size":5,"/rva":123504,"/size":5,"/vaddr":6442574448,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

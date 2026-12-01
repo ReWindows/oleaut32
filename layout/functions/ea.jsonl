@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516192,"/size":48,"@id":"?UM480@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520032,"/size":48,"@id":"?UM552@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571616,"/size":72,"@id":"ITypeInfo_GetFuncDesc_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119568,"/size":16,"@id":"NdrProxyForwardingFunction9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120528,"/size":16,"@id":"NdrProxyForwardingFunction9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401840,"/size":32,"@id":"VarDecFromUI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365792,"/size":32,"@id":"VarUI8FromI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118347,"/size":18,"@id":"__imp_load_HWND_UserSizeExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117432,"/size":12,"@id":"_o__seh_filter_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119307,"/size":18,"@id":"__imp_load_HWND_UserSizeExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118392,"/size":12,"@id":"_o__seh_filter_dll"}

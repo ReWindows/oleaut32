@@ -23,11 +23,11 @@
 {"/rva":565920,"/size":128,"/vaddr":6443016864,"@id":"ITypeInfo2_RemoteGetDocumentation2_Thunk"}
 {"/rva":566048,"/size":80,"/vaddr":6443016992,"@id":"ITypeInfo_RemoteCreateInstance_Thunk"}
 {"/rva":567232,"/size":144,"/vaddr":6443018176,"@id":"ITypeLib_RemoteIsName_Thunk"}
-{"/rva":117836,"/size":0,"/vaddr":6442568780,"@id":"IsOleCreatePropertyFrameIndirectExtPresent"}
+{"/rva":118796,"/size":0,"/vaddr":6442569740,"@id":"IsOleCreatePropertyFrameIndirectExtPresent"}
 {"/rva":358624,"/size":32,"/vaddr":6442809568,"@id":"VarBoolFromCy"}
-{"/rva":98288,"/size":1212,"/vaddr":6442549232,"@id":"VarCmp"}
+{"/rva":99248,"/size":1212,"/vaddr":6442550192,"@id":"VarCmp"}
 {"/rva":345808,"/size":160,"/vaddr":6442796752,"@id":"VarNot"}
 {"/rva":363856,"/size":32,"/vaddr":6442814800,"@id":"VarR4FromUI4"}
 {"/rva":362240,"/size":16,"/vaddr":6442813184,"@id":"VarUI2FromUI1"}
 {"/rva":626768,"/size":0,"/vaddr":6443077712,"@id":"__imp_TlsGetValue"}
-{"/rva":101808,"/size":16,"/vaddr":6442552752,"@id":"_is_c_termination_complete"}
+{"/rva":102768,"/size":16,"/vaddr":6442553712,"@id":"_is_c_termination_complete"}

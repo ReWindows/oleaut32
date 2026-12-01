@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82084,"/size":128,"@id":"LoadRegTypeLibIsolated"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95552,"/size":140,"@id":"VarDecCmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364080,"/size":32,"@id":"VarR8FromI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115148,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116108,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}

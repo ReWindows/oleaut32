@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202116,"/size":436,"@id":"?GetInsensitiveCompTbl@@YAXKW4tagSYSKIND@@PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561944,"/size":84,"@id":"?GetTokenElevationType@@YAJPEAXPEAW4_TOKEN_ELEVATION_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258808,"/size":64,"@id":"?HfdefnNextOfHlnam@TYPE_DATA@@QEAAIIIPEAW4tagINVOKEKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121728,"/size":16,"@id":"?Release@CRecordInfo@@WBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122688,"/size":16,"@id":"?Release@CRecordInfo@@WBI@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349604,"/size":236,"@id":"?SearchScale@@YAHKKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506784,"/size":48,"@id":"?UM303@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509232,"/size":48,"@id":"?UM34@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54416,"/size":472,"@id":"SafeArrayCopyData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208448,"/size":92,"@id":"ValidateMemid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331504,"/size":480,"@id":"VarInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117338,"/size":12,"@id":"_configure_narrow_argv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118298,"/size":12,"@id":"_configure_narrow_argv"}

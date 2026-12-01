@@ -9,5 +9,5 @@
 {"/procedure_size":107,"/rva":194696,"/size":107,"/vaddr":6442645640,"@id":"SkipVolumeName"}
 {"/rva":358816,"/size":0,"/vaddr":6442809760,"@id":"VarBoolFromI4"}
 {"/rva":589424,"/size":0,"/vaddr":6443040368,"@id":"_IQuickActivateProxyVtbl"}
-{"/rva":723052,"/size":0,"/vaddr":6443173996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
+{"/rva":723036,"/size":0,"/vaddr":6443173980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
 {"/rva":654608,"/size":0,"/vaddr":6443105552,"@id":"__xmm@00000000ffffffff0000000000000000"}

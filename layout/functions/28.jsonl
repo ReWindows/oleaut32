@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102368,"/size":16,"@id":"?GetTypeInfoCount@CTypeLib2@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103328,"/size":16,"@id":"?GetTypeInfoCount@CTypeLib2@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437960,"/size":376,"@id":"?PSInit@CProxUniv@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121456,"/size":16,"@id":"?QueryInterface@CTypeLib2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122416,"/size":16,"@id":"?QueryInterface@CTypeLib2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468976,"/size":36,"@id":"?ReleaseTLibAttr@CPTLibTypeLibImpl@@UEAAXPEAUtagTLIBATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460896,"/size":16,"@id":"?ReleaseVarDesc@CPTITypeInfoImpl@@UEAAXPEAUtagVARDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460912,"/size":108,"@id":"?TypeattrRead@@YAJPEAUIStream@@PEAUtagTYPEATTR@@W4tagSYSKIND@@@Z"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16560,"/size":56,"@id":"ErrSysAllocString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374504,"/size":73,"@id":"GY2nDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565120,"/size":64,"@id":"IAdviseSinkEx_RemoteOnViewChange_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119680,"/size":16,"@id":"ObjectStublessClient24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120640,"/size":16,"@id":"ObjectStublessClient24"}

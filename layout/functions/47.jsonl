@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559400,"/size":40,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111928,"/size":207,"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112888,"/size":207,"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240160,"/size":168,"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465872,"/size":416,"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370096,"/size":32,"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"}
@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":509328,"/size":48,"@id":"?UM351@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529536,"/size":48,"@id":"?UM730@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476448,"/size":142,"@id":"DispatchClone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119760,"/size":16,"@id":"NdrOleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120720,"/size":16,"@id":"NdrOleAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360304,"/size":144,"@id":"VarCyFromStr"}

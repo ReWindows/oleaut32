@@ -12,4 +12,4 @@
 {"/rva":534336,"/size":48,"/vaddr":6442985280,"@id":"?UM820@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":206768,"/size":84,"/vaddr":6442657712,"@id":"?Write@GTLibStream@@UEAAJPEBXKPEAK@Z"}
 {"/rva":735088,"/size":0,"/vaddr":6443186032,"@id":"?g_itlsAppData@@3KA"}
-{"/rva":119836,"/size":0,"/vaddr":6442570780,"@id":"__scrt_stub_for_acrt_uninitialize"}
+{"/rva":120796,"/size":0,"/vaddr":6442571740,"@id":"__scrt_stub_for_acrt_uninitialize"}

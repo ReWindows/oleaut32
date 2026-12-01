@@ -14,4 +14,4 @@
 {"/rva":626192,"/size":0,"/vaddr":6443077136,"@id":"__imp_CoMarshalHresult"}
 {"/rva":782392,"/size":0,"/vaddr":6443233336,"@id":"__imp_RevokeActiveObjectExt"}
 {"/rva":627792,"/size":0,"/vaddr":6443078736,"@id":"__imp_memset"}
-{"/procedure_size":40,"/rva":122024,"/size":40,"/vaddr":6442572968,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/procedure_size":40,"/rva":122984,"/size":40,"/vaddr":6442573928,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}

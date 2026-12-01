@@ -9,7 +9,7 @@
 {"/rva":572608,"/size":80,"/vaddr":6443023552,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
 {"/rva":362912,"/size":336,"/vaddr":6442813856,"@id":"VarI8FromStr"}
 {"/rva":627488,"/size":0,"/vaddr":6443078432,"@id":"__imp__o_iswspace"}
-{"/rva":116184,"/size":36,"/vaddr":6442567128,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/rva":117144,"/size":36,"/vaddr":6442568088,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/rva":682928,"/size":0,"/vaddr":6443133872,"@id":"__xmm@0000000f0000000f0000000f0000000f"}
 {"/rva":623280,"/size":0,"/vaddr":6443074224,"@id":"g_rgfdescElemdesc"}
 {"/procedure_size":43,"/rva":4944,"/size":43,"/vaddr":6442455888,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

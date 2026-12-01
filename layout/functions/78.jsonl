@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":399120,"/size":320,"@id":"SafeArrayCreateEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201936,"/size":32,"@id":"SetOaNoCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574848,"/size":638,"@id":"VariantCopyInd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115964,"/size":180,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116924,"/size":180,"@id":"__security_init_cookie"}

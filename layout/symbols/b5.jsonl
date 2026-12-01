@@ -10,10 +10,10 @@
 {"/rva":221628,"/size":212,"/vaddr":6442672572,"@id":"?Write@DOCSTR_MGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":239376,"/size":240,"/vaddr":6442690320,"@id":"?WriteFixed@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
 {"/rva":643632,"/size":0,"/vaddr":6443094576,"@id":"CLSID_OldFont"}
-{"/rva":119504,"/size":16,"/vaddr":6442570448,"@id":"ObjectStublessClient9"}
+{"/rva":120464,"/size":16,"/vaddr":6442571408,"@id":"ObjectStublessClient9"}
 {"/procedure_size":51,"/rva":8100,"/size":51,"/vaddr":6442459044,"@id":"RefCountMap<unsigned short * __ptr64>::Get"}
 {"/rva":361088,"/size":64,"/vaddr":6442812032,"@id":"VarDateFromUI2"}
 {"/rva":5632,"/size":400,"/vaddr":6442456576,"@id":"VarDecFromR8"}
 {"/rva":363824,"/size":32,"/vaddr":6442814768,"@id":"VarR4FromUI2"}
 {"/rva":364912,"/size":32,"/vaddr":6442815856,"@id":"VarUI2FromUI4"}
-{"/rva":722792,"/size":0,"/vaddr":6443173736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":722776,"/size":0,"/vaddr":6443173720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":410420,"/size":52,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238816,"/size":112,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549424,"/size":484,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119896,"/size":48,"@id":"?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120856,"/size":48,"@id":"?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496608,"/size":48,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505152,"/size":48,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522096,"/size":48,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":547328,"/size":451,"@id":"SafeArrayReadData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49776,"/size":160,"@id":"SysFreeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365280,"/size":32,"@id":"VarUI4FromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113992,"/size":28,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114952,"/size":28,"@id":"__report_rangecheckfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5056,"/size":25,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}

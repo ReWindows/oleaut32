@@ -11,7 +11,7 @@
 {"/procedure_size":86,"/rva":417448,"/size":86,"/vaddr":6442868392,"@id":"DaysInYear"}
 {"/rva":663296,"/size":0,"/vaddr":6443114240,"@id":"IID_IPictureDisp"}
 {"/rva":663504,"/size":0,"/vaddr":6443114448,"@id":"IID_IPropertyPageSite"}
-{"/rva":102800,"/size":0,"/vaddr":6442553744,"@id":"ITypeInfo_LocalReleaseVarDesc_Thunk"}
+{"/rva":103760,"/size":0,"/vaddr":6442554704,"@id":"ITypeInfo_LocalReleaseVarDesc_Thunk"}
 {"/rva":330992,"/size":512,"/vaddr":6442781936,"@id":"VarFix"}
 {"/rva":627456,"/size":0,"/vaddr":6443078400,"@id":"__imp__o_atol"}
 {"/rva":4400,"/size":304,"/vaddr":6442455344,"@id":"_dcomoff_IID_Lookup"}

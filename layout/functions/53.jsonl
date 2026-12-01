@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":531504,"/size":48,"@id":"?UM768@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538128,"/size":48,"@id":"?UM892@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538848,"/size":48,"@id":"?UM905@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119136,"/size":16,"@id":"NdrProxyForwardingFunction14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120096,"/size":16,"@id":"NdrProxyForwardingFunction14"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352256,"/size":48,"@id":"VarDecNeg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118879,"/size":18,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119839,"/size":18,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}

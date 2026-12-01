@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":566048,"/size":80,"@id":"ITypeInfo_RemoteCreateInstance_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567232,"/size":144,"@id":"ITypeLib_RemoteIsName_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358624,"/size":32,"@id":"VarBoolFromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98288,"/size":1212,"@id":"VarCmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99248,"/size":1212,"@id":"VarCmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345808,"/size":160,"@id":"VarNot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363856,"/size":32,"@id":"VarR4FromUI4"}

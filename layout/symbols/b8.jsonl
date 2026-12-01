@@ -1,11 +1,11 @@
 {"/rva":14468,"/size":0,"/vaddr":6442465412,"@id":"??$Read@_K@SafeBuffer@@QEAA_KXZ"}
 {"/rva":284000,"/size":0,"/vaddr":6442734944,"@id":"??_EDYN_BINDNAME_TABLE@@UEAAPEAXI@Z"}
-{"/rva":101712,"/size":0,"/vaddr":6442552656,"@id":"?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z"}
-{"/rva":100068,"/size":0,"/vaddr":6442551012,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"?DebugServerRelease@CStubDisp@@UEAAXPEAX@Z"}
+{"/rva":101028,"/size":0,"/vaddr":6442551972,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/rva":210364,"/size":96,"/vaddr":6442661308,"@id":"?HlnamOfStrW@NAMMGR@@QEAAJPEBGPEAIHPEAHHH@Z"}
 {"/rva":383380,"/size":132,"/vaddr":6442834324,"@id":"?IsTrusted@CRecordInfo@@SAHPEAUIRecordInfo@@@Z"}
 {"/rva":442872,"/size":32,"/vaddr":6442893816,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXKPEBDZZ"}
-{"/rva":101808,"/size":0,"/vaddr":6442552752,"@id":"?RequestTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAGPEAH@Z"}
+{"/rva":102768,"/size":0,"/vaddr":6442553712,"@id":"?RequestTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAGPEAH@Z"}
 {"/rva":495360,"/size":48,"/vaddr":6442946304,"@id":"?UM1009@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":497472,"/size":48,"/vaddr":6442948416,"@id":"?UM127@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":508896,"/size":48,"/vaddr":6442959840,"@id":"?UM343@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,9 +13,9 @@
 {"/rva":535104,"/size":48,"/vaddr":6442986048,"@id":"?UM835@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":52,"/rva":83292,"/size":52,"/vaddr":6442534236,"@id":"CTypeLib2::BstrOfHname"}
 {"/rva":644136,"/size":0,"/vaddr":6443095080,"@id":"IID_ICreateTypeInfo2"}
-{"/rva":119472,"/size":16,"/vaddr":6442570416,"@id":"ObjectStublessClient8"}
+{"/rva":120432,"/size":16,"/vaddr":6442571376,"@id":"ObjectStublessClient8"}
 {"/rva":364144,"/size":32,"/vaddr":6442815088,"@id":"VarR8FromR4"}
 {"/rva":598000,"/size":0,"/vaddr":6443048944,"@id":"_IPictureStubVtbl"}
-{"/rva":722952,"/size":0,"/vaddr":6443173896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
+{"/rva":722936,"/size":0,"/vaddr":6443173880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
 {"/rva":627936,"/size":0,"/vaddr":6443078880,"@id":"__imp_ObjectStublessClient20"}
-{"/rva":118419,"/size":18,"/vaddr":6442569363,"@id":"__imp_load_STGMEDIUM_UserUnmarshalExt"}
+{"/rva":119379,"/size":18,"/vaddr":6442570323,"@id":"__imp_load_STGMEDIUM_UserUnmarshalExt"}
