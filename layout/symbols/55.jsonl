@@ -1,15 +1,15 @@
-{"/rva":416620,"/size":412,"/vaddr":6442867564,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
-{"/rva":379840,"/size":272,"/vaddr":6442830784,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
-{"/rva":323888,"/size":160,"/vaddr":6442774832,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
-{"/rva":61104,"/size":0,"/vaddr":6442512048,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
-{"/rva":73288,"/size":0,"/vaddr":6442524232,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
-{"/rva":498528,"/size":48,"/vaddr":6442949472,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515136,"/size":48,"/vaddr":6442966080,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":540240,"/size":48,"/vaddr":6442991184,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":571456,"/size":80,"/vaddr":6443022400,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
-{"/rva":361760,"/size":336,"/vaddr":6442812704,"@id":"VarI8FromStr"}
+{"/rva":416636,"/size":412,"/vaddr":6442867580,"@id":"?FormatVarToNum@@YAJPEAUtagVARIANT@@0K@Z"}
+{"/rva":379856,"/size":272,"/vaddr":6442830800,"@id":"?GetFieldNames@CRecordInfo@@UEAAJPEAKPEAPEAG@Z"}
+{"/rva":323904,"/size":160,"/vaddr":6442774848,"@id":"?HnameOfStrAIfExistsWithHashVal@CTypeLib2@@QEAAKPEADKPEAI@Z"}
+{"/rva":60912,"/size":0,"/vaddr":6442511856,"@id":"?Map32To64@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
+{"/rva":73096,"/size":0,"/vaddr":6442524040,"@id":"?MapIIDToFusionTypeInfo@@YAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/rva":498544,"/size":48,"/vaddr":6442949488,"@id":"?UM169@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515152,"/size":48,"/vaddr":6442966096,"@id":"?UM482@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":540256,"/size":48,"/vaddr":6442991200,"@id":"?UM953@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":571472,"/size":80,"/vaddr":6443022416,"@id":"ITypeLib2_GetLibStatistics_Proxy"}
+{"/rva":361776,"/size":336,"/vaddr":6442812720,"@id":"VarI8FromStr"}
 {"/rva":627488,"/size":0,"/vaddr":6443078432,"@id":"__imp__o_iswspace"}
-{"/rva":111976,"/size":36,"/vaddr":6442562920,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/rva":111784,"/size":36,"/vaddr":6442562728,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/rva":682928,"/size":0,"/vaddr":6443133872,"@id":"__xmm@0000000f0000000f0000000f0000000f"}
 {"/rva":623280,"/size":0,"/vaddr":6443074224,"@id":"g_rgfdescElemdesc"}
 {"/procedure_size":43,"/rva":4944,"/size":43,"/vaddr":6442455888,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
