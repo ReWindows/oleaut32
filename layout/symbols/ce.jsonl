@@ -1,15 +1,15 @@
 {"/rva":662000,"/size":0,"/vaddr":6443112944,"@id":"??_7CUnivStubWrapper@@6B@"}
 {"/rva":728544,"/size":0,"/vaddr":6443179488,"@id":"??_C@_0BB@OAJJJKFE@IPointerInactive@"}
 {"/rva":112592,"/size":224,"/vaddr":6442563536,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
-{"/rva":540928,"/size":816,"/vaddr":6442991872,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/rva":542256,"/size":816,"/vaddr":6442993200,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
 {"/rva":350520,"/size":48,"/vaddr":6442801464,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":424220,"/size":408,"/vaddr":6442875164,"@id":"?GetDocumentation@TYPE_DATA@@QEAAJJPEAPEAG0PEAK0@Z"}
 {"/rva":438068,"/size":296,"/vaddr":6442889012,"@id":"?Layout@DYN_TYPEMEMBERS@@IEAAJXZ"}
 {"/rva":410688,"/size":164,"/vaddr":6442861632,"@id":"?Release@STL_TYPEINFO@@UEAAKXZ"}
 {"/rva":302528,"/size":68,"/vaddr":6442753472,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/rva":614336,"/size":64,"/vaddr":6443065280,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":615664,"/size":64,"/vaddr":6443066608,"@id":"?UM776@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":816240,"/size":0,"/vaddr":6443267184,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
-{"/procedure_size":101,"/rva":499648,"/size":101,"/vaddr":6442950592,"@id":"ChinaUnit"}
+{"/procedure_size":101,"/rva":500976,"/size":101,"/vaddr":6442951920,"@id":"ChinaUnit"}
 {"/rva":733696,"/size":0,"/vaddr":6443184640,"@id":"IID_IPropertyPage"}
 {"/rva":67456,"/size":704,"/vaddr":6442518400,"@id":"SafeArrayPutElement"}
 {"/rva":663376,"/size":0,"/vaddr":6443114320,"@id":"_IErrorInfoProxyVtbl"}
@@ -17,4 +17,4 @@
 {"/rva":860200,"/size":0,"/vaddr":6443311144,"@id":"__imp_CoMarshalHresult"}
 {"/rva":860344,"/size":0,"/vaddr":6443311288,"@id":"__imp_RevokeActiveObjectExt"}
 {"/rva":710216,"/size":0,"/vaddr":6443161160,"@id":"__imp_memset"}
-{"/procedure_size":20,"/rva":651122,"/size":20,"/vaddr":6443102066,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
+{"/procedure_size":20,"/rva":652450,"/size":20,"/vaddr":6443103394,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}

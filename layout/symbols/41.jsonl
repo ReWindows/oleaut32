@@ -4,8 +4,8 @@
 {"/rva":413836,"/size":56,"/vaddr":6442864780,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
 {"/rva":413928,"/size":140,"/vaddr":6442864872,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
 {"/rva":339200,"/size":192,"/vaddr":6442790144,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
-{"/rva":622656,"/size":64,"/vaddr":6443073600,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":645760,"/size":64,"/vaddr":6443096704,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
+{"/rva":623984,"/size":64,"/vaddr":6443074928,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":647088,"/size":64,"/vaddr":6443098032,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
 {"/rva":325116,"/size":0,"/vaddr":6442776060,"@id":"IsHPALETTE_UserMarshalExtPresent"}
 {"/rva":325116,"/size":0,"/vaddr":6442776060,"@id":"IsMonikerLoadTypeLibPresent"}
 {"/rva":127928,"/size":440,"/vaddr":6442578872,"@id":"OpenClassesRootKeyExW"}
@@ -13,7 +13,7 @@
 {"/rva":724840,"/size":0,"/vaddr":6443175784,"@id":"_GUID_e085ad58_b839_4625_b40b_4cc546e82d75"}
 {"/rva":669216,"/size":0,"/vaddr":6443120160,"@id":"_IPropertyPageStubVtbl"}
 {"/rva":709296,"/size":0,"/vaddr":6443160240,"@id":"__imp_RegSetValueExA"}
-{"/rva":769192,"/size":0,"/vaddr":6443220136,"@id":"__rtc_izz"}
+{"/rva":769232,"/size":0,"/vaddr":6443220176,"@id":"__rtc_izz"}
 {"/rva":813376,"/size":0,"/vaddr":6443264320,"@id":"__security_cookie_complement"}
 {"/rva":701680,"/size":0,"/vaddr":6443152624,"@id":"g_rgfdescTypeattr"}
 {"/rva":701312,"/size":0,"/vaddr":6443152256,"@id":"g_rgfdescVardesc"}
