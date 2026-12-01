@@ -1,16 +1,16 @@
-{"/rva":220264,"/size":344,"/vaddr":6442671208,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/rva":516368,"/size":48,"/vaddr":6442967312,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":531296,"/size":48,"/vaddr":6442982240,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":671968,"/size":0,"/vaddr":6443122912,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
-{"/procedure_size":129,"/rva":90736,"/size":129,"/vaddr":6442541680,"@id":"ErrOpen"}
-{"/rva":129064,"/size":0,"/vaddr":6442580008,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
-{"/rva":129064,"/size":0,"/vaddr":6442580008,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
-{"/rva":130192,"/size":16,"/vaddr":6442581136,"@id":"ObjectStublessClient3"}
-{"/rva":20768,"/size":640,"/vaddr":6442471712,"@id":"SafeArrayCreate"}
+{"/rva":220280,"/size":344,"/vaddr":6442671224,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/rva":516384,"/size":48,"/vaddr":6442967328,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531312,"/size":48,"/vaddr":6442982256,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":672016,"/size":0,"/vaddr":6443122960,"@id":"?g_rgrgcbSizeType@@3QAY0CH@$$CBDA"}
+{"/procedure_size":129,"/rva":91664,"/size":129,"/vaddr":6442542608,"@id":"ErrOpen"}
+{"/rva":129992,"/size":0,"/vaddr":6442580936,"@id":"IsHPALETTE_UserUnmarshalExtPresent"}
+{"/rva":129992,"/size":0,"/vaddr":6442580936,"@id":"IsSTGMEDIUM_UserSizeExtPresent"}
+{"/rva":131120,"/size":16,"/vaddr":6442582064,"@id":"ObjectStublessClient3"}
+{"/rva":21696,"/size":640,"/vaddr":6442472640,"@id":"SafeArrayCreate"}
 {"/rva":586720,"/size":0,"/vaddr":6443037664,"@id":"_IPersistMemoryProxyVtbl"}
 {"/rva":623272,"/size":0,"/vaddr":6443074216,"@id":"__imp__o__ultow_s"}
 {"/rva":623304,"/size":0,"/vaddr":6443074248,"@id":"__imp__o__wmakepath_s"}
-{"/rva":126736,"/size":20,"/vaddr":6442577680,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/rva":128712,"/size":0,"/vaddr":6442579656,"@id":"_o_floor"}
-{"/procedure_size":29,"/rva":555585,"/size":29,"/vaddr":6443006529,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
+{"/rva":127664,"/size":20,"/vaddr":6442578608,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/rva":129640,"/size":0,"/vaddr":6442580584,"@id":"_o_floor"}
+{"/procedure_size":29,"/rva":555601,"/size":29,"/vaddr":6443006545,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
 {"/rva":622296,"/size":0,"/vaddr":6443073240,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}
