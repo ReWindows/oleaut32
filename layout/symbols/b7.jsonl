@@ -1,18 +1,18 @@
-{"/rva":74088,"/size":168,"/vaddr":6442525032,"@id":"?FIsLCID@@YAHPEBG@Z"}
-{"/rva":97552,"/size":0,"/vaddr":6442548496,"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
-{"/rva":205996,"/size":132,"/vaddr":6442656940,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
-{"/rva":471968,"/size":0,"/vaddr":6442922912,"@id":"?QueryInterface@CStubSupportErrorInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":236160,"/size":80,"/vaddr":6442687104,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
-{"/rva":499168,"/size":48,"/vaddr":6442950112,"@id":"?UM180@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":499360,"/size":48,"/vaddr":6442950304,"@id":"?UM184@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":499888,"/size":48,"/vaddr":6442950832,"@id":"?UM194@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500416,"/size":48,"/vaddr":6442951360,"@id":"?UM204@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":501472,"/size":48,"/vaddr":6442952416,"@id":"?UM224@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518848,"/size":48,"/vaddr":6442969792,"@id":"?UM551@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":539872,"/size":48,"/vaddr":6442990816,"@id":"?UM946@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":542704,"/size":48,"/vaddr":6442993648,"@id":"?UM99@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":570552,"/size":152,"/vaddr":6443021496,"@id":"ITypeInfo_GetFuncDesc_Stub"}
-{"/rva":360080,"/size":64,"/vaddr":6442811024,"@id":"VarDateFromUI8"}
+{"/rva":74104,"/size":168,"/vaddr":6442525048,"@id":"?FIsLCID@@YAHPEBG@Z"}
+{"/rva":97568,"/size":0,"/vaddr":6442548512,"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/rva":206012,"/size":132,"/vaddr":6442656956,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
+{"/rva":471984,"/size":0,"/vaddr":6442922928,"@id":"?QueryInterface@CStubSupportErrorInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":236176,"/size":80,"/vaddr":6442687120,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
+{"/rva":499184,"/size":48,"/vaddr":6442950128,"@id":"?UM180@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499376,"/size":48,"/vaddr":6442950320,"@id":"?UM184@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499904,"/size":48,"/vaddr":6442950848,"@id":"?UM194@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500432,"/size":48,"/vaddr":6442951376,"@id":"?UM204@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501488,"/size":48,"/vaddr":6442952432,"@id":"?UM224@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518864,"/size":48,"/vaddr":6442969808,"@id":"?UM551@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":539888,"/size":48,"/vaddr":6442990832,"@id":"?UM946@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":542720,"/size":48,"/vaddr":6442993664,"@id":"?UM99@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":570568,"/size":152,"/vaddr":6443021512,"@id":"ITypeInfo_GetFuncDesc_Stub"}
+{"/rva":360096,"/size":64,"/vaddr":6442811040,"@id":"VarDateFromUI8"}
 {"/rva":592840,"/size":0,"/vaddr":6443043784,"@id":"_IConnectionPointContainerProxyVtbl"}
 {"/rva":682800,"/size":0,"/vaddr":6443133744,"@id":"__real@47efffffe0000004"}
-{"/procedure_size":5,"/rva":117984,"/size":5,"/vaddr":6442568928,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}
+{"/procedure_size":5,"/rva":118000,"/size":5,"/vaddr":6442568944,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

@@ -551,6 +551,18 @@
       "first_windows": "10.0.17763.437",
       "key": "3168698459-A128178EA85DAE837E96C39303FF0638-1",
       "sha256": "8ace391762aacc6edb4bbd6456de7673dcbec757c987ba5812fb6a65d7acc934"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.17763.678",
+      "key": "1253171142-E606C2A9EF13C834918B1634720EDD44-1",
+      "sha256": "f750f9a8c74d936cf91ad4af45dbebc8c9829343028e8c0f7eadd0bb857c0058"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.17763.914",
+      "key": "3725118060-6F79036FB7157D664076816635FE1969-1",
+      "sha256": "a5ed9db985687d4e6d10e762edbca8c4ee00947ff851e43275a42e6c5879a85f"
     }
   ],
   "format": 2,
