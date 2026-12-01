@@ -1,18 +1,18 @@
-{"/rva":680952,"/size":0,"/vaddr":6443131896,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
-{"/rva":732424,"/size":0,"/vaddr":6443183368,"@id":"??_C@_0BE@GBHPJPDJ@IPersistPropertyBag@"}
+{"/rva":685048,"/size":0,"/vaddr":6443135992,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
+{"/rva":736520,"/size":0,"/vaddr":6443187464,"@id":"??_C@_0BE@GBHPJPDJ@IPersistPropertyBag@"}
 {"/rva":190852,"/size":140,"/vaddr":6442641796,"@id":"?InitNameTable@CTypeLib2@@QEAAJXZ"}
-{"/rva":288256,"/size":172,"/vaddr":6442739200,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":606112,"/size":64,"/vaddr":6443057056,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":612704,"/size":64,"/vaddr":6443063648,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":620192,"/size":64,"/vaddr":6443071136,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":623328,"/size":64,"/vaddr":6443074272,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":634016,"/size":64,"/vaddr":6443084960,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":634400,"/size":64,"/vaddr":6443085344,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":745080,"/size":0,"/vaddr":6443196024,"@id":"CLSID_GlobalOptions"}
-{"/rva":291392,"/size":64,"/vaddr":6442742336,"@id":"GetAltMonthNames"}
-{"/rva":737712,"/size":0,"/vaddr":6443188656,"@id":"IID_IFontDisp"}
-{"/rva":272224,"/size":16,"/vaddr":6442723168,"@id":"VarUI4FromR4"}
-{"/rva":322729,"/size":18,"/vaddr":6442773673,"@id":"__imp_load_ReadStorageProperties"}
-{"/procedure_size":30,"/rva":656207,"/size":30,"/vaddr":6443107151,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$4"}
-{"/procedure_size":12,"/rva":655260,"/size":12,"/vaddr":6443106204,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":656544,"/size":12,"/vaddr":6443107488,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/rva":287856,"/size":172,"/vaddr":6442738800,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/rva":606224,"/size":64,"/vaddr":6443057168,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":612816,"/size":64,"/vaddr":6443063760,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":620304,"/size":64,"/vaddr":6443071248,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":623440,"/size":64,"/vaddr":6443074384,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":634128,"/size":64,"/vaddr":6443085072,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":634512,"/size":64,"/vaddr":6443085456,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":749176,"/size":0,"/vaddr":6443200120,"@id":"CLSID_GlobalOptions"}
+{"/rva":290992,"/size":64,"/vaddr":6442741936,"@id":"GetAltMonthNames"}
+{"/rva":741808,"/size":0,"/vaddr":6443192752,"@id":"IID_IFontDisp"}
+{"/rva":271824,"/size":16,"/vaddr":6442722768,"@id":"VarUI4FromR4"}
+{"/rva":322841,"/size":18,"/vaddr":6442773785,"@id":"__imp_load_ReadStorageProperties"}
+{"/procedure_size":30,"/rva":657087,"/size":30,"/vaddr":6443108031,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$4"}
+{"/procedure_size":12,"/rva":656140,"/size":12,"/vaddr":6443107084,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":657424,"/size":12,"/vaddr":6443108368,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
