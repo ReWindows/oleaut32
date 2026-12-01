@@ -1,11 +1,11 @@
 {"/rva":115168,"/size":32,"/vaddr":6442566112,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/rva":317336,"/size":96,"/vaddr":6442768280,"@id":"?AlignmentTdesckind@DYN_TYPEMEMBERS@@QEAAGW4TYPEDESCKIND@@@Z"}
-{"/rva":223528,"/size":92,"/vaddr":6442674472,"@id":"?Free@BLK_DESC@@QEAAXXZ"}
-{"/rva":357760,"/size":56,"/vaddr":6442808704,"@id":"?GetTypeComp@CTypeLib2@@UEAAJPEAPEAUITypeComp@@@Z"}
+{"/rva":317896,"/size":96,"/vaddr":6442768840,"@id":"?AlignmentTdesckind@DYN_TYPEMEMBERS@@QEAAGW4TYPEDESCKIND@@@Z"}
+{"/rva":224088,"/size":92,"/vaddr":6442675032,"@id":"?Free@BLK_DESC@@QEAAXXZ"}
+{"/rva":358320,"/size":56,"/vaddr":6442809264,"@id":"?GetTypeComp@CTypeLib2@@UEAAJPEAPEAUITypeComp@@@Z"}
 {"/rva":425024,"/size":96,"/vaddr":6442875968,"@id":"?QueryInterface@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":265836,"/size":116,"/vaddr":6442716780,"@id":"?Read@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":266396,"/size":116,"/vaddr":6442717340,"@id":"?Read@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":157692,"/size":68,"/vaddr":6442608636,"@id":"?RefLibAttrOfLoadedTypeLib@OLE_TYPEMGR@@QEAAPEAUREFLIBATTR@@PEAUITypeLib@@@Z"}
-{"/rva":265952,"/size":20,"/vaddr":6442716896,"@id":"?Release@GENPROJ_TYPEBIND@@UEAAXXZ"}
+{"/rva":266512,"/size":20,"/vaddr":6442717456,"@id":"?Release@GENPROJ_TYPEBIND@@UEAAXXZ"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"?SysKind@CStubTypeComp@@QEAAJXZ"}
 {"/rva":553472,"/size":64,"/vaddr":6443004416,"@id":"?UM1016@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":580352,"/size":64,"/vaddr":6443031296,"@id":"?UM475@@YAJPEAVCProxUniv@@ZZ"}
@@ -16,3 +16,4 @@
 {"/rva":81568,"/size":128,"/vaddr":6442532512,"@id":"QueryClassesRootValueW"}
 {"/procedure_size":108,"/rva":19212,"/size":108,"/vaddr":6442470156,"@id":"SafeBuffer::Mul"}
 {"/rva":166611,"/size":18,"/vaddr":6442617555,"@id":"__imp_load_CLIPFORMAT_UserFreeExt"}
+{"/rva":169068,"/size":148,"/vaddr":6442620012,"@id":"wil_details_NtQueryWnfStateData"}

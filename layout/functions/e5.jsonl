@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355328,"/size":592,"@id":"?FindName@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183506,"/size":182,"@id":"?IsEnum@@YAHPEAUITypeInfo@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355888,"/size":592,"@id":"?FindName@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184066,"/size":182,"@id":"?IsEnum@@YAHPEAUITypeInfo@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555456,"/size":64,"@id":"?UM122@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562752,"/size":64,"@id":"?UM226@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587328,"/size":64,"@id":"?UM573@@YAJPEAVCProxUniv@@ZZ"}
@@ -7,5 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":167888,"/size":16,"@id":"ObjectStublessClient10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167568,"/size":16,"@id":"ObjectStublessClient27"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414576,"/size":32,"@id":"VarI2FromUI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371648,"/size":3568,"@id":"VarMul"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372208,"/size":3568,"@id":"VarMul"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165284,"/size":12,"@id":"_o_ceil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169380,"/size":136,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

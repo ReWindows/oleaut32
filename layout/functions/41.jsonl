@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":135404,"/size":808,"@id":"?ConstDataFromVariant@CTypeLib2@@QEAAJPEAUtagVARIANT@@PEATHCONST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296036,"/size":56,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296128,"/size":128,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232368,"/size":192,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296596,"/size":56,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296688,"/size":128,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232928,"/size":192,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9504,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610048,"/size":64,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638128,"/size":80,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85184,"/size":416,"@id":"OpenClassesRootKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383280,"/size":80,"@id":"VarR4CmpR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383840,"/size":80,"@id":"VarR4CmpR8"}

@@ -6,9 +6,9 @@
 {"/rva":586496,"/size":64,"/vaddr":6443037440,"@id":"?UM561@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":597120,"/size":64,"/vaddr":6443048064,"@id":"?UM710@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":608704,"/size":64,"/vaddr":6443059648,"@id":"?UM874@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":237180,"/size":388,"/vaddr":6442688124,"@id":"?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z"}
-{"/rva":816184,"/size":0,"/vaddr":6443267128,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
-{"/rva":737088,"/size":0,"/vaddr":6443188032,"@id":"IID_IOleInPlaceSiteEx"}
+{"/rva":237740,"/size":388,"/vaddr":6442688684,"@id":"?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z"}
+{"/rva":816200,"/size":0,"/vaddr":6443267144,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
+{"/rva":737168,"/size":0,"/vaddr":6443188112,"@id":"IID_IOleInPlaceSiteEx"}
 {"/rva":646640,"/size":80,"/vaddr":6443097584,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
 {"/rva":115888,"/size":224,"/vaddr":6442566832,"@id":"SafeArrayAllocDescriptorEx"}
@@ -21,4 +21,4 @@
 {"/rva":166098,"/size":18,"/vaddr":6442617042,"@id":"__imp_load_CoUnmarshalHresult"}
 {"/rva":168172,"/size":0,"/vaddr":6442619116,"@id":"__scrt_stub_for_acrt_thread_attach"}
 {"/rva":165114,"/size":0,"/vaddr":6442616058,"@id":"__stdio_common_vsscanf"}
-{"/procedure_size":12,"/rva":171119,"/size":12,"/vaddr":6442622063,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":171679,"/size":12,"/vaddr":6442622623,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$1"}

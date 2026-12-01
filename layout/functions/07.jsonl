@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":551276,"/size":52,"@id":"??_GCProxyWrapper@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527520,"/size":112,"@id":"?Connect@CStubDisp@@UEAAJPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357280,"/size":432,"@id":"?GetHelpFile@CTypeLib2@@QEAAJKPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393488,"/size":240,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357840,"/size":432,"@id":"?GetHelpFile@CTypeLib2@@QEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394056,"/size":240,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555136,"/size":64,"@id":"?UM118@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587200,"/size":64,"@id":"?UM571@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590976,"/size":64,"@id":"?UM624@@YAJPEAVCProxUniv@@ZZ"}

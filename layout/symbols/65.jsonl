@@ -1,5 +1,5 @@
 {"/rva":526668,"/size":64,"/vaddr":6442977612,"@id":"??1CPSupErrProxImpl@@QEAA@XZ"}
-{"/rva":359836,"/size":140,"/vaddr":6442810780,"@id":"?DeleteFuncDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
+{"/rva":360396,"/size":140,"/vaddr":6442811340,"@id":"?DeleteFuncDescr@ElemInfoTable@@QEAAJPEAVCTypeLib2@@I@Z"}
 {"/rva":518880,"/size":64,"/vaddr":6442969824,"@id":"?GetDocumentation@CPTLibTypeLibImpl@@UEAAJHPEAPEAG0PEAK0@Z"}
 {"/rva":124960,"/size":16,"/vaddr":6442575904,"@id":"?Invoke@CPTITypeInfoImpl@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
 {"/rva":591296,"/size":64,"/vaddr":6443042240,"@id":"?UM629@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,5 +11,5 @@
 {"/rva":418368,"/size":32,"/vaddr":6442869312,"@id":"VarUI8FromI2"}
 {"/rva":700864,"/size":0,"/vaddr":6443151808,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":701544,"/size":0,"/vaddr":6443152488,"@id":"__imp_wcsncmp"}
-{"/rva":758416,"/size":0,"/vaddr":6443209360,"@id":"g_szNumMethods"}
+{"/rva":758336,"/size":0,"/vaddr":6443209280,"@id":"g_szNumMethods"}
 {"/procedure_size":29,"/rva":160576,"/size":29,"/vaddr":6442611520,"@id":"initialize_legacy_wide_specifiers"}

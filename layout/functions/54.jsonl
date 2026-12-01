@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":243396,"/size":56,"@id":"??1?$ComPtr@UITypeLib@@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243956,"/size":56,"@id":"??1?$ComPtr@UITypeLib@@@WRL@Microsoft@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73760,"/size":220,"@id":"?CheckForBad64BitLayout@CTypeLib2@@AEAAJW4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501760,"/size":192,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636656,"/size":124,"@id":"?QueryInterface@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9176,"/size":146,"@id":"?VariantVtOfHtype@CTypeInfo2@@QEAAJTHTYPE@@PEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58020,"/size":220,"@id":"InitAppData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412080,"/size":16,"@id":"VarBstrFromI1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383504,"/size":96,"@id":"VarCyCmpR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368704,"/size":2944,"@id":"VarDiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384064,"/size":96,"@id":"VarCyCmpR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369264,"/size":2944,"@id":"VarDiv"}

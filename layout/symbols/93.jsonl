@@ -1,5 +1,5 @@
 {"/rva":123104,"/size":16,"/vaddr":6442574048,"@id":"?AllDepReady@GEN_DTINFO@@UEAAJXZ"}
-{"/rva":319376,"/size":28,"/vaddr":6442770320,"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"}
+{"/rva":319936,"/size":28,"/vaddr":6442770880,"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"}
 {"/rva":44268,"/size":0,"/vaddr":6442495212,"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z"}
 {"/rva":122240,"/size":32,"/vaddr":6442573184,"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"}
 {"/rva":157376,"/size":0,"/vaddr":6442608320,"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z"}
@@ -11,7 +11,7 @@
 {"/procedure_size":1649,"/rva":58528,"/size":1649,"/vaddr":6442509472,"@id":"CTypeLib2::ReadExisting"}
 {"/rva":449296,"/size":144,"/vaddr":6442900240,"@id":"SafeArrayAddRef"}
 {"/rva":416192,"/size":32,"/vaddr":6442867136,"@id":"VarR4FromUI1"}
-{"/rva":181504,"/size":64,"/vaddr":6442632448,"@id":"VarUI4FromR8"}
+{"/rva":182064,"/size":64,"/vaddr":6442633008,"@id":"VarUI4FromR8"}
 {"/rva":657512,"/size":0,"/vaddr":6443108456,"@id":"_IProvideClassInfo2ProxyVtbl"}
 {"/rva":701960,"/size":0,"/vaddr":6443152904,"@id":"__imp_NdrProxyForwardingFunction12"}
-{"/rva":731152,"/size":0,"/vaddr":6443182096,"@id":"__xmm@80000000000000008000000000000000"}
+{"/rva":731232,"/size":0,"/vaddr":6443182176,"@id":"__xmm@80000000000000008000000000000000"}

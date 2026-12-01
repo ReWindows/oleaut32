@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":387492,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388052,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551216,"/size":60,"@id":"??_ECDispStubWrapper@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228116,"/size":44,"@id":"?IsDualDispinterface@GEN_DTINFO@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288496,"/size":80,"@id":"?ReleasePublicResources@GEN_DTINFO@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395484,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233212,"/size":304,"@id":"?SaveOrCopyChanges@GenericTypeLibOLE@@QEAAJPEAUIStorage@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289616,"/size":528,"@id":"?SetTypeFlags@GEN_DTINFO@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228676,"/size":44,"@id":"?IsDualDispinterface@GEN_DTINFO@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289056,"/size":80,"@id":"?ReleasePublicResources@GEN_DTINFO@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396052,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233772,"/size":304,"@id":"?SaveOrCopyChanges@GenericTypeLibOLE@@QEAAJPEAUIStorage@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290176,"/size":528,"@id":"?SetTypeFlags@GEN_DTINFO@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14944,"/size":36,"@id":"?ULongMult_RpcRaiseIfFailed@@YAXKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552768,"/size":64,"@id":"?UM1006@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557760,"/size":64,"@id":"?UM155@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":642032,"/size":48,"@id":"IAdviseSinkEx_OnClose_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168112,"/size":16,"@id":"IUnknown_QueryInterface_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106128,"/size":404,"@id":"VarBoolFromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181136,"/size":16,"@id":"VarBstrFromUI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181696,"/size":16,"@id":"VarBstrFromUI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484240,"/size":640,"@id":"VarTokenizeFormatString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417488,"/size":32,"@id":"VarUI2FromI8"}

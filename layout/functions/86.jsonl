@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":163428,"/size":28,"@id":"??_V@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327112,"/size":164,"@id":"?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272192,"/size":144,"@id":"?FlushBuffer@DOCFILE_STREAM@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327672,"/size":164,"@id":"?AllocVirtualFuncDefn@TYPE_DATA@@AEAAJPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272752,"/size":144,"@id":"?FlushBuffer@DOCFILE_STREAM@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546112,"/size":416,"@id":"?Invoke@CStubTypeLib@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6532,"/size":52,"@id":"?Lock@CCritSecLock@ATL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631360,"/size":128,"@id":"?ResetBuffer@CStreamOnBuffer@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631488,"/size":160,"@id":"?ResizeBuffer@CStreamOnBuffer@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290144,"/size":144,"@id":"?SetVarDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290704,"/size":144,"@id":"?SetVarDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552896,"/size":64,"@id":"?UM1008@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559040,"/size":64,"@id":"?UM173@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578048,"/size":64,"@id":"?UM442@@YAJPEAVCProxUniv@@ZZ"}

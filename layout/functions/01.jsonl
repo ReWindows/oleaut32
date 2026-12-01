@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":300984,"/size":1540,"@id":"?AddFuncDesc@TYPE_DATA@@QEAAJIPEAUtagFUNCDESC@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301544,"/size":1540,"@id":"?AddFuncDesc@TYPE_DATA@@QEAAJIPEAUtagFUNCDESC@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125008,"/size":32,"@id":"?AddRef@CPTCompUnkImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262672,"/size":208,"@id":"?BindDefnProjLevelStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226060,"/size":528,"@id":"?GetStorage@GenericTypeLibOLE@@QEAAJKPEAPEAUIStorage@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263232,"/size":208,"@id":"?BindDefnProjLevelStr@GENPROJ_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226620,"/size":528,"@id":"?GetStorage@GenericTypeLibOLE@@QEAAJKPEAPEAUIStorage@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545592,"/size":284,"@id":"?GetTypeInfoOfGuid@CStubTypeLib@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139068,"/size":1928,"@id":"?Map64To32@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572992,"/size":64,"@id":"?UM371@@YAJPEAVCProxUniv@@ZZ"}

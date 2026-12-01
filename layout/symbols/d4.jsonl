@@ -1,11 +1,11 @@
-{"/rva":295324,"/size":112,"/vaddr":6442746268,"@id":"??1GENPROJ_BINDNAME_TABLE@@QEAA@XZ"}
+{"/rva":295884,"/size":112,"/vaddr":6442746828,"@id":"??1GENPROJ_BINDNAME_TABLE@@QEAA@XZ"}
 {"/rva":654672,"/size":0,"/vaddr":6443105616,"@id":"??_7STL_TYPEINFO@@6BICreateTypeInfo@@@"}
 {"/rva":726840,"/size":0,"/vaddr":6443177784,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
 {"/rva":124912,"/size":0,"/vaddr":6442575856,"@id":"?AddRef@CPSupErrUnkImpl@@UEAAKXZ"}
 {"/rva":122384,"/size":0,"/vaddr":6442573328,"@id":"?AddRef@GEN_CONNECTIONPOINT@@UEAAKXZ"}
 {"/rva":122800,"/size":0,"/vaddr":6442573744,"@id":"?Flush@FileLockBytes@@UEAAJXZ"}
-{"/rva":285852,"/size":212,"/vaddr":6442736796,"@id":"?IsInterfaceSupported@@YAJPEAUITypeInfo@@PEAH@Z"}
-{"/rva":321524,"/size":140,"/vaddr":6442772468,"@id":"?LayoutDataMembers@DYN_TYPEMEMBERS@@IEAAJW4tagTYPEKIND@@PEAI1I@Z"}
+{"/rva":286412,"/size":212,"/vaddr":6442737356,"@id":"?IsInterfaceSupported@@YAJPEAUITypeInfo@@PEAH@Z"}
+{"/rva":322084,"/size":140,"/vaddr":6442773028,"@id":"?LayoutDataMembers@DYN_TYPEMEMBERS@@IEAAJW4tagTYPEKIND@@PEAI1I@Z"}
 {"/rva":549504,"/size":80,"/vaddr":6443000448,"@id":"?Release@CStubSupportErrorInfo@@UEAAKXZ"}
 {"/rva":641944,"/size":88,"/vaddr":6443092888,"@id":"?SecureFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
 {"/rva":156768,"/size":176,"/vaddr":6442607712,"@id":"?SetImplTypeFlags@CTypeInfo2@@UEAAJIH@Z"}
@@ -16,8 +16,8 @@
 {"/rva":573568,"/size":64,"/vaddr":6443024512,"@id":"?UM37@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":575104,"/size":64,"/vaddr":6443026048,"@id":"?UM400@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":410192,"/size":104,"/vaddr":6442861136,"@id":"BstrFromVector"}
-{"/rva":251152,"/size":432,"/vaddr":6442702096,"@id":"GetLibIdOfTypeLib"}
-{"/rva":736944,"/size":0,"/vaddr":6443187888,"@id":"IID_IPersistMemory"}
+{"/rva":251712,"/size":432,"/vaddr":6442702656,"@id":"GetLibIdOfTypeLib"}
+{"/rva":737024,"/size":0,"/vaddr":6443187968,"@id":"IID_IPersistMemory"}
 {"/rva":643380,"/size":364,"/vaddr":6443094324,"@id":"ITypeComp_Bind_Stub"}
 {"/rva":640768,"/size":80,"/vaddr":6443091712,"@id":"ITypeLib_RemoteGetTypeInfoCount_Thunk"}
 {"/rva":418064,"/size":32,"/vaddr":6442869008,"@id":"VarUI4FromUI1"}

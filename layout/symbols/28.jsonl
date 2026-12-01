@@ -1,7 +1,7 @@
-{"/rva":756416,"/size":0,"/vaddr":6443207360,"@id":"??_C@_1BM@BBMFNNHP@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd@"}
+{"/rva":756336,"/size":0,"/vaddr":6443207280,"@id":"??_C@_1BM@BBMFNNHP@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd@"}
 {"/rva":124256,"/size":16,"/vaddr":6442575200,"@id":"?GetTypeInfoCount@CTypeLib2@@UEAAIXZ"}
 {"/rva":489948,"/size":428,"/vaddr":6442940892,"@id":"?PSInit@CProxUniv@@QEAAJXZ"}
-{"/rva":170368,"/size":32,"/vaddr":6442621312,"@id":"?QueryInterface@CTypeLib2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":170928,"/size":32,"/vaddr":6442621872,"@id":"?QueryInterface@CTypeLib2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":124688,"/size":0,"/vaddr":6442575632,"@id":"?Release@CPSFactory@@UEAAKXZ"}
 {"/rva":523648,"/size":40,"/vaddr":6442974592,"@id":"?ReleaseTLibAttr@CPTLibTypeLibImpl@@UEAAXPEAUtagTLIBATTR@@@Z"}
 {"/rva":515152,"/size":16,"/vaddr":6442966096,"@id":"?ReleaseVarDesc@CPTITypeInfoImpl@@UEAAXPEAUtagVARDESC@@@Z"}

@@ -3,7 +3,7 @@
 {"/rva":714176,"/size":0,"/vaddr":6443165120,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
 {"/rva":749864,"/size":0,"/vaddr":6443200808,"@id":"??_R3type_info@@8"}
 {"/rva":153772,"/size":148,"/vaddr":6442604716,"@id":"?BstrOfHstring@CTypeLib2@@QEAAJKPEAPEAG@Z"}
-{"/rva":384340,"/size":312,"/vaddr":6442835284,"@id":"?Div128By96@@YAKPEAK0@Z"}
+{"/rva":384900,"/size":312,"/vaddr":6442835844,"@id":"?Div128By96@@YAKPEAK0@Z"}
 {"/rva":517696,"/size":960,"/vaddr":6442968640,"@id":"?FindName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
 {"/rva":72724,"/size":0,"/vaddr":6442523668,"@id":"?OaGetEnv@@YAPEADPEBD@Z"}
 {"/rva":470048,"/size":3388,"/vaddr":6442920992,"@id":"?ParseFormatString@@YAJPEAGHPEAEHHHK@Z"}
@@ -26,7 +26,7 @@
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsOleCreatePropertyFrameIndirectExtPresent"}
 {"/rva":410512,"/size":32,"/vaddr":6442861456,"@id":"VarBoolFromCy"}
 {"/rva":109872,"/size":3808,"/vaddr":6442560816,"@id":"VarCmp"}
-{"/rva":381680,"/size":160,"/vaddr":6442832624,"@id":"VarNot"}
+{"/rva":382240,"/size":160,"/vaddr":6442833184,"@id":"VarNot"}
 {"/rva":416256,"/size":32,"/vaddr":6442867200,"@id":"VarR4FromUI4"}
 {"/rva":417680,"/size":32,"/vaddr":6442868624,"@id":"VarUI2FromUI1"}
 {"/rva":700464,"/size":0,"/vaddr":6443151408,"@id":"__imp_TlsGetValue"}

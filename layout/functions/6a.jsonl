@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":251152,"/size":432,"@id":"#ordinal502"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289120,"/size":112,"@id":"?SetFuncHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251712,"/size":432,"@id":"#ordinal502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289680,"/size":112,"@id":"?SetFuncHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554112,"/size":64,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584000,"/size":64,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607104,"/size":64,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611648,"/size":64,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290640,"/size":208,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291200,"/size":208,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155308,"/size":44,"@id":"IsolateFilename"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168144,"/size":16,"@id":"NdrStubCall2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167456,"/size":16,"@id":"ObjectStublessClient12"}

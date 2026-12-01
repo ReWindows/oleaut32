@@ -1,11 +1,11 @@
-{"/rva":729440,"/size":0,"/vaddr":6443180384,"@id":"??_C@_0DE@CJFIKLJI@RtlUnregisterFeatureConfigurati@"}
-{"/rva":170464,"/size":32,"/vaddr":6442621408,"@id":"?AddRef@CTypeInfo2@@W7EAAKXZ"}
-{"/rva":295960,"/size":76,"/vaddr":6442746904,"@id":"?FreeCaches@GENPROJ_BINDNAME_TABLE@@IEAAXXZ"}
+{"/rva":729496,"/size":0,"/vaddr":6443180440,"@id":"??_C@_0DE@CJFIKLJI@RtlUnregisterFeatureConfigurati@"}
+{"/rva":171024,"/size":32,"/vaddr":6442621968,"@id":"?AddRef@CTypeInfo2@@W7EAAKXZ"}
+{"/rva":296520,"/size":76,"/vaddr":6442747464,"@id":"?FreeCaches@GENPROJ_BINDNAME_TABLE@@IEAAXXZ"}
 {"/rva":518816,"/size":64,"/vaddr":6442969760,"@id":"?GetDocumentation2@CPTLibTypeLibImpl@@UEAAJHKPEAPEAGPEAK0@Z"}
 {"/rva":539136,"/size":260,"/vaddr":6442990080,"@id":"?GetRefTypeInfo@CStubTypeInfo@@QEAAJXZ"}
 {"/rva":123408,"/size":16,"/vaddr":6442574352,"@id":"?GetTypeFixups@GEN_DTINFO@@UEAAJPEAPEAVTYPEFIXUPS@@@Z"}
-{"/rva":328432,"/size":112,"/vaddr":6442779376,"@id":"?HdefnOfHmember@TYPE_DATA@@QEAAIKPEAI@Z"}
-{"/rva":392080,"/size":104,"/vaddr":6442843024,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
+{"/rva":328992,"/size":112,"/vaddr":6442779936,"@id":"?HdefnOfHmember@TYPE_DATA@@QEAAIKPEAI@Z"}
+{"/rva":392648,"/size":104,"/vaddr":6442843592,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/rva":500000,"/size":32,"/vaddr":6442950944,"@id":"?Release@CPDProxImpl@@UEAAKXZ"}
 {"/rva":556544,"/size":64,"/vaddr":6443007488,"@id":"?UM138@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":579776,"/size":64,"/vaddr":6443030720,"@id":"?UM467@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,7 +14,7 @@
 {"/rva":603904,"/size":64,"/vaddr":6443054848,"@id":"?UM806@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":612224,"/size":64,"/vaddr":6443063168,"@id":"?UM923@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":163988,"/size":20,"/vaddr":6442614932,"@id":"?__scrt_uninitialize_type_info@@YAXXZ"}
-{"/rva":816192,"/size":0,"/vaddr":6443267136,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@_EEA"}
+{"/rva":816208,"/size":0,"/vaddr":6443267152,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@_EEA"}
 {"/rva":167280,"/size":16,"/vaddr":6442618224,"@id":"CStdStubBuffer_Invoke"}
 {"/rva":726408,"/size":0,"/vaddr":6443177352,"@id":"IID_StdOle"}
 {"/rva":133184,"/size":12,"/vaddr":6442584128,"@id":"VARIANT_UserFree64"}

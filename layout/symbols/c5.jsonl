@@ -5,14 +5,14 @@
 {"/rva":586112,"/size":64,"/vaddr":6443037056,"@id":"?UM556@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":598144,"/size":64,"/vaddr":6443049088,"@id":"?UM725@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":148060,"/size":0,"/vaddr":6442599004,"@id":"?Write@ElemInfoTable32Bit@@QEAAJPEAVCTypeLib2@@PEAVElemInfoTable@@@Z"}
-{"/rva":399880,"/size":520,"/vaddr":6442850824,"@id":"BRECORD_UserMarshal"}
+{"/rva":399888,"/size":520,"/vaddr":6442850832,"@id":"BRECORD_UserMarshal"}
 {"/rva":167344,"/size":16,"/vaddr":6442618288,"@id":"CStdStubBuffer_CountRefs"}
 {"/procedure_size":285,"/rva":107176,"/size":285,"/vaddr":6442558120,"@id":"GetNumInfo"}
 {"/rva":167488,"/size":16,"/vaddr":6442618432,"@id":"ObjectStublessClient14"}
 {"/rva":167856,"/size":16,"/vaddr":6442618800,"@id":"ObjectStublessClient26"}
 {"/rva":113808,"/size":20,"/vaddr":6442564752,"@id":"SafeArrayGetElemsize"}
 {"/rva":413872,"/size":48,"/vaddr":6442864816,"@id":"VarI1FromI8"}
-{"/rva":181200,"/size":144,"/vaddr":6442632144,"@id":"VarI2FromStr"}
+{"/rva":181760,"/size":144,"/vaddr":6442632704,"@id":"VarI2FromStr"}
 {"/rva":453136,"/size":192,"/vaddr":6442904080,"@id":"VarI4FromDec"}
 {"/rva":701728,"/size":0,"/vaddr":6443152672,"@id":"__imp_NdrProxyForwardingFunction14"}
 {"/rva":700952,"/size":0,"/vaddr":6443151896,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}

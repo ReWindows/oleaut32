@@ -1,7 +1,7 @@
 {"/rva":7984,"/size":0,"/vaddr":6442458928,"@id":"??E?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@U_Iterator_base0@2@@std@@QEAAAEAV01@XZ"}
 {"/rva":651440,"/size":0,"/vaddr":6443102384,"@id":"??_7CTypeLib2@@6BICreateTypeLib2@@@"}
-{"/rva":737752,"/size":0,"/vaddr":6443188696,"@id":"??_C@_0BD@KLIDFKFD@IPersistStreamInit@"}
-{"/rva":754336,"/size":0,"/vaddr":6443205280,"@id":"??_C@_1BE@KOFHAFLB@?$AAI?$AAT?$AAy?$AAp?$AAe?$AAL?$AAi?$AAb?$AA2@"}
+{"/rva":737832,"/size":0,"/vaddr":6443188776,"@id":"??_C@_0BD@KLIDFKFD@IPersistStreamInit@"}
+{"/rva":754256,"/size":0,"/vaddr":6443205200,"@id":"??_C@_1BE@KOFHAFLB@?$AAI?$AAT?$AAy?$AAp?$AAe?$AAL?$AAi?$AAb?$AA2@"}
 {"/rva":125040,"/size":0,"/vaddr":6442575984,"@id":"?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z"}
 {"/rva":503512,"/size":88,"/vaddr":6442954456,"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"}
 {"/rva":88240,"/size":456,"/vaddr":6442539184,"@id":"?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z"}
@@ -12,10 +12,10 @@
 {"/rva":73988,"/size":0,"/vaddr":6442524932,"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z"}
 {"/rva":642784,"/size":208,"/vaddr":6443093728,"@id":"IQuickActivate_QuickActivate_Proxy"}
 {"/rva":638288,"/size":96,"/vaddr":6443089232,"@id":"STGMEDIUM_UserMarshal_XFG"}
-{"/rva":781432,"/size":0,"/vaddr":6443232376,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/rva":781352,"/size":0,"/vaddr":6443232296,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
 {"/procedure_size":135,"/rva":56800,"/size":135,"/vaddr":6442507744,"@id":"_SafeArrayReleaseDescriptor"}
 {"/rva":860512,"/size":0,"/vaddr":6443311456,"@id":"__imp_HWND_UserUnmarshalExt"}
 {"/rva":701648,"/size":0,"/vaddr":6443152592,"@id":"__imp_ObjectStublessClient5"}
 {"/rva":701392,"/size":0,"/vaddr":6443152336,"@id":"__imp__crt_atexit"}
-{"/rva":746232,"/size":0,"/vaddr":6443197176,"@id":"__real@3fe0000000000000"}
+{"/rva":746312,"/size":0,"/vaddr":6443197256,"@id":"__real@3fe0000000000000"}
 {"/rva":663184,"/size":0,"/vaddr":6443114128,"@id":"_dcomoff_BaseIIDList"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":577920,"/size":64,"@id":"?UM440@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596800,"/size":64,"@id":"?UM706@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611712,"/size":64,"@id":"?UM916@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397904,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398480,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109232,"/size":96,"@id":"?_SafeArrayFreeData@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70984,"/size":29,"@id":"FFullyQualified"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638576,"/size":16,"@id":"HACCEL_UserFree_XFG"}

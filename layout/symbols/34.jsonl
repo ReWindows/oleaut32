@@ -1,9 +1,9 @@
-{"/rva":736672,"/size":0,"/vaddr":6443187616,"@id":"??_C@_0O@KHELPEPG@IViewObjectEx@"}
+{"/rva":736752,"/size":0,"/vaddr":6443187696,"@id":"??_C@_0O@KHELPEPG@IViewObjectEx@"}
 {"/rva":751296,"/size":0,"/vaddr":6443202240,"@id":"??_C@_1M@CGANLPKN@?$AAw?$AAi?$AAn?$AA1?$AA6@"}
-{"/rva":390980,"/size":52,"/vaddr":6442841924,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":391548,"/size":52,"/vaddr":6442842492,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
 {"/rva":73468,"/size":0,"/vaddr":6442524412,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
 {"/rva":123920,"/size":16,"/vaddr":6442574864,"@id":"?SetVarName@STL_TYPEINFO@@UEAAJIPEAD@Z"}
-{"/rva":396608,"/size":172,"/vaddr":6442847552,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/rva":397176,"/size":172,"/vaddr":6442848120,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/rva":580032,"/size":64,"/vaddr":6443030976,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":492828,"/size":436,"/vaddr":6442943772,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
 {"/rva":423424,"/size":16,"/vaddr":6442874368,"@id":"CreateStdDispatch"}
@@ -11,8 +11,8 @@
 {"/rva":646460,"/size":180,"/vaddr":6443097404,"@id":"ITypeLib_GetLibAttr_Stub"}
 {"/rva":168080,"/size":16,"/vaddr":6442619024,"@id":"IUnknown_Release_Proxy"}
 {"/rva":413952,"/size":64,"/vaddr":6442864896,"@id":"VarI1FromR8"}
-{"/rva":181344,"/size":64,"/vaddr":6442632288,"@id":"VarR4FromR8"}
+{"/rva":181904,"/size":64,"/vaddr":6442632848,"@id":"VarR4FromR8"}
 {"/rva":417856,"/size":80,"/vaddr":6442868800,"@id":"VarUI4FromDisp"}
 {"/rva":670528,"/size":0,"/vaddr":6443121472,"@id":"_IPropertyPage2StubVtbl"}
-{"/rva":745248,"/size":0,"/vaddr":6443196192,"@id":"__real@43e0000000000000"}
+{"/rva":745328,"/size":0,"/vaddr":6443196272,"@id":"__real@43e0000000000000"}
 {"/rva":162628,"/size":28,"/vaddr":6442613572,"@id":"__scrt_dllmain_crt_thread_detach"}
