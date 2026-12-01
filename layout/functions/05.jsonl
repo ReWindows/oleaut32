@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":288520,"/size":204,"@id":"?GetSizeAlignmentOfHtdefnNonUdt@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488160,"/size":48,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512208,"/size":48,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135192,"/size":268,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289400,"/size":204,"@id":"?GetSizeAlignmentOfHtdefnNonUdt@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489152,"/size":48,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513200,"/size":48,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139848,"/size":268,"@id":"DllMain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6544,"/size":160,"@id":"VarBstrFromI4"}
