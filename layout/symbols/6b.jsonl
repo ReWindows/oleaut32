@@ -1,0 +1,21 @@
+{"/rva":20860,"/size":52,"/vaddr":6442471804,"@id":"??0CCriticalSection@ATL@@QEAA@XZ"}
+{"/rva":701008,"/size":0,"/vaddr":6443151952,"@id":"??_C@_0BG@HONLDILG@_IPerPropertyBrowsing@"}
+{"/rva":104960,"/size":32,"/vaddr":6442555904,"@id":"?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z"}
+{"/rva":464608,"/size":0,"/vaddr":6442915552,"@id":"?Disconnect@CPSupErrProxImpl@@UEAAXXZ"}
+{"/rva":596552,"/size":408,"/vaddr":6443047496,"@id":"?OpenLongFileW@@YAHPEBGPEAU_OFLONGSTRUCTW@@I@Z"}
+{"/rva":104112,"/size":0,"/vaddr":6442555056,"@id":"?PrepareForDestruction@GEN_DTINFO@@UEAAXXZ"}
+{"/rva":462504,"/size":968,"/vaddr":6442913448,"@id":"?ProxyInvoke@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@JAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/rva":539296,"/size":64,"/vaddr":6442990240,"@id":"?UM464@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":539680,"/size":64,"/vaddr":6442990624,"@id":"?UM46@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":550176,"/size":64,"/vaddr":6443001120,"@id":"?UM617@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":551840,"/size":64,"/vaddr":6443002784,"@id":"?UM640@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":563232,"/size":64,"/vaddr":6443014176,"@id":"?UM800@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":615280,"/size":0,"/vaddr":6443066224,"@id":"?rgbiList@@3QBUtagBOOLINF@@B"}
+{"/rva":701896,"/size":0,"/vaddr":6443152840,"@id":"IID_IConnectionPoint"}
+{"/rva":113296,"/size":80,"/vaddr":6442564240,"@id":"_DllMainCRTStartup"}
+{"/rva":629472,"/size":0,"/vaddr":6443080416,"@id":"_IEnumConnectionsProxyVtbl"}
+{"/rva":759540,"/size":0,"/vaddr":6443210484,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":663952,"/size":0,"/vaddr":6443114896,"@id":"__imp_GetLocalTime"}
+{"/procedure_size":30,"/rva":594334,"/size":30,"/vaddr":6443045278,"@id":"`RefCountMap<void *>::Increment'::`1'::catch$38"}
+{"/procedure_size":80,"/rva":112464,"/size":80,"/vaddr":6442563408,"@id":"dllmain_crt_dispatch"}
+{"/rva":775104,"/size":0,"/vaddr":6443226048,"@id":"g_rcSystemDirectory"}

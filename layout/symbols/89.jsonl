@@ -1,0 +1,15 @@
+{"/rva":708544,"/size":0,"/vaddr":6443159488,"@id":"??_C@_0BA@GLJIJGHH@?$CFd?0?$CFd?0?$CFd?0?$CFd?3?$CFhd@"}
+{"/rva":385424,"/size":24,"/vaddr":6442836368,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
+{"/rva":31120,"/size":0,"/vaddr":6442482064,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/rva":496092,"/size":492,"/vaddr":6442947036,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":593748,"/size":517,"/vaddr":6443044692,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
+{"/rva":234964,"/size":668,"/vaddr":6442685908,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
+{"/rva":562208,"/size":64,"/vaddr":6443013152,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":311872,"/size":80,"/vaddr":6442762816,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/rva":118008,"/size":0,"/vaddr":6442568952,"@id":"IsSTGMEDIUM_UserFreeExtPresent"}
+{"/rva":75360,"/size":360,"/vaddr":6442526304,"@id":"SysReAllocStringLen"}
+{"/rva":381408,"/size":64,"/vaddr":6442832352,"@id":"VarUI8FromR8"}
+{"/rva":623568,"/size":0,"/vaddr":6443074512,"@id":"_ITypeLib2StubVtbl"}
+{"/rva":663128,"/size":0,"/vaddr":6443114072,"@id":"__imp_SetLastError"}
+{"/rva":664088,"/size":0,"/vaddr":6443115032,"@id":"__imp__o__purecall"}
+{"/rva":688192,"/size":0,"/vaddr":6443139136,"@id":"__sz_ext_ms_win_sxs_oleautomation_l1_1_0_dll"}

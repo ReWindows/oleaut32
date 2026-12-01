@@ -1,0 +1,12 @@
+{"/rva":680120,"/size":0,"/vaddr":6443131064,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserE@"}
+{"/rva":511888,"/size":64,"/vaddr":6442962832,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":323568,"/size":144,"/vaddr":6442774512,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":523744,"/size":64,"/vaddr":6442974688,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":562464,"/size":64,"/vaddr":6443013408,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":577120,"/size":64,"/vaddr":6443028064,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":774336,"/size":0,"/vaddr":6443225280,"@id":"HotPatchSpareGlobal6"}
+{"/rva":95500,"/size":60,"/vaddr":6442546444,"@id":"OaDeleteCriticalSection"}
+{"/rva":608016,"/size":528,"/vaddr":6443058960,"@id":"VariantCopy"}
+{"/rva":630048,"/size":0,"/vaddr":6443080992,"@id":"_IPersistStreamInitProxyVtbl"}
+{"/rva":630144,"/size":0,"/vaddr":6443081088,"@id":"_IPictureProxyVtbl"}
+{"/procedure_size":12,"/rva":592652,"/size":12,"/vaddr":6443043596,"@id":"`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<void * const &>,std::tuple<> >'::`1'::dtor$4"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":466036,"/size":140,"@id":"?Create@CProxTypeInfo@@SAPEAUIUnknown@@PEAU2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407264,"/size":1088,"@id":"?TakeVarNoCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517920,"/size":64,"@id":"?UM161@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529760,"/size":64,"@id":"?UM32@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550816,"/size":64,"@id":"?UM626@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564960,"/size":64,"@id":"?UM825@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293936,"/size":160,"@id":"?Write@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388784,"/size":16,"@id":"DllUnregisterServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95560,"/size":152,"@id":"IsCharType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119376,"/size":16,"@id":"ObjectStublessClient22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120592,"/size":160,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114592,"/size":12,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301052,"/size":160,"@id":"_mbscmp"}

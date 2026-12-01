@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":231356,"/size":364,"@id":"??1DOCSTR_MGR@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492912,"/size":88,"@id":"?Connect@CStubEnumVARIANT@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274332,"/size":52,"@id":"?HvdefnOfHlnam@TYPE_DATA@@QEAAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533088,"/size":64,"@id":"?UM377@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542752,"/size":64,"@id":"?UM512@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545120,"/size":64,"@id":"?UM546@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593710,"/size":30,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::catch$38"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112836,"/size":131,"@id":"dllmain_crt_process_detach"}

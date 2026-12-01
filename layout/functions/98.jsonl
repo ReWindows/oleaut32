@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":316148,"/size":140,"@id":"?AllocVardescPredeclared@CTypeInfo2@@QEAAJPEAPEAUtagVARDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257440,"/size":864,"@id":"?Bind@CDefnTypeComp@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479456,"/size":84,"@id":"?Connect@CPTLibProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236808,"/size":172,"@id":"?GetPathOfLoadedTypelib@OLE_TYPEMGR@@QEAAPEBGPEAUITypeLib@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263440,"/size":44,"@id":"?GetTypeInfo@DYN_TYPEBIND@@UEAAJPEAPEAVTYPEINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487584,"/size":16,"@id":"?QueryInterface@CPTCompProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104224,"/size":32,"@id":"?SetClass@GTLibStorage@@UEAAJAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519968,"/size":64,"@id":"?UM190@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520096,"/size":64,"@id":"?UM192@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521056,"/size":64,"@id":"?UM206@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546016,"/size":64,"@id":"?UM559@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552608,"/size":64,"@id":"?UM651@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557088,"/size":64,"@id":"?UM714@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68720,"/size":256,"@id":"SysAllocString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374240,"/size":976,"@id":"VarBstrFromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115020,"/size":80,"@id":"__scrt_initialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4992,"/size":25,"@id":"`dynamic initializer for 'BstrRefCounts''"}

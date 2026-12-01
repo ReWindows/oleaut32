@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":593008,"/size":76,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17012,"/size":108,"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252480,"/size":16,"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527712,"/size":64,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552992,"/size":64,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562336,"/size":64,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119216,"/size":16,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419520,"/size":158,"@id":"DayOfMN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359192,"/size":344,"@id":"GetIntegerI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509388,"/size":612,"@id":"NdrpRegisterInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361248,"/size":416,"@id":"VarOr"}

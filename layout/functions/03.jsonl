@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":452132,"/size":220,"@id":"?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256640,"/size":160,"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426780,"/size":52,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254080,"/size":112,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582968,"/size":488,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514336,"/size":64,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525728,"/size":64,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548320,"/size":64,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567456,"/size":64,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580868,"/size":452,"@id":"SafeArrayReadData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69120,"/size":176,"@id":"SysFreeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380848,"/size":32,"@id":"VarUI4FromI2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117882,"/size":18,"@id":"__imp_load_CoGetMalloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113736,"/size":28,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5056,"/size":25,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}

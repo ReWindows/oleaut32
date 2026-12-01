@@ -1,0 +1,17 @@
+{"/rva":104160,"/size":0,"/vaddr":6442555104,"@id":"?AddRef@GEN_CPCONTAINER@@UEAAKXZ"}
+{"/rva":331360,"/size":444,"/vaddr":6442782304,"@id":"?DeleteTypeInfo@CTypeLib2@@UEAAJPEAG@Z"}
+{"/rva":465232,"/size":16,"/vaddr":6442916176,"@id":"?QueryInterface@CPEVProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":404304,"/size":464,"/vaddr":6442855248,"@id":"?Release@CRecordInfo@@UEAAKXZ"}
+{"/rva":104368,"/size":0,"/vaddr":6442555312,"@id":"?SetMops@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/rva":542816,"/size":64,"/vaddr":6442993760,"@id":"?UM513@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":555296,"/size":64,"/vaddr":6443006240,"@id":"?UM68@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":558944,"/size":64,"/vaddr":6443009888,"@id":"?UM740@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":305808,"/size":52,"/vaddr":6442756752,"@id":"?Unload@HEAP@@QEAAXXZ"}
+{"/rva":595084,"/size":80,"/vaddr":6443046028,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"}
+{"/rva":119616,"/size":16,"/vaddr":6442570560,"@id":"NdrProxyForwardingFunction5"}
+{"/rva":202160,"/size":180,"/vaddr":6442653104,"@id":"UnRegisterTypeLibForUser"}
+{"/rva":418656,"/size":128,"/vaddr":6442869600,"@id":"VarUI2FromDec"}
+{"/rva":378304,"/size":16,"/vaddr":6442829248,"@id":"VarUI4FromUI2"}
+{"/rva":664680,"/size":0,"/vaddr":6443115624,"@id":"__imp_ObjectStublessClient3"}
+{"/rva":819440,"/size":0,"/vaddr":6443270384,"@id":"__imp_RegisterActiveObjectExt"}
+{"/rva":663272,"/size":0,"/vaddr":6443114216,"@id":"__imp__lclose"}

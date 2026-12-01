@@ -1,0 +1,15 @@
+{"/rva":29220,"/size":100,"/vaddr":6442480164,"@id":"??1TLIBKEY@@QEAA@XZ"}
+{"/rva":239152,"/size":0,"/vaddr":6442690096,"@id":"??_ESTL_TYPEINFO@@MEAAPEAXI@Z"}
+{"/rva":105056,"/size":0,"/vaddr":6442556000,"@id":"?AddRef@CPEVProxImpl@@UEAAKXZ"}
+{"/rva":105120,"/size":0,"/vaddr":6442556064,"@id":"?AddRef@CPTCompProxImpl@@UEAAKXZ"}
+{"/rva":343368,"/size":136,"/vaddr":6442794312,"@id":"?DeleteAllNames@ElemInfoTable@@QEAAXPEAVCTypeLib2@@@Z"}
+{"/rva":270748,"/size":152,"/vaddr":6442721692,"@id":"?GetEncodedHelpContext@TYPE_DATA@@QEAAJKPEAG@Z"}
+{"/rva":397360,"/size":116,"/vaddr":6442848304,"@id":"?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z"}
+{"/rva":338176,"/size":140,"/vaddr":6442789120,"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z"}
+{"/rva":540384,"/size":64,"/vaddr":6442991328,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":595368,"/size":0,"/vaddr":6443046312,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@AEBQEAUtagSAFEARRAY@@@Z"}
+{"/procedure_size":116,"/rva":75720,"/size":116,"/vaddr":6442526664,"@id":"CTypeInfo2::MakeDual"}
+{"/rva":774296,"/size":0,"/vaddr":6443225240,"@id":"HotPatchSpareGlobal1"}
+{"/rva":39728,"/size":1264,"/vaddr":6442490672,"@id":"LoadTypeLibEx"}
+{"/rva":99552,"/size":272,"/vaddr":6442550496,"@id":"SystemTimeToVariantTime"}
+{"/rva":379568,"/size":32,"/vaddr":6442830512,"@id":"VarR8FromI1"}

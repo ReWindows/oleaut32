@@ -1,0 +1,16 @@
+{
+  "dependencies": [
+    "KERNELBASE.dll",
+    "RPCRT4.dll",
+    "combase.dll",
+    "msvcp_win.dll",
+    "ntdll.dll"
+  ],
+  "file": "oleaut32.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "3CEF522E9260E35203D388A26CE52E8D",
+  "pdb_name": "oleaut32.pdb",
+  "sha256": "737c04b145fb7d1d0f1846360fce6913ae361399356a58adf0aa01d3c76cede4",
+  "timestamp": "2850007385"
+}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":249072,"/size":36,"@id":"?Hdllentrydefn@FUNC_DEFN@@QEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264392,"/size":160,"@id":"?ReadSz@STREAM@@QEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253312,"/size":128,"@id":"?SetTypeDescAlias@GEN_DTINFO@@UEAAJPEAUtagTYPEDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328972,"/size":52,"@id":"?TypeChangePrologName@CTypeInfo2@@QEAAJW4tagCHANGEKIND@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541152,"/size":64,"@id":"?UM490@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568928,"/size":64,"@id":"?UM881@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575712,"/size":64,"@id":"?UM977@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69552,"/size":150,"@id":"?_SafeArrayReleaseDescriptor@@YAXPEAUtagSAFEARRAY@@_NK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414704,"/size":96,"@id":"STGMEDIUM_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116872,"/size":18,"@id":"__scrt_is_ucrt_dll_in_use"}

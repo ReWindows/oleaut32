@@ -1,0 +1,22 @@
+{"/rva":713232,"/size":0,"/vaddr":6443164176,"@id":"??_C@_1HK@FGDAIDEH@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
+{"/rva":217408,"/size":472,"/vaddr":6442668352,"@id":"?Commit@GTLibStorage@@UEAAJK@Z"}
+{"/rva":105184,"/size":0,"/vaddr":6442556128,"@id":"?DebugServerQueryInterface@CStubSupportErrorInfo@@UEAAJPEAPEAX@Z"}
+{"/rva":511296,"/size":48,"/vaddr":6442962240,"@id":"?DebugServerQueryInterface@CStubWrapper@@UEAAJPEAPEAX@Z"}
+{"/rva":104208,"/size":0,"/vaddr":6442555152,"@id":"?DefineFuncAsDllEntry@STL_TYPEINFO@@UEAAJIPEAG0@Z"}
+{"/rva":343504,"/size":160,"/vaddr":6442794448,"@id":"?DeleteElemDescr@ElemInfoTable@@QEAAXPEAVCTypeLib2@@I@Z"}
+{"/rva":473040,"/size":320,"/vaddr":6442923984,"@id":"?GetRefTypeInfo@CPTITypeInfoImpl@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":247296,"/size":272,"/vaddr":6442698240,"@id":"?GetRefTypeOfImplType@GEN_DTINFO@@UEAAJIPEAK@Z"}
+{"/rva":251624,"/size":56,"/vaddr":6442702568,"@id":"?QtdefnResultOfHfdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"}
+{"/rva":17408,"/size":0,"/vaddr":6442468352,"@id":"?QueryInterface@CProxyWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":121200,"/size":16,"/vaddr":6442572144,"@id":"?QueryInterface@GEN_DTINFO@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":230912,"/size":76,"/vaddr":6442681856,"@id":"?QueryProtocol@GENPROJ_TYPEBIND@@UEAAPEAXPEBG@Z"}
+{"/rva":455664,"/size":96,"/vaddr":6442906608,"@id":"?Release@CStubUniv@@UEAAKXZ"}
+{"/rva":531232,"/size":64,"/vaddr":6442982176,"@id":"?UM350@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":544352,"/size":64,"/vaddr":6442995296,"@id":"?UM535@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":568288,"/size":64,"/vaddr":6443019232,"@id":"?UM872@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":208512,"/size":108,"/vaddr":6442659456,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":594372,"/size":712,"/vaddr":6443045316,"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@2@@Z"}
+{"/rva":605904,"/size":96,"/vaddr":6443056848,"@id":"ITypeInfo_GetNames_Proxy"}
+{"/rva":623456,"/size":0,"/vaddr":6443074400,"@id":"_ITypeInfo2StubVtbl"}
+{"/rva":664272,"/size":0,"/vaddr":6443115216,"@id":"__imp__o_strcat_s"}
+{"/procedure_size":79,"/rva":7344,"/size":79,"/vaddr":6442458288,"@id":"std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_hint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>"}

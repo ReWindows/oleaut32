@@ -1,0 +1,20 @@
+{"/rva":618736,"/size":0,"/vaddr":6443069680,"@id":"??_7exception@std@@6B@"}
+{"/rva":104320,"/size":16,"/vaddr":6442555264,"@id":"?AddRef@GENPROJ_TYPEBIND@@UEAAXXZ"}
+{"/rva":226712,"/size":36,"/vaddr":6442677656,"@id":"?FreeChunk@BLK_MGR@@QEAAXII@Z"}
+{"/rva":263380,"/size":60,"/vaddr":6442714324,"@id":"?GetImplTypeFlags@VAR_DEFN@@QEBAGXZ"}
+{"/rva":322608,"/size":72,"/vaddr":6442773552,"@id":"?Invalidate@CTypeInfo2@@UEAAJXZ"}
+{"/rva":284792,"/size":404,"/vaddr":6442735736,"@id":"?LayoutMembers@DYN_TYPEMEMBERS@@IEAAJXZ"}
+{"/rva":403808,"/size":64,"/vaddr":6442854752,"@id":"?RecordCreate@CRecordInfo@@UEAAPEAXXZ"}
+{"/rva":196672,"/size":32,"/vaddr":6442647616,"@id":"?SetModified@GenericTypeLibOLE@@QEAAJH@Z"}
+{"/rva":549472,"/size":64,"/vaddr":6443000416,"@id":"?UM607@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":551072,"/size":64,"/vaddr":6443002016,"@id":"?UM62@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":557024,"/size":64,"/vaddr":6443007968,"@id":"?UM713@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":564384,"/size":64,"/vaddr":6443015328,"@id":"?UM817@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":300,"/rva":85144,"/size":300,"/vaddr":6442536088,"@id":"CTypeLib2::InitTYPEDESCFromTypeDescr"}
+{"/rva":209804,"/size":188,"/vaddr":6442660748,"@id":"LoadRegTypeLibOfSzGuidLookup_WithSyskind"}
+{"/rva":415872,"/size":16,"/vaddr":6442866816,"@id":"SafeArrayReleaseData"}
+{"/rva":380480,"/size":0,"/vaddr":6442831424,"@id":"VarUI2FromI4"}
+{"/rva":759800,"/size":0,"/vaddr":6443210744,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":719160,"/size":0,"/vaddr":6443170104,"@id":"__real@4341c37937e08000"}
+{"/rva":121120,"/size":16,"/vaddr":6442572064,"@id":"_guard_dispatch_icall_nop"}
+{"/procedure_size":12,"/rva":594310,"/size":12,"/vaddr":6443045254,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$3"}

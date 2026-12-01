@@ -1,0 +1,24 @@
+{"/rva":104368,"/size":0,"/vaddr":6442555312,"@id":"?AddressOfMember@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
+{"/rva":452132,"/size":220,"/vaddr":6442903076,"@id":"?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":104112,"/size":0,"/vaddr":6442555056,"@id":"?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ"}
+{"/rva":256640,"/size":160,"/vaddr":6442707584,"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":426780,"/size":52,"/vaddr":6442877724,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
+{"/rva":104368,"/size":0,"/vaddr":6442555312,"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":254080,"/size":112,"/vaddr":6442705024,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
+{"/rva":582968,"/size":488,"/vaddr":6443033912,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/rva":514336,"/size":64,"/vaddr":6442965280,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525728,"/size":64,"/vaddr":6442976672,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":548320,"/size":64,"/vaddr":6442999264,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":567456,"/size":64,"/vaddr":6443018400,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":595200,"/size":0,"/vaddr":6443046144,"@id":"?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z"}
+{"/procedure_size":452,"/rva":580868,"/size":452,"/vaddr":6443031812,"@id":"SafeArrayReadData"}
+{"/procedure_size":106,"/rva":78492,"/size":106,"/vaddr":6442529436,"@id":"SafeBuffer::SafeBuffer"}
+{"/rva":69120,"/size":176,"/vaddr":6442520064,"@id":"SysFreeString"}
+{"/rva":380848,"/size":32,"/vaddr":6442831792,"@id":"VarUI4FromI2"}
+{"/rva":770624,"/size":0,"/vaddr":6443221568,"@id":"_IOleInPlaceObjectWindowlessStubVtbl"}
+{"/rva":628288,"/size":0,"/vaddr":6443079232,"@id":"_IOleUndoUnitProxyVtbl"}
+{"/rva":663144,"/size":0,"/vaddr":6443114088,"@id":"__imp_CreateFileA"}
+{"/rva":819592,"/size":0,"/vaddr":6443270536,"@id":"__imp_OleCreateFontIndirectExt"}
+{"/rva":117882,"/size":18,"/vaddr":6442568826,"@id":"__imp_load_CoGetMalloc"}
+{"/rva":113736,"/size":28,"/vaddr":6442564680,"@id":"__report_rangecheckfailure"}
+{"/procedure_size":25,"/rva":5056,"/size":25,"/vaddr":6442456000,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}

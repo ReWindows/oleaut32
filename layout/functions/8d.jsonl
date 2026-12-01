@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":229312,"/size":316,"@id":"?BindModulesWithNammgr@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579196,"/size":208,"@id":"?ExcepinfoWrite@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332960,"/size":64,"@id":"?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460496,"/size":32,"@id":"?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42272,"/size":5676,"@id":"?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25328,"/size":196,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533152,"/size":64,"@id":"?UM378@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537056,"/size":64,"@id":"?UM432@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538272,"/size":64,"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541280,"/size":64,"@id":"?UM492@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304224,"/size":144,"@id":"ClearCustData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413280,"/size":96,"@id":"HWND_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119520,"/size":16,"@id":"ObjectStublessClient7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418000,"/size":144,"@id":"VarI2FromDec"}

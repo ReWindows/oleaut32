@@ -1,0 +1,15 @@
+{"/rva":301412,"/size":248,"/vaddr":6442752356,"@id":"?ComputeCbFUNCDESC@CTypeLib2@@QEAAJPEAUtagFuncDescr@@W4tagSYSKIND@@PEAK@Z"}
+{"/rva":104192,"/size":0,"/vaddr":6442555136,"@id":"?CopyTo@GTLibStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z"}
+{"/rva":502796,"/size":664,"/vaddr":6442953740,"@id":"?FindName@CStubTypeLib@@QEAAJXZ"}
+{"/rva":189680,"/size":160,"/vaddr":6442640624,"@id":"?GetTypeComp@GenericTypeLibOLE@@UEAAJPEAPEAUITypeComp@@@Z"}
+{"/rva":207648,"/size":32,"/vaddr":6442658592,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":487776,"/size":108,"/vaddr":6442938720,"@id":"?Release@CPTCompUnkImpl@@UEAAKXZ"}
+{"/rva":590000,"/size":144,"/vaddr":6443040944,"@id":"?Seek@CStreamOnBuffer@@UEAAJT_LARGE_INTEGER@@KPEAT_ULARGE_INTEGER@@@Z"}
+{"/rva":530144,"/size":64,"/vaddr":6442981088,"@id":"?UM335@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":532320,"/size":64,"/vaddr":6442983264,"@id":"?UM366@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":540192,"/size":64,"/vaddr":6442991136,"@id":"?UM477@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":558304,"/size":64,"/vaddr":6443009248,"@id":"?UM731@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":567648,"/size":64,"/vaddr":6443018592,"@id":"?UM863@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":680688,"/size":0,"/vaddr":6443131632,"@id":"CLSID_StdFont"}
+{"/rva":771520,"/size":0,"/vaddr":6443222464,"@id":"_IFontEventsDispStubVtbl"}
+{"/rva":664224,"/size":0,"/vaddr":6443115168,"@id":"__imp__o_floor"}

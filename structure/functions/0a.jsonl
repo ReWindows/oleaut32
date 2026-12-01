@@ -1,0 +1,12 @@
+{"@id":"#ordinal501","symbol_ids":["#ordinal501","GetHelpDir"]}
+{"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ","symbol_ids":["?Release@GenericTypeLibOLE@@W7EAAKXZ"]}
+{"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM153@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM301@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM334@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM473@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","symbol_ids":["?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","ElemInfoTable::VerifyPropFuncs"]}
+{"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
+{"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
+{"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
+{"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"]}
+{"@id":"sscanf_s","symbol_ids":["sscanf_s"]}

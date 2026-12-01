@@ -1,0 +1,12 @@
+{"@id":"?AddRef@CPDDispImpl@@UEAAKXZ","symbol_ids":["?AddRef@CPDDispImpl@@UEAAKXZ"]}
+{"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z","symbol_ids":["?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"]}
+{"@id":"?Release@CStdDisp@@UEAAKXZ","symbol_ids":["?Release@CStdDisp@@UEAAKXZ"]}
+{"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z","symbol_ids":["?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"]}
+{"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM150@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM496@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM933@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z","symbol_ids":["?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"]}
+{"@id":"IsDBCS","symbol_ids":["IsDBCS"]}
+{"@id":"OleLoadPictureFileEx","symbol_ids":["OleLoadPictureFileEx"]}
+{"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<void *>::Increment'::`1'::dtor$0"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$20","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY *,int,std::less<tagSAFEARRAY *>,throwingAllocator<std::pair<tagSAFEARRAY * const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * const,int> &,std::_Tree_node<std::pair<tagSAFEARRAY * const,int>,void *> *>'::`1'::catch$20","`std::_Tree<std::_Tmap_traits<void *,int,std::less<void *>,throwingAllocator<std::pair<void * const,int> >,0> >::_Insert_nohint<std::pair<void * const,int> &,std::_Tree_node<std::pair<void * const,int>,void *> *>'::`1'::catch$20"]}

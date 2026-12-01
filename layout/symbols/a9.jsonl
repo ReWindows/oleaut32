@@ -1,0 +1,24 @@
+{"/rva":8364,"/size":0,"/vaddr":6442459308,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"}
+{"/rva":681224,"/size":0,"/vaddr":6443132168,"@id":"??_C@_0O@BHINHMIC@OACACHEPARAMS@"}
+{"/rva":229628,"/size":868,"/vaddr":6442680572,"@id":"?BindProjLevel@GENPROJ_TYPEBIND@@QEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
+{"/rva":291016,"/size":72,"/vaddr":6442741960,"@id":"?FreeTypeDefn@TYPE_DATA@@QEAAXI@Z"}
+{"/rva":227028,"/size":128,"/vaddr":6442677972,"@id":"?Read@BLK_MGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":104368,"/size":0,"/vaddr":6442555312,"@id":"?ReadTextLine@DOCFILE_STREAM@@UEAAJPEADI@Z"}
+{"/rva":104368,"/size":0,"/vaddr":6442555312,"@id":"?SetSize@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@@Z"}
+{"/rva":519136,"/size":64,"/vaddr":6442970080,"@id":"?UM179@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":541216,"/size":64,"/vaddr":6442992160,"@id":"?UM491@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":547488,"/size":64,"/vaddr":6442998432,"@id":"?UM57@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":547808,"/size":64,"/vaddr":6442998752,"@id":"?UM584@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":560224,"/size":64,"/vaddr":6443011168,"@id":"?UM759@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":563168,"/size":64,"/vaddr":6443014112,"@id":"?UM7@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":275896,"/size":148,"/vaddr":6442726840,"@id":"?UpdateADocString@TYPE_DATA@@QEAAJPEAVDOCSTR_MGR@@IPEAI@Z"}
+{"/rva":8692,"/size":0,"/vaddr":6442459636,"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z"}
+{"/rva":706680,"/size":0,"/vaddr":6443157624,"@id":"?dsR4Max@@3TDBLSTRUCT@@B"}
+{"/rva":372888,"/size":296,"/vaddr":6442823832,"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"}
+{"/rva":387952,"/size":832,"/vaddr":6442838896,"@id":"DllRegisterServer"}
+{"/rva":81280,"/size":48,"/vaddr":6442532224,"@id":"SysReleaseString"}
+{"/rva":630880,"/size":0,"/vaddr":6443081824,"@id":"_IFontProxyVtbl"}
+{"/rva":663560,"/size":0,"/vaddr":6443114504,"@id":"__imp_GetCurrentProcess"}
+{"/rva":663760,"/size":0,"/vaddr":6443114704,"@id":"__imp_RegEnumKeyExA"}
+{"/rva":117058,"/size":12,"/vaddr":6442568002,"@id":"_o__initialize_narrow_environment"}
+{"/procedure_size":33,"/rva":121758,"/size":33,"/vaddr":6442572702,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$1"}

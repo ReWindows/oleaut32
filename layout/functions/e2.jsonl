@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":101540,"/size":449,"@id":"?Create@CNumInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204984,"/size":152,"@id":"?FFileExists@@YAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83116,"/size":183,"@id":"?GetBaseTypeInfo@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAPEAUITypeInfo@@PEAPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274520,"/size":56,"@id":"?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275216,"/size":92,"@id":"?SetTypeDefnAlias@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561056,"/size":64,"@id":"?UM770@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95712,"/size":68,"@id":"IsTaiwan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208256,"/size":120,"@id":"SkipVolumeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374112,"/size":32,"@id":"VarBoolFromI4"}

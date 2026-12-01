@@ -1,0 +1,12 @@
+{"@id":"?ConvertBstrToAInPlace@@YAJPEAPEAD@Z","symbol_ids":["?ConvertBstrToAInPlace@@YAJPEAPEAD@Z"]}
+{"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z","symbol_ids":["?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z","CDateInfo::Create"]}
+{"@id":"?GetCustData@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetCustData@CStubTypeInfo@@QEAAJXZ"]}
+{"@id":"?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z","symbol_ids":["?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z"]}
+{"@id":"?UM213@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM213@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM359@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM359@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"DispUnmarshalHresult","symbol_ids":["DispUnmarshalHresult"]}
+{"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject"]}
+{"@id":"HWND_UserUnmarshal","symbol_ids":["HWND_UserUnmarshal"]}
+{"@id":"SafeArrayGetLBound","symbol_ids":["SafeArrayGetLBound"]}
+{"@id":"VarUI1FromDate","symbol_ids":["VarUI1FromDate"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$4","symbol_ids":["`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::emplace_hint<std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$4"]}

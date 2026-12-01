@@ -1,0 +1,14 @@
+{"/rva":618136,"/size":0,"/vaddr":6443069080,"@id":"??_7DYN_BINDNAME_TABLE@@6B@"}
+{"/rva":707664,"/size":0,"/vaddr":6443158608,"@id":"??_C@_1BA@ODMKGICA@?$AAH?$AAE?$AAL?$AAP?$AAD?$AAI?$AAR@"}
+{"/rva":24928,"/size":0,"/vaddr":6442475872,"@id":"?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ"}
+{"/rva":322256,"/size":192,"/vaddr":6442773200,"@id":"?GetVarCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/rva":424804,"/size":96,"/vaddr":6442875748,"@id":"?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z"}
+{"/rva":263708,"/size":324,"/vaddr":6442714652,"@id":"?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":506864,"/size":80,"/vaddr":6442957808,"@id":"?Release@CStubTypeLib@@UEAAKXZ"}
+{"/rva":274576,"/size":428,"/vaddr":6442725520,"@id":"?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z"}
+{"/rva":225828,"/size":36,"/vaddr":6442676772,"@id":"?SysAllocStringA@@YAPEADPEBD@Z"}
+{"/rva":554528,"/size":64,"/vaddr":6443005472,"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":573728,"/size":64,"/vaddr":6443024672,"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":115488,"/size":48,"/vaddr":6442566432,"@id":"__scrt_uninitialize_crt"}
+{"/rva":117022,"/size":12,"/vaddr":6442567966,"@id":"_o__configure_narrow_argv"}
+{"/procedure_size":113,"/rva":114044,"/size":113,"/vaddr":6442564988,"@id":"capture_previous_context"}
