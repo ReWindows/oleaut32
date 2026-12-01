@@ -5,9 +5,9 @@
 {"/rva":310368,"/size":192,"/vaddr":6442761312,"@id":"?SetVarHelpContext@CTypeInfo2@@UEAAJIK@Z"}
 {"/rva":264720,"/size":180,"/vaddr":6442715664,"@id":"?SetVarName@TYPE_DATA@@QEAAJIPEAD@Z"}
 {"/rva":392972,"/size":164,"/vaddr":6442843916,"@id":"?SysFreeStringImpl@@YAXPEAG@Z"}
-{"/rva":502224,"/size":48,"/vaddr":6442953168,"@id":"?UM261@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":512736,"/size":48,"/vaddr":6442963680,"@id":"?UM45@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":531024,"/size":48,"/vaddr":6442981968,"@id":"?UM802@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":502208,"/size":48,"/vaddr":6442953152,"@id":"?UM261@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512720,"/size":48,"/vaddr":6442963664,"@id":"?UM45@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531008,"/size":48,"/vaddr":6442981952,"@id":"?UM802@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":733444,"/size":0,"/vaddr":6443184388,"@id":"?g_fDebNoCache@@3HA"}
 {"/rva":603384,"/size":0,"/vaddr":6443054328,"@id":"GUID_NULL"}
 {"/procedure_size":74,"/rva":81508,"/size":74,"/vaddr":6442532452,"@id":"GetRealClassFactory"}

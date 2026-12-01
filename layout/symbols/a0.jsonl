@@ -3,8 +3,8 @@
 {"/rva":209196,"/size":76,"/vaddr":6442660140,"@id":"?BstrOfHlnam@NAMMGR@@QEBAJIPEAPEAD@Z"}
 {"/rva":78128,"/size":0,"/vaddr":6442529072,"@id":"?FindTypeLib@@YAJPEBGPEAULoadInfo@@H@Z"}
 {"/rva":123248,"/size":52,"/vaddr":6442574192,"@id":"?InitNew@ElemInfoTable@@QEAAXXZ"}
-{"/rva":561936,"/size":0,"/vaddr":6443012880,"@id":"?ReleaseTypeAttr@CDispTypeInfo@@UEAAXPEAUtagTYPEATTR@@@Z"}
-{"/rva":510144,"/size":48,"/vaddr":6442961088,"@id":"?UM410@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":561920,"/size":0,"/vaddr":6443012864,"@id":"?ReleaseTypeAttr@CDispTypeInfo@@UEAAXPEAUtagTYPEATTR@@@Z"}
+{"/rva":510128,"/size":48,"/vaddr":6442961072,"@id":"?UM410@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":603464,"/size":0,"/vaddr":6443054408,"@id":"IID_IMarshal"}
 {"/rva":356784,"/size":16,"/vaddr":6442807728,"@id":"VarUI1FromR4"}
 {"/rva":716292,"/size":0,"/vaddr":6443167236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}

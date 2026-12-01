@@ -1,7 +1,7 @@
 {"/rva":640064,"/size":0,"/vaddr":6443091008,"@id":"??_C@_0BC@HLNNOJHM@IEnumOleUndoUnits?$AA@"}
 {"/rva":203168,"/size":528,"/vaddr":6442654112,"@id":"?Commit@GTLibStorage@@UEAAJK@Z"}
 {"/rva":137296,"/size":0,"/vaddr":6442588240,"@id":"?DebugServerQueryInterface@CStubSupportErrorInfo@@UEAAJPEAPEAX@Z"}
-{"/rva":492320,"/size":112,"/vaddr":6442943264,"@id":"?DebugServerQueryInterface@CStubWrapper@@UEAAJPEAPEAX@Z"}
+{"/rva":492304,"/size":112,"/vaddr":6442943248,"@id":"?DebugServerQueryInterface@CStubWrapper@@UEAAJPEAPEAX@Z"}
 {"/rva":134704,"/size":0,"/vaddr":6442585648,"@id":"?DefineFuncAsDllEntry@STL_TYPEINFO@@UEAAJIPEAG0@Z"}
 {"/rva":319756,"/size":140,"/vaddr":6442770700,"@id":"?DeleteElemDescr@ElemInfoTable@@QEAAXPEAVCTypeLib2@@I@Z"}
 {"/rva":452208,"/size":336,"/vaddr":6442903152,"@id":"?GetRefTypeInfo@CPTITypeInfoImpl@@UEAAJKPEAPEAUITypeInfo@@@Z"}
@@ -11,9 +11,9 @@
 {"/rva":134768,"/size":16,"/vaddr":6442585712,"@id":"?QueryInterface@GEN_DTINFO@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":216704,"/size":76,"/vaddr":6442667648,"@id":"?QueryProtocol@GENPROJ_TYPEBIND@@UEAAPEAXPEBG@Z"}
 {"/rva":433504,"/size":96,"/vaddr":6442884448,"@id":"?Release@CStubUniv@@UEAAKXZ"}
-{"/rva":506928,"/size":48,"/vaddr":6442957872,"@id":"?UM350@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":516768,"/size":48,"/vaddr":6442967712,"@id":"?UM535@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":534720,"/size":48,"/vaddr":6442985664,"@id":"?UM872@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":506912,"/size":48,"/vaddr":6442957856,"@id":"?UM350@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516752,"/size":48,"/vaddr":6442967696,"@id":"?UM535@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":534704,"/size":48,"/vaddr":6442985648,"@id":"?UM872@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":406,"/rva":121856,"/size":406,"/vaddr":6442572800,"@id":"CTypeLib2::CreateTypeInfo"}
-{"/rva":572960,"/size":80,"/vaddr":6443023904,"@id":"ITypeInfo_GetNames_Proxy"}
+{"/rva":572944,"/size":80,"/vaddr":6443023888,"@id":"ITypeInfo_GetNames_Proxy"}
 {"/rva":622352,"/size":0,"/vaddr":6443073296,"@id":"_ITypeInfo2StubVtbl"}

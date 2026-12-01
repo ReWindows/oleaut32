@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58820,"/size":292,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513312,"/size":48,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513296,"/size":48,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435236,"/size":452,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362576,"/size":16,"@id":"CreateStdDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574580,"/size":156,"@id":"ITypeLib_GetLibAttr_Stub"}

@@ -1,9 +1,9 @@
 {"/rva":302672,"/size":144,"/vaddr":6442753616,"@id":"?DeleteFuncDesc@CTypeInfo2@@UEAAJI@Z"}
 {"/rva":35796,"/size":0,"/vaddr":6442486740,"@id":"?MakeDual@CTypeInfo2@@QEAAJPEAVInfoDef@@@Z"}
-{"/rva":526608,"/size":48,"/vaddr":6442977552,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":529728,"/size":48,"/vaddr":6442980672,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":533040,"/size":48,"/vaddr":6442983984,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":561952,"/size":0,"/vaddr":6443012896,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@V312@0@Z"}
+{"/rva":526592,"/size":48,"/vaddr":6442977536,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529712,"/size":48,"/vaddr":6442980656,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":533024,"/size":48,"/vaddr":6442983968,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":561936,"/size":0,"/vaddr":6443012880,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@V312@0@Z"}
 {"/rva":133440,"/size":16,"/vaddr":6442584384,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/rva":18624,"/size":112,"/vaddr":6442469568,"@id":"VarBstrFromBool"}
 {"/rva":355792,"/size":96,"/vaddr":6442806736,"@id":"VarR4FromDisp"}

@@ -1,7 +1,7 @@
 {"/rva":625064,"/size":0,"/vaddr":6443076008,"@id":"??_C@_0O@PIPPKJFJ@IPropertyBag2?$AA@"}
 {"/rva":227712,"/size":356,"/vaddr":6442678656,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
 {"/rva":135184,"/size":16,"/vaddr":6442586128,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
-{"/rva":527808,"/size":48,"/vaddr":6442978752,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527792,"/size":48,"/vaddr":6442978736,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":346416,"/size":1307,"/vaddr":6442797360,"@id":"BRECORD_UserUnmarshal"}
 {"/rva":590632,"/size":0,"/vaddr":6443041576,"@id":"IID_CTypeInfo2"}
 {"/rva":338928,"/size":64,"/vaddr":6442789872,"@id":"VarCyFix"}

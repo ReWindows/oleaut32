@@ -1,11 +1,11 @@
 {"/rva":244512,"/size":68,"/vaddr":6442695456,"@id":"?ConvertBstrToAInPlace@@YAJPEAPEAD@Z"}
 {"/rva":11652,"/size":0,"/vaddr":6442462596,"@id":"?Create@CDateInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
-{"/rva":475424,"/size":300,"/vaddr":6442926368,"@id":"?GetCustData@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":475408,"/size":300,"/vaddr":6442926352,"@id":"?GetCustData@CStubTypeInfo@@QEAAJXZ"}
 {"/rva":318592,"/size":132,"/vaddr":6442769536,"@id":"?GetPtlibStdole2@CTypeLib2@@QEAAJPEAPEAUITypeLib@@@Z"}
-{"/rva":499680,"/size":48,"/vaddr":6442950624,"@id":"?UM213@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":507360,"/size":48,"/vaddr":6442958304,"@id":"?UM359@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499664,"/size":48,"/vaddr":6442950608,"@id":"?UM213@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507344,"/size":48,"/vaddr":6442958288,"@id":"?UM359@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":733440,"/size":0,"/vaddr":6443184384,"@id":"?g_dwProcessNlsFlags@@3KA"}
-{"/rva":553732,"/size":44,"/vaddr":6443004676,"@id":"DispUnmarshalHresult"}
+{"/rva":553716,"/size":44,"/vaddr":6443004660,"@id":"DispUnmarshalHresult"}
 {"/rva":72720,"/size":320,"/vaddr":6442523664,"@id":"DllGetClassObject"}
 {"/procedure_size":623,"/rva":66156,"/size":623,"/vaddr":6442517100,"@id":"ElemInfoTable::Layout"}
 {"/procedure_size":445,"/rva":58368,"/size":445,"/vaddr":6442509312,"@id":"HEAP::AllocChunk2"}

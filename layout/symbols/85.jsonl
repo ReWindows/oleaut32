@@ -1,12 +1,12 @@
 {"/rva":173244,"/size":604,"/vaddr":6442624188,"@id":"??0GenericTypeLibOLE@@IEAA@XZ"}
-{"/rva":483408,"/size":140,"/vaddr":6442934352,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":483392,"/size":140,"/vaddr":6442934336,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":373424,"/size":64,"/vaddr":6442824368,"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"}
 {"/rva":284032,"/size":1252,"/vaddr":6442734976,"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"}
-{"/rva":497664,"/size":48,"/vaddr":6442948608,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":507024,"/size":48,"/vaddr":6442957968,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":537792,"/size":48,"/vaddr":6442988736,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497648,"/size":48,"/vaddr":6442948592,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507008,"/size":48,"/vaddr":6442957952,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":537776,"/size":48,"/vaddr":6442988720,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":289548,"/size":132,"/vaddr":6442740492,"@id":"?VariantVtOfHtdefn@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@HPEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
-{"/rva":563764,"/size":0,"/vaddr":6443014708,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z"}
+{"/rva":563748,"/size":0,"/vaddr":6443014692,"@id":"?insert@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@_N@2@AEBU?$pair@QEAGH@2@@Z"}
 {"/rva":630648,"/size":0,"/vaddr":6443081592,"@id":"IID_IOleUndoManager"}
 {"/rva":574512,"/size":68,"/vaddr":6443025456,"@id":"ITypeLib_GetLibAttr_Proxy"}
 {"/rva":114464,"/size":80,"/vaddr":6442565408,"@id":"OleCreateFontIndirect"}
