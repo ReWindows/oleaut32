@@ -4,6 +4,7 @@
 {"@id":"?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z","symbol_ids":["?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"]}
 {"@id":"?SetTypeDefnAlias@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@@Z","symbol_ids":["?SetTypeDefnAlias@TYPE_DATA@@QEAAJPEAUtagTYPEDESC@@@Z"]}
 {"@id":"?UM770@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM770@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"FindStringInMultiString","symbol_ids":["FindStringInMultiString"]}
 {"@id":"IsTaiwan","symbol_ids":["IsTaiwan"]}
 {"@id":"SkipVolumeName","symbol_ids":["SkipVolumeName"]}
 {"@id":"VarBoolFromI4","symbol_ids":["VarBoolFromI4"]}

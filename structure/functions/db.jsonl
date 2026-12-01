@@ -18,3 +18,4 @@
 {"@id":"?UM859@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM859@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"SafeArrayGetVartype","symbol_ids":["SafeArrayGetVartype"]}
 {"@id":"VarUI8FromUI2","symbol_ids":["VarUI8FromUI2"]}
+{"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''","symbol_ids":["`GetAllowedList'::`2'::`dynamic atexit destructor for 's_AllowedOutOfProcIIDList''"]}
