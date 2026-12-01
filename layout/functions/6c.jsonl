@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":136352,"/size":16,"@id":"??3@YAXPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137268,"/size":12,"@id":"??3@YAXPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435664,"/size":64,"@id":"?Disconnect@CPEVProxImpl@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188956,"/size":900,"@id":"?FindMembers@GenericTypeLibOLE@@QEAAJPEADKPEAPEAUITypeInfo@@PEAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490848,"/size":48,"@id":"?UM262@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499248,"/size":48,"@id":"?UM420@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490832,"/size":48,"@id":"?UM262@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499232,"/size":48,"@id":"?UM420@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394000,"/size":96,"@id":"HPALETTE_UserUnmarshal"}

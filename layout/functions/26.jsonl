@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137472,"/size":44,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138400,"/size":44,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311184,"/size":144,"@id":"?DeleteVarDesc@CTypeInfo2@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437844,"/size":56,"@id":"?DoReleaseTypeAttr@@YAXPEAUtagTYPEATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254928,"/size":96,"@id":"?GetContainingTypeLib@STL_TYPEINFO@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477840,"/size":48,"@id":"?IsIIDSupported@CStubTypeComp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20672,"/size":135,"@id":"?ReleaseProcessData@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458332,"/size":328,"@id":"?SysKind@CPTCompTypeCompImpl@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482400,"/size":48,"@id":"?UM102@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484080,"/size":48,"@id":"?UM134@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523344,"/size":48,"@id":"?UM873@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477920,"/size":48,"@id":"?IsIIDSupported@CStubTypeComp@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21600,"/size":135,"@id":"?ReleaseProcessData@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458316,"/size":328,"@id":"?SysKind@CPTCompTypeCompImpl@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482384,"/size":48,"@id":"?UM102@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484064,"/size":48,"@id":"?UM134@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523328,"/size":48,"@id":"?UM873@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223104,"/size":96,"@id":"?Write@NAMMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121664,"/size":32,"@id":"VarDateFromUdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122592,"/size":32,"@id":"VarDateFromUdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350592,"/size":16,"@id":"VarDecSub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548007,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547991,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$14"}

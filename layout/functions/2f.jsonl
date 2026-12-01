@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544952,"/size":60,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544936,"/size":60,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217952,"/size":92,"@id":"?Seek@GTLibStream@@UEAAJT_LARGE_INTEGER@@KPEAT_ULARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117472,"/size":80,"@id":"?SetGuid@CTypeLib2@@UEAAJAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488496,"/size":48,"@id":"?UM218@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525456,"/size":48,"@id":"?UM912@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541156,"/size":164,"@id":"DispMarshalInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102672,"/size":80,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118400,"/size":80,"@id":"?SetGuid@CTypeLib2@@UEAAJAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488480,"/size":48,"@id":"?UM218@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525440,"/size":48,"@id":"?UM912@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541140,"/size":164,"@id":"DispMarshalInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103600,"/size":80,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358816,"/size":64,"@id":"VarDateFromI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362688,"/size":48,"@id":"VarUI4FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547944,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547928,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274980,"/size":316,"@id":"oWNetGetConnection"}
