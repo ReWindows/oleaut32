@@ -1,12 +1,12 @@
 {"/rva":28256,"/size":260,"/vaddr":6442479200,"@id":"??0CTypeLib2@@QEAA@XZ"}
 {"/rva":656104,"/size":0,"/vaddr":6443107048,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6?$AA?$AA@"}
 {"/rva":197712,"/size":248,"/vaddr":6442648656,"@id":"?Add@GenericTypeLibOLE@@QEAAJPEAVGEN_DTINFO@@PEAG@Z"}
-{"/rva":469900,"/size":312,"/vaddr":6442920844,"@id":"?GetFuncDesc@CStubTypeInfo@@QEAAJXZ"}
+{"/rva":469820,"/size":312,"/vaddr":6442920764,"@id":"?GetFuncDesc@CStubTypeInfo@@QEAAJXZ"}
 {"/rva":279624,"/size":1028,"/vaddr":6442730568,"@id":"?GetVarDescOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAUtagVARDESC@@@Z"}
 {"/rva":280884,"/size":24,"/vaddr":6442731828,"@id":"?HmvdefnOfIndex@TYPE_DATA@@AEAAII@Z"}
-{"/rva":473824,"/size":592,"/vaddr":6442924768,"@id":"?Invoke@CStubTypeInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/rva":473744,"/size":592,"/vaddr":6442924688,"@id":"?Invoke@CStubTypeInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
 {"/rva":285200,"/size":136,"/vaddr":6442736144,"@id":"?ReleasePtinfo@IMPMGR@@AEAAXI@Z"}
-{"/rva":89664,"/size":0,"/vaddr":6442540608,"@id":"?SafeArraySize3@@YAKGKPEAUtagSAFEARRAYBOUND@@@Z"}
+{"/rva":89696,"/size":0,"/vaddr":6442540640,"@id":"?SafeArraySize3@@YAKGKPEAUtagSAFEARRAYBOUND@@@Z"}
 {"/rva":495728,"/size":48,"/vaddr":6442946672,"@id":"?UM314@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":499280,"/size":48,"/vaddr":6442950224,"@id":"?UM381@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":511088,"/size":48,"/vaddr":6442962032,"@id":"?UM602@@YAJPEAVCProxUniv@@ZZ"}
@@ -16,5 +16,5 @@
 {"/rva":52352,"/size":208,"/vaddr":6442503296,"@id":"SysAllocStringLen"}
 {"/rva":611584,"/size":0,"/vaddr":6443062528,"@id":"__imp_CStdStubBuffer_DebugServerQueryInterface"}
 {"/rva":610096,"/size":0,"/vaddr":6443061040,"@id":"__imp__lread"}
-{"/rva":137978,"/size":0,"/vaddr":6442588922,"@id":"_execute_onexit_table"}
+{"/rva":138010,"/size":0,"/vaddr":6442588954,"@id":"_execute_onexit_table"}
 {"/procedure_size":127,"/rva":11816,"/size":127,"/vaddr":6442462760,"@id":"std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode"}

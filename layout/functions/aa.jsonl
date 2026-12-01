@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265696,"/size":304,"@id":"?QueryInterface@CDefnTypeComp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504848,"/size":48,"@id":"?UM486@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210600,"/size":232,"@id":"?UpdateTypeId@GenericTypeLibOLE@@QEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451708,"/size":228,"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141524,"/size":28,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451740,"/size":228,"@id":"?VardescRead@@YAJPEAUIStream@@PEAUtagVARDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141556,"/size":28,"@id":"memcpy"}

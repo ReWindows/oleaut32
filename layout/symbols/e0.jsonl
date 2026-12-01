@@ -1,5 +1,5 @@
 {"/rva":588832,"/size":0,"/vaddr":6443039776,"@id":"??_7CRecordInfo@@6BIRecordInfo@@@"}
-{"/rva":115520,"/size":20,"/vaddr":6442566464,"@id":"?LayOut@CTypeInfo2@@UEAAJXZ"}
+{"/rva":115552,"/size":20,"/vaddr":6442566496,"@id":"?LayOut@CTypeInfo2@@UEAAJXZ"}
 {"/rva":263920,"/size":36,"/vaddr":6442714864,"@id":"?ReleasePartner@STL_TYPEINFO@@QEAAXXZ"}
 {"/rva":492080,"/size":48,"/vaddr":6442943024,"@id":"?UM245@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":511136,"/size":48,"/vaddr":6442962080,"@id":"?UM603@@YAJPEAVCProxUniv@@ZZ"}
@@ -7,10 +7,10 @@
 {"/rva":522752,"/size":48,"/vaddr":6442973696,"@id":"?UM821@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":527456,"/size":48,"/vaddr":6442978400,"@id":"?UM90@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":627352,"/size":0,"/vaddr":6443078296,"@id":"CLSID_PSTypeLib"}
-{"/procedure_size":103,"/rva":112800,"/size":103,"/vaddr":6442563744,"@id":"CTypeInfo2::SetVersion"}
+{"/procedure_size":103,"/rva":112832,"/size":103,"/vaddr":6442563776,"@id":"CTypeInfo2::SetVersion"}
 {"/rva":610464,"/size":0,"/vaddr":6443061408,"@id":"__imp_RegOpenUserClassesRoot"}
 {"/rva":765984,"/size":0,"/vaddr":6443216928,"@id":"__imp_StdTypesRegisterServer"}
 {"/rva":610840,"/size":0,"/vaddr":6443061784,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
-{"/rva":138030,"/size":0,"/vaddr":6442588974,"@id":"_o_fmod"}
-{"/rva":136684,"/size":36,"/vaddr":6442587628,"@id":"atexit"}
+{"/rva":138062,"/size":0,"/vaddr":6442589006,"@id":"_o_fmod"}
+{"/rva":136716,"/size":36,"/vaddr":6442587660,"@id":"atexit"}
 {"/rva":610000,"/size":0,"/vaddr":6443060944,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}

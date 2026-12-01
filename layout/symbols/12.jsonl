@@ -1,11 +1,11 @@
 {"/rva":655972,"/size":0,"/vaddr":6443106916,"@id":"??_C@_05OILEHMGB@LogHr?$AA@"}
 {"/rva":646496,"/size":0,"/vaddr":6443097440,"@id":"??_C@_09EFAMILKJ@ITypeComp?$AA@"}
 {"/rva":665928,"/size":0,"/vaddr":6443116872,"@id":"??_C@_0BC@EOODALEL@Unknown?5exception?$AA@"}
-{"/rva":142272,"/size":16,"/vaddr":6442593216,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
+{"/rva":142304,"/size":16,"/vaddr":6442593248,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
 {"/rva":240624,"/size":208,"/vaddr":6442691568,"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"}
 {"/rva":433280,"/size":80,"/vaddr":6442884224,"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
 {"/rva":9436,"/size":0,"/vaddr":6442460380,"@id":"?Div96By32@@YAKPEAKK@Z"}
-{"/rva":111484,"/size":0,"/vaddr":6442562428,"@id":"?InitializeUserCalendars@@YAXXZ"}
+{"/rva":111516,"/size":0,"/vaddr":6442562460,"@id":"?InitializeUserCalendars@@YAXXZ"}
 {"/rva":310572,"/size":200,"/vaddr":6442761516,"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"}
 {"/rva":490928,"/size":48,"/vaddr":6442941872,"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":499136,"/size":48,"/vaddr":6442950080,"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,4 +15,4 @@
 {"/procedure_size":133,"/rva":362248,"/size":133,"/vaddr":6442813192,"@id":"ConvUI8FromR8"}
 {"/rva":421520,"/size":288,"/vaddr":6442872464,"@id":"VarFormatCurrency"}
 {"/rva":418752,"/size":48,"/vaddr":6442869696,"@id":"VarR4FromCy"}
-{"/procedure_size":54,"/rva":142989,"/size":54,"/vaddr":6442593933,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/procedure_size":54,"/rva":143021,"/size":54,"/vaddr":6442593965,"@id":"`dllmain_dispatch'::`1'::filt$0"}

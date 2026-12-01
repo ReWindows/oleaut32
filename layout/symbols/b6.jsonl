@@ -1,7 +1,7 @@
-{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?BindTypeDefnProjLevelStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
-{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?GetDocumentation@STL_TYPEINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
-{"/rva":115328,"/size":0,"/vaddr":6442566272,"@id":"?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z"}
-{"/rva":117504,"/size":32,"/vaddr":6442568448,"@id":"?SetLibFlags@CTypeLib2@@UEAAJI@Z"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"?BindTypeDefnProjLevelStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"?GetDocumentation@STL_TYPEINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
+{"/rva":115360,"/size":0,"/vaddr":6442566304,"@id":"?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z"}
+{"/rva":117536,"/size":32,"/vaddr":6442568480,"@id":"?SetLibFlags@CTypeLib2@@UEAAJI@Z"}
 {"/rva":486752,"/size":48,"/vaddr":6442937696,"@id":"?UM144@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":500912,"/size":48,"/vaddr":6442951856,"@id":"?UM411@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":505808,"/size":48,"/vaddr":6442956752,"@id":"?UM503@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,10 +9,10 @@
 {"/rva":627088,"/size":0,"/vaddr":6443078032,"@id":"CLSID_PSSupportErrorInfo"}
 {"/rva":646232,"/size":0,"/vaddr":6443097176,"@id":"IID_IPropertyBag2"}
 {"/procedure_size":776,"/rva":408452,"/size":776,"/vaddr":6442859396,"@id":"IsBuddhistYear"}
-{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsCLIPFORMAT_UserMarshalExtPresent"}
+{"/rva":138472,"/size":0,"/vaddr":6442589416,"@id":"IsCLIPFORMAT_UserMarshalExtPresent"}
 {"/rva":369536,"/size":32,"/vaddr":6442820480,"@id":"VarUI8FromI1"}
 {"/rva":609984,"/size":0,"/vaddr":6443060928,"@id":"__imp_GetFileSize"}
 {"/rva":611216,"/size":0,"/vaddr":6443062160,"@id":"__imp___std_type_info_destroy_list"}
 {"/rva":611096,"/size":0,"/vaddr":6443062040,"@id":"__imp_wcsncpy_s"}
 {"/rva":637664,"/size":0,"/vaddr":6443088608,"@id":"__real@0000000000000000"}
-{"/rva":137972,"/size":6,"/vaddr":6442588916,"@id":"_o__crt_atexit"}
+{"/rva":138004,"/size":6,"/vaddr":6442588948,"@id":"_o__crt_atexit"}

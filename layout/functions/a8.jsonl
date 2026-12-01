@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":520928,"/size":48,"@id":"?UM788@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225456,"/size":48,"@id":"GetVarConversionLocaleSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369024,"/size":16,"@id":"VarI4FromBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138735,"/size":12,"@id":"__imp_load_CLIPFORMAT_UserUnmarshalExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138831,"/size":12,"@id":"__imp_load_OleCreatePropertyFrameIndirectExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138767,"/size":12,"@id":"__imp_load_CLIPFORMAT_UserUnmarshalExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138863,"/size":12,"@id":"__imp_load_OleCreatePropertyFrameIndirectExt"}

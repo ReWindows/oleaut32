@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":339580,"/size":162,"@id":"GetValuePropOfDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230304,"/size":56,"@id":"MemZalloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368784,"/size":32,"@id":"VarUI2FromI2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138807,"/size":12,"@id":"__imp_load_OleCreateFontIndirectExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138839,"/size":12,"@id":"__imp_load_OleCreateFontIndirectExt"}

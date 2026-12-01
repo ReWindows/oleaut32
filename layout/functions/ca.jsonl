@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":284092,"/size":52,"@id":"?GetHimptypeIfExists@IMPMGR@@QEAAIPEAUITypeInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82484,"/size":28,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142368,"/size":16,"@id":"?Release@CRecordInfo@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82516,"/size":28,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142400,"/size":16,"@id":"?Release@CRecordInfo@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551328,"/size":208,"@id":"?Release@GEN_CONNECTIONPOINT@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259968,"/size":160,"@id":"?SetFuncAndParamNames@GEN_DTINFO@@UEAAJIPEAPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285448,"/size":252,"@id":"?SetPtinfo@IMPMGR@@AEAAJIPEAUITypeInfo@@H@Z"}

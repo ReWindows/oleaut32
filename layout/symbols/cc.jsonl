@@ -1,8 +1,8 @@
 {"/rva":659904,"/size":0,"/vaddr":6443110848,"@id":"??_C@_15PCEAIKAA@?$AA?4?$AA?2?$AA?$AA@"}
 {"/rva":656128,"/size":0,"/vaddr":6443107072,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6?$AA?$AA@"}
-{"/rva":99364,"/size":0,"/vaddr":6442550308,"@id":"?ExtractValueProperty@@YAJPEAUIDispatch@@KPEAUtagVARIANT@@@Z"}
+{"/rva":99396,"/size":0,"/vaddr":6442550340,"@id":"?ExtractValueProperty@@YAJPEAUIDispatch@@KPEAUtagVARIANT@@@Z"}
 {"/rva":550656,"/size":96,"/vaddr":6443001600,"@id":"?FindConnectionPoint@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z"}
-{"/rva":103632,"/size":16,"/vaddr":6442554576,"@id":"?GetVarDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagVARDESC@@@Z"}
+{"/rva":103664,"/size":16,"/vaddr":6442554608,"@id":"?GetVarDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagVARDESC@@@Z"}
 {"/rva":204112,"/size":272,"/vaddr":6442655056,"@id":"?Init@GenericTypeLibOLE@@UEAAJXZ"}
 {"/rva":291536,"/size":76,"/vaddr":6442742480,"@id":"?MakeLaidOut@DYN_TYPEMEMBERS@@UEAAJXZ"}
 {"/rva":26000,"/size":0,"/vaddr":6442476944,"@id":"?ReadBytes@CTypeLib2@@QEAAJPEAXK@Z"}
@@ -11,12 +11,12 @@
 {"/rva":502064,"/size":48,"/vaddr":6442953008,"@id":"?UM433@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":519680,"/size":48,"/vaddr":6442970624,"@id":"?UM764@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":360712,"/size":952,"/vaddr":6442811656,"@id":"BRECORD_UserUnmarshal64"}
-{"/rva":139440,"/size":16,"/vaddr":6442590384,"@id":"CStdStubBuffer_Connect"}
+{"/rva":139472,"/size":16,"/vaddr":6442590416,"@id":"CStdStubBuffer_Connect"}
 {"/procedure_size":66,"/rva":461888,"/size":66,"/vaddr":6442912832,"@id":"DispatchGetSysKind"}
 {"/rva":647648,"/size":0,"/vaddr":6443098592,"@id":"IID_IOleInPlaceObjectWindowless"}
-{"/rva":103504,"/size":16,"/vaddr":6442554448,"@id":"ITypeInfo_Invoke_Proxy"}
+{"/rva":103536,"/size":16,"/vaddr":6442554480,"@id":"ITypeInfo_Invoke_Proxy"}
 {"/rva":553968,"/size":48,"/vaddr":6443004912,"@id":"ITypeLib_RemoteGetLibAttr_Thunk"}
-{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsHWND_UserMarshalExtPresent"}
+{"/rva":138472,"/size":0,"/vaddr":6442589416,"@id":"IsHWND_UserMarshalExtPresent"}
 {"/rva":355440,"/size":48,"/vaddr":6442806384,"@id":"VarDecAbs"}
 {"/rva":350560,"/size":48,"/vaddr":6442801504,"@id":"VarEqv"}
 {"/rva":346608,"/size":368,"/vaddr":6442797552,"@id":"VarPow"}

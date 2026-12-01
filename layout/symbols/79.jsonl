@@ -7,7 +7,7 @@
 {"/rva":223760,"/size":188,"/vaddr":6442674704,"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"}
 {"/rva":288596,"/size":424,"/vaddr":6442739540,"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"}
 {"/rva":324016,"/size":272,"/vaddr":6442774960,"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z"}
-{"/rva":103744,"/size":0,"/vaddr":6442554688,"@id":"?SetSize@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@@Z"}
+{"/rva":103776,"/size":0,"/vaddr":6442554720,"@id":"?SetSize@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@@Z"}
 {"/rva":501104,"/size":48,"/vaddr":6442952048,"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":511568,"/size":48,"/vaddr":6442962512,"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":514688,"/size":48,"/vaddr":6442965632,"@id":"?UM670@@YAJPEAVCProxUniv@@ZZ"}

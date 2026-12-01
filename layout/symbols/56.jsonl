@@ -15,4 +15,4 @@
 {"/rva":402064,"/size":16,"/vaddr":6442853008,"@id":"SafeArrayReleaseData"}
 {"/rva":368992,"/size":0,"/vaddr":6442819936,"@id":"VarUI2FromI4"}
 {"/rva":666120,"/size":0,"/vaddr":6443117064,"@id":"__real@4341c37937e08000"}
-{"/rva":141760,"/size":32,"/vaddr":6442592704,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":141792,"/size":32,"/vaddr":6442592736,"@id":"_guard_dispatch_icall_nop"}

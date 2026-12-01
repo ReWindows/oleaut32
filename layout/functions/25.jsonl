@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":529040,"/size":48,"@id":"?UM93@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361664,"/size":176,"@id":"CLEANLOCALSTORAGE_UserMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399504,"/size":80,"@id":"CLIPFORMAT_UserUnmarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120768,"/size":144,"@id":"CreateTypeLib2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120800,"/size":144,"@id":"CreateTypeLib2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543320,"/size":128,"@id":"DispUnmarshalInterface"}

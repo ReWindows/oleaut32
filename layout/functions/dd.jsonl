@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":545580,"/size":579,"@id":"??$_Insert_hint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@1@AEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479808,"/size":80,"@id":"?Connect@CStubTypeComp@@UEAAJPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452284,"/size":124,"@id":"?Create@CProxTypeLib@@SAPEAUIUnknown@@PEAU2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479728,"/size":80,"@id":"?Connect@CStubTypeComp@@UEAAJPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452316,"/size":124,"@id":"?Create@CProxTypeLib@@SAPEAUIUnknown@@PEAU2@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382468,"/size":460,"@id":"?DispUDT@@YAHPEAUITypeInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277180,"/size":188,"@id":"?GetDynTypeBindOfHvdefn@TYPE_DATA@@QEAAJIPEAPEAVDYN_TYPEBIND@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229600,"/size":64,"@id":"?Release@GTLibStream@@UEAAKXZ"}

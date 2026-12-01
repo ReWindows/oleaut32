@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59924,"/size":42,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480896,"/size":160,"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83608,"/size":120,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83640,"/size":120,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484928,"/size":48,"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491744,"/size":48,"@id":"?UM239@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495872,"/size":48,"@id":"?UM317@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":503552,"/size":48,"@id":"?UM461@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351056,"/size":240,"@id":"VarImp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368672,"/size":80,"@id":"VarUI2FromDisp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138951,"/size":12,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138983,"/size":12,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}

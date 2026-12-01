@@ -3,13 +3,13 @@
 {"/rva":204064,"/size":48,"/vaddr":6442655008,"@id":"?GetTypeInfoType@GenericTypeLibOLE@@UEAAJIPEAW4tagTYPEKIND@@@Z"}
 {"/rva":229360,"/size":48,"/vaddr":6442680304,"@id":"?QueryInterface@GTLibStream@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":209376,"/size":32,"/vaddr":6442660320,"@id":"?SetDocString@GenericTypeLibOLE@@UEAAJPEAG@Z"}
-{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?SetGuid@STL_TYPEINFO@@UEAAJAEBU_GUID@@@Z"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"?SetGuid@STL_TYPEINFO@@UEAAJAEBU_GUID@@@Z"}
 {"/rva":505520,"/size":48,"/vaddr":6442956464,"@id":"?UM499@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":506048,"/size":48,"/vaddr":6442956992,"@id":"?UM508@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":511616,"/size":48,"/vaddr":6442962560,"@id":"?UM612@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":514640,"/size":48,"/vaddr":6442965584,"@id":"?UM66@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":521024,"/size":48,"/vaddr":6442971968,"@id":"?UM78@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":102256,"/size":96,"/vaddr":6442553200,"@id":"VarBstrFromUI4"}
+{"/rva":102288,"/size":96,"/vaddr":6442553232,"@id":"VarBstrFromUI4"}
 {"/rva":581728,"/size":0,"/vaddr":6443032672,"@id":"_IEnumOleUndoUnitsStubVtbl"}
 {"/rva":611704,"/size":0,"/vaddr":6443062648,"@id":"__imp_NdrProxyForwardingFunction3"}
 {"/rva":611656,"/size":0,"/vaddr":6443062600,"@id":"__imp_ObjectStublessClient10"}

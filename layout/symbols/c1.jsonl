@@ -16,4 +16,4 @@
 {"/rva":553712,"/size":144,"/vaddr":6443004656,"@id":"ITypeLib_RemoteFindName_Thunk"}
 {"/rva":366432,"/size":16,"/vaddr":6442817376,"@id":"VarI4FromR4"}
 {"/rva":369072,"/size":16,"/vaddr":6442820016,"@id":"VarUI4FromDate"}
-{"/rva":138036,"/size":0,"/vaddr":6442588980,"@id":"_o_memset"}
+{"/rva":138068,"/size":0,"/vaddr":6442589012,"@id":"_o_memset"}

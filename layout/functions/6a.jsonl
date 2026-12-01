@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":524336,"/size":48,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527744,"/size":48,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261712,"/size":192,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102360,"/size":36,"@id":"IsolateFilename"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140160,"/size":16,"@id":"NdrStubCall2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139472,"/size":16,"@id":"ObjectStublessClient12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102392,"/size":36,"@id":"IsolateFilename"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140192,"/size":16,"@id":"NdrStubCall2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139504,"/size":16,"@id":"ObjectStublessClient12"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430932,"/size":1400,"@id":"ProxyMethod"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220192,"/size":288,"@id":"QueryPathOfRegTypeLib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7712,"/size":168,"@id":"VarBstrFromR4"}

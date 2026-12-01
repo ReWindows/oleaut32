@@ -11,7 +11,7 @@
 {"/rva":531776,"/size":48,"/vaddr":6442982720,"@id":"?UM991@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":400032,"/size":80,"/vaddr":6442850976,"@id":"HWND_UserSize"}
 {"/rva":555312,"/size":32,"/vaddr":6443006256,"@id":"IAdviseSinkEx_OnSave_Proxy"}
-{"/rva":101680,"/size":64,"/vaddr":6442552624,"@id":"SysReAllocString"}
+{"/rva":101712,"/size":64,"/vaddr":6442552656,"@id":"SysReAllocString"}
 {"/rva":611600,"/size":0,"/vaddr":6443062544,"@id":"__imp_NdrProxyForwardingFunction5"}
 {"/rva":611728,"/size":0,"/vaddr":6443062672,"@id":"__imp_ObjectStublessClient25"}
 {"/rva":610928,"/size":0,"/vaddr":6443061872,"@id":"__imp__wcsicmp"}

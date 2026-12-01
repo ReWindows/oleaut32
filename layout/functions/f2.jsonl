@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286572,"/size":36,"@id":"??1PROPERTY_NODE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268184,"/size":56,"@id":"?Access@DEFN@@QEAA?AW4ACCESS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479520,"/size":288,"@id":"?BindType@CStubTypeComp@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479440,"/size":288,"@id":"?BindType@CStubTypeComp@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223248,"/size":512,"@id":"?GetLibIdOfRegLib@@YAJPEBGGGK00PEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279104,"/size":132,"@id":"?GetRefTypeOfImplType@TYPE_DATA@@QEAAJIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447872,"/size":80,"@id":"?GetVarCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":360609,"/size":101,"@id":"BRECORD_UserUnmarshal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365856,"/size":32,"@id":"VarI1FromUI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366000,"/size":32,"@id":"VarI2FromI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139035,"/size":13,"@id":"__imp_load_SetOleautModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139067,"/size":13,"@id":"__imp_load_SetOleautModule"}

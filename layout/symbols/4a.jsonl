@@ -7,7 +7,7 @@
 {"/rva":425728,"/size":72,"/vaddr":6442876672,"@id":"?Disconnect@CStubUniv@@UEAAXXZ"}
 {"/rva":11048,"/size":0,"/vaddr":6442461992,"@id":"?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z"}
 {"/rva":391056,"/size":64,"/vaddr":6442842000,"@id":"?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z"}
-{"/rva":103552,"/size":0,"/vaddr":6442554496,"@id":"?ReleaseVarDesc@STL_TYPEINFO@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/rva":103584,"/size":0,"/vaddr":6442554528,"@id":"?ReleaseVarDesc@STL_TYPEINFO@@UEAAXPEAUtagVARDESC@@@Z"}
 {"/rva":298104,"/size":100,"/vaddr":6442749048,"@id":"?SizeofConstVal@TYPE_DATA@@QEAAIPEAVVAR_DEFN@@I@Z"}
 {"/rva":66884,"/size":136,"/vaddr":6442517828,"@id":"?TypeLibUnloaded@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@@Z"}
 {"/rva":503120,"/size":48,"/vaddr":6442954064,"@id":"?UM453@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,6 +15,6 @@
 {"/rva":527312,"/size":48,"/vaddr":6442978256,"@id":"?UM907@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":282504,"/size":324,"/vaddr":6442733448,"@id":"?UpdateDocStrings@TYPE_DATA@@QEAAJXZ"}
 {"/rva":397344,"/size":1936,"/vaddr":6442848288,"@id":"GetRecordInfoFromTypeInfo"}
-{"/rva":707092,"/size":0,"/vaddr":6443158036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":707076,"/size":0,"/vaddr":6443158020,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":611240,"/size":0,"/vaddr":6443062184,"@id":"__imp__o__crt_atexit"}
 {"/rva":590336,"/size":0,"/vaddr":6443041280,"@id":"g_rgpfnUnk"}

@@ -7,10 +7,10 @@
 {"/rva":361664,"/size":176,"/vaddr":6442812608,"@id":"CLEANLOCALSTORAGE_UserMarshal"}
 {"/rva":399504,"/size":80,"/vaddr":6442850448,"@id":"CLIPFORMAT_UserUnmarshal"}
 {"/procedure_size":305,"/rva":40304,"/size":305,"/vaddr":6442491248,"@id":"CTypeInfo2::GetVarDesc"}
-{"/rva":120768,"/size":0,"/vaddr":6442571712,"@id":"CreateTypeLib2"}
+{"/rva":120800,"/size":0,"/vaddr":6442571744,"@id":"CreateTypeLib2"}
 {"/rva":543320,"/size":128,"/vaddr":6442994264,"@id":"DispUnmarshalInterface"}
-{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsCLIPFORMAT_UserSizeExtPresent"}
-{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsOleTranslateColorExtPresent"}
+{"/rva":138472,"/size":0,"/vaddr":6442589416,"@id":"IsCLIPFORMAT_UserSizeExtPresent"}
+{"/rva":138472,"/size":0,"/vaddr":6442589416,"@id":"IsOleTranslateColorExtPresent"}
 {"/rva":402208,"/size":84,"/vaddr":6442853152,"@id":"Thunk_SafeArrayDestroyData"}
 {"/rva":611064,"/size":0,"/vaddr":6443062008,"@id":"__imp_strcpy_s"}
 {"/rva":718672,"/size":0,"/vaddr":6443169616,"@id":"__isa_available"}

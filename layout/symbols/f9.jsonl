@@ -15,5 +15,5 @@
 {"/rva":611504,"/size":0,"/vaddr":6443062448,"@id":"__imp_ObjectStublessClient18"}
 {"/rva":611632,"/size":0,"/vaddr":6443062576,"@id":"__imp_ObjectStublessClient9"}
 {"/rva":610608,"/size":0,"/vaddr":6443061552,"@id":"__imp_WideCharToMultiByte"}
-{"/rva":139271,"/size":12,"/vaddr":6442590215,"@id":"__imp_load_SxsOleAut32MapIIDToProxyStubCLSID"}
-{"/rva":138651,"/size":12,"/vaddr":6442589595,"@id":"__imp_load_WriteStorageProperties"}
+{"/rva":139303,"/size":12,"/vaddr":6442590247,"@id":"__imp_load_SxsOleAut32MapIIDToProxyStubCLSID"}
+{"/rva":138683,"/size":12,"/vaddr":6442589627,"@id":"__imp_load_WriteStorageProperties"}

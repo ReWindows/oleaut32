@@ -5,10 +5,10 @@
 {"/rva":496736,"/size":48,"/vaddr":6442947680,"@id":"?UM333@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501776,"/size":48,"/vaddr":6442952720,"@id":"?UM428@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530960,"/size":48,"/vaddr":6442981904,"@id":"?UM976@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":473,"/rva":114496,"/size":473,"/vaddr":6442565440,"@id":"CTypeInfo2::AddImplType"}
-{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsReadStoragePropertiesPresent"}
-{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsRevokeActiveObjectExtPresent"}
-{"/rva":139840,"/size":16,"/vaddr":6442590784,"@id":"NdrProxyForwardingFunction10"}
+{"/procedure_size":473,"/rva":114528,"/size":473,"/vaddr":6442565472,"@id":"CTypeInfo2::AddImplType"}
+{"/rva":138472,"/size":0,"/vaddr":6442589416,"@id":"IsReadStoragePropertiesPresent"}
+{"/rva":138472,"/size":0,"/vaddr":6442589416,"@id":"IsRevokeActiveObjectExtPresent"}
+{"/rva":139872,"/size":16,"/vaddr":6442590816,"@id":"NdrProxyForwardingFunction10"}
 {"/rva":376912,"/size":96,"/vaddr":6442827856,"@id":"RegisterActiveObject"}
 {"/rva":403344,"/size":48,"/vaddr":6442854288,"@id":"VarDecFromCy"}
 {"/rva":581392,"/size":0,"/vaddr":6443032336,"@id":"_IProvideClassInfoStubVtbl"}

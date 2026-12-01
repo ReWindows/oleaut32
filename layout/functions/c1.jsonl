@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553712,"/size":144,"@id":"ITypeLib_RemoteFindName_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366432,"/size":16,"@id":"VarI4FromR4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369072,"/size":16,"@id":"VarUI4FromDate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138036,"/size":6,"@id":"_o_memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138068,"/size":6,"@id":"_o_memset"}

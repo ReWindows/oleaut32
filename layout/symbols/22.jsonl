@@ -1,6 +1,6 @@
 {"/rva":648072,"/size":0,"/vaddr":6443099016,"@id":"??_C@_0O@BHCFKGCI@IPropertyPage?$AA@"}
 {"/rva":627992,"/size":0,"/vaddr":6443078936,"@id":"??_C@_1BA@ODMKGICA@?$AAH?$AAE?$AAL?$AAP?$AAD?$AAI?$AAR?$AA?$AA@"}
-{"/rva":120348,"/size":184,"/vaddr":6442571292,"@id":"?ConvertStringToA@@YAJPEBGPEAPEAD@Z"}
+{"/rva":120380,"/size":184,"/vaddr":6442571324,"@id":"?ConvertStringToA@@YAJPEBGPEAPEAD@Z"}
 {"/rva":428752,"/size":144,"/vaddr":6442879696,"@id":"?QueryInterface@CStubUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":34848,"/size":52,"/vaddr":6442485792,"@id":"?Release@FileLockBytesMemory@@UEAAKXZ"}
 {"/rva":501536,"/size":48,"/vaddr":6442952480,"@id":"?UM423@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,13 +12,13 @@
 {"/rva":725400,"/size":0,"/vaddr":6443176344,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":647056,"/size":0,"/vaddr":6443098000,"@id":"IID_IOleInPlaceSiteEx"}
 {"/rva":559696,"/size":64,"/vaddr":6443010640,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
-{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
-{"/rva":88176,"/size":240,"/vaddr":6442539120,"@id":"SafeArrayAllocDescriptorEx"}
+{"/rva":138472,"/size":0,"/vaddr":6442589416,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
+{"/rva":88208,"/size":240,"/vaddr":6442539152,"@id":"SafeArrayAllocDescriptorEx"}
 {"/rva":366720,"/size":0,"/vaddr":6442817664,"@id":"VarI8FromBool"}
 {"/rva":581280,"/size":0,"/vaddr":6443032224,"@id":"_IConnectionPointContainerStubVtbl"}
 {"/rva":577360,"/size":0,"/vaddr":6443028304,"@id":"_IFontEventsDispProxyVtbl"}
 {"/rva":577248,"/size":0,"/vaddr":6443028192,"@id":"_IOleParentUndoUnitProxyVtbl"}
 {"/rva":610216,"/size":0,"/vaddr":6443061160,"@id":"__imp_FormatMessageW"}
 {"/rva":766232,"/size":0,"/vaddr":6443217176,"@id":"__imp_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
-{"/rva":140184,"/size":0,"/vaddr":6442591128,"@id":"__scrt_stub_for_acrt_thread_attach"}
-{"/rva":137942,"/size":0,"/vaddr":6442588886,"@id":"__stdio_common_vsscanf"}
+{"/rva":140216,"/size":0,"/vaddr":6442591160,"@id":"__scrt_stub_for_acrt_thread_attach"}
+{"/rva":137974,"/size":0,"/vaddr":6442588918,"@id":"__stdio_common_vsscanf"}

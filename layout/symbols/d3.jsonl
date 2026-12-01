@@ -2,7 +2,7 @@
 {"/rva":265088,"/size":496,"/vaddr":6442716032,"@id":"?BindType@CDefnTypeComp@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
 {"/rva":354628,"/size":120,"/vaddr":6442805572,"@id":"?FullDiv64By32@@YAKPEA_KK@Z"}
 {"/rva":371696,"/size":240,"/vaddr":6442822640,"@id":"?GetNames@CDispTypeInfo@@UEAAJJPEAPEAGIPEAI@Z"}
-{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?GetRefTypeInfo@STL_TYPEINFO@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"?GetRefTypeInfo@STL_TYPEINFO@@UEAAJKPEAPEAUITypeInfo@@@Z"}
 {"/rva":224176,"/size":52,"/vaddr":6442675120,"@id":"?IsSimpleType@@YAHW4TYPEDESCKIND@@@Z"}
 {"/rva":457952,"/size":16,"/vaddr":6442908896,"@id":"?Release@CPTLibProxImpl@@UEAAKXZ"}
 {"/rva":432788,"/size":292,"/vaddr":6442883732,"@id":"?SafeArray_RetrieveRecordSize@@YAIPEAKAEAVSafeBuffer@@H@Z"}
@@ -15,5 +15,5 @@
 {"/rva":659952,"/size":0,"/vaddr":6443110896,"@id":"?g_rgcbAlignment@@3QBDB"}
 {"/procedure_size":1379,"/rva":68756,"/size":1379,"/vaddr":6442519700,"@id":"GetTypeInfoOfIIDFwd"}
 {"/rva":362928,"/size":32,"/vaddr":6442813872,"@id":"VarBoolFromR8"}
-{"/rva":141180,"/size":92,"/vaddr":6442592124,"@id":"__GSHandlerCheckCommon"}
+{"/rva":141212,"/size":92,"/vaddr":6442592156,"@id":"__GSHandlerCheckCommon"}
 {"/procedure_size":142,"/rva":379364,"/size":142,"/vaddr":6442830308,"@id":"nDays2HM"}

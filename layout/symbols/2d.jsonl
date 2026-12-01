@@ -1,13 +1,13 @@
 {"/rva":634848,"/size":0,"/vaddr":6443085792,"@id":"??_C@_1EM@DAMPAEOH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAo?$AAl?$AAe?$AA3?$AA2?$AA?9?$AAo?$AAl?$AAe?$AAa?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?9?$AAl@"}
-{"/rva":104112,"/size":32,"/vaddr":6442555056,"@id":"?AddRef@CPTLibUnkImpl@@UEAAKXZ"}
-{"/rva":103504,"/size":0,"/vaddr":6442554448,"@id":"?Commit@CStreamOnBuffer@@UEAAJK@Z"}
+{"/rva":104144,"/size":32,"/vaddr":6442555088,"@id":"?AddRef@CPTLibUnkImpl@@UEAAKXZ"}
+{"/rva":103536,"/size":0,"/vaddr":6442554480,"@id":"?Commit@CStreamOnBuffer@@UEAAJK@Z"}
 {"/rva":439072,"/size":324,"/vaddr":6442890016,"@id":"?CreateInstance@CPTITypeInfoImpl@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":299028,"/size":496,"/vaddr":6442749972,"@id":"?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z"}
 {"/rva":205744,"/size":224,"/vaddr":6442656688,"@id":"?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":18400,"/size":128,"/vaddr":6442469344,"@id":"?Release@CProxyWrapper@@UEAAKXZ"}
 {"/rva":512768,"/size":48,"/vaddr":6442963712,"@id":"?UM634@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":514352,"/size":48,"/vaddr":6442965296,"@id":"?UM664@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":102752,"/size":0,"/vaddr":6442553696,"@id":"DllCanUnloadNow"}
+{"/rva":102784,"/size":0,"/vaddr":6442553728,"@id":"DllCanUnloadNow"}
 {"/rva":214140,"/size":560,"/vaddr":6442665084,"@id":"GetRegGuidsFromTypeLib"}
 {"/rva":401168,"/size":80,"/vaddr":6442852112,"@id":"STGMEDIUM_UserSize"}
 {"/rva":51264,"/size":176,"/vaddr":6442502208,"@id":"SysAllocStringByteLen"}

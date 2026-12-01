@@ -14,4 +14,4 @@
 {"/rva":609736,"/size":0,"/vaddr":6443060680,"@id":"__imp_CoMarshalHresult"}
 {"/rva":766000,"/size":0,"/vaddr":6443216944,"@id":"__imp_RevokeActiveObjectExt"}
 {"/rva":611024,"/size":0,"/vaddr":6443061968,"@id":"__imp_memset"}
-{"/procedure_size":32,"/rva":142771,"/size":32,"/vaddr":6442593715,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$40"}
+{"/procedure_size":32,"/rva":142803,"/size":32,"/vaddr":6442593747,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$40"}

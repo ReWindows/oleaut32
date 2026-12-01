@@ -10,7 +10,7 @@
 {"/rva":548556,"/size":208,"/vaddr":6442999500,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@2@0@Z"}
 {"/rva":659808,"/size":0,"/vaddr":6443110752,"@id":"CLSID_GenericTypeLibOLE"}
 {"/procedure_size":37,"/rva":37888,"/size":37,"/vaddr":6442488832,"@id":"CTypeInfo2::ReleaseVarDesc"}
-{"/rva":101016,"/size":88,"/vaddr":6442551960,"@id":"IsDBCS"}
+{"/rva":101048,"/size":88,"/vaddr":6442551992,"@id":"IsDBCS"}
 {"/rva":400704,"/size":128,"/vaddr":6442851648,"@id":"OleLoadPictureFileEx"}
 {"/rva":569648,"/size":0,"/vaddr":6443020592,"@id":"__IErrorLogStubVtbl"}
 {"/rva":611552,"/size":0,"/vaddr":6443062496,"@id":"__imp_ObjectStublessClient7"}

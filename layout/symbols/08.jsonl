@@ -1,6 +1,6 @@
 {"/rva":533688,"/size":108,"/vaddr":6442984632,"@id":"?DispUnmarshalInterfaceAndRelease@@YAJPEAUIStream@@@Z"}
 {"/rva":297000,"/size":136,"/vaddr":6442747944,"@id":"?FreeTypeDefnResources@TYPE_DATA@@QEAAXI@Z"}
-{"/rva":477080,"/size":152,"/vaddr":6442928024,"@id":"?GetTypeComp@CStubTypeLib@@QEAAJXZ"}
+{"/rva":477000,"/size":152,"/vaddr":6442927944,"@id":"?GetTypeComp@CStubTypeLib@@QEAAJXZ"}
 {"/rva":218836,"/size":452,"/vaddr":6442669780,"@id":"?GetTypeLibResIdList@@YAJPEBGPEAK1@Z"}
 {"/rva":266708,"/size":28,"/vaddr":6442717652,"@id":"?Hlnam@GENPROJ_BIND_DESC@@QEAAIXZ"}
 {"/rva":429052,"/size":324,"/vaddr":6442879996,"@id":"?ReleaseMarshalBuffer@CProxUniv@@QEAAJPEAUtagRPCOLEMESSAGE@@KPEAUIUnknown@@@Z"}
@@ -14,4 +14,4 @@
 {"/rva":400960,"/size":64,"/vaddr":6442851904,"@id":"OleSavePictureFile"}
 {"/rva":415952,"/size":2256,"/vaddr":6442866896,"@id":"VarDateFromStr"}
 {"/rva":580048,"/size":0,"/vaddr":6443030992,"@id":"_IPerPropertyBrowsingStubVtbl"}
-{"/rva":138068,"/size":100,"/vaddr":6442589012,"@id":"_vsnwprintf"}
+{"/rva":138100,"/size":100,"/vaddr":6442589044,"@id":"_vsnwprintf"}

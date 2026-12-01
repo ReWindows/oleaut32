@@ -10,7 +10,7 @@
 {"/rva":552064,"/size":48,"/vaddr":6443003008,"@id":"IAdviseSinkEx_RemoteOnSave_Thunk"}
 {"/rva":7152,"/size":144,"/vaddr":6442458096,"@id":"VarR8FromDec"}
 {"/rva":364928,"/size":32,"/vaddr":6442815872,"@id":"VarR8FromI2"}
-{"/rva":693824,"/size":0,"/vaddr":6443144768,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":693808,"/size":0,"/vaddr":6443144752,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":575808,"/size":0,"/vaddr":6443026752,"@id":"_IPropertyPageSiteProxyVtbl"}
 {"/rva":573824,"/size":0,"/vaddr":6443024768,"@id":"_dcomoff_InterfaceNamesList"}
-{"/procedure_size":51,"/rva":140380,"/size":51,"/vaddr":6442591324,"@id":"wil::details::ScopeExitFn<<lambda_c4689ab4b4b3ceb37ce7de9e4035bc3e> >::~ScopeExitFn<<lambda_c4689ab4b4b3ceb37ce7de9e4035bc3e> >"}
+{"/procedure_size":51,"/rva":140412,"/size":51,"/vaddr":6442591356,"@id":"wil::details::ScopeExitFn<<lambda_c4689ab4b4b3ceb37ce7de9e4035bc3e> >::~ScopeExitFn<<lambda_c4689ab4b4b3ceb37ce7de9e4035bc3e> >"}

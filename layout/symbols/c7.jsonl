@@ -1,7 +1,7 @@
 {"/rva":226692,"/size":140,"/vaddr":6442677636,"@id":"??1GTLibStream@@IEAA@XZ"}
 {"/rva":266260,"/size":168,"/vaddr":6442717204,"@id":"?AddQgpbinddesc@GENPROJ_BINDNAME_TABLE@@IEAAXPEAUGENPROJ_BIND_DESC@@@Z"}
 {"/rva":217800,"/size":116,"/vaddr":6442668744,"@id":"?FastRegCreateKey@@YAJPEAUHKEY__@@PEBGPEAPEAU1@K@Z"}
-{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?GetCbSizeVft@DEFN_TYPEBIND@@UEAAGXZ"}
+{"/rva":103632,"/size":0,"/vaddr":6442554576,"@id":"?GetCbSizeVft@DEFN_TYPEBIND@@UEAAGXZ"}
 {"/rva":496592,"/size":48,"/vaddr":6442947536,"@id":"?UM330@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":500096,"/size":48,"/vaddr":6442951040,"@id":"?UM397@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":502688,"/size":48,"/vaddr":6442953632,"@id":"?UM445@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,4 +14,4 @@
 {"/rva":368928,"/size":64,"/vaddr":6442819872,"@id":"VarUI2FromStr"}
 {"/rva":575680,"/size":0,"/vaddr":6443026624,"@id":"_IPropertyPageProxyVtbl"}
 {"/rva":609744,"/size":0,"/vaddr":6443060688,"@id":"__imp_CoGetMalloc"}
-{"/rva":138687,"/size":12,"/vaddr":6442589631,"@id":"__imp_load_StdTypesRegisterServer"}
+{"/rva":138719,"/size":12,"/vaddr":6442589663,"@id":"__imp_load_StdTypesRegisterServer"}

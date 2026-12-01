@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286224,"/size":264,"@id":"??0DYN_TYPEMEMBERS@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30976,"/size":1148,"@id":"??1CTypeLib2@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21596,"/size":8,"@id":"??3@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113568,"/size":920,"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113600,"/size":920,"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247136,"/size":416,"@id":"?AddImplType@GEN_DTINFO@@UEAAJIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380432,"/size":1348,"@id":"?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230360,"/size":52,"@id":"?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425680,"/size":48,"@id":"?Disconnect@CPriv@CProxUniv@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257568,"/size":32,"@id":"?IsReady@GEN_DTINFO@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103568,"/size":32,"@id":"?NotReady@GEN_DTINFO@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103472,"/size":16,"@id":"?SetHelpStringContext@CTypeLib2@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103600,"/size":32,"@id":"?NotReady@GEN_DTINFO@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103504,"/size":16,"@id":"?SetHelpStringContext@CTypeLib2@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484400,"/size":48,"@id":"?UM1021@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487760,"/size":48,"@id":"?UM163@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491024,"/size":48,"@id":"?UM225@@YAJPEAVCProxUniv@@ZZ"}
@@ -20,4 +20,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":399280,"/size":64,"@id":"CLIPFORMAT_UserFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220656,"/size":128,"@id":"RegisterTypeLibForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4672,"/size":240,"@id":"_dcomoc_IID_Lookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138168,"/size":84,"@id":"swprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138200,"/size":84,"@id":"swprintf_s"}

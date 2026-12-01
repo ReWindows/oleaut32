@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":545100,"/size":89,"@id":"??$_Buynode@AEBUpiecewise_construct_t@std@@V?$tuple@AEBQEAUtagSAFEARRAY@@@2@V?$tuple@$$V@2@@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@AEBUpiecewise_construct_t@1@$$QEAV?$tuple@AEBQEAUtagSAFEARRAY@@@1@$$QEAV?$tuple@$$V@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328136,"/size":488,"@id":"?FindAllNamesSlowly@CTypeLib2@@QEAAJPEAGKKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462256,"/size":80,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480288,"/size":80,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373056,"/size":44,"@id":"?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429872,"/size":92,"@id":"?ReleasePSFunctionOutArgs@@YAJPEAUIStream@@HW4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354748,"/size":456,"@id":"?ScaleResult@@YAHPEAKHH@Z"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":503792,"/size":48,"@id":"?UM466@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506816,"/size":48,"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518624,"/size":48,"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87320,"/size":72,"@id":"ErrStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87352,"/size":72,"@id":"ErrStringCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553056,"/size":64,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90112,"/size":504,"@id":"LPSAFEARRAY_Marshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90144,"/size":504,"@id":"LPSAFEARRAY_Marshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336784,"/size":128,"@id":"VarCyRound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139283,"/size":13,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139315,"/size":13,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}

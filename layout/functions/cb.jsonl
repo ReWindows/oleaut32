@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373696,"/size":64,"@id":"?GetIDsOfNames@CStdDisp@@UEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234132,"/size":160,"@id":"?IsName@NAMMGR@@QEAAJPEADKPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428560,"/size":192,"@id":"?QueryInterface@CPriv@CProxUniv@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112964,"/size":76,"@id":"?SetTypeInfoName@CTypeInfo2@@QEAAXPEAVInfoDef@@KPEAUNameEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112996,"/size":76,"@id":"?SetTypeInfoName@CTypeInfo2@@QEAAXPEAVInfoDef@@KPEAUNameEntry@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484496,"/size":48,"@id":"?UM1023@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489488,"/size":48,"@id":"?UM196@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492608,"/size":48,"@id":"?UM255@@YAJPEAVCProxUniv@@ZZ"}
@@ -17,8 +17,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522896,"/size":48,"@id":"?UM824@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542836,"/size":144,"@id":"?Win16ScodeFromWin32Scode@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552160,"/size":48,"@id":"IAdviseSinkEx_RemoteOnViewStatusChange_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139600,"/size":16,"@id":"ObjectStublessClient18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139632,"/size":16,"@id":"ObjectStublessClient18"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60176,"/size":1148,"@id":"VarNumFromParseNum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423296,"/size":244,"@id":"VarWeekdayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138699,"/size":12,"@id":"__imp_load_RegisterActiveObjectExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142568,"/size":27,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$55"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138731,"/size":12,"@id":"__imp_load_RegisterActiveObjectExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142600,"/size":27,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$55"}

@@ -4,13 +4,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":318976,"/size":464,"@id":"?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384176,"/size":160,"@id":"?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40612,"/size":927,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101236,"/size":40,"@id":"?InternalRelease@?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101268,"/size":40,"@id":"?InternalRelease@?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@IEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549572,"/size":128,"@id":"?IsUserHiveOK@@YAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427796,"/size":136,"@id":"?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483184,"/size":80,"@id":"?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535180,"/size":428,"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516944,"/size":48,"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527120,"/size":48,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102816,"/size":72,"@id":"OleTranslateColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94784,"/size":16,"@id":"SysStringLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138432,"/size":8,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102848,"/size":72,"@id":"OleTranslateColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94816,"/size":16,"@id":"SysStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138464,"/size":8,"@id":"VariantInit"}
