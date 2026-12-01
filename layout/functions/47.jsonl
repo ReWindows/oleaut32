@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544284,"/size":44,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544300,"/size":44,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46320,"/size":200,"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253428,"/size":168,"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451920,"/size":416,"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366576,"/size":32,"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488144,"/size":48,"@id":"?UM230@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494528,"/size":48,"@id":"?UM351@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514736,"/size":48,"@id":"?UM730@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462288,"/size":134,"@id":"DispatchClone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137392,"/size":16,"@id":"NdrOleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357376,"/size":144,"@id":"VarCyFromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546892,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253444,"/size":168,"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451936,"/size":416,"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366592,"/size":32,"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488160,"/size":48,"@id":"?UM230@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494544,"/size":48,"@id":"?UM351@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514752,"/size":48,"@id":"?UM730@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462304,"/size":134,"@id":"DispatchClone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137200,"/size":16,"@id":"NdrOleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357392,"/size":144,"@id":"VarCyFromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546908,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$1"}
