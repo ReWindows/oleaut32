@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441312,"/size":72,"@id":"?GetCustData@CPTITypeInfoImpl@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41936,"/size":2115,"@id":"?GetInvokeArgs@CTypeInfo2@@QEAAJPEAUtagFuncDescr@@PEAVInfoDef@@GPEAUtagDISPPARAMS@@PEAPEAUtagVARIANT@@PEAXPEAPEAUINVOKEARGS@@PEAIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42864,"/size":2115,"@id":"?GetInvokeArgs@CTypeInfo2@@QEAAJPEAUtagFuncDescr@@PEAVInfoDef@@GPEAUtagDISPPARAMS@@PEAPEAUtagVARIANT@@PEAXPEAPEAUINVOKEARGS@@PEAIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258228,"/size":428,"@id":"?MakeDual@GEN_DTINFO@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114612,"/size":170,"@id":"?TypeDescrFromTYPEDESC@CTypeInfo2@@QEAAJPEAUtagTYPEDESC@@PEATHTYPE@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115540,"/size":170,"@id":"?TypeDescrFromTYPEDESC@CTypeInfo2@@QEAAJPEAUtagTYPEDESC@@PEATHTYPE@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502640,"/size":48,"@id":"?UM444@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508928,"/size":48,"@id":"?UM562@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510032,"/size":48,"@id":"?UM583@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526112,"/size":48,"@id":"?UM885@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529904,"/size":48,"@id":"?UM956@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396540,"/size":436,"@id":"?VtTdescToVar@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97488,"/size":128,"@id":"BSTR_UserMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466128,"/size":160,"@id":"DispatchSkip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83376,"/size":776,"@id":"LPSAFEARRAY_UserUnmarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98416,"/size":128,"@id":"BSTR_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466208,"/size":160,"@id":"DispatchSkip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84304,"/size":776,"@id":"LPSAFEARRAY_UserUnmarshal64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366544,"/size":32,"@id":"VarI4FromUI4"}

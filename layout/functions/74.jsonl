@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193884,"/size":88,"@id":"?BstrOfHstring@CTypeLib2@@QEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193888,"/size":88,"@id":"?BstrOfHstring@CTypeLib2@@QEAAJKPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354172,"/size":280,"@id":"?Div128By96@@YAKPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452656,"/size":832,"@id":"?FindName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15256,"/size":88,"@id":"?OaGetEnv@@YAPEADPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129624,"/size":2986,"@id":"?ParseFormatString@@YAJPEAGHPEAEHHHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452688,"/size":832,"@id":"?FindName@CPTLibTypeLibImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16184,"/size":88,"@id":"?OaGetEnv@@YAPEADPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130552,"/size":2986,"@id":"?ParseFormatString@@YAJPEAGHPEAEHHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438384,"/size":112,"@id":"?Release@CPEVUnkImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450080,"/size":16,"@id":"?Release@CPTIProxImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71472,"/size":32,"@id":"?ShieldActivated@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450112,"/size":16,"@id":"?Release@CPTIProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72400,"/size":32,"@id":"?ShieldActivated@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485216,"/size":48,"@id":"?UM115@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486512,"/size":48,"@id":"?UM13@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504704,"/size":48,"@id":"?UM483@@YAJPEAVCProxUniv@@ZZ"}
@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":552976,"/size":80,"@id":"ITypeInfo_RemoteCreateInstance_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554080,"/size":136,"@id":"ITypeLib_RemoteIsName_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362736,"/size":32,"@id":"VarBoolFromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95904,"/size":1216,"@id":"VarCmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96832,"/size":1216,"@id":"VarCmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351680,"/size":160,"@id":"VarNot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367728,"/size":32,"@id":"VarR4FromUI4"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":314892,"/size":752,"@id":"?AddressOfModuleFunc@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAUtagFuncDescr@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550624,"/size":32,"@id":"?EnumConnectionPoints@GEN_CPCONTAINER@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6432,"/size":105,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64176,"/size":176,"@id":"?ReleaseAppData@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7360,"/size":105,"@id":"?GetItemCustomData@CTypeLib2@@QEAAJKPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65104,"/size":176,"@id":"?ReleaseAppData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483296,"/size":48,"@id":"?UM1000@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486608,"/size":48,"@id":"?UM141@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489968,"/size":48,"@id":"?UM205@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":494576,"/size":48,"@id":"?UM292@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497360,"/size":48,"@id":"?UM345@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519008,"/size":48,"@id":"?UM751@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138480,"/size":16,"@id":"CStdStubBuffer_Disconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139408,"/size":16,"@id":"CStdStubBuffer_Disconnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403968,"/size":128,"@id":"VarI1FromDec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135440,"/size":156,"@id":"__scrt_is_nonwritable_in_current_image"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67788,"/size":40,"@id":"_mbslen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137078,"/size":6,"@id":"_o__register_onexit_function"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136368,"/size":156,"@id":"__scrt_is_nonwritable_in_current_image"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68716,"/size":40,"@id":"_mbslen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138006,"/size":6,"@id":"_o__register_onexit_function"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412652,"/size":1604,"@id":"ddlex"}

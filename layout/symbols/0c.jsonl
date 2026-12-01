@@ -1,8 +1,8 @@
-{"/rva":141248,"/size":16,"/vaddr":6442592192,"@id":"?AddRef@CTypeInfo2@@W7EAAKXZ"}
+{"/rva":142176,"/size":16,"/vaddr":6442593120,"@id":"?AddRef@CTypeInfo2@@W7EAAKXZ"}
 {"/rva":266592,"/size":68,"/vaddr":6442717536,"@id":"?FreeCaches@GENPROJ_BINDNAME_TABLE@@IEAAXXZ"}
-{"/rva":453648,"/size":64,"/vaddr":6442904592,"@id":"?GetDocumentation2@CPTLibTypeLibImpl@@UEAAJHKPEAPEAGPEAK0@Z"}
+{"/rva":453680,"/size":64,"/vaddr":6442904624,"@id":"?GetDocumentation2@CPTLibTypeLibImpl@@UEAAJHKPEAPEAGPEAK0@Z"}
 {"/rva":471948,"/size":212,"/vaddr":6442922892,"@id":"?GetRefTypeInfo@CStubTypeInfo@@QEAAJXZ"}
-{"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"?GetTypeFixups@GEN_DTINFO@@UEAAJPEAPEAVTYPEFIXUPS@@@Z"}
+{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?GetTypeFixups@GEN_DTINFO@@UEAAJPEAPEAVTYPEFIXUPS@@@Z"}
 {"/rva":297136,"/size":108,"/vaddr":6442748080,"@id":"?HdefnOfHmember@TYPE_DATA@@QEAAIKPEAI@Z"}
 {"/rva":436864,"/size":16,"/vaddr":6442887808,"@id":"?Release@CPDProxImpl@@UEAAKXZ"}
 {"/rva":486416,"/size":48,"/vaddr":6442937360,"@id":"?UM138@@YAJPEAVCProxUniv@@ZZ"}
@@ -11,11 +11,11 @@
 {"/rva":514208,"/size":48,"/vaddr":6442965152,"@id":"?UM661@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":521936,"/size":48,"/vaddr":6442972880,"@id":"?UM806@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":528176,"/size":48,"/vaddr":6442979120,"@id":"?UM923@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":136020,"/size":12,"/vaddr":6442586964,"@id":"?__scrt_uninitialize_type_info@@YAXXZ"}
-{"/rva":138368,"/size":16,"/vaddr":6442589312,"@id":"CStdStubBuffer_Invoke"}
+{"/rva":136948,"/size":12,"/vaddr":6442587892,"@id":"?__scrt_uninitialize_type_info@@YAXXZ"}
+{"/rva":139296,"/size":16,"/vaddr":6442590240,"@id":"CStdStubBuffer_Invoke"}
 {"/rva":635128,"/size":0,"/vaddr":6443086072,"@id":"IID_StdOle"}
-{"/rva":98768,"/size":16,"/vaddr":6442549712,"@id":"VARIANT_UserFree64"}
+{"/rva":99696,"/size":16,"/vaddr":6442550640,"@id":"VARIANT_UserFree64"}
 {"/rva":628064,"/size":0,"/vaddr":6443079008,"@id":"_GUID_0000015b_0000_0000_c000_000000000046"}
 {"/rva":577168,"/size":0,"/vaddr":6443028112,"@id":"_IEnumOleUndoUnitsProxyVtbl"}
-{"/rva":120128,"/size":132,"/vaddr":6442571072,"@id":"_IPropertyBag_RemoteRead_Thunk"}
+{"/rva":121056,"/size":132,"/vaddr":6442572000,"@id":"_IPropertyBag_RemoteRead_Thunk"}
 {"/rva":634928,"/size":0,"/vaddr":6443085872,"@id":"__sz_ext_ms_win_ole32_oleautomation_l1_1_0_dll"}

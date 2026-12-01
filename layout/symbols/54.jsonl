@@ -1,7 +1,7 @@
 {"/rva":195624,"/size":40,"/vaddr":6442646568,"@id":"??1?$ComPtr@UITypeLib@@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":663520,"/size":0,"/vaddr":6443114464,"@id":"??_C@_1CK@HFEFMJLF@?$AAA?$AAs?$AAs?$AAe?$AAr?$AAt?$AAO?$AAn?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd?$AAR?$AAe?$AAj?$AAe?$AAc?$AAt?$AA?$AA@"}
-{"/rva":27996,"/size":0,"/vaddr":6442478940,"@id":"?CheckForBad64BitLayout@CTypeLib2@@AEAAJW4tagSYSKIND@@@Z"}
-{"/rva":438192,"/size":176,"/vaddr":6442889136,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":28924,"/size":0,"/vaddr":6442479868,"@id":"?CheckForBad64BitLayout@CTypeLib2@@AEAAJW4tagSYSKIND@@@Z"}
+{"/rva":438160,"/size":176,"/vaddr":6442889104,"@id":"?QueryInterface@CPEVUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":551200,"/size":128,"/vaddr":6443002144,"@id":"?QueryInterface@GEN_CPCONTAINER@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":495248,"/size":48,"/vaddr":6442946192,"@id":"?UM305@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":509216,"/size":48,"/vaddr":6442960160,"@id":"?UM568@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,9 +10,9 @@
 {"/rva":524624,"/size":48,"/vaddr":6442975568,"@id":"?UM857@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525152,"/size":48,"/vaddr":6442976096,"@id":"?UM867@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":526016,"/size":48,"/vaddr":6442976960,"@id":"?UM883@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":46092,"/size":0,"/vaddr":6442497036,"@id":"?VariantVtOfHtype@CTypeInfo2@@QEAAJTHTYPE@@PEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
-{"/rva":66132,"/size":184,"/vaddr":6442517076,"@id":"InitAppData"}
-{"/procedure_size":329,"/rva":9788,"/size":329,"/vaddr":6442460732,"@id":"RefCountMap<unsigned short * __ptr64>::Increment"}
+{"/rva":47020,"/size":0,"/vaddr":6442497964,"@id":"?VariantVtOfHtype@CTypeInfo2@@QEAAJTHTYPE@@PEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
+{"/rva":67060,"/size":184,"/vaddr":6442518004,"@id":"InitAppData"}
+{"/procedure_size":329,"/rva":10716,"/size":329,"/vaddr":6442461660,"@id":"RefCountMap<unsigned short * __ptr64>::Increment"}
 {"/rva":364080,"/size":16,"/vaddr":6442815024,"@id":"VarBstrFromI1"}
 {"/rva":353440,"/size":96,"/vaddr":6442804384,"@id":"VarCyCmpR8"}
 {"/rva":342640,"/size":1680,"/vaddr":6442793584,"@id":"VarDiv"}

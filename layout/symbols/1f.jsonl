@@ -1,15 +1,15 @@
-{"/rva":9500,"/size":0,"/vaddr":6442460444,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
+{"/rva":10428,"/size":0,"/vaddr":6442461372,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
 {"/rva":648480,"/size":0,"/vaddr":6443099424,"@id":"??_C@_09DHGOCOJ@IFontDisp?$AA@"}
-{"/rva":102512,"/size":0,"/vaddr":6442553456,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
+{"/rva":103440,"/size":0,"/vaddr":6442554384,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
 {"/rva":253344,"/size":0,"/vaddr":6442704288,"@id":"?GetMops@CTypeInfo2@@UEAAJJPEAPEAG@Z"}
-{"/rva":14808,"/size":0,"/vaddr":6442465752,"@id":"?InitProcessData@@YAJXZ"}
-{"/rva":141424,"/size":16,"/vaddr":6442592368,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":15736,"/size":0,"/vaddr":6442466680,"@id":"?InitProcessData@@YAJXZ"}
+{"/rva":142352,"/size":16,"/vaddr":6442593296,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":299524,"/size":176,"/vaddr":6442750468,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":374144,"/size":96,"/vaddr":6442825088,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
 {"/rva":486992,"/size":48,"/vaddr":6442937936,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":490736,"/size":48,"/vaddr":6442941680,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":528368,"/size":48,"/vaddr":6442979312,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":548480,"/size":0,"/vaddr":6442999424,"@id":"?_Rrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
-{"/rva":139040,"/size":16,"/vaddr":6442589984,"@id":"ObjectStublessClient29"}
-{"/procedure_size":42,"/rva":58996,"/size":42,"/vaddr":6442509940,"@id":"SafeBuffer::Read<unsigned short>"}
+{"/rva":139968,"/size":16,"/vaddr":6442590912,"@id":"ObjectStublessClient29"}
+{"/procedure_size":42,"/rva":59924,"/size":42,"/vaddr":6442510868,"@id":"SafeBuffer::Read<unsigned short>"}
 {"/rva":610392,"/size":0,"/vaddr":6443061336,"@id":"__imp_GetCurrentProcessId"}

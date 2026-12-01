@@ -1,19 +1,19 @@
-{"/rva":11264,"/size":0,"/vaddr":6442462208,"@id":"??1InitOnceHolder@@QEAA@XZ"}
+{"/rva":12192,"/size":0,"/vaddr":6442463136,"@id":"??1InitOnceHolder@@QEAA@XZ"}
 {"/rva":636080,"/size":0,"/vaddr":6443087024,"@id":"??_C@_13NIHIEAGH@?$AAG?$AA?$AA@"}
 {"/rva":550556,"/size":68,"/vaddr":6443001500,"@id":"?Create@GDTINFO_CP@@SAPEAV1@XZ"}
 {"/rva":235440,"/size":40,"/vaddr":6442686384,"@id":"?Free@BLK_MGR@@QEAAXXZ"}
 {"/rva":467720,"/size":668,"/vaddr":6442918664,"@id":"?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z"}
-{"/rva":102624,"/size":0,"/vaddr":6442553568,"@id":"?ReleaseVarDesc@CDispTypeInfo@@UEAAXPEAUtagVARDESC@@@Z"}
-{"/rva":116720,"/size":32,"/vaddr":6442567664,"@id":"?SetDocString@CTypeLib2@@UEAAJPEAG@Z"}
+{"/rva":103552,"/size":0,"/vaddr":6442554496,"@id":"?ReleaseVarDesc@CDispTypeInfo@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/rva":117648,"/size":32,"/vaddr":6442568592,"@id":"?SetDocString@CTypeLib2@@UEAAJPEAG@Z"}
 {"/rva":260528,"/size":128,"/vaddr":6442711472,"@id":"?SetImplTypeFlags@GEN_DTINFO@@UEAAJIH@Z"}
 {"/rva":494960,"/size":48,"/vaddr":6442945904,"@id":"?UM29@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":519872,"/size":48,"/vaddr":6442970816,"@id":"?UM768@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":526496,"/size":48,"/vaddr":6442977440,"@id":"?UM892@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":527216,"/size":48,"/vaddr":6442978160,"@id":"?UM905@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":659872,"/size":0,"/vaddr":6443110816,"@id":"IID_GENCONNECTIONPOINT"}
-{"/rva":138560,"/size":16,"/vaddr":6442589504,"@id":"NdrProxyForwardingFunction14"}
+{"/rva":139488,"/size":16,"/vaddr":6442590432,"@id":"NdrProxyForwardingFunction14"}
 {"/rva":357184,"/size":48,"/vaddr":6442808128,"@id":"VarDecNeg"}
-{"/rva":707200,"/size":0,"/vaddr":6443158144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":707152,"/size":0,"/vaddr":6443158096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":611456,"/size":0,"/vaddr":6443062400,"@id":"__imp_ObjectStublessClient14"}
-{"/rva":138331,"/size":12,"/vaddr":6442589275,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
+{"/rva":139259,"/size":12,"/vaddr":6442590203,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
 {"/procedure_size":32,"/rva":546473,"/size":32,"/vaddr":6442997417,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139412,"/size":8,"@id":"??1?$ComPtr@UITypeInfo@@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140340,"/size":8,"@id":"??1?$ComPtr@UITypeInfo@@@WRL@Microsoft@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246712,"/size":72,"@id":"??1GEN_DTINFO@@MEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246784,"/size":48,"@id":"??_GDYN_TYPEROOT@@IEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40768,"/size":448,"@id":"?GetTypeAttr@CTypeInfo2@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41696,"/size":448,"@id":"?GetTypeAttr@CTypeInfo2@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228368,"/size":720,"@id":"?OpenForReadOnly@GTLibStorage@@SAJPEAUILockBytes@@PEAPEAUIStorage@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108032,"/size":154,"@id":"?SafeGetLocaleInfo@@YAJKKPEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108960,"/size":154,"@id":"?SafeGetLocaleInfo@@YAJKKPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281616,"/size":100,"@id":"?SetFuncHelpContext@TYPE_DATA@@QEAAJIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493472,"/size":48,"@id":"?UM271@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502256,"/size":48,"@id":"?UM437@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":525680,"/size":48,"@id":"?UM877@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525776,"/size":48,"@id":"?UM879@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405952,"/size":508,"@id":"DayOfNN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137424,"/size":16,"@id":"GetErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71744,"/size":1968,"@id":"VARIANT_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138352,"/size":16,"@id":"GetErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72672,"/size":1968,"@id":"VARIANT_UserUnmarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366032,"/size":48,"@id":"VarI2FromI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368656,"/size":16,"@id":"VarUI2FromDate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137026,"/size":6,"@id":"__stdio_common_vswprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137954,"/size":6,"@id":"__stdio_common_vswprintf_s"}

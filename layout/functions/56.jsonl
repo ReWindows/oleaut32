@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":220004,"/size":188,"@id":"LoadRegTypeLibOfSzGuidLookup_WithSyskind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402064,"/size":16,"@id":"SafeArrayReleaseData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368992,"/size":32,"@id":"VarUI2FromI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140832,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141760,"/size":32,"@id":"_guard_dispatch_icall_nop"}

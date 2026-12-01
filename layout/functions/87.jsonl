@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527408,"/size":48,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528224,"/size":48,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358620,"/size":408,"@id":"BRECORD_UserSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138720,"/size":16,"@id":"ObjectStublessClient15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139648,"/size":16,"@id":"ObjectStublessClient15"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362864,"/size":32,"@id":"VarBoolFromI2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376656,"/size":176,"@id":"VariantTimeToDosDateTime"}

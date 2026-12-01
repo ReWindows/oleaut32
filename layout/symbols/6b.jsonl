@@ -1,9 +1,9 @@
-{"/rva":10324,"/size":32,"/vaddr":6442461268,"@id":"??0CCriticalSection@ATL@@QEAA@XZ"}
+{"/rva":11252,"/size":32,"/vaddr":6442462196,"@id":"??0CCriticalSection@ATL@@QEAA@XZ"}
 {"/rva":648312,"/size":0,"/vaddr":6443099256,"@id":"??_C@_0BC@LMCAAHDG@IOleInPlaceSiteEx?$AA@"}
-{"/rva":103088,"/size":16,"/vaddr":6442554032,"@id":"?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z"}
+{"/rva":104016,"/size":16,"/vaddr":6442554960,"@id":"?DebugServerQueryInterface@CStubUniv@@UEAAJPEAPEAX@Z"}
 {"/rva":437552,"/size":0,"/vaddr":6442888496,"@id":"?Disconnect@CPSupErrProxImpl@@UEAAXXZ"}
 {"/rva":550144,"/size":192,"/vaddr":6443001088,"@id":"?OpenLongFileW@@YAHPEBGPEAU_OFLONGSTRUCTW@@I@Z"}
-{"/rva":102624,"/size":0,"/vaddr":6442553568,"@id":"?PrepareForDestruction@GEN_DTINFO@@UEAAXXZ"}
+{"/rva":103552,"/size":0,"/vaddr":6442554496,"@id":"?PrepareForDestruction@GEN_DTINFO@@UEAAXXZ"}
 {"/rva":435604,"/size":972,"/vaddr":6442886548,"@id":"?ProxyInvoke@@YAJPEAUIRpcChannelBuffer@@W4tagSYSKIND@@JAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
 {"/rva":503696,"/size":48,"/vaddr":6442954640,"@id":"?UM464@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":503984,"/size":48,"/vaddr":6442954928,"@id":"?UM46@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,10 +12,10 @@
 {"/rva":521648,"/size":48,"/vaddr":6442972592,"@id":"?UM800@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":561952,"/size":0,"/vaddr":6443012896,"@id":"?rgbiList@@3QBUtagBOOLINF@@B"}
 {"/rva":647176,"/size":0,"/vaddr":6443098120,"@id":"IID_IConnectionPoint"}
-{"/rva":133536,"/size":80,"/vaddr":6442584480,"@id":"_DllMainCRTStartup"}
+{"/rva":134464,"/size":80,"/vaddr":6442585408,"@id":"_DllMainCRTStartup"}
 {"/rva":576112,"/size":0,"/vaddr":6443027056,"@id":"_IEnumConnectionsProxyVtbl"}
-{"/rva":706900,"/size":0,"/vaddr":6443157844,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":140893,"/size":0,"/vaddr":6442591837,"@id":"__guard_ss_verify_failure_r9"}
+{"/rva":706852,"/size":0,"/vaddr":6443157796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":141821,"/size":0,"/vaddr":6442592765,"@id":"__guard_ss_verify_failure_r9"}
 {"/rva":610752,"/size":0,"/vaddr":6443061696,"@id":"__imp_GetLocalTime"}
-{"/procedure_size":80,"/rva":132720,"/size":80,"/vaddr":6442583664,"@id":"dllmain_crt_dispatch"}
+{"/procedure_size":80,"/rva":133648,"/size":80,"/vaddr":6442584592,"@id":"dllmain_crt_dispatch"}
 {"/rva":721216,"/size":0,"/vaddr":6443172160,"@id":"g_rcSystemDirectory"}

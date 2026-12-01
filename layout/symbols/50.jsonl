@@ -1,6 +1,6 @@
 {"/rva":546508,"/size":0,"/vaddr":6442997452,"@id":"??$_Insert_nohint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
-{"/rva":194736,"/size":128,"/vaddr":6442645680,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
-{"/rva":18288,"/size":0,"/vaddr":6442469232,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
+{"/rva":194740,"/size":124,"/vaddr":6442645684,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
+{"/rva":19216,"/size":0,"/vaddr":6442470160,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
 {"/rva":329280,"/size":160,"/vaddr":6442780224,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
 {"/rva":385232,"/size":432,"/vaddr":6442836176,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
 {"/rva":285092,"/size":108,"/vaddr":6442736036,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
@@ -11,9 +11,9 @@
 {"/rva":521504,"/size":48,"/vaddr":6442972448,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530432,"/size":48,"/vaddr":6442981376,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":225504,"/size":32,"/vaddr":6442676448,"@id":"OaEnablePerUserTLibRegistration"}
-{"/rva":138800,"/size":16,"/vaddr":6442589744,"@id":"ObjectStublessClient13"}
+{"/rva":139728,"/size":16,"/vaddr":6442590672,"@id":"ObjectStublessClient13"}
 {"/rva":573200,"/size":0,"/vaddr":6443024144,"@id":"_IQuickActivateStubVtbl"}
-{"/rva":707160,"/size":0,"/vaddr":6443158104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/rva":707112,"/size":0,"/vaddr":6443158056,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
 {"/rva":611496,"/size":0,"/vaddr":6443062440,"@id":"__imp_ObjectStublessClient27"}
 {"/rva":611248,"/size":0,"/vaddr":6443062192,"@id":"__imp__configure_narrow_argv"}
 {"/rva":612000,"/size":0,"/vaddr":6443062944,"@id":"__xc_a"}

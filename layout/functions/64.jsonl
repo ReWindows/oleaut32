@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":204,"@id":"?GetTypeInfo@CStubTypeLib@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534172,"/size":500,"@id":"?MarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103440,"/size":12,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80224,"/size":48,"@id":"?Return_Hr_NoOriginate@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104368,"/size":12,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81152,"/size":48,"@id":"?Return_Hr_NoOriginate@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322240,"/size":144,"@id":"?SetCustData@CTypeInfo2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486896,"/size":48,"@id":"?UM147@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493040,"/size":48,"@id":"?UM263@@YAJPEAVCProxUniv@@ZZ"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553456,"/size":48,"@id":"ITypeInfo_RemoteGetTypeAttr_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559104,"/size":208,"@id":"ITypeLib_FindName_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374376,"/size":64,"@id":"IndexOfParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141958,"/size":26,"@id":"LPSAFEARRAY_Marshal$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138400,"/size":16,"@id":"ObjectStublessClient5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109312,"/size":616,"@id":"RenderDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142886,"/size":26,"@id":"LPSAFEARRAY_Marshal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139328,"/size":16,"@id":"ObjectStublessClient5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110240,"/size":616,"@id":"RenderDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532400,"/size":48,"@id":"UnivGetTypeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282828,"/size":144,"@id":"oOpenFile"}

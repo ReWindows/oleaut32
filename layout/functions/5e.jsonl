@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139504,"/size":28,"@id":"??B?$ComPtrRef@V?$ComPtr@UITypeInfo@@@WRL@Microsoft@@@Details@WRL@Microsoft@@QEAAPEAPEAUITypeInfo@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25568,"/size":44,"@id":"?BstrOfHname@CTypeLib2@@QEAAJKPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26544,"/size":208,"@id":"?GetLibAttr@CTypeLib2@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140432,"/size":28,"@id":"??B?$ComPtrRef@V?$ComPtr@UITypeInfo@@@WRL@Microsoft@@@Details@WRL@Microsoft@@QEAAPEAPEAUITypeInfo@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26496,"/size":44,"@id":"?BstrOfHname@CTypeLib2@@QEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27472,"/size":208,"@id":"?GetLibAttr@CTypeLib2@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448400,"/size":368,"@id":"?GetVarIndexOfMemId@CPTITypeInfoImpl@@UEAAJJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102608,"/size":16,"@id":"?SetAlignment@GEN_DTINFO@@UEAAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103536,"/size":16,"@id":"?SetAlignment@GEN_DTINFO@@UEAAJG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495968,"/size":48,"@id":"?UM319@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508496,"/size":48,"@id":"?UM554@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511040,"/size":48,"@id":"?UM601@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378492,"/size":116,"@id":"HDMY2nDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553664,"/size":48,"@id":"ITypeLib2_RemoteGetLibStatistics_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559312,"/size":176,"@id":"ITypeLib_GetDocumentation_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55040,"/size":2048,"@id":"VarParseNumFromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136528,"/size":456,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55968,"/size":2048,"@id":"VarParseNumFromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137456,"/size":456,"@id":"__isa_available_init"}

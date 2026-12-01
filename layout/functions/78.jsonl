@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":119604,"/size":92,"@id":"?ConvertStringAlloc@@YAJKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120532,"/size":92,"@id":"?ConvertStringAlloc@@YAJKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330384,"/size":496,"@id":"?GetDocumentation@CTypeLib2@@UEAAJHPEAPEAG0PEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102384,"/size":128,"@id":"?RecordClear@CRecordInfo@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103312,"/size":128,"@id":"?RecordClear@CRecordInfo@@UEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332976,"/size":16,"@id":"?SetHelpFileName@CTypeLib2@@UEAAJPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494672,"/size":48,"@id":"?UM294@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495296,"/size":48,"@id":"?UM306@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378284,"/size":208,"@id":"GetCurrentYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401616,"/size":320,"@id":"SafeArrayCreateEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225536,"/size":32,"@id":"SetOaNoCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137488,"/size":16,"@id":"VariantCopyInd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135832,"/size":172,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141779,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138416,"/size":16,"@id":"VariantCopyInd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136760,"/size":172,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142707,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$30"}

@@ -1,15 +1,15 @@
-{"/rva":101824,"/size":0,"/vaddr":6442552768,"@id":"?AddRef@CStubRecordInfo@@UEAAKXZ"}
-{"/rva":13784,"/size":0,"/vaddr":6442464728,"@id":"?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z"}
+{"/rva":102752,"/size":0,"/vaddr":6442553696,"@id":"?AddRef@CStubRecordInfo@@UEAAKXZ"}
+{"/rva":14712,"/size":0,"/vaddr":6442465656,"@id":"?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z"}
 {"/rva":251664,"/size":48,"/vaddr":6442702608,"@id":"?GetDynTypeMembers@GEN_DTINFO@@UEAAJPEAPEAVDYN_TYPEMEMBERS@@@Z"}
-{"/rva":456016,"/size":48,"/vaddr":6442906960,"@id":"?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ"}
+{"/rva":456048,"/size":48,"/vaddr":6442906992,"@id":"?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ"}
 {"/rva":270132,"/size":36,"/vaddr":6442721076,"@id":"?HdefnOfIndex@DYN_BINDNAME_TABLE@@QEBAII@Z"}
 {"/rva":257616,"/size":612,"/vaddr":6442708560,"@id":"?LayOut@GEN_DTINFO@@UEAAJXZ"}
 {"/rva":228208,"/size":160,"/vaddr":6442679152,"@id":"?Open@GTLibStream@@SAJPEAUILockBytes@@KKPEAPEAUIStream@@@Z"}
-{"/rva":457312,"/size":200,"/vaddr":6442908256,"@id":"?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"?SetAlignment@STL_TYPEINFO@@UEAAJG@Z"}
+{"/rva":457376,"/size":200,"/vaddr":6442908320,"@id":"?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"?SetAlignment@STL_TYPEINFO@@UEAAJG@Z"}
 {"/rva":324784,"/size":368,"/vaddr":6442775728,"@id":"?SetTypeFlags@CTypeInfo2@@UEAAJI@Z"}
 {"/rva":507104,"/size":48,"/vaddr":6442958048,"@id":"?UM528@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":548764,"/size":0,"/vaddr":6442999708,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z"}
-{"/procedure_size":49,"/rva":9344,"/size":49,"/vaddr":6442460288,"@id":"RefCountMap<tagSAFEARRAY * __ptr64>::Decrement"}
+{"/procedure_size":49,"/rva":10272,"/size":49,"/vaddr":6442461216,"@id":"RefCountMap<tagSAFEARRAY * __ptr64>::Decrement"}
 {"/rva":368112,"/size":48,"/vaddr":6442819056,"@id":"VarR8FromUI8"}
 {"/rva":609808,"/size":0,"/vaddr":6443060752,"@id":"__imp_CoGetClassObject"}

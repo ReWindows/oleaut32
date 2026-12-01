@@ -7,9 +7,9 @@
 {"/rva":531728,"/size":48,"/vaddr":6442982672,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":532016,"/size":48,"/vaddr":6442982960,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":635112,"/size":0,"/vaddr":6443086056,"@id":"CLSID_GlobalOptions"}
-{"/procedure_size":351,"/rva":116224,"/size":351,"/vaddr":6442567168,"@id":"CTypeLib2::HnameOfStrW"}
+{"/procedure_size":351,"/rva":117152,"/size":351,"/vaddr":6442568096,"@id":"CTypeLib2::HnameOfStrW"}
 {"/rva":378224,"/size":60,"/vaddr":6442829168,"@id":"GetAltMonthNames"}
 {"/rva":646816,"/size":0,"/vaddr":6443097760,"@id":"IID_IFontDisp"}
 {"/rva":369264,"/size":16,"/vaddr":6442820208,"@id":"VarUI4FromR4"}
 {"/rva":611800,"/size":0,"/vaddr":6443062744,"@id":"__imp_VariantClear"}
-{"/rva":137590,"/size":133,"/vaddr":6442588534,"@id":"__imp_load_ReadStorageProperties"}
+{"/rva":138518,"/size":133,"/vaddr":6442589462,"@id":"__imp_load_ReadStorageProperties"}

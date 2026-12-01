@@ -1,18 +1,18 @@
-{"/rva":103264,"/size":16,"/vaddr":6442554208,"@id":"?GetAlignment@DYN_TYPEBIND@@UEAAGXZ"}
+{"/rva":104192,"/size":16,"/vaddr":6442555136,"@id":"?GetAlignment@DYN_TYPEBIND@@UEAAGXZ"}
 {"/rva":254112,"/size":736,"/vaddr":6442705056,"@id":"?GetRefTypeInfo@GEN_DTINFO@@UEAAJKPEAPEAUITypeInfo@@@Z"}
 {"/rva":308660,"/size":512,"/vaddr":6442759604,"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ"}
-{"/rva":111212,"/size":0,"/vaddr":6442562156,"@id":"?Realloc@HEAP@@QEAAJK@Z"}
-{"/rva":102624,"/size":0,"/vaddr":6442553568,"@id":"?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z"}
+{"/rva":112140,"/size":0,"/vaddr":6442563084,"@id":"?Realloc@HEAP@@QEAAJK@Z"}
+{"/rva":103552,"/size":0,"/vaddr":6442554496,"@id":"?ReleaseFuncDesc@STL_TYPEINFO@@UEAAXPEAUtagFUNCDESC@@@Z"}
 {"/rva":491600,"/size":48,"/vaddr":6442942544,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":515072,"/size":48,"/vaddr":6442966016,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":210832,"/size":1552,"/vaddr":6442661776,"@id":"?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
 {"/rva":627304,"/size":0,"/vaddr":6443078248,"@id":"CLSID_PSDispatch"}
-{"/rva":89136,"/size":48,"/vaddr":6442540080,"@id":"SafeArraySetIID"}
+{"/rva":90064,"/size":48,"/vaddr":6442541008,"@id":"SafeArraySetIID"}
 {"/rva":353360,"/size":48,"/vaddr":6442804304,"@id":"VarCyAdd"}
 {"/rva":570544,"/size":0,"/vaddr":6443021488,"@id":"_ITypeLibStubVtbl"}
 {"/rva":611968,"/size":0,"/vaddr":6443062912,"@id":"__guard_check_icall_fptr"}
 {"/rva":611008,"/size":0,"/vaddr":6443061952,"@id":"__imp_fmod"}
-{"/rva":138071,"/size":12,"/vaddr":6442589015,"@id":"__imp_load_STGMEDIUM_UserSizeExt"}
-{"/rva":137032,"/size":0,"/vaddr":6442587976,"@id":"_cexit"}
+{"/rva":138999,"/size":12,"/vaddr":6442589943,"@id":"__imp_load_STGMEDIUM_UserSizeExt"}
+{"/rva":137960,"/size":0,"/vaddr":6442588904,"@id":"_cexit"}
 {"/procedure_size":27,"/rva":547570,"/size":27,"/vaddr":6442998514,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$15"}
 {"/rva":610264,"/size":0,"/vaddr":6443061208,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

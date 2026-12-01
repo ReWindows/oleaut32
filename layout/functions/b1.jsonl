@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":546984,"/size":64,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305468,"/size":100,"@id":"?AddHdefn@DYN_BINDNAME_TABLE@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460080,"/size":64,"@id":"?Disconnect@CPTCompProxImpl@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460112,"/size":64,"@id":"?Disconnect@CPTCompProxImpl@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318800,"/size":48,"@id":"?GetAllImplTypeCustData@CTypeInfo2@@UEAAJIPEAUtagCUSTDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321184,"/size":32,"@id":"?GetTypeKind@CTypeInfo2@@UEAAJPEAW4tagTYPEKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554816,"/size":316,"@id":"?InvokeStubPreCheck@@YAJPEAUtagDISPPARAMS@@PEAPEAGKPEAPEAUtagVARIANT@@PEAPEAUtagEXCEPINFO@@PEAPEAIIPEAIPEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257104,"/size":272,"@id":"?IsIdMungable@DYN_TYPEROOT@@QEAAHKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60396,"/size":362,"@id":"?MulPower10@@YAJPEANNH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61324,"/size":362,"@id":"?MulPower10@@YAJPEANNH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297472,"/size":488,"@id":"?Read@TYPE_DATA@@QEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486800,"/size":48,"@id":"?UM145@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490784,"/size":48,"@id":"?UM220@@YAJPEAVCProxUniv@@ZZ"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":521264,"/size":48,"@id":"?UM794@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527360,"/size":48,"@id":"?UM908@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531440,"/size":48,"@id":"?UM985@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120260,"/size":172,"@id":"TlbGetErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137951,"/size":12,"@id":"__imp_load_HPALETTE_UserUnmarshalExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121188,"/size":172,"@id":"TlbGetErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138879,"/size":12,"@id":"__imp_load_HPALETTE_UserUnmarshalExt"}

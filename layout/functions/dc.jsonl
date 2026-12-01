@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519824,"/size":48,"@id":"?UM767@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525392,"/size":48,"@id":"?UM871@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534672,"/size":507,"@id":"SafeArrayRead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140578,"/size":6,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141506,"/size":6,"@id":"wcscmp"}

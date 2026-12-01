@@ -7,9 +7,9 @@
 {"/rva":208176,"/size":144,"/vaddr":6442659120,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
 {"/rva":526544,"/size":48,"/vaddr":6442977488,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":552208,"/size":64,"/vaddr":6443003152,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
-{"/rva":137512,"/size":0,"/vaddr":6442588456,"@id":"IsHPALETTE_UserMarshalExtPresent"}
-{"/rva":137512,"/size":0,"/vaddr":6442588456,"@id":"IsMonikerLoadTypeLibPresent"}
-{"/rva":93872,"/size":404,"/vaddr":6442544816,"@id":"OpenClassesRootKeyExW"}
+{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsHPALETTE_UserMarshalExtPresent"}
+{"/rva":138440,"/size":0,"/vaddr":6442589384,"@id":"IsMonikerLoadTypeLibPresent"}
+{"/rva":94800,"/size":404,"/vaddr":6442545744,"@id":"OpenClassesRootKeyExW"}
 {"/rva":353216,"/size":80,"/vaddr":6442804160,"@id":"VarR4CmpR8"}
 {"/rva":628008,"/size":0,"/vaddr":6443078952,"@id":"_GUID_e085ad58_b839_4625_b40b_4cc546e82d75"}
 {"/rva":580384,"/size":0,"/vaddr":6443031328,"@id":"_IPropertyPageStubVtbl"}

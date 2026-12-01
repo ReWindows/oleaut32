@@ -2,7 +2,7 @@
 {"/rva":655984,"/size":0,"/vaddr":6443106928,"@id":"??_C@_08IAOKKAJK@FailFast?$AA@"}
 {"/rva":627168,"/size":0,"/vaddr":6443078112,"@id":"??_C@_09KCAAJAHP@OANOCACHE?$AA@"}
 {"/rva":328136,"/size":488,"/vaddr":6442779080,"@id":"?FindAllNamesSlowly@CTypeLib2@@QEAAJPEAGKKPEAPEAUITypeInfo@@PEAJ0@Z"}
-{"/rva":466608,"/size":0,"/vaddr":6442917552,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":462256,"/size":0,"/vaddr":6442913200,"@id":"?QueryInterface@CStubDisp@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":373056,"/size":44,"/vaddr":6442824000,"@id":"?ReleaseFuncDesc@CDispTypeInfo@@UEAAXPEAUtagFUNCDESC@@@Z"}
 {"/rva":429872,"/size":92,"/vaddr":6442880816,"@id":"?ReleasePSFunctionOutArgs@@YAJPEAUIStream@@HW4tagSYSKIND@@@Z"}
 {"/rva":354748,"/size":456,"/vaddr":6442805692,"@id":"?ScaleResult@@YAHPEAKHH@Z"}
@@ -12,12 +12,12 @@
 {"/rva":506816,"/size":48,"/vaddr":6442957760,"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":518624,"/size":48,"/vaddr":6442969568,"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":725384,"/size":0,"/vaddr":6443176328,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
-{"/procedure_size":46,"/rva":104280,"/size":46,"/vaddr":6442555224,"@id":"CDateInfo::Release"}
-{"/procedure_size":113,"/rva":25072,"/size":113,"/vaddr":6442476016,"@id":"CTypeLib2::ReadBytes"}
-{"/rva":86392,"/size":72,"/vaddr":6442537336,"@id":"ErrStringCopy"}
+{"/procedure_size":46,"/rva":105208,"/size":46,"/vaddr":6442556152,"@id":"CDateInfo::Release"}
+{"/procedure_size":113,"/rva":26000,"/size":113,"/vaddr":6442476944,"@id":"CTypeLib2::ReadBytes"}
+{"/rva":87320,"/size":72,"/vaddr":6442538264,"@id":"ErrStringCopy"}
 {"/rva":646704,"/size":0,"/vaddr":6443097648,"@id":"IID_ISimpleFrameSite"}
 {"/rva":553056,"/size":64,"/vaddr":6443004000,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
-{"/rva":89184,"/size":504,"/vaddr":6442540128,"@id":"LPSAFEARRAY_Marshal"}
+{"/rva":90112,"/size":504,"/vaddr":6442541056,"@id":"LPSAFEARRAY_Marshal"}
 {"/rva":336784,"/size":128,"/vaddr":6442787728,"@id":"VarCyRound"}
-{"/rva":138355,"/size":13,"/vaddr":6442589299,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
+{"/rva":139283,"/size":13,"/vaddr":6442590227,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
 {"/rva":666064,"/size":0,"/vaddr":6443117008,"@id":"__real@416312d000000000"}

@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":287756,"/size":644,"@id":"?BuildNameCache@DYN_TYPEMEMBERS@@QEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471000,"/size":540,"@id":"?GetNames@CStubTypeInfo@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266000,"/size":76,"@id":"?Release@CDefnTypeComp@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140116,"/size":104,"@id":"?SuspendImpersonate@@YAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44952,"/size":600,"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141044,"/size":104,"@id":"?SuspendImpersonate@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45880,"/size":600,"@id":"?SysSpecificLayOut@CTypeInfo2@@QEAAJW4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486080,"/size":48,"@id":"?UM131@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488144,"/size":48,"@id":"?UM170@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493424,"/size":48,"@id":"?UM270@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500480,"/size":48,"@id":"?UM403@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520544,"/size":48,"@id":"?UM780@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530336,"/size":48,"@id":"?UM964@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92768,"/size":144,"@id":"BSTR_UserSize64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110036,"/size":256,"@id":"GetDateInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93696,"/size":144,"@id":"BSTR_UserSize64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110964,"/size":256,"@id":"GetDateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558896,"/size":144,"@id":"ITypeLib2_GetDocumentation2_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100816,"/size":96,"@id":"SafeArrayDestroyDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101744,"/size":96,"@id":"SafeArrayDestroyDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355488,"/size":16,"@id":"VarDecAdd"}
