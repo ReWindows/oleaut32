@@ -8,8 +8,6 @@
 {"@id":"?UM677@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM677@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM705@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM705@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM82@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM82@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"CbSizeArrayDesc","symbol_ids":["CbSizeArrayDesc"]}
 {"@id":"SafeArrayCreateVector","symbol_ids":["SafeArrayCreateVector"]}
 {"@id":"SafeArrayDestroyData","symbol_ids":["SafeArrayDestroyData","Thunk_SafeArrayDestroyData"]}
 {"@id":"VarUI1FromDec","symbol_ids":["VarUI1FromDec"]}
-{"@id":"__scrt_uninitialize_thread_safe_statics","symbol_ids":["__scrt_uninitialize_thread_safe_statics"]}

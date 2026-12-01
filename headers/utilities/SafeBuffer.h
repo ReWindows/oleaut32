@@ -8,11 +8,11 @@ public:
     // Symbol: ?Mul@SafeBuffer@@QEAAIII@Z
     unsigned int Mul(unsigned int, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ
-    void RaiseShieldException(char const *, ...);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?RaiseShieldException@SafeBuffer@@QEAAXKPEBDZZ
     void RaiseShieldException(unsigned long, char const *, ...);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ
+    void RaiseShieldException(char const *, ...);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0SafeBuffer@@QEAA@PEAKPEAE@Z
     SafeBuffer(unsigned long *, unsigned char *);

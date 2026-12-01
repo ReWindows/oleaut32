@@ -1,14 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12192,"/size":13,"@id":"??1InitOnceHolder@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550556,"/size":68,"@id":"?Create@GDTINFO_CP@@SAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235440,"/size":40,"@id":"?Free@BLK_MGR@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467640,"/size":668,"@id":"?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117680,"/size":32,"@id":"?SetDocString@CTypeLib2@@UEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260528,"/size":128,"@id":"?SetImplTypeFlags@GEN_DTINFO@@UEAAJIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494960,"/size":48,"@id":"?UM29@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519872,"/size":48,"@id":"?UM768@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526496,"/size":48,"@id":"?UM892@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527216,"/size":48,"@id":"?UM905@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139520,"/size":16,"@id":"NdrProxyForwardingFunction14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357184,"/size":48,"@id":"VarDecNeg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139291,"/size":12,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546473,"/size":32,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<unsigned short * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92828,"/size":20,"@id":"??1InitOnceHolder@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557420,"/size":68,"@id":"?Create@GDTINFO_CP@@SAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225004,"/size":40,"@id":"?Free@BLK_MGR@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474024,"/size":668,"@id":"?GetCustDataStub@CStubTypeInfo@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108192,"/size":32,"@id":"?SetDocString@CTypeLib2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250016,"/size":128,"@id":"?SetImplTypeFlags@GEN_DTINFO@@UEAAJIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501392,"/size":48,"@id":"?UM29@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526304,"/size":48,"@id":"?UM768@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532928,"/size":48,"@id":"?UM892@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533648,"/size":48,"@id":"?UM905@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118240,"/size":16,"@id":"NdrProxyForwardingFunction14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349680,"/size":48,"@id":"VarDecNeg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118011,"/size":12,"@id":"__imp_load_SxsOleAut32MapConfiguredClsidToReferenceClsid"}

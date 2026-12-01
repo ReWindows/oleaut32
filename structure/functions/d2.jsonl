@@ -5,4 +5,3 @@
 {"@id":"SafeArrayCreate","symbol_ids":["SafeArrayCreate"]}
 {"@id":"__scrt_dllmain_uninitialize_critical","symbol_ids":["__scrt_dllmain_uninitialize_critical"]}
 {"@id":"_o_floor","symbol_ids":["_o_floor","floor"]}
-{"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"]}

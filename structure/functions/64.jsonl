@@ -14,8 +14,6 @@
 {"@id":"ITypeInfo_RemoteGetTypeAttr_Thunk","symbol_ids":["ITypeInfo_RemoteGetTypeAttr_Thunk"]}
 {"@id":"ITypeLib_FindName_Proxy","symbol_ids":["ITypeLib_FindName_Proxy"]}
 {"@id":"IndexOfParam","symbol_ids":["IndexOfParam"]}
-{"@id":"LPSAFEARRAY_Marshal$fin$0","symbol_ids":["LPSAFEARRAY_Marshal$fin$0"]}
 {"@id":"ObjectStublessClient5","symbol_ids":["ObjectStublessClient5"]}
-{"@id":"RenderDate","symbol_ids":["RenderDate"]}
 {"@id":"UnivGetTypeInfo","symbol_ids":["UnivGetTypeInfo"]}
 {"@id":"oOpenFile","symbol_ids":["oOpenFile"]}

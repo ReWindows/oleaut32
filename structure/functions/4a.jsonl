@@ -1,7 +1,7 @@
-{"@id":"??1CStubWrapper@@UEAA@XZ","symbol_ids":["??1CStubWrapper@@UEAA@XZ","CStubWrapper::~CStubWrapper"]}
+{"@id":"??1CStubWrapper@@UEAA@XZ","symbol_ids":["??1CStubWrapper@@UEAA@XZ"]}
 {"@id":"?AddRef@CRecordInfo@@UEAAKXZ","symbol_ids":["?AddRef@CRecordInfo@@UEAAKXZ"]}
 {"@id":"?Disconnect@CStubUniv@@UEAAXXZ","symbol_ids":["?Disconnect@CStubUniv@@UEAAXXZ"]}
-{"@id":"?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z","symbol_ids":["?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z","RefCountMap<unsigned short * __ptr64>::Get"]}
+{"@id":"?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z","symbol_ids":["?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z"]}
 {"@id":"?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z","symbol_ids":["?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z"]}
 {"@id":"?SizeofConstVal@TYPE_DATA@@QEAAIPEAVVAR_DEFN@@I@Z","symbol_ids":["?SizeofConstVal@TYPE_DATA@@QEAAIPEAVVAR_DEFN@@I@Z"]}
 {"@id":"?TypeLibUnloaded@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@@Z","symbol_ids":["?TypeLibUnloaded@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@@Z"]}

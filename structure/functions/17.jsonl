@@ -1,13 +1,10 @@
-{"@id":"??$IID_PPV_ARGS_Helper@V?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@@@YAPEAPEAXV?$ComPtrRef@V?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z","symbol_ids":["??$IID_PPV_ARGS_Helper@V?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@@@YAPEAPEAXV?$ComPtrRef@V?$ComPtr@UIPackagedComProxyStubCatalogInternal@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"]}
 {"@id":"?AddRef@CPDProxImpl@@UEAAKXZ","symbol_ids":["?AddRef@CPDProxImpl@@UEAAKXZ"]}
 {"@id":"?SetVarHelpContext@CTypeInfo2@@UEAAJIK@Z","symbol_ids":["?SetVarHelpContext@CTypeInfo2@@UEAAJIK@Z"]}
 {"@id":"?SetVarName@TYPE_DATA@@QEAAJIPEAD@Z","symbol_ids":["?SetVarName@TYPE_DATA@@QEAAJIPEAD@Z"]}
-{"@id":"?SysFreeStringImpl@@YAXPEAG@Z","symbol_ids":["?SysFreeStringImpl@@YAXPEAG@Z","SysFreeStringImpl"]}
+{"@id":"?SysFreeStringImpl@@YAXPEAG@Z","symbol_ids":["?SysFreeStringImpl@@YAXPEAG@Z"]}
 {"@id":"?UM261@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM261@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM45@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM45@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM802@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM802@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"GetRealClassFactory","symbol_ids":["GetRealClassFactory"]}
-{"@id":"LEGAL_DAY","symbol_ids":["LEGAL_DAY"]}
 {"@id":"VarI2FromI1","symbol_ids":["VarI2FromI1"]}
 {"@id":"VarUI4FromDec","symbol_ids":["VarUI4FromDec"]}
 {"@id":"__scrt_dllmain_before_initialize_c","symbol_ids":["__scrt_dllmain_before_initialize_c"]}

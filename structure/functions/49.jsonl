@@ -6,7 +6,5 @@
 {"@id":"CLIPFORMAT_UserMarshal","symbol_ids":["CLIPFORMAT_UserMarshal"]}
 {"@id":"IPersistMemory_RemoteSave_Thunk","symbol_ids":["IPersistMemory_RemoteSave_Thunk"]}
 {"@id":"SafeArrayRedim","symbol_ids":["SafeArrayRedim"]}
-{"@id":"StripDirsFromEnd","symbol_ids":["StripDirsFromEnd"]}
 {"@id":"UnRegisterTypeLib","symbol_ids":["UnRegisterTypeLib"]}
 {"@id":"VarFormatFromTokens","symbol_ids":["VarFormatFromTokens"]}
-{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0"]}

@@ -1,4 +1,5 @@
 {"@id":"?GetPrimaryInterface@@YAJPEAUITypeInfo@@PEAPEAU1@@Z","symbol_ids":["?GetPrimaryInterface@@YAJPEAUITypeInfo@@PEAPEAU1@@Z"]}
+{"@id":"?InterlockedDecRefCnt@@YAHPEAK0@Z","symbol_ids":["?InterlockedDecRefCnt@@YAHPEAK0@Z"]}
 {"@id":"?Make32BitCookieFrom64BitPtr@Map64To32@@QEAAK_J@Z","symbol_ids":["?Make32BitCookieFrom64BitPtr@Map64To32@@QEAAK_J@Z"]}
 {"@id":"?SetDirectory@GenericTypeLibOLE@@IEAAJPEAGH@Z","symbol_ids":["?SetDirectory@GenericTypeLibOLE@@IEAAJPEAGH@Z"]}
 {"@id":"?UM1017@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1017@@YAJPEAVCProxUniv@@ZZ"]}

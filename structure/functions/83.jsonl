@@ -1,8 +1,8 @@
 {"@id":"??$_Insert_at@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@AEAU?$pair@QEAUtagSAFEARRAY@@H@1@1@Z","symbol_ids":["??$_Insert_at@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@AEAU?$pair@QEAUtagSAFEARRAY@@H@1@1@Z","??$_Insert_at@AEAU?$pair@QEAXH@std@@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@1@AEAU?$pair@QEAXH@1@1@Z"]}
 {"@id":"??0DYN_TYPEMEMBERS@@QEAA@XZ","symbol_ids":["??0DYN_TYPEMEMBERS@@QEAA@XZ"]}
-{"@id":"??1CTypeLib2@@QEAA@XZ","symbol_ids":["??1CTypeLib2@@QEAA@XZ","CTypeLib2::~CTypeLib2"]}
-{"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z"]}
-{"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z","symbol_ids":["?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z","CTypeInfo2::AddFuncDesc"]}
+{"@id":"??1CTypeLib2@@QEAA@XZ","symbol_ids":["??1CTypeLib2@@QEAA@XZ"]}
+{"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z","MemFree"]}
+{"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z","symbol_ids":["?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z"]}
 {"@id":"?AddImplType@GEN_DTINFO@@UEAAJIK@Z","symbol_ids":["?AddImplType@GEN_DTINFO@@UEAAJIK@Z"]}
 {"@id":"?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z","symbol_ids":["?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"]}
 {"@id":"?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z","symbol_ids":["?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z"]}
