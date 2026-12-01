@@ -1,13 +1,13 @@
-{"/rva":506904,"/size":172,"/vaddr":6442957848,"@id":"??1CProxUniv@@QEAA@XZ"}
+{"/rva":505576,"/size":172,"/vaddr":6442956520,"@id":"??1CProxUniv@@QEAA@XZ"}
 {"/rva":663912,"/size":0,"/vaddr":6443114856,"@id":"??_7CProxyWrapper@@6B@"}
-{"/rva":566080,"/size":96,"/vaddr":6443017024,"@id":"?CountRefs@CStubWrapper@@UEAAKXZ"}
+{"/rva":564752,"/size":96,"/vaddr":6443015696,"@id":"?CountRefs@CStubWrapper@@UEAAKXZ"}
 {"/rva":371440,"/size":0,"/vaddr":6442822384,"@id":"?EnumElements@GTLibStorage@@UEAAJKPEAXKPEAPEAUIEnumSTATSTG@@@Z"}
 {"/rva":351024,"/size":96,"/vaddr":6442801968,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
 {"/rva":106844,"/size":180,"/vaddr":6442557788,"@id":"?InitDateInfo@@YAJH@Z"}
-{"/rva":533072,"/size":288,"/vaddr":6442984016,"@id":"?ParamdescWrite@@YAJPEAUIStream@@PEAUtagPARAMDESC@@W4tagSYSKIND@@@Z"}
-{"/rva":493856,"/size":1680,"/vaddr":6442944800,"@id":"?TakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
-{"/rva":614064,"/size":64,"/vaddr":6443065008,"@id":"?UM753@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":629744,"/size":64,"/vaddr":6443080688,"@id":"?UM974@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531744,"/size":288,"/vaddr":6442982688,"@id":"?ParamdescWrite@@YAJPEAUIStream@@PEAUtagPARAMDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":492528,"/size":1680,"/vaddr":6442943472,"@id":"?TakeVar@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXKPEAUtagVARIANT@@@Z"}
+{"/rva":612736,"/size":64,"/vaddr":6443063680,"@id":"?UM753@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":628416,"/size":64,"/vaddr":6443079360,"@id":"?UM974@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":816256,"/size":0,"/vaddr":6443267200,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/rva":709352,"/size":0,"/vaddr":6443160296,"@id":"__imp_GetStringTypeExW"}
 {"/rva":860208,"/size":0,"/vaddr":6443311152,"@id":"__imp_IIDFromString"}
@@ -15,4 +15,4 @@
 {"/rva":709888,"/size":0,"/vaddr":6443160832,"@id":"__imp_floor"}
 {"/rva":709984,"/size":0,"/vaddr":6443160928,"@id":"__imp_wcstoul"}
 {"/rva":327112,"/size":0,"/vaddr":6442778056,"@id":"__vcrt_thread_attach"}
-{"/procedure_size":23,"/rva":652396,"/size":23,"/vaddr":6443103340,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/procedure_size":23,"/rva":651068,"/size":23,"/vaddr":6443102012,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
