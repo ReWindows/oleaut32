@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Method | PDB Internal | ABI __cdecl | ?Allocate@CAllowedOutOfProcIIDList@@QEAAHK@Z
 pub unsafe fn CAllowedOutOfProcIIDList_Allocate(this: *mut CAllowedOutOfProcIIDList, p0: u32) -> i32 {
-    let address = crate::resolve(0x87c2c);
+    let address = crate::resolve(0x87dfc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CAllowedOutOfProcIIDList, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)

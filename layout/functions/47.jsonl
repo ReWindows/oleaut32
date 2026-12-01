@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":546652,"/size":44,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547116,"/size":44,"@id":"?AtlThrowImpl@ATL@@YAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46208,"/size":200,"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254628,"/size":168,"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454128,"/size":416,"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368944,"/size":32,"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254676,"/size":168,"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454208,"/size":416,"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368992,"/size":32,"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490512,"/size":48,"@id":"?UM230@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496896,"/size":48,"@id":"?UM351@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517104,"/size":48,"@id":"?UM730@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464672,"/size":134,"@id":"DispatchClone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147472,"/size":16,"@id":"NdrOleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359744,"/size":144,"@id":"VarCyFromStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549260,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464688,"/size":134,"@id":"DispatchClone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147520,"/size":16,"@id":"NdrOleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359792,"/size":144,"@id":"VarCyFromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549724,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$1"}

@@ -1,22 +1,22 @@
-{"/rva":148976,"/size":16,"/vaddr":6442599920,"@id":"?GetTypeInfoCount@CTypeLib2@@UEAAIXZ"}
-{"/rva":426808,"/size":364,"/vaddr":6442877752,"@id":"?PSInit@CProxUniv@@QEAAJXZ"}
-{"/rva":148896,"/size":16,"/vaddr":6442599840,"@id":"?QueryInterface@CTypeLib2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":108224,"/size":0,"/vaddr":6442559168,"@id":"?Release@CPSFactory@@UEAAKXZ"}
-{"/rva":457168,"/size":36,"/vaddr":6442908112,"@id":"?ReleaseTLibAttr@CPTLibTypeLibImpl@@UEAAXPEAUtagTLIBATTR@@@Z"}
-{"/rva":449568,"/size":0,"/vaddr":6442900512,"@id":"?ReleaseVarDesc@CPTITypeInfoImpl@@UEAAXPEAUtagVARDESC@@@Z"}
-{"/rva":449584,"/size":108,"/vaddr":6442900528,"@id":"?TypeattrRead@@YAJPEAUIStream@@PEAUtagTYPEATTR@@W4tagSYSKIND@@@Z"}
+{"/rva":149024,"/size":16,"/vaddr":6442599968,"@id":"?GetTypeInfoCount@CTypeLib2@@UEAAIXZ"}
+{"/rva":426856,"/size":364,"/vaddr":6442877800,"@id":"?PSInit@CProxUniv@@QEAAJXZ"}
+{"/rva":148944,"/size":16,"/vaddr":6442599888,"@id":"?QueryInterface@CTypeLib2@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":108272,"/size":0,"/vaddr":6442559216,"@id":"?Release@CPSFactory@@UEAAKXZ"}
+{"/rva":457248,"/size":36,"/vaddr":6442908192,"@id":"?ReleaseTLibAttr@CPTLibTypeLibImpl@@UEAAXPEAUtagTLIBATTR@@@Z"}
+{"/rva":449648,"/size":0,"/vaddr":6442900592,"@id":"?ReleaseVarDesc@CPTITypeInfoImpl@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/rva":449664,"/size":108,"/vaddr":6442900608,"@id":"?TypeattrRead@@YAJPEAUIStream@@PEAUtagTYPEATTR@@W4tagSYSKIND@@@Z"}
 {"/rva":488448,"/size":48,"/vaddr":6442939392,"@id":"?UM191@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":504864,"/size":48,"/vaddr":6442955808,"@id":"?UM500@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":511344,"/size":48,"/vaddr":6442962288,"@id":"?UM622@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":513696,"/size":48,"/vaddr":6442964640,"@id":"?UM667@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":516912,"/size":48,"/vaddr":6442967856,"@id":"?UM727@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":720928,"/size":0,"/vaddr":6443171872,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":725040,"/size":0,"/vaddr":6443175984,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":544,"/rva":58784,"/size":544,"/vaddr":6442509728,"@id":"CTypeInfo2::GetIDsOfNamesHname"}
 {"/rva":80932,"/size":60,"/vaddr":6442531876,"@id":"ErrSysAllocString"}
-{"/procedure_size":73,"/rva":373280,"/size":73,"/vaddr":6442824224,"@id":"GY2nDays"}
-{"/rva":553840,"/size":64,"/vaddr":6443004784,"@id":"IAdviseSinkEx_RemoteOnViewChange_Thunk"}
-{"/procedure_size":29,"/rva":104480,"/size":29,"/vaddr":6442555424,"@id":"IsDBCS#1"}
-{"/rva":147392,"/size":16,"/vaddr":6442598336,"@id":"ObjectStublessClient24"}
-{"/rva":615088,"/size":0,"/vaddr":6443066032,"@id":"__imp__wtol"}
-{"/procedure_size":7,"/rva":549365,"/size":7,"/vaddr":6443000309,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$16"}
-{"/procedure_size":7,"/rva":549049,"/size":7,"/vaddr":6442999993,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$22"}
+{"/procedure_size":73,"/rva":373328,"/size":73,"/vaddr":6442824272,"@id":"GY2nDays"}
+{"/rva":554304,"/size":64,"/vaddr":6443005248,"@id":"IAdviseSinkEx_RemoteOnViewChange_Thunk"}
+{"/procedure_size":29,"/rva":104528,"/size":29,"/vaddr":6442555472,"@id":"IsDBCS#1"}
+{"/rva":147440,"/size":16,"/vaddr":6442598384,"@id":"ObjectStublessClient24"}
+{"/rva":619296,"/size":0,"/vaddr":6443070240,"@id":"__imp__wtol"}
+{"/procedure_size":7,"/rva":549829,"/size":7,"/vaddr":6443000773,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$16"}
+{"/procedure_size":7,"/rva":549513,"/size":7,"/vaddr":6443000457,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$22"}

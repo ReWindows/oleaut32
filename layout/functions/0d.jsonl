@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":276408,"/size":236,"@id":"?GetHimptype@IMPMGR@@QEAAJPEAUITypeInfo@@W4DEPEND_KIND@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276456,"/size":236,"@id":"?GetHimptype@IMPMGR@@QEAAJPEAUITypeInfo@@W4DEPEND_KIND@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489792,"/size":48,"@id":"?UM217@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496368,"/size":48,"@id":"?UM341@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501936,"/size":48,"@id":"?UM446@@YAJPEAVCProxUniv@@ZZ"}
@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":508560,"/size":48,"@id":"?UM570@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520416,"/size":48,"@id":"?UM793@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531072,"/size":48,"@id":"?UM993@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299312,"/size":128,"@id":"?Write@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356800,"/size":144,"@id":"CLEANLOCALSTORAGE_UserUnmarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357740,"/size":60,"@id":"DispFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395456,"/size":80,"@id":"HWND_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299360,"/size":128,"@id":"?Write@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356848,"/size":144,"@id":"CLEANLOCALSTORAGE_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357788,"/size":60,"@id":"DispFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395504,"/size":80,"@id":"HWND_UserFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531648,"/size":32,"@id":"UnivGetTypeInfoCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361408,"/size":16,"@id":"VarI2FromR4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332256,"/size":240,"@id":"VarR8Round"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361456,"/size":16,"@id":"VarI2FromR4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332304,"/size":240,"@id":"VarR8Round"}

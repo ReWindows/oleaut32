@@ -1,18 +1,18 @@
-{"/rva":143136,"/size":44,"/vaddr":6442594080,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}
-{"/rva":377076,"/size":572,"/vaddr":6442828020,"@id":"?CopyTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAVCRecordInfo@@1H@Z"}
-{"/rva":348284,"/size":180,"/vaddr":6442799228,"@id":"?Div96By64@@YAKPEAKTSPLIT64@@@Z"}
-{"/rva":426272,"/size":352,"/vaddr":6442877216,"@id":"?Invoke@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/rva":436912,"/size":528,"/vaddr":6442887856,"@id":"?Next@CPEVEnumVARIANTImpl@@UEAAJKPEAUtagVARIANT@@PEAK@Z"}
-{"/rva":543776,"/size":32,"/vaddr":6442994720,"@id":"?RewindBuffer@CStreamOnBuffer@@UEAAJXZ"}
+{"/rva":143184,"/size":44,"/vaddr":6442594128,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}
+{"/rva":377124,"/size":572,"/vaddr":6442828068,"@id":"?CopyTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAVCRecordInfo@@1H@Z"}
+{"/rva":348332,"/size":180,"/vaddr":6442799276,"@id":"?Div96By64@@YAKPEAKTSPLIT64@@@Z"}
+{"/rva":426320,"/size":352,"/vaddr":6442877264,"@id":"?Invoke@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/rva":436960,"/size":528,"/vaddr":6442887904,"@id":"?Next@CPEVEnumVARIANTImpl@@UEAAJKPEAUtagVARIANT@@PEAK@Z"}
+{"/rva":544240,"/size":32,"/vaddr":6442995184,"@id":"?RewindBuffer@CStreamOnBuffer@@UEAAJXZ"}
 {"/rva":498672,"/size":48,"/vaddr":6442949616,"@id":"?UM385@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":499632,"/size":48,"/vaddr":6442950576,"@id":"?UM402@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501312,"/size":48,"/vaddr":6442952256,"@id":"?UM434@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":507072,"/size":48,"/vaddr":6442958016,"@id":"?UM542@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":508800,"/size":48,"/vaddr":6442959744,"@id":"?UM575@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":537768,"/size":664,"/vaddr":6442988712,"@id":"?UnmarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/rva":557952,"/size":48,"/vaddr":6443008896,"@id":"IAdviseSinkEx_OnViewChange_Proxy"}
-{"/rva":766128,"/size":0,"/vaddr":6443217072,"@id":"__imp_CLIPFORMAT_UserMarshalExt"}
-{"/rva":614936,"/size":0,"/vaddr":6443065880,"@id":"__imp__i64tow_s"}
-{"/procedure_size":7,"/rva":549323,"/size":7,"/vaddr":6443000267,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$10"}
-{"/procedure_size":7,"/rva":548902,"/size":7,"/vaddr":6442999846,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1"}
-{"/procedure_size":7,"/rva":544794,"/size":7,"/vaddr":6442995738,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$19"}
+{"/rva":538036,"/size":664,"/vaddr":6442988980,"@id":"?UnmarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/rva":558512,"/size":48,"/vaddr":6443009456,"@id":"IAdviseSinkEx_OnViewChange_Proxy"}
+{"/rva":770224,"/size":0,"/vaddr":6443221168,"@id":"__imp_CLIPFORMAT_UserMarshalExt"}
+{"/rva":619144,"/size":0,"/vaddr":6443070088,"@id":"__imp__i64tow_s"}
+{"/procedure_size":7,"/rva":549787,"/size":7,"/vaddr":6443000731,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$10"}
+{"/procedure_size":7,"/rva":549366,"/size":7,"/vaddr":6443000310,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$1"}
+{"/procedure_size":7,"/rva":545258,"/size":7,"/vaddr":6442996202,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$19"}

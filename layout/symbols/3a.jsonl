@@ -1,9 +1,9 @@
-{"/rva":241360,"/size":480,"/vaddr":6442692304,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
-{"/rva":446752,"/size":336,"/vaddr":6442897696,"@id":"?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z"}
-{"/rva":149216,"/size":32,"/vaddr":6442600160,"@id":"?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
-{"/rva":246028,"/size":192,"/vaddr":6442696972,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
-{"/rva":543200,"/size":96,"/vaddr":6442994144,"@id":"?QueryInterface@CStreamOnBuffer@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":223328,"/size":224,"/vaddr":6442674272,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
+{"/rva":241408,"/size":480,"/vaddr":6442692352,"@id":"?GetFuncDesc@GEN_DTINFO@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
+{"/rva":446864,"/size":336,"/vaddr":6442897808,"@id":"?GetTypeKind@CPTITypeInfoImpl@@UEAAJPEAW4tagTYPEKIND@@@Z"}
+{"/rva":149264,"/size":32,"/vaddr":6442600208,"@id":"?GetUnmarshalClass@CRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAU2@@Z"}
+{"/rva":246076,"/size":192,"/vaddr":6442697020,"@id":"?InterfaceFuncdescToDispatch@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/rva":543664,"/size":96,"/vaddr":6442994608,"@id":"?QueryInterface@CStreamOnBuffer@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":223376,"/size":224,"/vaddr":6442674320,"@id":"?StriEq@NAMMGR@@QEAAHPEBD0@Z"}
 {"/rva":482976,"/size":48,"/vaddr":6442933920,"@id":"?UM100@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":494640,"/size":48,"/vaddr":6442945584,"@id":"?UM309@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":506400,"/size":48,"/vaddr":6442957344,"@id":"?UM52@@YAJPEAVCProxUniv@@ZZ"}
@@ -15,5 +15,5 @@
 {"/rva":527472,"/size":48,"/vaddr":6442978416,"@id":"?UM925@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530592,"/size":48,"/vaddr":6442981536,"@id":"?UM984@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":531312,"/size":48,"/vaddr":6442982256,"@id":"?UM998@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":519,"/rva":464812,"/size":519,"/vaddr":6442915756,"@id":"DispatchNext"}
-{"/rva":363152,"/size":32,"/vaddr":6442814096,"@id":"VarR8FromUI4"}
+{"/procedure_size":519,"/rva":464828,"/size":519,"/vaddr":6442915772,"@id":"DispatchNext"}
+{"/rva":363200,"/size":32,"/vaddr":6442814144,"@id":"VarR8FromUI4"}
