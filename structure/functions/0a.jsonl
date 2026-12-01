@@ -4,8 +4,10 @@
 {"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM301@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM334@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM473@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","symbol_ids":["?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"]}
+{"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","symbol_ids":["?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z","ElemInfoTable::VerifyPropFuncs"]}
 {"@id":"DispCheckICall","symbol_ids":["DispCheckICall"]}
 {"@id":"TlbIndexOfParam","symbol_ids":["TlbIndexOfParam"]}
 {"@id":"__scrt_dllmain_exception_filter","symbol_ids":["__scrt_dllmain_exception_filter"]}
+{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"]}
+{"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17","symbol_ids":["`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17","`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17","`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17"]}
 {"@id":"sscanf_s","symbol_ids":["sscanf_s"]}

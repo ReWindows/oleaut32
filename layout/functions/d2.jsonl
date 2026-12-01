@@ -1,7 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":218060,"/size":340,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503456,"/size":48,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518384,"/size":48,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503440,"/size":48,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518368,"/size":48,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134544,"/size":16,"@id":"ObjectStublessClient3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88688,"/size":608,"@id":"SafeArrayCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130160,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132336,"/size":12,"@id":"_o_floor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544034,"/size":29,"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544551,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$8"}

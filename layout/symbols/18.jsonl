@@ -1,11 +1,12 @@
 {"/rva":587424,"/size":0,"/vaddr":6443038368,"@id":"??_7DYN_TYPEROOT@@6B@"}
-{"/rva":136112,"/size":0,"/vaddr":6442587056,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
-{"/rva":449456,"/size":336,"/vaddr":6442900400,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
-{"/rva":60880,"/size":320,"/vaddr":6442511824,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/rva":491888,"/size":48,"/vaddr":6442942832,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":494768,"/size":48,"/vaddr":6442945712,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":497312,"/size":48,"/vaddr":6442948256,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":501008,"/size":48,"/vaddr":6442951952,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511328,"/size":48,"/vaddr":6442962272,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":137360,"/size":0,"/vaddr":6442588304,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":449488,"/size":336,"/vaddr":6442900432,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
+{"/rva":60880,"/size":0,"/vaddr":6442511824,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":491872,"/size":48,"/vaddr":6442942816,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":494752,"/size":48,"/vaddr":6442945696,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497296,"/size":48,"/vaddr":6442948240,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500992,"/size":48,"/vaddr":6442951936,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511312,"/size":48,"/vaddr":6442962256,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":656912,"/size":0,"/vaddr":6443107856,"@id":"IID_ITypeChangeEvents"}
-{"/rva":610768,"/size":0,"/vaddr":6443061712,"@id":"__imp__ultow_s"}
+{"/rva":610760,"/size":0,"/vaddr":6443061704,"@id":"__imp__ultow_s"}
+{"/procedure_size":7,"/rva":540373,"/size":7,"/vaddr":6442991317,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$16"}

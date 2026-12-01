@@ -1,7 +1,7 @@
 {"@id":"??0DYN_TYPEMEMBERS@@QEAA@XZ","symbol_ids":["??0DYN_TYPEMEMBERS@@QEAA@XZ"]}
-{"@id":"??1CTypeLib2@@QEAA@XZ","symbol_ids":["??1CTypeLib2@@QEAA@XZ"]}
+{"@id":"??1CTypeLib2@@QEAA@XZ","symbol_ids":["??1CTypeLib2@@QEAA@XZ","CTypeLib2::~CTypeLib2"]}
 {"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z"]}
-{"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z","symbol_ids":["?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z"]}
+{"@id":"?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z","symbol_ids":["?AddFuncDesc@CTypeInfo2@@UEAAJIPEAUtagFUNCDESC@@@Z","CTypeInfo2::AddFuncDesc"]}
 {"@id":"?AddImplType@GEN_DTINFO@@UEAAJIK@Z","symbol_ids":["?AddImplType@GEN_DTINFO@@UEAAJIK@Z"]}
 {"@id":"?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z","symbol_ids":["?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"]}
 {"@id":"?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z","symbol_ids":["?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z"]}

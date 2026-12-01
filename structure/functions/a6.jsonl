@@ -1,10 +1,10 @@
 {"@id":"?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z","symbol_ids":["?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"]}
 {"@id":"?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z","symbol_ids":["?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z"]}
-{"@id":"?Destroy@CTypeInfo2@@QEAAXXZ","symbol_ids":["?Destroy@CTypeInfo2@@QEAAXXZ"]}
+{"@id":"?Destroy@CTypeInfo2@@QEAAXXZ","symbol_ids":["?Destroy@CTypeInfo2@@QEAAXXZ","CTypeInfo2::Destroy"]}
 {"@id":"?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z","symbol_ids":["?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z"]}
 {"@id":"?GetFuncCustDataInternal@CTypeInfo2@@QEAAJIKIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z","symbol_ids":["?GetFuncCustDataInternal@CTypeInfo2@@QEAAJIKIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"]}
 {"@id":"?GetTypeAttr@GEN_DTINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z","symbol_ids":["?GetTypeAttr@GEN_DTINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z"]}
-{"@id":"?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z","symbol_ids":["?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z"]}
+{"@id":"?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z","symbol_ids":["?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z","CTypeLib2::HnameOfStrW"]}
 {"@id":"?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z","symbol_ids":["?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z"]}
 {"@id":"?Release@STL_TYPEINFO@@W7EAAKXZ","symbol_ids":["?Release@STL_TYPEINFO@@W7EAAKXZ"]}
 {"@id":"?SetModified@STL_TYPEINFO@@QEAAJH@Z","symbol_ids":["?SetModified@STL_TYPEINFO@@QEAAJH@Z"]}
@@ -16,3 +16,4 @@
 {"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM81@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"VarRound","symbol_ids":["VarRound"]}
 {"@id":"__local_stdio_printf_options","symbol_ids":["__local_stdio_printf_options"]}
+{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0"]}

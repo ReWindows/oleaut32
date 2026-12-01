@@ -1,1 +1,1 @@
-{"@id":"CStubWrapper","confidence":"certain","evidence_symbol":"?CreateStub@CPSFactory@@UEAAJAEBU_GUID@@PEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CStubWrapper","size":96,"source":"pe-allocation-vftable-dataflow"}
+{"@id":"CStubWrapper","confidence":"certain","evidence_symbol":"CPSFactory::CreateStub","identity":"vftable","kind":"allocation-size-evidence","name":"CStubWrapper","size":96,"source":"pe-allocation-vftable-dataflow"}

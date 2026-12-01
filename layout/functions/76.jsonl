@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309432,"/size":440,"@id":"?BindHnameBase@CTypeInfo2@@QEAAJPEAVInfoDef@@HPEAGKKGHPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82724,"/size":104,"@id":"?Mul@SafeBuffer@@QEAAIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422788,"/size":268,"@id":"?PSInit@CStubUniv@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505040,"/size":48,"@id":"?UM587@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520112,"/size":48,"@id":"?UM86@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522656,"/size":48,"@id":"?UM917@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525488,"/size":48,"@id":"?UM970@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309464,"/size":440,"@id":"?BindHnameBase@CTypeInfo2@@QEAAJPEAVInfoDef@@HPEAGKKGHPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82724,"/size":98,"@id":"?Mul@SafeBuffer@@QEAAIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422820,"/size":268,"@id":"?PSInit@CStubUniv@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505024,"/size":48,"@id":"?UM587@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520096,"/size":48,"@id":"?UM86@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522640,"/size":48,"@id":"?UM917@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525472,"/size":48,"@id":"?UM970@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544853,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540331,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$10"}
