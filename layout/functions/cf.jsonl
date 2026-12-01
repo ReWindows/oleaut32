@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":553232,"/size":164,"@id":"??$_Try_emplace@AEBQEAUtagSAFEARRAY@@$$V@?$map@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@@std@@QEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@std@@_N@1@AEBQEAUtagSAFEARRAY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103104,"/size":64,"@id":"?GetContainingTypeLib@CTypeInfo2@@UEAAJPEAPEAUITypeLib@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191296,"/size":336,"@id":"?GetTypeInfo@GenericTypeLibOLE@@UEAAJIPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222880,"/size":44,"@id":"?HashOfHlnam@NAMMGR@@QEAAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223544,"/size":156,"@id":"?Init@NAMMGR@@QEAAJPEAVSHEAP_MGR@@PEAVDYN_TYPEROOT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487264,"/size":48,"@id":"?IsIIDSupported@CStubSupportErrorInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192176,"/size":268,"@id":"?IsName@GenericTypeLibOLE@@UEAAJPEAGKPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463664,"/size":16,"@id":"?QueryInterface@CPTLibProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490880,"/size":48,"@id":"?UM1022@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500288,"/size":48,"@id":"?UM279@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500912,"/size":48,"@id":"?UM290@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506096,"/size":48,"@id":"?UM389@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511472,"/size":48,"@id":"?UM48@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513104,"/size":48,"@id":"?UM51@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536816,"/size":48,"@id":"?UM965@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355936,"/size":16,"@id":"VarBoolFromDate"}

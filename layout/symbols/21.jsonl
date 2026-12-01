@@ -1,0 +1,14 @@
+{"/rva":577536,"/size":0,"/vaddr":6443028480,"@id":"??_7CStubTypeComp@@6B@"}
+{"/rva":640296,"/size":0,"/vaddr":6443091240,"@id":"??_C@_1M@OEKHIJPB@?$AAw?$AAi?$AAn?$AA3?$AA2?$AA?$AA@"}
+{"/rva":99968,"/size":0,"/vaddr":6442550912,"@id":"?AddRef@CDispTypeInfo@@UEAAKXZ"}
+{"/rva":235280,"/size":240,"/vaddr":6442686224,"@id":"?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z"}
+{"/rva":490496,"/size":48,"/vaddr":6442941440,"@id":"?UM1015@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507728,"/size":48,"/vaddr":6442958672,"@id":"?UM419@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":538112,"/size":48,"/vaddr":6442989056,"@id":"?UM98@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":118096,"/size":16,"/vaddr":6442569040,"@id":"CStdStubBuffer_AddRef"}
+{"/rva":558880,"/size":48,"/vaddr":6443009824,"@id":"IAdviseSinkEx_RemoteOnRename_Thunk"}
+{"/rva":24232,"/size":104,"/vaddr":6442475176,"@id":"ReleaseInvokeArgs"}
+{"/rva":622320,"/size":0,"/vaddr":6443073264,"@id":"__imp_CloseHandle"}
+{"/rva":624016,"/size":0,"/vaddr":6443074960,"@id":"__imp_NdrProxyForwardingFunction7"}
+{"/rva":399996,"/size":40,"/vaddr":6442850940,"@id":"wmemset"}
+{"/rva":622256,"/size":0,"/vaddr":6443073200,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":110220,"/size":316,"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308928,"/size":80,"@id":"?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378288,"/size":80,"@id":"?GetName@CRecordInfo@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47440,"/size":2612,"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271340,"/size":100,"@id":"?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492752,"/size":48,"@id":"?UM136@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492992,"/size":48,"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538896,"/size":96,"@id":"UnivInvoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14656,"/size":144,"@id":"VarUI4FromStr"}

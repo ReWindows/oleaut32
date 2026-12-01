@@ -1,0 +1,11 @@
+{"@id":"?GetNames@TYPE_DATA@@QEAAJJPEAPEAGIPEAI@Z","symbol_ids":["?GetNames@TYPE_DATA@@QEAAJJPEAPEAGIPEAI@Z"]}
+{"@id":"?GetRefTypeOfImplType@CTypeInfo2@@UEAAJIPEAK@Z","symbol_ids":["?GetRefTypeOfImplType@CTypeInfo2@@UEAAJIPEAK@Z"]}
+{"@id":"?QueryInterface@CStubRecordInfoCF@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CStubRecordInfoCF@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?SetContainingTypeLib@STL_TYPEINFO@@IEAAXPEAVGenericTypeLibOLE@@@Z","symbol_ids":["?SetContainingTypeLib@STL_TYPEINFO@@IEAAXPEAVGenericTypeLibOLE@@@Z"]}
+{"@id":"?UM166@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM166@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM548@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM548@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM631@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM631@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM644@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM644@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM95@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM95@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"IsCLIPFORMAT_UserFreeExtPresent","symbol_ids":["IsCLIPFORMAT_UserFreeExtPresent","IsCLIPFORMAT_UserMarshalExtPresent","IsCLIPFORMAT_UserSizeExtPresent","IsCLIPFORMAT_UserUnmarshalExtPresent","IsGetActiveObjectExtPresent","IsHPALETTE_UserFreeExtPresent","IsHPALETTE_UserMarshalExtPresent","IsHPALETTE_UserSizeExtPresent","IsHPALETTE_UserUnmarshalExtPresent","IsHWND_UserFreeExtPresent","IsHWND_UserMarshalExtPresent","IsHWND_UserSizeExtPresent","IsHWND_UserUnmarshalExtPresent","IsMonikerLoadTypeLibPresent","IsOleCreateFontIndirectExtPresent","IsOleCreatePictureIndirectExtPresent","IsOleCreatePropertyFrameIndirectExtPresent","IsOleIconToCursorExtPresent","IsOleLoadPictureExtPresent","IsOleLoadPictureFileExtPresent","IsOleLoadPicturePathExtPresent","IsOleSavePictureFileExtPresent","IsOleTranslateColorExtPresent","IsReadStoragePropertiesPresent","IsRegisterActiveObjectExtPresent","IsRevokeActiveObjectExtPresent","IsSTGMEDIUM_UserFreeExtPresent","IsSTGMEDIUM_UserMarshalExtPresent","IsSTGMEDIUM_UserSizeExtPresent","IsSTGMEDIUM_UserUnmarshalExtPresent","IsStdTypesGetClassObjectPresent","IsStdTypesRegisterServerPresent","IsWriteStoragePropertiesPresent"]}
+{"@id":"VarR4FromI4","symbol_ids":["VarR4FromI4"]}

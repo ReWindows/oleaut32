@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":552608,"/size":312,"@id":"??$_Insert_nohint@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAGH@1@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276048,"/size":84,"@id":"?AlignmentTdesckind@DYN_TYPEMEMBERS@@QEAAGW4TYPEDESCKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188144,"/size":92,"@id":"?Free@BLK_DESC@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321872,"/size":48,"@id":"?GetTypeComp@CTypeLib2@@UEAAJPEAPEAUITypeComp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369232,"/size":80,"@id":"?QueryInterface@COleAutomationPSFactory@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229156,"/size":92,"@id":"?Read@GENPROJ_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111180,"/size":56,"@id":"?RefLibAttrOfLoadedTypeLib@OLE_TYPEMGR@@QEAAPEAUREFLIBATTR@@PEAUITypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229248,"/size":12,"@id":"?Release@GENPROJ_TYPEBIND@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485096,"/size":148,"@id":"?SysKind@CStubTypeComp@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490544,"/size":48,"@id":"?UM1016@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510704,"/size":48,"@id":"?UM475@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537152,"/size":48,"@id":"?UM971@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":240,"@id":"BSTR_UserUnmarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393520,"/size":80,"@id":"HPALETTE_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559632,"/size":96,"@id":"ITypeComp_RemoteBind_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85320,"/size":64,"@id":"QueryClassesRootValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117547,"/size":12,"@id":"__imp_load_CLIPFORMAT_UserFreeExt"}

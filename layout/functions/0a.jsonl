@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":208720,"/size":652,"@id":"#ordinal501"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119872,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493664,"/size":48,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501488,"/size":48,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503216,"/size":48,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510608,"/size":48,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100876,"/size":260,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119616,"/size":32,"@id":"DispCheckICall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97924,"/size":44,"@id":"TlbIndexOfParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114720,"/size":96,"@id":"__scrt_dllmain_exception_filter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117068,"/size":84,"@id":"sscanf_s"}

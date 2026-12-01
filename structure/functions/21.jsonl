@@ -1,0 +1,9 @@
+{"@id":"?AddRef@CDispTypeInfo@@UEAAKXZ","symbol_ids":["?AddRef@CDispTypeInfo@@UEAAKXZ","?AddRef@COleAutomationPSFactory@@UEAAKXZ","?AddRef@CStubDisp@@UEAAKXZ","?AddRef@CStubEnumVARIANT@@UEAAKXZ","?AddRef@CStubSupportErrorInfo@@UEAAKXZ","?AddRef@CStubTypeComp@@UEAAKXZ","?AddRef@CStubTypeInfo@@UEAAKXZ","?AddRef@CStubTypeLib@@UEAAKXZ","?AddRef@CStubWrapper@@UEAAKXZ","?AddRef@FileLockBytes@@UEAAKXZ","?AddRef@FileLockBytesMemory@@UEAAKXZ","?AddRef@GEN_CONNECTIONPOINT@@UEAAKXZ","?AddRef@GEN_CPCONTAINER@@UEAAKXZ","?AddRef@GTLibStorage@@UEAAKXZ","?AddRef@GTLibStream@@UEAAKXZ"]}
+{"@id":"?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z","symbol_ids":["?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z"]}
+{"@id":"?UM1015@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1015@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM419@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM419@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM98@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM98@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"CStdStubBuffer_AddRef","symbol_ids":["CStdStubBuffer_AddRef"]}
+{"@id":"IAdviseSinkEx_RemoteOnRename_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnRename_Thunk"]}
+{"@id":"ReleaseInvokeArgs","symbol_ids":["ReleaseInvokeArgs"]}
+{"@id":"wmemset","symbol_ids":["wmemset"]}

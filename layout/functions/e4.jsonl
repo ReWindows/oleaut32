@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":310160,"/size":60,"@id":"?GetFuncCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245424,"/size":148,"@id":"?GetTypeComp@GEN_DTINFO@@UEAAJPEAPEAUITypeComp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467632,"/size":176,"@id":"?QueryInterface@CPSupErrUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385024,"/size":48,"@id":"?RecordInit@CRecordInfo@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249952,"/size":64,"@id":"?SetHelpContext@GEN_DTINFO@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457104,"/size":592,"@id":"?TypedescRead@@YAJPEAUIStream@@PEAUtagTYPEDESC@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492800,"/size":48,"@id":"?UM137@@YAJPEAVCProxUniv@@ZZ"}

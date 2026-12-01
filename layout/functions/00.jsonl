@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":484672,"/size":76,"@id":"?IsIIDSupported@CStubTypeLib@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192856,"/size":352,"@id":"?OpenTypeStream@GenericTypeLibOLE@@QEAAJIW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466672,"/size":32,"@id":"?Release@CPTCompTypeCompImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314576,"/size":320,"@id":"?SetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490448,"/size":48,"@id":"?UM1014@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525920,"/size":48,"@id":"?UM760@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532592,"/size":48,"@id":"?UM886@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537248,"/size":48,"@id":"?UM973@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549408,"/size":144,"@id":"?Win32ScodeFromWin16Scode@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9712,"/size":496,"@id":"LPSAFEARRAY_UserMarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398944,"/size":32,"@id":"VarDecFromUI4"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":265744,"/size":36,"@id":"?CArgsOpt@FUNC_TYPE_DEFN@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443748,"/size":108,"@id":"?Create@CProxEnumVARIANT@@SAPEAUIUnknown@@PEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222708,"/size":172,"@id":"?GetHgnamOfStrLhash@NAMMGR@@QEAAJPEADKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120336,"/size":16,"@id":"?QueryInterface@CStubUniv@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502448,"/size":48,"@id":"?UM31@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519680,"/size":48,"@id":"?UM643@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252096,"/size":12,"@id":"?WriteToStream@GEN_DTINFO@@UEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252664,"/size":136,"@id":"StringFromGUID2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539024,"/size":20,"@id":"UnivRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361424,"/size":32,"@id":"VarDateFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19696,"/size":636,"@id":"VarDateFromUdateEx"}

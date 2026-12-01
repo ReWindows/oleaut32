@@ -1,0 +1,11 @@
+{"/rva":100080,"/size":0,"/vaddr":6442551024,"@id":"?OpenStorage@GTLibStorage@@UEAAJPEBGPEAUIStorage@@KPEAPEAGKPEAPEAU2@@Z"}
+{"/rva":496688,"/size":48,"/vaddr":6442947632,"@id":"?UM210@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511424,"/size":48,"/vaddr":6442962368,"@id":"?UM489@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526352,"/size":48,"/vaddr":6442977296,"@id":"?UM769@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":284188,"/size":120,"/vaddr":6442735132,"@id":"?Write@DYN_TYPEMEMBERS@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":5004,"/size":228,"/vaddr":6442455948,"@id":"DecAddSub"}
+{"/rva":670976,"/size":0,"/vaddr":6443121920,"@id":"IID_TYPELIB_GEN_DTINFO"}
+{"/rva":118768,"/size":16,"/vaddr":6442569712,"@id":"NdrProxyForwardingFunction7"}
+{"/rva":721872,"/size":0,"/vaddr":6443172816,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":119488,"/size":81,"/vaddr":6442570432,"@id":"_alloca_probe"}
+{"/rva":621232,"/size":0,"/vaddr":6443072176,"@id":"g_rgfdescFuncdesc"}

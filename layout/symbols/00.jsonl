@@ -1,0 +1,15 @@
+{"/rva":639256,"/size":0,"/vaddr":6443090200,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserEr@"}
+{"/rva":484672,"/size":76,"/vaddr":6442935616,"@id":"?IsIIDSupported@CStubTypeLib@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":192856,"/size":352,"/vaddr":6442643800,"@id":"?OpenTypeStream@GenericTypeLibOLE@@QEAAJIW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
+{"/rva":466672,"/size":0,"/vaddr":6442917616,"@id":"?Release@CPTCompTypeCompImpl@@UEAAKXZ"}
+{"/rva":314576,"/size":320,"/vaddr":6442765520,"@id":"?SetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":490448,"/size":48,"/vaddr":6442941392,"@id":"?UM1014@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525920,"/size":48,"/vaddr":6442976864,"@id":"?UM760@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":532592,"/size":48,"/vaddr":6442983536,"@id":"?UM886@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":537248,"/size":48,"/vaddr":6442988192,"@id":"?UM973@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":549408,"/size":144,"/vaddr":6443000352,"@id":"?Win32ScodeFromWin16Scode@@YAJJ@Z"}
+{"/rva":9712,"/size":496,"/vaddr":6442460656,"@id":"LPSAFEARRAY_UserMarshal64"}
+{"/rva":398944,"/size":32,"/vaddr":6442849888,"@id":"VarDecFromUI4"}
+{"/rva":622568,"/size":0,"/vaddr":6443073512,"@id":"__imp_NlsGetCacheUpdateCount"}
+{"/rva":623784,"/size":0,"/vaddr":6443074728,"@id":"__imp_ObjectStublessClient22"}
+{"/rva":622672,"/size":0,"/vaddr":6443073616,"@id":"__imp_OpenThreadToken"}

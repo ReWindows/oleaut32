@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86724,"/size":76,"@id":"??1TLIBKEY@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236448,"/size":64,"@id":"??_ESTL_TYPEINFO@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100240,"/size":32,"@id":"?AddRef@CPEVProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100272,"/size":32,"@id":"?AddRef@CPTCompProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325672,"/size":132,"@id":"?DeleteAllNames@ElemInfoTable@@QEAAXPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266808,"/size":148,"@id":"?GetEncodedHelpContext@TYPE_DATA@@QEAAJKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378368,"/size":104,"@id":"?GetRefRecordInfo@CRecordInfo@@UEAAJKPEAPEAUIRecordInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108304,"/size":128,"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510944,"/size":48,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":728,"@id":"LoadTypeLibEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19424,"/size":272,"@id":"SystemTimeToVariantTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361392,"/size":32,"@id":"VarR8FromI1"}

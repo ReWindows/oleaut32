@@ -1,0 +1,16 @@
+{"/rva":575360,"/size":0,"/vaddr":6443026304,"@id":"??_7CTypeLib2@@6BITypeComp@@@"}
+{"/rva":90688,"/size":64,"/vaddr":6442541632,"@id":"?Decrement@?$RefCountMap@PEAX@@QEAAHPEAX@Z"}
+{"/rva":76960,"/size":44,"/vaddr":6442527904,"@id":"?GetAppData@@YAJPEAPEAUAPP_DATA@@@Z"}
+{"/rva":189960,"/size":40,"/vaddr":6442640904,"@id":"?GetGdtiOfItyp@GenericTypeLibOLE@@QEAAJIPEAPEAVGEN_DTINFO@@@Z"}
+{"/rva":322384,"/size":324,"/vaddr":6442773328,"@id":"?QueryInterface@CTypeLib2@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":464416,"/size":320,"/vaddr":6442915360,"@id":"?SysKind@CPTLibTypeLibImpl@@QEAAJXZ"}
+{"/rva":500048,"/size":48,"/vaddr":6442950992,"@id":"?UM274@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512528,"/size":48,"/vaddr":6442963472,"@id":"?UM509@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":514544,"/size":48,"/vaddr":6442965488,"@id":"?UM547@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":235872,"/size":132,"/vaddr":6442686816,"@id":"?Write@DOCFILE_STREAM@@UEAAJPEBXK@Z"}
+{"/rva":458416,"/size":48,"/vaddr":6442909360,"@id":"ParamdescReadOrWrite"}
+{"/rva":360144,"/size":48,"/vaddr":6442811088,"@id":"VarI4FromI8"}
+{"/rva":579824,"/size":0,"/vaddr":6443030768,"@id":"__IErrorLogProxyVtbl"}
+{"/rva":623424,"/size":0,"/vaddr":6443074368,"@id":"__imp__o_strcpy_s"}
+{"/rva":116758,"/size":6,"/vaddr":6442567702,"@id":"_o___stdio_common_vsscanf"}
+{"/rva":623664,"/size":0,"/vaddr":6443074608,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}

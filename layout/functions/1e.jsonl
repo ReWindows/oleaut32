@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":439760,"/size":64,"@id":"?Disconnect@CPDProxImpl@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445864,"/size":144,"@id":"?DoReleaseFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80032,"/size":84,"@id":"?QueryInterface@CStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496784,"/size":48,"@id":"?UM212@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499136,"/size":48,"@id":"?UM257@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507584,"/size":48,"@id":"?UM416@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531344,"/size":48,"@id":"?UM862@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251632,"/size":256,"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100736,"/size":16,"@id":"CLEANLOCALSTORAGE_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118432,"/size":16,"@id":"NdrProxyForwardingFunction6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7776,"/size":144,"@id":"VarR4FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338752,"/size":2976,"@id":"VarSub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117691,"/size":12,"@id":"__imp_load_OleIconToCursorExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115420,"/size":80,"@id":"_onexit"}

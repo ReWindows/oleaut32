@@ -1,0 +1,11 @@
+{"/rva":639544,"/size":0,"/vaddr":6443090488,"@id":"??_C@_07PAPKGOMJ@typelib?$AA@"}
+{"/rva":482300,"/size":768,"/vaddr":6442933244,"@id":"?GetDocumentation@CStubTypeLib@@QEAAJK@Z"}
+{"/rva":99824,"/size":0,"/vaddr":6442550768,"@id":"?MarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/rva":99824,"/size":0,"/vaddr":6442550768,"@id":"?Revert@CStreamOnBuffer@@UEAAJXZ"}
+{"/rva":103232,"/size":420,"/vaddr":6442554176,"@id":"?SetFuncAndParamNames@CTypeInfo2@@UEAAJIPEAPEAGI@Z"}
+{"/rva":511040,"/size":48,"/vaddr":6442961984,"@id":"?UM481@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":532784,"/size":48,"/vaddr":6442983728,"@id":"?UM88@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":734432,"/size":0,"/vaddr":6443185376,"@id":"_IPersistStreamInitStubVtbl"}
+{"/rva":623376,"/size":0,"/vaddr":6443074320,"@id":"__imp_iswspace"}
+{"/rva":117415,"/size":12,"/vaddr":6442568359,"@id":"__imp_load_MonikerLoadTypeLib"}
+{"/rva":577776,"/size":0,"/vaddr":6443028720,"@id":"_load_config_used"}

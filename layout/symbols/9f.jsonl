@@ -1,0 +1,16 @@
+{"/rva":575400,"/size":0,"/vaddr":6443026344,"@id":"??_7CTypeLib2@@6BICreateTypeLib2@@@"}
+{"/rva":100368,"/size":0,"/vaddr":6442551312,"@id":"?DebugServerQueryInterface@CStubTypeComp@@UEAAJPEAPEAX@Z"}
+{"/rva":446056,"/size":80,"/vaddr":6442897000,"@id":"?DoReleaseVarDesc@@YAXPEAUtagVARDESC@@@Z"}
+{"/rva":86336,"/size":388,"/vaddr":6442537280,"@id":"?GetTypeLibPathFromRegistry@@YAJPEBGGGKHKPEAG11@Z"}
+{"/rva":480800,"/size":80,"/vaddr":6442931744,"@id":"?Release@CStubTypeInfo@@UEAAKXZ"}
+{"/rva":497936,"/size":48,"/vaddr":6442948880,"@id":"?UM234@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499568,"/size":48,"/vaddr":6442950512,"@id":"?UM265@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":513488,"/size":48,"/vaddr":6442964432,"@id":"?UM527@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":82788,"/size":172,"/vaddr":6442533732,"@id":"?VerifyIsExeOrTlb@@YAJPEAULoadInfo@@@Z"}
+{"/rva":563440,"/size":192,"/vaddr":6443014384,"@id":"IQuickActivate_QuickActivate_Proxy"}
+{"/rva":708248,"/size":0,"/vaddr":6443159192,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/rva":786648,"/size":0,"/vaddr":6443237592,"@id":"__imp_HWND_UserUnmarshalExt"}
+{"/rva":624168,"/size":0,"/vaddr":6443075112,"@id":"__imp_ObjectStublessClient5"}
+{"/rva":623608,"/size":0,"/vaddr":6443074552,"@id":"__imp__crt_atexit"}
+{"/rva":648512,"/size":0,"/vaddr":6443099456,"@id":"__real@3fe0000000000000"}
+{"/rva":585808,"/size":0,"/vaddr":6443036752,"@id":"_dcomoff_BaseIIDList"}

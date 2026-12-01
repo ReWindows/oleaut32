@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":438576,"/size":432,"@id":"?BRECORD_ValidateBuffer@@YAXPEAKPEAEIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91136,"/size":232,"@id":"?Decrement@?$RefCountMap@PEAG@@QEAAHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58624,"/size":76,"@id":"?GetIDsOfNames@CTypeInfo2@@UEAAJPEAPEAGIPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509264,"/size":48,"@id":"?UM448@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513200,"/size":48,"@id":"?UM521@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528464,"/size":48,"@id":"?UM808@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530048,"/size":48,"@id":"?UM838@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562352,"/size":424,"@id":"IDispatch_Invoke_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560256,"/size":64,"@id":"ITypeInfo_RemoteGetNames_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394800,"/size":128,"@id":"OleLoadPicturePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413232,"/size":32,"@id":"VarCyFromBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361744,"/size":80,"@id":"VarUI1FromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118023,"/size":12,"@id":"__imp_load_SxsOleAut32MapIIDToProxyStubCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117403,"/size":12,"@id":"__imp_load_WriteStorageProperties"}

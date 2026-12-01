@@ -1,0 +1,9 @@
+{"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z","symbol_ids":["??_Ebad_alloc@std@@UEAAPEAXI@Z","??_Eexception@std@@UEAAPEAXI@Z","??_Gbad_alloc@std@@UEAAPEAXI@Z","??_Gexception@std@@UEAAPEAXI@Z"]}
+{"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ","symbol_ids":["?Release@OLE_TYPEMGR@@QEAAXXZ"]}
+{"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z","symbol_ids":["?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"]}
+{"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM300@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM657@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM789@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"CStdStubBuffer_DebugServerRelease","symbol_ids":["CStdStubBuffer_DebugServerRelease"]}
+{"@id":"NdrpRegisterInterface","symbol_ids":["NdrpRegisterInterface"]}
+{"@id":"VarOr","symbol_ids":["VarOr"]}

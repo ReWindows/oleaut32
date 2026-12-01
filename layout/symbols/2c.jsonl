@@ -1,0 +1,13 @@
+{"/rva":468016,"/size":0,"/vaddr":6442918960,"@id":"?CountRefs@CStubDisp@@UEAAKXZ"}
+{"/rva":466384,"/size":64,"/vaddr":6442917328,"@id":"?Disconnect@CPTLibProxImpl@@UEAAXXZ"}
+{"/rva":446368,"/size":464,"/vaddr":6442897312,"@id":"?FuncdescWrite@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":378472,"/size":136,"/vaddr":6442829416,"@id":"?GetRpcTypeMarshal@@YAJPEAUITypeInfo@@PEAPEAUITypeMarshal@@@Z"}
+{"/rva":365536,"/size":192,"/vaddr":6442816480,"@id":"?GetTypeAttr@CDispTypeInfo@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/rva":281036,"/size":24,"/vaddr":6442731980,"@id":"?PnodeOfHlnam@PROPERTY_NODE@@QEAAPEAU1@I@Z"}
+{"/rva":529520,"/size":48,"/vaddr":6442980464,"@id":"?UM828@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":275128,"/size":284,"/vaddr":6442726072,"@id":"?Write@IMPMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":208700,"/size":20,"/vaddr":6442659644,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/rva":20332,"/size":56,"/vaddr":6442471276,"@id":"IsThai"}
+{"/rva":721552,"/size":0,"/vaddr":6443172496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":786736,"/size":0,"/vaddr":6443237680,"@id":"__imp_SxsOleAut32RedirectTypeLibrary"}
+{"/rva":623456,"/size":0,"/vaddr":6443074400,"@id":"__imp__o_wcsncpy_s"}

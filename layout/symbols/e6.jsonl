@@ -1,0 +1,13 @@
+{"/rva":671488,"/size":0,"/vaddr":6443122432,"@id":"??_C@_1BI@DOHGAGFI@?$AAM?$AAS?$AA?9?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD?$AA?$AA@"}
+{"/rva":553536,"/size":0,"/vaddr":6443004480,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":443472,"/size":0,"/vaddr":6442894416,"@id":"?AddRef@CPSupErrSupImpl@@UEAAKXZ"}
+{"/rva":32052,"/size":84,"/vaddr":6442482996,"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ"}
+{"/rva":249344,"/size":16,"/vaddr":6442700288,"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/rva":501440,"/size":48,"/vaddr":6442952384,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520400,"/size":48,"/vaddr":6442971344,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527408,"/size":48,"/vaddr":6442978352,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":118144,"/size":16,"/vaddr":6442569088,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/rva":662472,"/size":0,"/vaddr":6443113416,"@id":"IID_IOleInPlaceObject"}
+{"/rva":487488,"/size":540,"/vaddr":6442938432,"@id":"NdrpRegisterInterface"}
+{"/rva":343408,"/size":416,"/vaddr":6442794352,"@id":"VarOr"}
+{"/rva":680324,"/size":0,"/vaddr":6443131268,"@id":"_Init_thread_epoch"}

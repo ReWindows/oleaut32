@@ -1,0 +1,15 @@
+{"/rva":602312,"/size":0,"/vaddr":6443053256,"@id":"??_7CPSupErrProxImpl@@6B@"}
+{"/rva":575200,"/size":0,"/vaddr":6443026144,"@id":"??_7CStubWrapper@@6B@"}
+{"/rva":100416,"/size":32,"/vaddr":6442551360,"@id":"?AddRef@CPTIUnkImpl@@UEAAKXZ"}
+{"/rva":366496,"/size":48,"/vaddr":6442817440,"@id":"?Release@CDispTypeInfo@@UEAAKXZ"}
+{"/rva":456464,"/size":112,"/vaddr":6442907408,"@id":"?Release@CPTIUnkImpl@@UEAAKXZ"}
+{"/rva":249408,"/size":48,"/vaddr":6442700352,"@id":"?SetDocString@GEN_DTINFO@@UEAAJPEAG@Z"}
+{"/rva":197768,"/size":124,"/vaddr":6442648712,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
+{"/rva":504704,"/size":48,"/vaddr":6442955648,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":522848,"/size":48,"/vaddr":6442973792,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":715304,"/size":0,"/vaddr":6443166248,"@id":"HWND_UserMarshal#1"}
+{"/rva":118704,"/size":16,"/vaddr":6442569648,"@id":"NdrProxyForwardingFunction12"}
+{"/rva":361984,"/size":32,"/vaddr":6442812928,"@id":"VarUI1FromUI2"}
+{"/rva":733536,"/size":0,"/vaddr":6443184480,"@id":"_IPersistPropertyBag2StubVtbl"}
+{"/rva":622224,"/size":0,"/vaddr":6443073168,"@id":"__imp_SetErrorMode"}
+{"/rva":114580,"/size":52,"/vaddr":6442565524,"@id":"__scrt_dllmain_after_initialize_c"}

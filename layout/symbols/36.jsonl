@@ -1,0 +1,12 @@
+{"/rva":577096,"/size":0,"/vaddr":6443028040,"@id":"??_7DYN_BINDNAME_TABLE@@6B@"}
+{"/rva":98688,"/size":0,"/vaddr":6442549632,"@id":"?AddRef@CDispWrapper@CDispStubWrapper@@UEAAKXZ"}
+{"/rva":311308,"/size":196,"/vaddr":6442762252,"@id":"?GetVarCustDataInternal@CTypeInfo2@@QEAAJIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/rva":405188,"/size":900,"/vaddr":6442856132,"@id":"?IsPrefix@@YAIPEBGI0PEBUtagDATEINFO@@@Z"}
+{"/rva":259780,"/size":316,"/vaddr":6442710724,"@id":"?Read@DYN_TYPEBIND@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":485024,"/size":72,"/vaddr":6442935968,"@id":"?Release@CStubTypeLib@@UEAAKXZ"}
+{"/rva":270560,"/size":388,"/vaddr":6442721504,"@id":"?SetFuncAndParamNamesOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAGI@Z"}
+{"/rva":521552,"/size":48,"/vaddr":6442972496,"@id":"?UM679@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":535952,"/size":48,"/vaddr":6442986896,"@id":"?UM949@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":554360,"/size":0,"/vaddr":6443005304,"@id":"?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@XZ"}
+{"/rva":115376,"/size":44,"/vaddr":6442566320,"@id":"__scrt_uninitialize_crt"}
+{"/rva":116782,"/size":6,"/vaddr":6442567726,"@id":"_o__configure_narrow_argv"}

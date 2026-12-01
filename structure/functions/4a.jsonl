@@ -1,0 +1,12 @@
+{"@id":"??1CStubWrapper@@UEAA@XZ","symbol_ids":["??1CStubWrapper@@UEAA@XZ"]}
+{"@id":"?AddRef@CRecordInfo@@UEAAKXZ","symbol_ids":["?AddRef@CRecordInfo@@UEAAKXZ"]}
+{"@id":"?Disconnect@CStubUniv@@UEAAXXZ","symbol_ids":["?Disconnect@CStubUniv@@UEAAXXZ"]}
+{"@id":"?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z","symbol_ids":["?Get@?$RefCountMap@PEAG@@QEAAHPEAG@Z"]}
+{"@id":"?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z","symbol_ids":["?RecordDestroy@CRecordInfo@@UEAAJPEAX@Z"]}
+{"@id":"?SizeofConstVal@TYPE_DATA@@QEAAIPEAVVAR_DEFN@@I@Z","symbol_ids":["?SizeofConstVal@TYPE_DATA@@QEAAIPEAVVAR_DEFN@@I@Z"]}
+{"@id":"?TypeLibUnloaded@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@@Z","symbol_ids":["?TypeLibUnloaded@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@@Z"]}
+{"@id":"?UM453@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM453@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM59@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM59@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM907@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM907@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UpdateDocStrings@TYPE_DATA@@QEAAJXZ","symbol_ids":["?UpdateDocStrings@TYPE_DATA@@QEAAJXZ"]}
+{"@id":"GetRecordInfoFromTypeInfo","symbol_ids":["GetRecordInfoFromTypeInfo"]}

@@ -1,0 +1,10 @@
+{"/rva":120192,"/size":16,"/vaddr":6442571136,"@id":"?QueryInterface@CRecordInfo@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":491504,"/size":48,"/vaddr":6442942448,"@id":"?UM112@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500624,"/size":48,"/vaddr":6442951568,"@id":"?UM285@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":502112,"/size":48,"/vaddr":6442953056,"@id":"?UM313@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530096,"/size":48,"/vaddr":6442981040,"@id":"?UM839@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":678088,"/size":0,"/vaddr":6443129032,"@id":"IID_IRpcChannelBuffer"}
+{"/rva":118936,"/size":0,"/vaddr":6442569880,"@id":"__acrt_thread_detach"}
+{"/rva":786488,"/size":0,"/vaddr":6443237432,"@id":"__imp_GetActiveObjectExt"}
+{"/rva":621976,"/size":0,"/vaddr":6443072920,"@id":"__imp_RpcRaiseException"}
+{"/rva":786672,"/size":0,"/vaddr":6443237616,"@id":"__imp_STGMEDIUM_UserSizeExt"}
