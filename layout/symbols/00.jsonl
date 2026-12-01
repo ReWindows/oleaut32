@@ -9,7 +9,7 @@
 {"/rva":570368,"/size":64,"/vaddr":6443021312,"@id":"?UM886@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":576576,"/size":64,"/vaddr":6443027520,"@id":"?UM973@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":589648,"/size":152,"/vaddr":6443040592,"@id":"?Win32ScodeFromWin16Scode@@YAJJ@Z"}
-{"/procedure_size":4444,"/rva":52768,"/size":4444,"/vaddr":6442503712,"@id":"HEAP::Map32To64"}
+{"/procedure_size":4444,"/rva":53696,"/size":4444,"/vaddr":6442504640,"@id":"HEAP::Map32To64"}
 {"/rva":10784,"/size":496,"/vaddr":6442461728,"@id":"LPSAFEARRAY_UserMarshal64"}
 {"/rva":418928,"/size":32,"/vaddr":6442869872,"@id":"VarDecFromUI4"}
 {"/rva":663448,"/size":0,"/vaddr":6443114392,"@id":"__imp_NlsGetCacheUpdateCount"}

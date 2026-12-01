@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540544,"/size":64,"@id":"?UM466@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544576,"/size":64,"@id":"?UM522@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560320,"/size":64,"@id":"?UM744@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84232,"/size":72,"@id":"ErrStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85160,"/size":72,"@id":"ErrStringCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601040,"/size":64,"@id":"ITypeInfo_RemoteGetContainingTypeLib_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17296,"/size":496,"@id":"LPSAFEARRAY_Marshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347040,"/size":128,"@id":"VarCyRound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123247,"/size":33,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124175,"/size":33,"@id":"__imp_load_SxsOleAut32MapIIDToTLBPath"}

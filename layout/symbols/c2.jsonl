@@ -1,6 +1,6 @@
-{"/rva":23596,"/size":64,"/vaddr":6442474540,"@id":"??0?$RefCountMap@PEAG@@QEAA@XZ"}
+{"/rva":24524,"/size":64,"/vaddr":6442475468,"@id":"??0?$RefCountMap@PEAG@@QEAA@XZ"}
 {"/rva":703256,"/size":0,"/vaddr":6443154200,"@id":"??_C@_0BE@IDCAMPBD@IPropertyNotifySink@"}
-{"/rva":98504,"/size":44,"/vaddr":6442549448,"@id":"??_GCTypeLib2@@QEAAPEAXI@Z"}
+{"/rva":99432,"/size":44,"/vaddr":6442550376,"@id":"??_GCTypeLib2@@QEAAPEAXI@Z"}
 {"/rva":490368,"/size":0,"/vaddr":6442941312,"@id":"?Disconnect@CStubDisp@@UEAAXXZ"}
 {"/rva":227708,"/size":168,"/vaddr":6442678652,"@id":"?HfreechunkOfCbSize@BLK_MGR@@AEAAII@Z"}
 {"/rva":477536,"/size":400,"/vaddr":6442928480,"@id":"?ParamdescRead@@YAJPEAUIStream@@PEAUtagPARAMDESC@@W4tagSYSKIND@@@Z"}
@@ -12,13 +12,13 @@
 {"/rva":560896,"/size":64,"/vaddr":6443011840,"@id":"?UM752@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":569792,"/size":64,"/vaddr":6443020736,"@id":"?UM878@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":774404,"/size":0,"/vaddr":6443225348,"@id":"?g_bPerUserNlsCache@@3KA"}
-{"/procedure_size":400,"/rva":115444,"/size":400,"/vaddr":6442566388,"@id":"CTypeInfo2::GetSysSpecificSizeAlignOfTypedescr"}
-{"/procedure_size":163,"/rva":57232,"/size":163,"/vaddr":6442508176,"@id":"CTypeLib2::GetSizeOfTypeDescrAdditionalBytes"}
+{"/procedure_size":400,"/rva":116372,"/size":400,"/vaddr":6442567316,"@id":"CTypeInfo2::GetSysSpecificSizeAlignOfTypedescr"}
+{"/procedure_size":163,"/rva":58160,"/size":163,"/vaddr":6442509104,"@id":"CTypeLib2::GetSizeOfTypeDescrAdditionalBytes"}
 {"/procedure_size":95,"/rva":14000,"/size":95,"/vaddr":6442464944,"@id":"FileLockBytesMemory::ReadAt"}
-{"/rva":124032,"/size":12,"/vaddr":6442574976,"@id":"ObjectStublessClient25"}
+{"/rva":124960,"/size":12,"/vaddr":6442575904,"@id":"ObjectStublessClient25"}
 {"/rva":379504,"/size":32,"/vaddr":6442830448,"@id":"VarUI8FromBool"}
 {"/rva":665096,"/size":0,"/vaddr":6443116040,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":664776,"/size":0,"/vaddr":6443115720,"@id":"__imp_NdrProxyForwardingFunction13"}
-{"/rva":122060,"/size":18,"/vaddr":6442573004,"@id":"__imp_load_CoGetClassObject"}
-{"/rva":117576,"/size":104,"/vaddr":6442568520,"@id":"__raise_securityfailure"}
+{"/rva":122988,"/size":18,"/vaddr":6442573932,"@id":"__imp_load_CoGetClassObject"}
+{"/rva":118504,"/size":104,"/vaddr":6442569448,"@id":"__raise_securityfailure"}
 {"/rva":719088,"/size":0,"/vaddr":6443170032,"@id":"__real@406ff00000000000"}

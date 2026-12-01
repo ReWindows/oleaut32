@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243616,"/size":672,"@id":"?GetDllEntry@GEN_DTINFO@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85956,"/size":76,"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86884,"/size":76,"@id":"?GetMalloc@@YAJPEAPEAUIMalloc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279452,"/size":100,"@id":"?NewEntry@IMPMGR@@AEAAJPEAPEAVUB_IMPTYPE@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194828,"/size":268,"@id":"?ReadNameCacheArray@GenericTypeLibOLE@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533056,"/size":64,"@id":"?UM360@@YAJPEAVCProxUniv@@ZZ"}

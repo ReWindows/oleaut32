@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197804,"/size":128,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533184,"/size":64,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557376,"/size":64,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123936,"/size":16,"@id":"NdrProxyForwardingFunction12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118828,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124864,"/size":16,"@id":"NdrProxyForwardingFunction12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119756,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}

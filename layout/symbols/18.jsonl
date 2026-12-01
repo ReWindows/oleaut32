@@ -1,8 +1,8 @@
 {"/rva":640872,"/size":0,"/vaddr":6443091816,"@id":"??_7DYN_TYPEROOT@@6B@"}
 {"/rva":681192,"/size":0,"/vaddr":6443132136,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
-{"/rva":108352,"/size":0,"/vaddr":6442559296,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":109280,"/size":0,"/vaddr":6442560224,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
 {"/rva":483216,"/size":336,"/vaddr":6442934160,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
-{"/rva":73552,"/size":0,"/vaddr":6442524496,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":74480,"/size":0,"/vaddr":6442525424,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
 {"/rva":531584,"/size":64,"/vaddr":6442982528,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":535424,"/size":64,"/vaddr":6442986368,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":538816,"/size":64,"/vaddr":6442989760,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}

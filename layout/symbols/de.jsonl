@@ -14,7 +14,7 @@
 {"/rva":578048,"/size":64,"/vaddr":6443028992,"@id":"?UM994@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":223472,"/size":156,"/vaddr":6442674416,"@id":"?WriteAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEBXKPEAK@Z"}
 {"/rva":280796,"/size":164,"/vaddr":6442731740,"@id":"?WriteLayoutEntries@IMPMGR@@QEAAJPEAVSTREAM@@H@Z"}
-{"/rva":108004,"/size":0,"/vaddr":6442558948,"@id":"?fnDblPower10@@YANH@Z"}
+{"/rva":108932,"/size":0,"/vaddr":6442559876,"@id":"?fnDblPower10@@YANH@Z"}
 {"/rva":712000,"/size":0,"/vaddr":6443162944,"@id":"IID_CTypeLib2"}
 {"/rva":688280,"/size":0,"/vaddr":6443139224,"@id":"IID_IUnknown"}
 {"/procedure_size":592,"/rva":583488,"/size":592,"/vaddr":6443034432,"@id":"SafeArrayWrite"}

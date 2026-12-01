@@ -10,6 +10,6 @@
 {"/rva":702224,"/size":0,"/vaddr":6443153168,"@id":"IID_IOleInPlaceSiteWindowless"}
 {"/rva":417024,"/size":112,"/vaddr":6442867968,"@id":"SafeArraySetRecordInfo"}
 {"/rva":634304,"/size":0,"/vaddr":6443085248,"@id":"_IEnumConnectionsStubVtbl"}
-{"/rva":759836,"/size":0,"/vaddr":6443210780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":759820,"/size":0,"/vaddr":6443210764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
 {"/rva":664120,"/size":0,"/vaddr":6443115064,"@id":"__imp___stdio_common_vswprintf"}
-{"/rva":122535,"/size":18,"/vaddr":6442573479,"@id":"__imp_load_STGMEDIUM_UserFreeExt"}
+{"/rva":123463,"/size":18,"/vaddr":6442574407,"@id":"__imp_load_STGMEDIUM_UserFreeExt"}

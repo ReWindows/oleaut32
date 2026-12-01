@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8528,"/size":80,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377536,"/size":64,"@id":"VarDateFromI1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381808,"/size":32,"@id":"VarUI4FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121692,"/size":139,"@id":"__imp_load_StringFromGUID2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122620,"/size":139,"@id":"__imp_load_StringFromGUID2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277488,"/size":356,"@id":"oWNetGetConnection"}

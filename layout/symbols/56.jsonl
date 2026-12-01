@@ -1,5 +1,5 @@
 {"/rva":618736,"/size":0,"/vaddr":6443069680,"@id":"??_7exception@std@@6B@"}
-{"/rva":108512,"/size":16,"/vaddr":6442559456,"@id":"?AddRef@GENPROJ_TYPEBIND@@UEAAXXZ"}
+{"/rva":109440,"/size":16,"/vaddr":6442560384,"@id":"?AddRef@GENPROJ_TYPEBIND@@UEAAXXZ"}
 {"/rva":227672,"/size":36,"/vaddr":6442678616,"@id":"?FreeChunk@BLK_MGR@@QEAAXII@Z"}
 {"/rva":264340,"/size":60,"/vaddr":6442715284,"@id":"?GetImplTypeFlags@VAR_DEFN@@QEBAGXZ"}
 {"/rva":323568,"/size":72,"/vaddr":6442774512,"@id":"?Invalidate@CTypeInfo2@@UEAAJXZ"}
@@ -10,11 +10,11 @@
 {"/rva":552192,"/size":64,"/vaddr":6443003136,"@id":"?UM62@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":558144,"/size":64,"/vaddr":6443009088,"@id":"?UM713@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":565504,"/size":64,"/vaddr":6443016448,"@id":"?UM817@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":300,"/rva":89864,"/size":300,"/vaddr":6442540808,"@id":"CTypeLib2::InitTYPEDESCFromTypeDescr"}
+{"/procedure_size":300,"/rva":90792,"/size":300,"/vaddr":6442541736,"@id":"CTypeLib2::InitTYPEDESCFromTypeDescr"}
 {"/rva":210764,"/size":188,"/vaddr":6442661708,"@id":"LoadRegTypeLibOfSzGuidLookup_WithSyskind"}
 {"/rva":416992,"/size":16,"/vaddr":6442867936,"@id":"SafeArrayReleaseData"}
 {"/rva":381600,"/size":0,"/vaddr":6442832544,"@id":"VarUI2FromI4"}
-{"/rva":759656,"/size":0,"/vaddr":6443210600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":759640,"/size":0,"/vaddr":6443210584,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":719160,"/size":0,"/vaddr":6443170104,"@id":"__real@4341c37937e08000"}
-{"/rva":125456,"/size":16,"/vaddr":6442576400,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":126384,"/size":16,"/vaddr":6442577328,"@id":"_guard_dispatch_icall_nop"}
 {"/procedure_size":12,"/rva":595430,"/size":12,"/vaddr":6443046374,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$3"}

@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":556416,"/size":64,"@id":"?UM68@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560064,"/size":64,"@id":"?UM740@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306768,"/size":52,"@id":"?Unload@HEAP@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123776,"/size":16,"@id":"NdrProxyForwardingFunction5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124704,"/size":16,"@id":"NdrProxyForwardingFunction5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203104,"/size":180,"@id":"UnRegisterTypeLibForUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419776,"/size":128,"@id":"VarUI2FromDec"}

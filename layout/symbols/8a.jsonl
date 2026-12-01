@@ -1,7 +1,7 @@
 {"/rva":640696,"/size":0,"/vaddr":6443091640,"@id":"??_7GENPROJ_TYPEBIND@@6B@"}
 {"/rva":708320,"/size":0,"/vaddr":6443159264,"@id":"??_C@_1CC@OOBDKNNG@?$AAP?$AAr?$AAo?$AAx?$AAy?$AAS?$AAt?$AAu?$AAb?$AAC?$AAl?$AAs?$AAi?$AAd?$AA3@"}
 {"/rva":465536,"/size":0,"/vaddr":6442916480,"@id":"?Connect@CPEVProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/rva":108560,"/size":0,"/vaddr":6442559504,"@id":"?GetEmbeddedTypeInfo@GEN_DTINFO@@UEAAJPEAGPEAPEAVTYPEINFO@@@Z"}
+{"/rva":109488,"/size":0,"/vaddr":6442560432,"@id":"?GetEmbeddedTypeInfo@GEN_DTINFO@@UEAAJPEAGPEAPEAVTYPEINFO@@@Z"}
 {"/rva":195096,"/size":356,"/vaddr":6442646040,"@id":"?ReadString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@PEAI@Z"}
 {"/rva":439824,"/size":176,"/vaddr":6442890768,"@id":"?RenderInt@@YA_JHHHPEAG0@Z"}
 {"/rva":238112,"/size":104,"/vaddr":6442689056,"@id":"?SetLcidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@K@Z"}

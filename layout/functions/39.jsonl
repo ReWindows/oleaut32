@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7344,"/size":79,"@id":"??$_Insert_hint@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@1@AEAU?$pair@QEAGH@1@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40156,"/size":280,"@id":"?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41084,"/size":280,"@id":"?FixInfoDef@HEAP@@SAKKKW4tagSYSKIND@@HPEAXPEAPEAVInfodefOffsetsPatched@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489456,"/size":304,"@id":"?InterfaceSupportsErrorInfo@CPSupErrSupImpl@@UEAAJAEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457840,"/size":53,"@id":"?TryInvokeCall@@YAJPEAVCProxUniv@@PEAUIStream@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516672,"/size":64,"@id":"?UM128@@YAJPEAVCProxUniv@@ZZ"}

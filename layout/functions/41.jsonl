@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":195808,"/size":192,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570880,"/size":64,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600144,"/size":64,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28880,"/size":848,"@id":"OpenClassesRootKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":848,"@id":"OpenClassesRootKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363600,"/size":80,"@id":"VarR4CmpR8"}

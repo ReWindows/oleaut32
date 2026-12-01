@@ -1,5 +1,5 @@
 {"/rva":302372,"/size":248,"/vaddr":6442753316,"@id":"?ComputeCbFUNCDESC@CTypeLib2@@QEAAJPEAUtagFuncDescr@@W4tagSYSKIND@@PEAK@Z"}
-{"/rva":108384,"/size":0,"/vaddr":6442559328,"@id":"?CopyTo@GTLibStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z"}
+{"/rva":109312,"/size":0,"/vaddr":6442560256,"@id":"?CopyTo@GTLibStorage@@UEAAJKPEBU_GUID@@PEAPEAGPEAUIStorage@@@Z"}
 {"/rva":503916,"/size":664,"/vaddr":6442954860,"@id":"?FindName@CStubTypeLib@@QEAAJXZ"}
 {"/rva":190624,"/size":160,"/vaddr":6442641568,"@id":"?GetTypeComp@GenericTypeLibOLE@@UEAAJPEAPEAUITypeComp@@@Z"}
 {"/rva":208608,"/size":32,"/vaddr":6442659552,"@id":"?RecordException@details@wil@@YAHJ@Z"}

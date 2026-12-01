@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26284,"/size":104,"@id":"??1?$RefCountMap@PEAG@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27212,"/size":104,"@id":"??1?$RefCountMap@PEAG@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233752,"/size":160,"@id":"?CreateSubTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@0PEAPEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435708,"/size":80,"@id":"?GetInfo@@YA_JPEAG00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404176,"/size":224,"@id":"?QueryInterface@CRecordInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":547264,"/size":64,"@id":"?UM560@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551616,"/size":64,"@id":"?UM621@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569920,"/size":64,"@id":"?UM87@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83264,"/size":496,"@id":"SafeArrayCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84192,"/size":496,"@id":"SafeArrayCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378304,"/size":32,"@id":"VarI1FromI4"}

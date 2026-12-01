@@ -11,5 +11,5 @@
 {"/rva":391328,"/size":64,"/vaddr":6442842272,"@id":"GetAltMonthNames"}
 {"/rva":701568,"/size":0,"/vaddr":6443152512,"@id":"IID_IFontDisp"}
 {"/rva":382064,"/size":16,"/vaddr":6442833008,"@id":"VarUI4FromR4"}
-{"/rva":122252,"/size":139,"/vaddr":6442573196,"@id":"__imp_load_ReadStorageProperties"}
-{"/procedure_size":12,"/rva":126076,"/size":12,"/vaddr":6442577020,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}
+{"/rva":123180,"/size":139,"/vaddr":6442574124,"@id":"__imp_load_ReadStorageProperties"}
+{"/procedure_size":12,"/rva":127004,"/size":12,"/vaddr":6442577948,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"}

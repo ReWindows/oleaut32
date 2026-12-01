@@ -1,9 +1,9 @@
 {"/rva":688672,"/size":0,"/vaddr":6443139616,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":263632,"/size":544,"/vaddr":6442714576,"@id":"?BindIdDefn@DYN_TYPEBIND@@QEAAJHKIW4ACCESS@@PEAVEXBIND@@@Z"}
 {"/rva":233248,"/size":504,"/vaddr":6442684192,"@id":"?BuildHuffmanTree@DOCSTR_MGR@@AEAAJPEAPEAUWORD_ENTRY@@PEAJPEAI@Z"}
-{"/rva":108304,"/size":0,"/vaddr":6442559248,"@id":"?DebugServerRelease@CStubTypeLib@@UEAAXPEAX@Z"}
+{"/rva":109232,"/size":0,"/vaddr":6442560176,"@id":"?DebugServerRelease@CStubTypeLib@@UEAAXPEAX@Z"}
 {"/rva":220656,"/size":208,"/vaddr":6442671600,"@id":"?OpenStream@GTLibStorage@@UEAAJPEBGPEAXKKPEAPEAUIStream@@@Z"}
-{"/rva":31300,"/size":0,"/vaddr":6442482244,"@id":"?OpenTypeLibKey@@YAJPEBGGGHPEAUTLIBKEY@@PEAG2@Z"}
+{"/rva":32228,"/size":0,"/vaddr":6442483172,"@id":"?OpenTypeLibKey@@YAJPEBGGGHPEAUTLIBKEY@@PEAG2@Z"}
 {"/rva":525184,"/size":64,"/vaddr":6442976128,"@id":"?UM249@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":525440,"/size":64,"/vaddr":6442976384,"@id":"?UM252@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":530240,"/size":64,"/vaddr":6442981184,"@id":"?UM320@@YAJPEAVCProxUniv@@ZZ"}
@@ -18,6 +18,6 @@
 {"/rva":601360,"/size":48,"/vaddr":6443052304,"@id":"ITypeInfo_RemoteGetFuncDesc_Thunk"}
 {"/rva":414848,"/size":96,"/vaddr":6442865792,"@id":"OleIconToCursor"}
 {"/rva":379424,"/size":0,"/vaddr":6442830368,"@id":"VarI4FromUI2"}
-{"/rva":124188,"/size":0,"/vaddr":6442575132,"@id":"__acrt_thread_attach"}
+{"/rva":125116,"/size":0,"/vaddr":6442576060,"@id":"__acrt_thread_attach"}
 {"/rva":664608,"/size":0,"/vaddr":6443115552,"@id":"__imp_CStdStubBuffer_IsIIDSupported"}
 {"/rva":619544,"/size":0,"/vaddr":6443070488,"@id":"_dcomoc_ProxyVtblList"}

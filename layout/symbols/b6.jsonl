@@ -1,6 +1,6 @@
 {"/rva":688712,"/size":0,"/vaddr":6443139656,"@id":"??_C@_0CK@FOEBDHEA@mincore?2com?2oleaut32?2dispatch?2v@"}
-{"/rva":108400,"/size":0,"/vaddr":6442559344,"@id":"?BindTypeDefnProjLevelStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
-{"/rva":108400,"/size":0,"/vaddr":6442559344,"@id":"?GetDocumentation@STL_TYPEINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
+{"/rva":109328,"/size":0,"/vaddr":6442560272,"@id":"?BindTypeDefnProjLevelStr@DYN_TYPEBIND@@UEAAJPEADIW4ACCESS@@1PEAVEXBIND@@@Z"}
+{"/rva":109328,"/size":0,"/vaddr":6442560272,"@id":"?GetDocumentation@STL_TYPEINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
 {"/rva":326384,"/size":272,"/vaddr":6442777328,"@id":"?SetGuid@CTypeInfo2@@UEAAJAEBU_GUID@@@Z"}
 {"/rva":339024,"/size":48,"/vaddr":6442789968,"@id":"?SetLibFlags@CTypeLib2@@UEAAJI@Z"}
 {"/rva":517824,"/size":64,"/vaddr":6442968768,"@id":"?UM144@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,11 +10,11 @@
 {"/rva":680352,"/size":0,"/vaddr":6443131296,"@id":"CLSID_PSSupportErrorInfo"}
 {"/rva":700984,"/size":0,"/vaddr":6443151928,"@id":"IID_IPropertyBag2"}
 {"/procedure_size":819,"/rva":423864,"/size":819,"/vaddr":6442874808,"@id":"IsBuddhistYear"}
-{"/rva":122168,"/size":0,"/vaddr":6442573112,"@id":"IsCLIPFORMAT_UserMarshalExtPresent"}
+{"/rva":123096,"/size":0,"/vaddr":6442574040,"@id":"IsCLIPFORMAT_UserMarshalExtPresent"}
 {"/rva":382416,"/size":32,"/vaddr":6442833360,"@id":"VarUI8FromI1"}
-{"/rva":759596,"/size":0,"/vaddr":6443210540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":759580,"/size":0,"/vaddr":6443210524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":663168,"/size":0,"/vaddr":6443114112,"@id":"__imp_GetFileSize"}
 {"/rva":664384,"/size":0,"/vaddr":6443115328,"@id":"__imp___std_type_info_destroy_list"}
 {"/rva":664312,"/size":0,"/vaddr":6443115256,"@id":"__imp_wcsncpy_s"}
 {"/rva":689632,"/size":0,"/vaddr":6443140576,"@id":"__real@0000000000000000"}
-{"/rva":121194,"/size":12,"/vaddr":6442572138,"@id":"_o__crt_atexit"}
+{"/rva":122122,"/size":12,"/vaddr":6442573066,"@id":"_o__crt_atexit"}

@@ -8,8 +8,8 @@
 {"/rva":410144,"/size":208,"/vaddr":6442861088,"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"}
 {"/rva":711968,"/size":0,"/vaddr":6443162912,"@id":"CLSID_GenericTypeLibOLE"}
 {"/procedure_size":175,"/rva":6928,"/size":175,"/vaddr":6442457872,"@id":"CTypeInfo2::GetImplTypeFlags"}
-{"/procedure_size":38,"/rva":95408,"/size":38,"/vaddr":6442546352,"@id":"CTypeInfo2::ReleaseVarDesc"}
-{"/procedure_size":31,"/rva":27848,"/size":31,"/vaddr":6442478792,"@id":"IsDBCS"}
+{"/procedure_size":38,"/rva":96336,"/size":38,"/vaddr":6442547280,"@id":"CTypeInfo2::ReleaseVarDesc"}
+{"/procedure_size":31,"/rva":28776,"/size":31,"/vaddr":6442479720,"@id":"IsDBCS"}
 {"/rva":415200,"/size":144,"/vaddr":6442866144,"@id":"OleLoadPictureFileEx"}
 {"/rva":623008,"/size":0,"/vaddr":6443073952,"@id":"__IErrorLogStubVtbl"}
 {"/rva":664744,"/size":0,"/vaddr":6443115688,"@id":"__imp_ObjectStublessClient7"}

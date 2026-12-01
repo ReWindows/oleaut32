@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":576896,"/size":64,"@id":"?UM978@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209796,"/size":76,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208868,"/size":285,"@id":"RegisterInterfaceWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87040,"/size":1728,"@id":"VARIANT_UserUnmarshal64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87968,"/size":1728,"@id":"VARIANT_UserUnmarshal64"}

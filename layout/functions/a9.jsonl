@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8692,"/size":290,"@id":"?VariantFromConstData@CTypeLib2@@QEAAJTHCONST@@PEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374008,"/size":296,"@id":"?nls_number_to_bstr@@YAJKKPEAGPEAPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389072,"/size":832,"@id":"DllRegisterServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85008,"/size":48,"@id":"SysReleaseString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126094,"/size":33,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85936,"/size":48,"@id":"SysReleaseString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127022,"/size":33,"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$1"}

@@ -1,6 +1,6 @@
 {"/rva":701144,"/size":0,"/vaddr":6443152088,"@id":"??_C@_0BB@CNNKPPFO@ICreateErrorInfo@"}
 {"/rva":680384,"/size":0,"/vaddr":6443131328,"@id":"??_C@_1M@OEKHIJPB@?$AAw?$AAi?$AAn?$AA3?$AA2@"}
-{"/rva":108560,"/size":0,"/vaddr":6442559504,"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/rva":109488,"/size":0,"/vaddr":6442560432,"@id":"?GetDllEntry@CDispTypeInfo@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
 {"/rva":222064,"/size":132,"/vaddr":6442673008,"@id":"?Init@BLK_DESC@@QEAAJPEAVSHEAP_MGR@@I@Z"}
 {"/rva":490848,"/size":0,"/vaddr":6442941792,"@id":"?QueryInterface@CStubSupportErrorInfo@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":253360,"/size":80,"/vaddr":6442704304,"@id":"?ReleaseTypeAttr@GEN_DTINFO@@UEAAXPEAUtagTYPEATTR@@@Z"}
@@ -16,4 +16,4 @@
 {"/rva":377984,"/size":96,"/vaddr":6442828928,"@id":"VarDateFromUI8"}
 {"/rva":629704,"/size":0,"/vaddr":6443080648,"@id":"_IConnectionPointContainerProxyVtbl"}
 {"/rva":719192,"/size":0,"/vaddr":6443170136,"@id":"__real@47efffffe0000004"}
-{"/procedure_size":5,"/rva":126624,"/size":5,"/vaddr":6442577568,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}
+{"/procedure_size":5,"/rva":127552,"/size":5,"/vaddr":6442578496,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

@@ -17,8 +17,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":566016,"/size":64,"@id":"?UM824@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589496,"/size":152,"@id":"?Win16ScodeFromWin32Scode@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600080,"/size":64,"@id":"IAdviseSinkEx_RemoteOnViewStatusChange_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123584,"/size":16,"@id":"ObjectStublessClient18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124388,"/size":83,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102416,"/size":960,"@id":"VarNumFromParseNum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124512,"/size":16,"@id":"ObjectStublessClient18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125316,"/size":83,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103344,"/size":960,"@id":"VarNumFromParseNum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450992,"/size":244,"@id":"VarWeekdayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122463,"/size":18,"@id":"__imp_load_RegisterActiveObjectExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123391,"/size":18,"@id":"__imp_load_RegisterActiveObjectExt"}

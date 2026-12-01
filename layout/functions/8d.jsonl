@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":580316,"/size":208,"@id":"?ExcepinfoWrite@@YAJPEAUIStream@@PEAUtagEXCEPINFO@@W4tagSYSKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333920,"/size":64,"@id":"?GetCustData@CTypeLib2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461616,"/size":32,"@id":"?GetTypeInfoCount@CPDDispImpl@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":5676,"@id":"?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28128,"/size":196,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46000,"/size":5676,"@id":"?ReadExisting@CTypeLib2@@QEAAJW4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29056,"/size":196,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534272,"/size":64,"@id":"?UM378@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538176,"/size":64,"@id":"?UM432@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539392,"/size":64,"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542400,"/size":64,"@id":"?UM492@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305184,"/size":144,"@id":"ClearCustData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414400,"/size":96,"@id":"HWND_UserMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123680,"/size":16,"@id":"ObjectStublessClient7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124608,"/size":16,"@id":"ObjectStublessClient7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419120,"/size":144,"@id":"VarI2FromDec"}

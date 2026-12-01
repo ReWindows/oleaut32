@@ -4,7 +4,7 @@
 {"/rva":713024,"/size":0,"/vaddr":6443163968,"@id":"??_C@_1EO@DCNDNDL@?$AA?$HL?$AA0?$AA0?$AA0?$AA2?$AA0?$AA4?$AA1?$AA1?$AA?9?$AA0?$AA0?$AA0?$AA0?$AA?9@"}
 {"/rva":260484,"/size":172,"/vaddr":6442711428,"@id":"?AddQgpbinddesc@GENPROJ_BINDNAME_TABLE@@IEAAXPEAUGENPROJ_BIND_DESC@@@Z"}
 {"/rva":206140,"/size":132,"/vaddr":6442657084,"@id":"?FastRegCreateKey@@YAJPEAUHKEY__@@PEBGPEAPEAU1@K@Z"}
-{"/rva":108400,"/size":0,"/vaddr":6442559344,"@id":"?GetCbSizeVft@DEFN_TYPEBIND@@UEAAGXZ"}
+{"/rva":109328,"/size":0,"/vaddr":6442560272,"@id":"?GetCbSizeVft@DEFN_TYPEBIND@@UEAAGXZ"}
 {"/rva":530944,"/size":64,"/vaddr":6442981888,"@id":"?UM330@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":535616,"/size":64,"/vaddr":6442986560,"@id":"?UM397@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":539072,"/size":64,"/vaddr":6442990016,"@id":"?UM445@@YAJPEAVCProxUniv@@ZZ"}
@@ -17,4 +17,4 @@
 {"/rva":381744,"/size":64,"/vaddr":6442832688,"@id":"VarUI2FromStr"}
 {"/rva":629040,"/size":0,"/vaddr":6443079984,"@id":"_IPropertyPageProxyVtbl"}
 {"/rva":819264,"/size":0,"/vaddr":6443270208,"@id":"__imp_CoGetMalloc"}
-{"/rva":122445,"/size":18,"/vaddr":6442573389,"@id":"__imp_load_StdTypesRegisterServer"}
+{"/rva":123373,"/size":18,"/vaddr":6442574317,"@id":"__imp_load_StdTypesRegisterServer"}

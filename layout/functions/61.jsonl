@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228700,"/size":180,"@id":"?AddNameToTable@GENPROJ_TYPEBIND@@QEAAJPEADIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109024,"/size":32,"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125520,"/size":16,"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109952,"/size":32,"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126448,"/size":16,"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229748,"/size":524,"@id":"?BindModulesWithCaches@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509768,"/size":120,"@id":"?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32540,"/size":216,"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33468,"/size":216,"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385024,"/size":32,"@id":"?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399052,"/size":116,"@id":"?GrowByOne@?$LinearCookieSegManager@$0BN@@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225848,"/size":88,"@id":"?HlnamOfStrIfExist@NAMMGR@@QEAAIPEBD@Z"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":532544,"/size":64,"@id":"?UM353@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223628,"/size":360,"@id":"AllocInvokeArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578848,"/size":32,"@id":"UnivQueryInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121230,"/size":18,"@id":"_initialize_onexit_table"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126469,"/size":28,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122158,"/size":18,"@id":"_initialize_onexit_table"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127397,"/size":28,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

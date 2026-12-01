@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":563648,"/size":64,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566208,"/size":64,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202660,"/size":300,"@id":"LoadTypeLib1LockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124080,"/size":16,"@id":"NdrOleFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125008,"/size":16,"@id":"NdrOleFree"}
