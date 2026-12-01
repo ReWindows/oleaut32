@@ -5,10 +5,10 @@
 {"/rva":299472,"/size":144,"/vaddr":6442750416,"@id":"?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z"}
 {"/rva":190872,"/size":276,"/vaddr":6442641816,"@id":"?ErrOpenFile@@YAJPEBGPEAHPEAG@Z"}
 {"/rva":243456,"/size":384,"/vaddr":6442694400,"@id":"?SetTableSize@GENPROJ_BINDNAME_TABLE@@IEAAJI@Z"}
-{"/rva":496784,"/size":48,"/vaddr":6442947728,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":497984,"/size":48,"/vaddr":6442948928,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":517856,"/size":48,"/vaddr":6442968800,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":552584,"/size":80,"/vaddr":6443003528,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"}
+{"/rva":496768,"/size":48,"/vaddr":6442947712,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497968,"/size":48,"/vaddr":6442948912,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517840,"/size":48,"/vaddr":6442968784,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":552568,"/size":80,"/vaddr":6443003512,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@@Z"}
 {"/rva":91360,"/size":48,"/vaddr":6442542304,"@id":"LoadRegTypeLib"}
 {"/rva":352796,"/size":340,"/vaddr":6442803740,"@id":"MapHalfWidth"}
 {"/rva":342256,"/size":368,"/vaddr":6442793200,"@id":"VarCyMul"}

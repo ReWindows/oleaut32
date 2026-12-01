@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99052,"/size":150,"@id":"?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100044,"/size":150,"@id":"?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227520,"/size":48,"@id":"?GetDynTypeMembers@GEN_DTINFO@@UEAAJPEAPEAVDYN_TYPEMEMBERS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460256,"/size":48,"@id":"?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460224,"/size":48,"@id":"?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246052,"/size":36,"@id":"?HdefnOfIndex@DYN_BINDNAME_TABLE@@QEBAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233296,"/size":612,"@id":"?LayOut@GEN_DTINFO@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203584,"/size":160,"@id":"?Open@GTLibStream@@SAJPEAUILockBytes@@KKPEAPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461552,"/size":216,"@id":"?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461520,"/size":216,"@id":"?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307744,"/size":376,"@id":"?SetTypeFlags@CTypeInfo2@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511328,"/size":48,"@id":"?UM528@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552912,"/size":752,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511312,"/size":48,"@id":"?UM528@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553100,"/size":752,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359312,"/size":48,"@id":"VarR8FromUI8"}

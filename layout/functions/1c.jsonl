@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494480,"/size":48,"@id":"?UM210@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509216,"/size":48,"@id":"?UM489@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524144,"/size":48,"@id":"?UM769@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494464,"/size":48,"@id":"?UM210@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509200,"/size":48,"@id":"?UM489@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524128,"/size":48,"@id":"?UM769@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270720,"/size":120,"@id":"?Write@DYN_TYPEMEMBERS@@QEAAJPEAVSTREAM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96228,"/size":236,"@id":"DecAddSub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118288,"/size":16,"@id":"NdrProxyForwardingFunction7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96228,"/size":1228,"@id":"DecAddSub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119280,"/size":16,"@id":"NdrProxyForwardingFunction7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436906,"/size":39,"@id":"`SafeArray_RetrieveRecordSize'::`1'::fin$0"}

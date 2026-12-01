@@ -6,7 +6,7 @@
 {"/rva":655480,"/size":0,"/vaddr":6443106424,"@id":"IID_IPointerInactive"}
 {"/rva":8304,"/size":144,"/vaddr":6442459248,"@id":"SafeArrayAllocDescriptor"}
 {"/rva":359376,"/size":48,"/vaddr":6442810320,"@id":"VarUI1FromCy"}
-{"/rva":359680,"/size":0,"/vaddr":6442810624,"@id":"VarUI1FromI2"}
-{"/rva":117235,"/size":12,"/vaddr":6442568179,"@id":"__imp_load_HWND_UserUnmarshalExt"}
-{"/procedure_size":109,"/rva":113396,"/size":109,"/vaddr":6442564340,"@id":"capture_current_context"}
+{"/rva":359744,"/size":0,"/vaddr":6442810688,"@id":"VarUI1FromI2"}
+{"/rva":118227,"/size":12,"/vaddr":6442569171,"@id":"__imp_load_HWND_UserUnmarshalExt"}
+{"/procedure_size":109,"/rva":114388,"/size":109,"/vaddr":6442565332,"@id":"capture_current_context"}
 {"/rva":733568,"/size":0,"/vaddr":6443184512,"@id":"g_pfnThrowPlatformException"}

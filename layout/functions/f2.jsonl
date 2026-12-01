@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262508,"/size":36,"@id":"??1PROPERTY_NODE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244136,"/size":40,"@id":"?Access@DEFN@@QEAA?AW4ACCESS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483564,"/size":276,"@id":"?BindType@CStubTypeComp@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483664,"/size":288,"@id":"?BindType@CStubTypeComp@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198656,"/size":512,"@id":"?GetLibIdOfRegLib@@YAJPEBGGGK00PEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254892,"/size":136,"@id":"?GetRefTypeOfImplType@TYPE_DATA@@QEAAJIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452096,"/size":80,"@id":"?GetVarCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442192,"/size":32,"@id":"?QueryInterface@CPEVEnumVARIANTImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52352,"/size":32,"@id":"?ReleaseTypeAttr@CTypeInfo2@@UEAAXPEAUtagTYPEATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509984,"/size":48,"@id":"?UM502@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509968,"/size":48,"@id":"?UM502@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350312,"/size":101,"@id":"BRECORD_UserUnmarshal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356848,"/size":32,"@id":"VarI1FromUI8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356992,"/size":32,"@id":"VarI2FromI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117307,"/size":13,"@id":"__imp_load_SetOleautModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118299,"/size":13,"@id":"__imp_load_SetOleautModule"}

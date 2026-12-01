@@ -1,19 +1,19 @@
 {"/rva":598488,"/size":0,"/vaddr":6443049432,"@id":"??_7CPSupErrUnkImpl@@6B@"}
 {"/rva":362412,"/size":548,"/vaddr":6442813356,"@id":"?GetInvokeArgs@CDispTypeInfo@@AEAAJPEAUtagMETHODDATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagINVOKEARGS@@PEAI@Z"}
 {"/rva":431568,"/size":44,"/vaddr":6442882512,"@id":"?IsIIDSupported@CStubUniv@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":490496,"/size":48,"/vaddr":6442941440,"@id":"?UM135@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":495392,"/size":48,"/vaddr":6442946336,"@id":"?UM228@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530096,"/size":48,"/vaddr":6442981040,"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":490480,"/size":48,"/vaddr":6442941424,"@id":"?UM135@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":495376,"/size":48,"/vaddr":6442946320,"@id":"?UM228@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530080,"/size":48,"/vaddr":6442981024,"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":391248,"/size":80,"/vaddr":6442842192,"@id":"CLIPFORMAT_UserMarshal"}
 {"/rva":635072,"/size":0,"/vaddr":6443086016,"@id":"CLSID_PSEnumVARIANT"}
 {"/rva":635320,"/size":0,"/vaddr":6443086264,"@id":"IID_ITypeLib2"}
-{"/rva":557408,"/size":64,"/vaddr":6443008352,"@id":"IPersistMemory_RemoteSave_Thunk"}
+{"/rva":557392,"/size":64,"/vaddr":6443008336,"@id":"IPersistMemory_RemoteSave_Thunk"}
 {"/rva":23824,"/size":576,"/vaddr":6442474768,"@id":"SafeArrayRedim"}
 {"/procedure_size":112,"/rva":194184,"/size":112,"/vaddr":6442645128,"@id":"StripDirsFromEnd"}
 {"/rva":188448,"/size":144,"/vaddr":6442639392,"@id":"UnRegisterTypeLib"}
 {"/rva":417744,"/size":8096,"/vaddr":6442868688,"@id":"VarFormatFromTokens"}
-{"/rva":715136,"/size":0,"/vaddr":6443166080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":715088,"/size":0,"/vaddr":6443166032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":620368,"/size":0,"/vaddr":6443071312,"@id":"__guard_fids_table"}
 {"/rva":619704,"/size":0,"/vaddr":6443070648,"@id":"__imp_ObjectStublessClient11"}
 {"/rva":618712,"/size":0,"/vaddr":6443069656,"@id":"__imp_RegOpenKeyExW"}
-{"/procedure_size":12,"/rva":551917,"/size":12,"/vaddr":6443002861,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":551901,"/size":12,"/vaddr":6443002845,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0"}

@@ -9,8 +9,8 @@
   "file": "oleaut32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "D4FB2B92F5FA04D1F41D094B984B5543",
+  "pdb_guid": "2BA54233EC38945AA357492B5987781F",
   "pdb_name": "oleaut32.pdb",
-  "sha256": "dbeee3b21757269e4e2edc328e7a594865716051bf35454eda2fe9567749cb1b",
-  "timestamp": "1546674819"
+  "sha256": "00df964f0a062e5915ea9c2ad9c33dc107ed8c6224ec700237e09361987b9676",
+  "timestamp": "2349196059"
 }
