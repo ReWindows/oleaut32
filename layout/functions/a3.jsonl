@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":460384,"/size":128,"@id":"?DeleteFuncDesc@CTypeInfo2@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460416,"/size":128,"@id":"?DeleteFuncDesc@CTypeInfo2@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138656,"/size":208,"@id":"?MakeDual@CTypeInfo2@@QEAAJPEAVInfoDef@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314536,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611600,"/size":64,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615760,"/size":64,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620176,"/size":64,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611632,"/size":64,"@id":"?UM71@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615792,"/size":64,"@id":"?UM779@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620208,"/size":64,"@id":"?UM840@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326112,"/size":16,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253072,"/size":224,"@id":"VarBstrFromBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479328,"/size":80,"@id":"VarR4FromDisp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479360,"/size":80,"@id":"VarR4FromDisp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323894,"/size":12,"@id":"__std_exception_copy"}

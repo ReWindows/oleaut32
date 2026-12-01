@@ -1,14 +1,14 @@
 {"/rva":255868,"/size":48,"/vaddr":6442706812,"@id":"??1CCritSecLock@ATL@@QEAA@XZ"}
 {"/rva":821360,"/size":0,"/vaddr":6443272304,"@id":"??_R0?AVtype_info@@@8"}
-{"/rva":374704,"/size":288,"/vaddr":6442825648,"@id":"?CreateStream@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z"}
-{"/rva":391488,"/size":100,"/vaddr":6442842432,"@id":"?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z"}
+{"/rva":374720,"/size":288,"/vaddr":6442825664,"@id":"?CreateStream@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z"}
+{"/rva":391504,"/size":100,"/vaddr":6442842448,"@id":"?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z"}
 {"/rva":280272,"/size":128,"/vaddr":6442731216,"@id":"?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
 {"/rva":117464,"/size":192,"/vaddr":6442568408,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/rva":436560,"/size":96,"/vaddr":6442887504,"@id":"?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z"}
-{"/rva":392176,"/size":0,"/vaddr":6442843120,"@id":"?SetMops@CTypeInfo2@@UEAAJIPEAG@Z"}
-{"/rva":573712,"/size":64,"/vaddr":6443024656,"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":592784,"/size":64,"/vaddr":6443043728,"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":615376,"/size":64,"/vaddr":6443066320,"@id":"?UM773@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":436576,"/size":96,"/vaddr":6442887520,"@id":"?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z"}
+{"/rva":392192,"/size":0,"/vaddr":6442843136,"@id":"?SetMops@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/rva":573744,"/size":64,"/vaddr":6443024688,"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":592816,"/size":64,"/vaddr":6443043760,"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":615408,"/size":64,"/vaddr":6443066352,"@id":"?UM773@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":733016,"/size":0,"/vaddr":6443183960,"@id":"CLSID_PSTypeComp"}
 {"/rva":669856,"/size":0,"/vaddr":6443120800,"@id":"IPersistPropertyBag2_table"}
 {"/rva":326736,"/size":16,"/vaddr":6442777680,"@id":"ObjectStublessClient16"}
@@ -19,4 +19,4 @@
 {"/rva":322848,"/size":16,"/vaddr":6442773792,"@id":"__crt_debugger_hook"}
 {"/rva":868416,"/size":0,"/vaddr":6443319360,"@id":"__imp_CLSIDFromString"}
 {"/rva":728032,"/size":0,"/vaddr":6443178976,"@id":"__real@41effffffff00000"}
-{"/procedure_size":134,"/rva":485836,"/size":134,"/vaddr":6442936780,"@id":"nDays2HD"}
+{"/procedure_size":134,"/rva":485868,"/size":134,"/vaddr":6442936812,"@id":"nDays2HD"}

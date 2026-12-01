@@ -1,19 +1,19 @@
 {"/rva":760408,"/size":0,"/vaddr":6443211352,"@id":"??_C@_0BG@ILPLGHOM@Illegal?5vartype?3?5?$CFlxh@"}
 {"/rva":256288,"/size":0,"/vaddr":6442707232,"@id":"?AddRef@CPSFactory@@UEAAKXZ"}
-{"/rva":523104,"/size":232,"/vaddr":6442974048,"@id":"?FuncdescRead@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
-{"/rva":536976,"/size":960,"/vaddr":6442987920,"@id":"?GetDocumentationX@CPTLibTypeLibImpl@@EEAAJHPEAPEAG0PEAK0KK@Z"}
-{"/rva":340292,"/size":292,"/vaddr":6442791236,"@id":"?GetNamMgr@GenericTypeLibOLE@@QEAAJPEAPEAVNAMMGR@@@Z"}
+{"/rva":523136,"/size":232,"/vaddr":6442974080,"@id":"?FuncdescRead@@YAJPEAUIStream@@PEAUtagFUNCDESC@@W4tagSYSKIND@@@Z"}
+{"/rva":537008,"/size":960,"/vaddr":6442987952,"@id":"?GetDocumentationX@CPTLibTypeLibImpl@@EEAAJHPEAPEAG0PEAK0KK@Z"}
+{"/rva":340308,"/size":292,"/vaddr":6442791252,"@id":"?GetNamMgr@GenericTypeLibOLE@@QEAAJPEAPEAVNAMMGR@@@Z"}
 {"/rva":227856,"/size":420,"/vaddr":6442678800,"@id":"?Invoke@CStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/rva":385828,"/size":152,"/vaddr":6442836772,"@id":"?RemoveNameFromTable@GENPROJ_TYPEBIND@@QEAAJPEAG@Z"}
+{"/rva":385844,"/size":152,"/vaddr":6442836788,"@id":"?RemoveNameFromTable@GENPROJ_TYPEBIND@@QEAAJPEAG@Z"}
 {"/rva":177904,"/size":368,"/vaddr":6442628848,"@id":"?SafeArrayElementSizeFeatures@@YAJGPEAG0PEAUIRecordInfo@@@Z"}
-{"/rva":602576,"/size":64,"/vaddr":6443053520,"@id":"?UM593@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":619856,"/size":64,"/vaddr":6443070800,"@id":"?UM836@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":602608,"/size":64,"/vaddr":6443053552,"@id":"?UM593@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":619888,"/size":64,"/vaddr":6443070832,"@id":"?UM836@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":824480,"/size":0,"/vaddr":6443275424,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
 {"/rva":671616,"/size":0,"/vaddr":6443122560,"@id":"IFontDisp_table"}
 {"/rva":737728,"/size":0,"/vaddr":6443188672,"@id":"IID_IOleControl"}
 {"/rva":316992,"/size":204,"/vaddr":6442767936,"@id":"VarI8FromDec"}
 {"/rva":291536,"/size":60,"/vaddr":6442742480,"@id":"VarI8FromR8"}
-{"/rva":652112,"/size":12,"/vaddr":6443103056,"@id":"_CxxThrowException"}
+{"/rva":652144,"/size":12,"/vaddr":6443103088,"@id":"_CxxThrowException"}
 {"/rva":674352,"/size":0,"/vaddr":6443125296,"@id":"_IProvideMultipleClassInfoStubVtbl"}
 {"/rva":323292,"/size":76,"/vaddr":6442774236,"@id":"_RTC_Terminate"}
 {"/procedure_size":12,"/rva":6176,"/size":12,"/vaddr":6442457120,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
