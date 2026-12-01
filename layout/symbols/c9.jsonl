@@ -1,14 +1,14 @@
 {"/rva":590752,"/size":0,"/vaddr":6443041696,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
-{"/rva":507632,"/size":48,"/vaddr":6442958576,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":512576,"/size":48,"/vaddr":6442963520,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518192,"/size":48,"/vaddr":6442969136,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520544,"/size":48,"/vaddr":6442971488,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":528560,"/size":48,"/vaddr":6442979504,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":528848,"/size":48,"/vaddr":6442979792,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":636744,"/size":0,"/vaddr":6443087688,"@id":"CLSID_GlobalOptions"}
-{"/procedure_size":351,"/rva":112304,"/size":351,"/vaddr":6442563248,"@id":"CTypeLib2::HnameOfStrW"}
-{"/rva":371024,"/size":64,"/vaddr":6442821968,"@id":"GetAltMonthNames"}
-{"/rva":648384,"/size":0,"/vaddr":6443099328,"@id":"IID_IFontDisp"}
-{"/rva":361952,"/size":16,"/vaddr":6442812896,"@id":"VarUI4FromR4"}
-{"/rva":134848,"/size":32,"/vaddr":6442585792,"@id":"__imp_load_ReadStorageProperties"}
-{"/procedure_size":7,"/rva":546990,"/size":7,"/vaddr":6442997934,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15"}
+{"/rva":508656,"/size":48,"/vaddr":6442959600,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":513600,"/size":48,"/vaddr":6442964544,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":519216,"/size":48,"/vaddr":6442970160,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521568,"/size":48,"/vaddr":6442972512,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529584,"/size":48,"/vaddr":6442980528,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529872,"/size":48,"/vaddr":6442980816,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":636760,"/size":0,"/vaddr":6443087704,"@id":"CLSID_GlobalOptions"}
+{"/procedure_size":351,"/rva":116896,"/size":351,"/vaddr":6442567840,"@id":"CTypeLib2::HnameOfStrW"}
+{"/rva":372000,"/size":64,"/vaddr":6442822944,"@id":"GetAltMonthNames"}
+{"/rva":648432,"/size":0,"/vaddr":6443099376,"@id":"IID_IFontDisp"}
+{"/rva":362960,"/size":16,"/vaddr":6442813904,"@id":"VarUI4FromR4"}
+{"/rva":139440,"/size":32,"/vaddr":6442590384,"@id":"__imp_load_ReadStorageProperties"}
+{"/procedure_size":7,"/rva":548014,"/size":7,"/vaddr":6442998958,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$15"}
