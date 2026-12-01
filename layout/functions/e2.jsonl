@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48480,"/size":720,"@id":"?Create@CNumInfo@@SAJKKPEAPEAV1@PEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113932,"/size":164,"@id":"?FFileExists@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136972,"/size":292,"@id":"?GetBaseTypeInfo@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAPEAUITypeInfo@@PEAPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430452,"/size":56,"@id":"?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614896,"/size":64,"@id":"?UM770@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430612,"/size":56,"@id":"?QtdefnOfHvdefn@TYPE_DATA@@QEBAPEAVTYPE_DEFN@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615056,"/size":64,"@id":"?UM770@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42452,"/size":92,"@id":"IsTaiwan"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188184,"/size":122,"@id":"SkipVolumeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477424,"/size":32,"@id":"VarBoolFromI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433752,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hComOleAut32TraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477584,"/size":32,"@id":"VarBoolFromI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433912,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_hComOleAut32TraceLoggingProviderProv"}
