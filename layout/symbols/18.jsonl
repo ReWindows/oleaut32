@@ -1,12 +1,13 @@
 {"/rva":669640,"/size":0,"/vaddr":6443120584,"@id":"??_7DYN_TYPEROOT@@6B@"}
-{"/rva":705312,"/size":0,"/vaddr":6443156256,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
-{"/rva":121440,"/size":0,"/vaddr":6442572384,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
-{"/rva":513392,"/size":336,"/vaddr":6442964336,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
+{"/rva":705360,"/size":0,"/vaddr":6443156304,"@id":"??_C@_0BK@HKEHFCKC@SOFTWARE?2Microsoft?2OLEAUT@"}
+{"/rva":121488,"/size":0,"/vaddr":6442572432,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":513872,"/size":336,"/vaddr":6442964816,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
 {"/rva":54800,"/size":0,"/vaddr":6442505744,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/rva":561760,"/size":64,"/vaddr":6443012704,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":565600,"/size":64,"/vaddr":6443016544,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":568992,"/size":64,"/vaddr":6443019936,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":573920,"/size":64,"/vaddr":6443024864,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":587680,"/size":64,"/vaddr":6443038624,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":742656,"/size":0,"/vaddr":6443193600,"@id":"IID_ITypeChangeEvents"}
-{"/rva":693376,"/size":0,"/vaddr":6443144320,"@id":"__imp__ultow_s"}
+{"/rva":562240,"/size":64,"/vaddr":6443013184,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":566080,"/size":64,"/vaddr":6443017024,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":569472,"/size":64,"/vaddr":6443020416,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":574400,"/size":64,"/vaddr":6443025344,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":588160,"/size":64,"/vaddr":6443039104,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":742912,"/size":0,"/vaddr":6443193856,"@id":"IID_ITypeChangeEvents"}
+{"/rva":693064,"/size":0,"/vaddr":6443144008,"@id":"__imp__ultow_s"}
+{"/procedure_size":4,"/rva":148448,"/size":4,"/vaddr":6442599392,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}

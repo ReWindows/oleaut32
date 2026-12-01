@@ -10,7 +10,6 @@
 {"@id":"?UM647@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM647@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM675@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM675@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WriteHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z","symbol_ids":["?WriteHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_922419513@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_922419513@@@details@wil@@QEAA_NXZ"]}
 {"@id":"IClassFactory2_CreateInstanceLic_Proxy","symbol_ids":["IClassFactory2_CreateInstanceLic_Proxy"]}
 {"@id":"ITypeInfo_RemoteGetTypeAttr_Thunk","symbol_ids":["ITypeInfo_RemoteGetTypeAttr_Thunk"]}
 {"@id":"ITypeLib_FindName_Proxy","symbol_ids":["ITypeLib_FindName_Proxy"]}
