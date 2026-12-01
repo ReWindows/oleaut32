@@ -1,5 +1,5 @@
 {"/rva":651784,"/size":0,"/vaddr":6443102728,"@id":"??_7CUnivStubWrapper@@6B@"}
-{"/rva":737584,"/size":0,"/vaddr":6443188528,"@id":"??_C@_0BB@OAJJJKFE@IPointerInactive@"}
+{"/rva":737512,"/size":0,"/vaddr":6443188456,"@id":"??_C@_0BB@OAJJJKFE@IPointerInactive@"}
 {"/rva":186800,"/size":256,"/vaddr":6442637744,"@id":"?Advise@GEN_CONNECTIONPOINT@@UEAAJPEAUIUnknown@@PEAK@Z"}
 {"/rva":524256,"/size":848,"/vaddr":6442975200,"@id":"?Bind@CPTCompTypeCompImpl@@UEAAJPEAGKGPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
 {"/rva":390252,"/size":48,"/vaddr":6442841196,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
@@ -11,8 +11,8 @@
 {"/rva":811408,"/size":0,"/vaddr":6443262352,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/rva":737360,"/size":0,"/vaddr":6443188304,"@id":"IID_IPropertyPage"}
 {"/rva":45904,"/size":464,"/vaddr":6442496848,"@id":"SafeArrayPutElement"}
-{"/rva":658896,"/size":0,"/vaddr":6443109840,"@id":"_IErrorInfoProxyVtbl"}
-{"/rva":658656,"/size":0,"/vaddr":6443109600,"@id":"_IPerPropertyBrowsingProxyVtbl"}
+{"/rva":658976,"/size":0,"/vaddr":6443109920,"@id":"_IErrorInfoProxyVtbl"}
+{"/rva":658816,"/size":0,"/vaddr":6443109760,"@id":"_IPerPropertyBrowsingProxyVtbl"}
 {"/rva":860200,"/size":0,"/vaddr":6443311144,"@id":"__imp_CoMarshalHresult"}
 {"/rva":860344,"/size":0,"/vaddr":6443311288,"@id":"__imp_RevokeActiveObjectExt"}
 {"/rva":701560,"/size":0,"/vaddr":6443152504,"@id":"__imp_memset"}

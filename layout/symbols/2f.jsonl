@@ -9,7 +9,7 @@
 {"/rva":187920,"/size":96,"/vaddr":6442638864,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
 {"/rva":412880,"/size":64,"/vaddr":6442863824,"@id":"VarDateFromI1"}
 {"/rva":417648,"/size":32,"/vaddr":6442868592,"@id":"VarUI4FromCy"}
-{"/rva":807600,"/size":0,"/vaddr":6443258544,"@id":"_IPersistPropertyBagStubVtbl"}
+{"/rva":808384,"/size":0,"/vaddr":6443259328,"@id":"_IPersistPropertyBagStubVtbl"}
 {"/rva":702144,"/size":0,"/vaddr":6443153088,"@id":"__imp_RtlRunOnceBeginInitialize"}
 {"/rva":165815,"/size":18,"/vaddr":6442616759,"@id":"__imp_load_StringFromGUID2"}
 {"/rva":702384,"/size":0,"/vaddr":6443153328,"@id":"__xp_z"}

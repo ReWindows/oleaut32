@@ -10,7 +10,7 @@
 {"/rva":638448,"/size":0,"/vaddr":6443089392,"@id":"HRGN_UserSize_XFG"}
 {"/rva":413616,"/size":48,"/vaddr":6442864560,"@id":"VarI1FromI2"}
 {"/rva":781544,"/size":0,"/vaddr":6443232488,"@id":"_CTA1?AVCAtlException@ATL@@"}
-{"/rva":808048,"/size":0,"/vaddr":6443258992,"@id":"_IClassFactory2StubVtbl"}
+{"/rva":808160,"/size":0,"/vaddr":6443259104,"@id":"_IClassFactory2StubVtbl"}
 {"/rva":816232,"/size":0,"/vaddr":6443267176,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmxlivUxlnUlovzfgDCUgbkvoryUoryUlyquivUznwGEUgorykxsOlyq@typelib"}
 {"/rva":860160,"/size":0,"/vaddr":6443311104,"@id":"__imp_CoCreateInstanceEx"}
 {"/rva":700912,"/size":0,"/vaddr":6443151856,"@id":"__imp_GetSystemInfo"}

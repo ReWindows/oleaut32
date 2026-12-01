@@ -16,7 +16,7 @@
 {"/rva":714312,"/size":0,"/vaddr":6443165256,"@id":"IID_ICreateTypeInfo2"}
 {"/rva":167808,"/size":16,"/vaddr":6442618752,"@id":"ObjectStublessClient8"}
 {"/rva":181408,"/size":32,"/vaddr":6442632352,"@id":"VarR8FromR4"}
-{"/rva":668736,"/size":0,"/vaddr":6443119680,"@id":"_IPictureStubVtbl"}
+{"/rva":670640,"/size":0,"/vaddr":6443121584,"@id":"_IPictureStubVtbl"}
 {"/rva":795476,"/size":0,"/vaddr":6443246420,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
 {"/rva":701800,"/size":0,"/vaddr":6443152744,"@id":"__imp_ObjectStublessClient20"}
 {"/rva":166755,"/size":18,"/vaddr":6442617699,"@id":"__imp_load_STGMEDIUM_UserUnmarshalExt"}

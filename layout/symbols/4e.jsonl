@@ -18,7 +18,7 @@
 {"/rva":638224,"/size":96,"/vaddr":6443089168,"@id":"STGMEDIUM_UserSize_XFG"}
 {"/procedure_size":36,"/rva":14944,"/size":36,"/vaddr":6442465888,"@id":"ULongMult_RpcRaiseIfFailed"}
 {"/rva":452208,"/size":48,"/vaddr":6442903152,"@id":"VarDecFromI4"}
-{"/rva":657512,"/size":0,"/vaddr":6443108456,"@id":"_IObjectWithSiteProxyVtbl"}
+{"/rva":657400,"/size":0,"/vaddr":6443108344,"@id":"_IObjectWithSiteProxyVtbl"}
 {"/rva":860568,"/size":0,"/vaddr":6443311512,"@id":"__imp_SxsOleAut32MapIIDToTLBPath"}
 {"/rva":701224,"/size":0,"/vaddr":6443152168,"@id":"__imp_ceil"}
 {"/rva":107468,"/size":108,"/vaddr":6442558412,"@id":"disp_gcvt"}

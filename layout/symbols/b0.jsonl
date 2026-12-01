@@ -21,6 +21,6 @@
 {"/rva":247888,"/size":52,"/vaddr":6442698832,"@id":"LoadRegTypeLibInternal"}
 {"/rva":412528,"/size":32,"/vaddr":6442863472,"@id":"VarCyFromUI1"}
 {"/rva":384240,"/size":52,"/vaddr":6442835184,"@id":"VarCySub"}
-{"/rva":807824,"/size":0,"/vaddr":6443258768,"@id":"_IOleInPlaceSiteExStubVtbl"}
+{"/rva":808496,"/size":0,"/vaddr":6443259440,"@id":"_IOleInPlaceSiteExStubVtbl"}
 {"/rva":745280,"/size":0,"/vaddr":6443196224,"@id":"__real@c7efffffe0000004"}
 {"/rva":745408,"/size":0,"/vaddr":6443196352,"@id":"__xmm@80000000800000008000000080000000"}

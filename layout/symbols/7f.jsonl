@@ -10,7 +10,7 @@
 {"/rva":583456,"/size":64,"/vaddr":6443034400,"@id":"?UM520@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":584864,"/size":64,"/vaddr":6443035808,"@id":"?UM540@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":589792,"/size":64,"/vaddr":6443040736,"@id":"?UM60@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":714592,"/size":0,"/vaddr":6443165536,"@id":"IID_ITypeComp"}
+{"/rva":714608,"/size":0,"/vaddr":6443165552,"@id":"IID_ITypeComp"}
 {"/rva":468208,"/size":64,"/vaddr":6442919152,"@id":"VarCyFromI8"}
 {"/rva":417392,"/size":64,"/vaddr":6442868336,"@id":"VarUI2FromR8"}
 {"/rva":164416,"/size":76,"/vaddr":6442615360,"@id":"_RTC_Initialize"}

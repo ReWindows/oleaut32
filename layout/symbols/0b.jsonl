@@ -20,10 +20,10 @@
 {"/rva":635488,"/size":0,"/vaddr":6443086432,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
 {"/rva":398348,"/size":120,"/vaddr":6442849292,"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
 {"/rva":464928,"/size":336,"/vaddr":6442915872,"@id":"GetImperialEra"}
-{"/rva":714528,"/size":0,"/vaddr":6443165472,"@id":"IID_ITypeInfo"}
+{"/rva":714576,"/size":0,"/vaddr":6443165520,"@id":"IID_ITypeInfo"}
 {"/rva":167744,"/size":16,"/vaddr":6442618688,"@id":"NdrProxyForwardingFunction13"}
 {"/rva":781408,"/size":0,"/vaddr":6443232352,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":659216,"/size":0,"/vaddr":6443110160,"@id":"_IConnectionPointProxyVtbl"}
+{"/rva":659296,"/size":0,"/vaddr":6443110240,"@id":"_IConnectionPointProxyVtbl"}
 {"/rva":669408,"/size":0,"/vaddr":6443120352,"@id":"_IOleControlStubVtbl"}
 {"/rva":662320,"/size":0,"/vaddr":6443113264,"@id":"_IOleInPlaceSiteWindowlessProxyVtbl"}
 {"/rva":860216,"/size":0,"/vaddr":6443311160,"@id":"__imp_CoCreateInstance"}

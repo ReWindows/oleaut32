@@ -7,5 +7,5 @@
 {"/rva":592864,"/size":64,"/vaddr":6443043808,"@id":"?UM653@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":180032,"/size":16,"/vaddr":6442630976,"@id":"LPSAFEARRAY_UserFree64"}
 {"/rva":19436,"/size":92,"/vaddr":6442470380,"@id":"MemRealloc"}
-{"/rva":657936,"/size":0,"/vaddr":6443108880,"@id":"_IFontDispProxyVtbl"}
+{"/rva":658736,"/size":0,"/vaddr":6443109680,"@id":"_IFontDispProxyVtbl"}
 {"/rva":701896,"/size":0,"/vaddr":6443152840,"@id":"__imp_ObjectStublessClient8"}

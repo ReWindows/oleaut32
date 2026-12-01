@@ -7,7 +7,7 @@
 {"/rva":577696,"/size":64,"/vaddr":6443028640,"@id":"?UM43@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":595552,"/size":64,"/vaddr":6443046496,"@id":"?UM691@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":112,"/rva":129048,"/size":112,"/vaddr":6442579992,"@id":"ElemInfoTable::ProcessElemMatch"}
-{"/rva":106060,"/size":68,"/vaddr":6442557004,"@id":"IsKorea"}
+{"/rva":105988,"/size":60,"/vaddr":6442556932,"@id":"IsKorea"}
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsOleLoadPictureFileExtPresent"}
 {"/rva":167440,"/size":16,"/vaddr":6442618384,"@id":"ObjectStublessClient4"}
 {"/rva":448192,"/size":96,"/vaddr":6442899136,"@id":"OleCreatePropertyFrame"}

@@ -11,7 +11,7 @@
 {"/rva":737344,"/size":0,"/vaddr":6443188288,"@id":"IID_IPicture2"}
 {"/rva":617760,"/size":112,"/vaddr":6443068704,"@id":"UnivInvoke"}
 {"/rva":98496,"/size":144,"/vaddr":6442549440,"@id":"VarUI4FromStr"}
-{"/rva":669744,"/size":0,"/vaddr":6443120688,"@id":"_IPropertyPageSiteStubVtbl"}
+{"/rva":670416,"/size":0,"/vaddr":6443121360,"@id":"_IPropertyPageSiteStubVtbl"}
 {"/rva":806944,"/size":0,"/vaddr":6443257888,"@id":"_ITypeInfo2ProxyVtbl"}
 {"/rva":699840,"/size":0,"/vaddr":6443150784,"@id":"__imp_CreateProxyFromTypeInfo"}
 {"/rva":700656,"/size":0,"/vaddr":6443151600,"@id":"__imp_RegQueryInfoKeyA"}

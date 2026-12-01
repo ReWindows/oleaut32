@@ -1,4 +1,4 @@
-{"/rva":736688,"/size":0,"/vaddr":6443187632,"@id":"??_C@_0O@KHELPEPG@IViewObjectEx@"}
+{"/rva":736672,"/size":0,"/vaddr":6443187616,"@id":"??_C@_0O@KHELPEPG@IViewObjectEx@"}
 {"/rva":751296,"/size":0,"/vaddr":6443202240,"@id":"??_C@_1M@CGANLPKN@?$AAw?$AAi?$AAn?$AA1?$AA6@"}
 {"/rva":390896,"/size":52,"/vaddr":6442841840,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
 {"/rva":73468,"/size":0,"/vaddr":6442524412,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
@@ -13,6 +13,6 @@
 {"/rva":413792,"/size":64,"/vaddr":6442864736,"@id":"VarI1FromR8"}
 {"/rva":181344,"/size":64,"/vaddr":6442632288,"@id":"VarR4FromR8"}
 {"/rva":417696,"/size":80,"/vaddr":6442868640,"@id":"VarUI4FromDisp"}
-{"/rva":668624,"/size":0,"/vaddr":6443119568,"@id":"_IPropertyPage2StubVtbl"}
+{"/rva":670528,"/size":0,"/vaddr":6443121472,"@id":"_IPropertyPage2StubVtbl"}
 {"/rva":745248,"/size":0,"/vaddr":6443196192,"@id":"__real@43e0000000000000"}
 {"/rva":162628,"/size":28,"/vaddr":6442613572,"@id":"__scrt_dllmain_crt_thread_detach"}

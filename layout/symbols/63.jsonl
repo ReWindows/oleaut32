@@ -15,6 +15,6 @@
 {"/rva":627296,"/size":1452,"/vaddr":6443078240,"@id":"?VariantReadType@@YAJPEAUIStream@@PEAUtagVARIANT@@W4tagSYSKIND@@@Z"}
 {"/procedure_size":217,"/rva":30208,"/size":217,"/vaddr":6442481152,"@id":"CTypeLib2::Release"}
 {"/rva":368288,"/size":224,"/vaddr":6442819232,"@id":"VarCat"}
-{"/rva":808496,"/size":0,"/vaddr":6443259440,"@id":"_IPersistMemoryStubVtbl"}
+{"/rva":807936,"/size":0,"/vaddr":6443258880,"@id":"_IPersistMemoryStubVtbl"}
 {"/rva":169616,"/size":0,"/vaddr":6442620560,"@id":"__chkstk"}
 {"/rva":700824,"/size":0,"/vaddr":6443151768,"@id":"__imp_OpenSemaphoreW"}

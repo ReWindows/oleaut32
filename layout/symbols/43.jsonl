@@ -1,4 +1,4 @@
-{"/rva":736640,"/size":0,"/vaddr":6443187584,"@id":"??_C@_0O@PKIACBHD@_IPropertyBag@"}
+{"/rva":736656,"/size":0,"/vaddr":6443187600,"@id":"??_C@_0O@PKIACBHD@_IPropertyBag@"}
 {"/rva":754784,"/size":0,"/vaddr":6443205728,"@id":"??_C@_13NIHIEAGH@?$AAG@"}
 {"/rva":254044,"/size":228,"/vaddr":6442704988,"@id":"?Create@GTLibStream@@SAJPEAUILockBytes@@KPEAVGTLibStorage@@PEAPEAUIStream@@@Z"}
 {"/rva":390948,"/size":248,"/vaddr":6442841892,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
@@ -11,7 +11,7 @@
 {"/rva":743372,"/size":0,"/vaddr":6443194316,"@id":"?rcbARRAYDESC@CTypeLib2@@2QBEB"}
 {"/rva":737232,"/size":0,"/vaddr":6443188176,"@id":"IID_IOleInPlaceSiteWindowless"}
 {"/rva":185680,"/size":128,"/vaddr":6442636624,"@id":"SafeArraySetRecordInfo"}
-{"/rva":669296,"/size":0,"/vaddr":6443120240,"@id":"_IEnumConnectionsStubVtbl"}
+{"/rva":668960,"/size":0,"/vaddr":6443119904,"@id":"_IEnumConnectionsStubVtbl"}
 {"/rva":795696,"/size":0,"/vaddr":6443246640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
 {"/rva":701424,"/size":0,"/vaddr":6443152368,"@id":"__imp___stdio_common_vswprintf"}
 {"/rva":166539,"/size":18,"/vaddr":6442617483,"@id":"__imp_load_STGMEDIUM_UserFreeExt"}

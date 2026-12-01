@@ -20,4 +20,4 @@
 {"/rva":726424,"/size":0,"/vaddr":6443177368,"@id":"IID_IUnknown"}
 {"/procedure_size":670,"/rva":622924,"/size":670,"/vaddr":6443073868,"@id":"SafeArrayWrite"}
 {"/rva":412352,"/size":32,"/vaddr":6442863296,"@id":"VarCyFromI1"}
-{"/rva":667392,"/size":0,"/vaddr":6443118336,"@id":"_ICreateErrorInfoStubVtbl"}
+{"/rva":666272,"/size":0,"/vaddr":6443117216,"@id":"_ICreateErrorInfoStubVtbl"}

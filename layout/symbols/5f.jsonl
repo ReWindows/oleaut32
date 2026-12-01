@@ -1,5 +1,5 @@
 {"/rva":495528,"/size":80,"/vaddr":6442946472,"@id":"??1CPDProxImpl@@QEAA@XZ"}
-{"/rva":737560,"/size":0,"/vaddr":6443188504,"@id":"??_C@_0BB@KBNBOBE@IEnumConnections@"}
+{"/rva":737536,"/size":0,"/vaddr":6443188480,"@id":"??_C@_0BB@KBNBOBE@IEnumConnections@"}
 {"/rva":725976,"/size":0,"/vaddr":6443176920,"@id":"??_C@_0BJ@JEBJOJFJ@SleepConditionVariableCS@"}
 {"/rva":751472,"/size":0,"/vaddr":6443202416,"@id":"??_C@_1BA@HGDOJNBP@?$AAt?$AAy?$AAp?$AAe?$AAl?$AAi?$AAb@"}
 {"/rva":341480,"/size":860,"/vaddr":6442792424,"@id":"?AddressOfModuleFunc@CTypeInfo2@@QEAAJPEAVInfoDef@@PEAUtagFuncDescr@@PEAPEAX@Z"}
@@ -22,7 +22,7 @@
 {"/rva":452624,"/size":176,"/vaddr":6442903568,"@id":"VarI1FromDec"}
 {"/rva":660384,"/size":0,"/vaddr":6443111328,"@id":"_IOleUndoManagerProxyVtbl"}
 {"/rva":657632,"/size":0,"/vaddr":6443108576,"@id":"_IPointerInactiveProxyVtbl"}
-{"/rva":667728,"/size":0,"/vaddr":6443118672,"@id":"_IPropertyBag2StubVtbl"}
+{"/rva":666384,"/size":0,"/vaddr":6443117328,"@id":"_IPropertyBag2StubVtbl"}
 {"/rva":701064,"/size":0,"/vaddr":6443152008,"@id":"__imp__o__initialize_onexit_table"}
 {"/rva":701344,"/size":0,"/vaddr":6443152288,"@id":"__imp_wcsrchr"}
 {"/rva":758744,"/size":0,"/vaddr":6443209688,"@id":"__real@43d0000000000000"}

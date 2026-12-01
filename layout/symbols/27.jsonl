@@ -1,4 +1,4 @@
-{"/rva":736416,"/size":0,"/vaddr":6443187360,"@id":"??_C@_09EDBIGIOP@IDispatch@"}
+{"/rva":736464,"/size":0,"/vaddr":6443187408,"@id":"??_C@_09EDBIGIOP@IDispatch@"}
 {"/rva":122416,"/size":16,"/vaddr":6442573360,"@id":"?Clone@GTLibStream@@UEAAJPEAPEAUIStream@@@Z"}
 {"/rva":177264,"/size":208,"/vaddr":6442628208,"@id":"?GetImplTypeFlags@CTypeInfo2@@UEAAJIPEAH@Z"}
 {"/rva":6252,"/size":0,"/vaddr":6442457196,"@id":"?Increment@?$RefCountMap@PEAG@@QEAAJPEAG@Z"}
@@ -11,6 +11,6 @@
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsStdTypesRegisterServerPresent"}
 {"/rva":410720,"/size":32,"/vaddr":6442861664,"@id":"VarBoolFromUI2"}
 {"/rva":415648,"/size":0,"/vaddr":6442866592,"@id":"VarR4FromBool"}
-{"/rva":808272,"/size":0,"/vaddr":6443259216,"@id":"_IOleInPlaceSiteWindowlessStubVtbl"}
+{"/rva":808048,"/size":0,"/vaddr":6443258992,"@id":"_IOleInPlaceSiteWindowlessStubVtbl"}
 {"/rva":701968,"/size":0,"/vaddr":6443152912,"@id":"__imp_ObjectStublessClient29"}
 {"/rva":700640,"/size":0,"/vaddr":6443151584,"@id":"__imp_RegCloseKey"}

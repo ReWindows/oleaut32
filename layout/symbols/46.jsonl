@@ -16,5 +16,5 @@
 {"/rva":714368,"/size":0,"/vaddr":6443165312,"@id":"CLSID_StdFont"}
 {"/rva":638432,"/size":0,"/vaddr":6443089376,"@id":"HACCEL_UserMarshal_XFG"}
 {"/rva":159680,"/size":240,"/vaddr":6442610624,"@id":"QueryPathOfRegTypeLibInternal"}
-{"/rva":807488,"/size":0,"/vaddr":6443258432,"@id":"_IFontEventsDispStubVtbl"}
+{"/rva":807600,"/size":0,"/vaddr":6443258544,"@id":"_IFontEventsDispStubVtbl"}
 {"/rva":701232,"/size":0,"/vaddr":6443152176,"@id":"__imp__o_floor"}

@@ -17,6 +17,6 @@
 {"/rva":414944,"/size":16,"/vaddr":6442865888,"@id":"VarI8FromDate"}
 {"/rva":381216,"/size":416,"/vaddr":6442832160,"@id":"VarMod"}
 {"/rva":416752,"/size":32,"/vaddr":6442867696,"@id":"VarUI1FromI8"}
-{"/rva":807936,"/size":0,"/vaddr":6443258880,"@id":"_IPictureDispStubVtbl"}
+{"/rva":807488,"/size":0,"/vaddr":6443258432,"@id":"_IPictureDispStubVtbl"}
 {"/rva":700664,"/size":0,"/vaddr":6443151608,"@id":"__imp_RegEnumKeyExW"}
 {"/rva":726080,"/size":0,"/vaddr":6443177024,"@id":"__sz_api_ms_win_core_winrt_string_l1_1_0_dll"}

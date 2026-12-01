@@ -15,7 +15,7 @@
 {"/rva":453168,"/size":208,"/vaddr":6442904112,"@id":"VarI8FromDec"}
 {"/rva":415120,"/size":64,"/vaddr":6442866064,"@id":"VarI8FromR8"}
 {"/rva":169712,"/size":12,"/vaddr":6442620656,"@id":"_CxxThrowException"}
-{"/rva":670528,"/size":0,"/vaddr":6443121472,"@id":"_IProvideMultipleClassInfoStubVtbl"}
+{"/rva":667952,"/size":0,"/vaddr":6443118896,"@id":"_IProvideMultipleClassInfoStubVtbl"}
 {"/rva":164492,"/size":76,"/vaddr":6442615436,"@id":"_RTC_Terminate"}
 {"/procedure_size":12,"/rva":5232,"/size":12,"/vaddr":6442456176,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
 {"/procedure_size":69,"/rva":11284,"/size":69,"/vaddr":6442462228,"@id":"wil::details_abi::SemaphoreValue::TryGetPointer"}

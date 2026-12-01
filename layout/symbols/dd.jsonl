@@ -14,7 +14,7 @@
 {"/rva":605152,"/size":64,"/vaddr":6443056096,"@id":"?UM826@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":610592,"/size":64,"/vaddr":6443061536,"@id":"?UM902@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":614880,"/size":64,"/vaddr":6443065824,"@id":"?UM963@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":714608,"/size":0,"/vaddr":6443165552,"@id":"IID_ISupportErrorInfo"}
+{"/rva":714528,"/size":0,"/vaddr":6443165472,"@id":"IID_ISupportErrorInfo"}
 {"/rva":639648,"/size":144,"/vaddr":6443090592,"@id":"ITypeInfo_RemoteGetDllEntry_Thunk"}
 {"/rva":415856,"/size":32,"/vaddr":6442866800,"@id":"VarR4FromI8"}
 {"/rva":699952,"/size":0,"/vaddr":6443150896,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

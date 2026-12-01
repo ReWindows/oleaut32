@@ -11,6 +11,6 @@
 {"/rva":612960,"/size":64,"/vaddr":6443063904,"@id":"?UM936@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":613472,"/size":64,"/vaddr":6443064416,"@id":"?UM943@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":729424,"/size":0,"/vaddr":6443180368,"@id":"IID_ITypeMarshal"}
-{"/rva":657288,"/size":0,"/vaddr":6443108232,"@id":"_ITypeCompProxyVtbl"}
+{"/rva":657232,"/size":0,"/vaddr":6443108176,"@id":"_ITypeCompProxyVtbl"}
 {"/rva":860528,"/size":0,"/vaddr":6443311472,"@id":"__imp_HWND_UserFreeExt"}
 {"/rva":166899,"/size":18,"/vaddr":6442617843,"@id":"__imp_load_HWND_UserFreeExt"}

@@ -2,7 +2,7 @@
 {"/rva":145332,"/size":0,"/vaddr":6442596276,"@id":"?AddElemDescr@ElemInfoTable@@QEAAJIGPEAK@Z"}
 {"/rva":432096,"/size":720,"/vaddr":6442883040,"@id":"?FieldCopy@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK1@Z"}
 {"/rva":122976,"/size":16,"/vaddr":6442573920,"@id":"?GetTypeKind@GENPROJ_TYPEBIND@@UEAA?AW4tagTYPEKIND@@XZ"}
-{"/rva":31736,"/size":56,"/vaddr":6442482680,"@id":"?IndexOfName@ElemInfoTable@@QEAAIKI@Z"}
+{"/rva":31080,"/size":56,"/vaddr":6442482024,"@id":"?IndexOfName@ElemInfoTable@@QEAAIKI@Z"}
 {"/rva":68208,"/size":80,"/vaddr":6442519152,"@id":"?ReleaseTLibAttr@CTypeLib2@@UEAAXPEAUtagTLIBATTR@@@Z"}
 {"/rva":598688,"/size":64,"/vaddr":6443049632,"@id":"?UM735@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":608288,"/size":64,"/vaddr":6443059232,"@id":"?UM870@@YAJPEAVCProxUniv@@ZZ"}

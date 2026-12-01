@@ -16,5 +16,5 @@
 {"/rva":598816,"/size":64,"/vaddr":6443049760,"@id":"?UM737@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":125,"/rva":152240,"/size":125,"/vaddr":6442603184,"@id":"FileLockBytes::WriteAt"}
 {"/rva":417776,"/size":32,"/vaddr":6442868720,"@id":"VarUI4FromI1"}
-{"/rva":808160,"/size":0,"/vaddr":6443259104,"@id":"_IViewObjectExStubVtbl"}
+{"/rva":807824,"/size":0,"/vaddr":6443258768,"@id":"_IViewObjectExStubVtbl"}
 {"/rva":795136,"/size":0,"/vaddr":6443246080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}

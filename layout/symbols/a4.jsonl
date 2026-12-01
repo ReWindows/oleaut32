@@ -14,4 +14,4 @@
 {"/rva":483872,"/size":208,"/vaddr":6442934816,"@id":"VarMonthName"}
 {"/rva":418080,"/size":96,"/vaddr":6442869024,"@id":"VarUI8FromDisp"}
 {"/rva":700768,"/size":0,"/vaddr":6443151712,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":660816,"/size":0,"/vaddr":6443111760,"@id":"_dcomoa_StubVtblList"}
+{"/rva":660960,"/size":0,"/vaddr":6443111904,"@id":"_dcomoa_StubVtblList"}

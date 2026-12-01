@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124912,"/size":32,"@id":"?AddRef@CPEVUnkImpl@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345584,"/size":80,"@id":"?GetAllCustData@CTypeInfo2@@UEAAJPEAUtagCUSTDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310656,"/size":52,"@id":"?HchunkConstMbrVal@MBR_VAR_DEFN@@QEBAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31080,"/size":647,"@id":"?Layout@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUITypeInfo@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31136,"/size":647,"@id":"?Layout@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUITypeInfo@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122576,"/size":16,"@id":"?RenameElement@GTLibStorage@@UEAAJPEBG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556768,"/size":64,"@id":"?UM143@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573472,"/size":64,"@id":"?UM380@@YAJPEAVCProxUniv@@ZZ"}

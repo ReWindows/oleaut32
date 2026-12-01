@@ -2,7 +2,7 @@
 {"/rva":160408,"/size":124,"/vaddr":6442611352,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":679008,"/size":0,"/vaddr":6443129952,"@id":"??_7CDispTypeInfo@@6B@"}
 {"/rva":679304,"/size":0,"/vaddr":6443130248,"@id":"??_7CStubRecordInfo@@6B@"}
-{"/rva":737008,"/size":0,"/vaddr":6443187952,"@id":"??_C@_0BA@LDCEBFPP@IOleControlSite@"}
+{"/rva":736992,"/size":0,"/vaddr":6443187936,"@id":"??_C@_0BA@LDCEBFPP@IOleControlSite@"}
 {"/rva":714112,"/size":0,"/vaddr":6443165056,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
 {"/rva":487552,"/size":1156,"/vaddr":6442938496,"@id":"?DispatchMethod@CStubUniv@@QEAAJH@Z"}
 {"/rva":345968,"/size":80,"/vaddr":6442796912,"@id":"?GetCustData@CTypeInfo2@@UEAAJAEBU_GUID@@PEAUtagVARIANT@@@Z"}

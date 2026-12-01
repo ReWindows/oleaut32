@@ -11,7 +11,7 @@
 {"/rva":189168,"/size":16,"/vaddr":6442640112,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
 {"/rva":125280,"/size":32,"/vaddr":6442576224,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
 {"/rva":36804,"/size":44,"/vaddr":6442487748,"@id":"TlbIndexOfParam"}
-{"/rva":667168,"/size":0,"/vaddr":6443118112,"@id":"_IErrorInfoStubVtbl"}
+{"/rva":666944,"/size":0,"/vaddr":6443117888,"@id":"_IErrorInfoStubVtbl"}
 {"/procedure_size":96,"/rva":109232,"/size":96,"/vaddr":6442560176,"@id":"_SafeArrayFreeData"}
 {"/rva":701632,"/size":0,"/vaddr":6443152576,"@id":"__imp_CStdStubBuffer_Invoke"}
 {"/rva":162656,"/size":112,"/vaddr":6442613600,"@id":"__scrt_dllmain_exception_filter"}

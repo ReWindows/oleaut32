@@ -19,6 +19,6 @@
 {"/rva":645168,"/size":80,"/vaddr":6443096112,"@id":"ITypeInfo_GetVarDesc_Proxy"}
 {"/rva":189152,"/size":16,"/vaddr":6442640096,"@id":"ITypeInfo_ReleaseFuncDesc_Proxy"}
 {"/rva":452256,"/size":80,"/vaddr":6442903200,"@id":"VarDecFromI8"}
-{"/rva":667616,"/size":0,"/vaddr":6443118560,"@id":"_ISupportErrorInfoStubVtbl"}
+{"/rva":667728,"/size":0,"/vaddr":6443118672,"@id":"_ISupportErrorInfoStubVtbl"}
 {"/rva":700352,"/size":0,"/vaddr":6443151296,"@id":"__imp_UnmapViewOfFile"}
 {"/rva":701440,"/size":0,"/vaddr":6443152384,"@id":"__imp__o___std_type_info_destroy_list"}

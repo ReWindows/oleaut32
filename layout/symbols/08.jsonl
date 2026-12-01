@@ -14,5 +14,5 @@
 {"/rva":642272,"/size":112,"/vaddr":6443093216,"@id":"IEnumConnectionPoints_Next_Proxy"}
 {"/rva":448976,"/size":68,"/vaddr":6442899920,"@id":"OleSavePictureFile"}
 {"/rva":465264,"/size":2304,"/vaddr":6442916208,"@id":"VarDateFromStr"}
-{"/rva":670192,"/size":0,"/vaddr":6443121136,"@id":"_IPerPropertyBrowsingStubVtbl"}
+{"/rva":668736,"/size":0,"/vaddr":6443119680,"@id":"_IPerPropertyBrowsingStubVtbl"}
 {"/rva":165356,"/size":104,"/vaddr":6442616300,"@id":"_vsnwprintf"}

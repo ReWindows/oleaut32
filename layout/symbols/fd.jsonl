@@ -19,7 +19,7 @@
 {"/rva":181136,"/size":16,"/vaddr":6442632080,"@id":"VarBstrFromUI1"}
 {"/rva":484080,"/size":640,"/vaddr":6442935024,"@id":"VarTokenizeFormatString"}
 {"/rva":417328,"/size":32,"/vaddr":6442868272,"@id":"VarUI2FromI8"}
-{"/rva":669072,"/size":0,"/vaddr":6443120016,"@id":"_IEnumConnectionPointsStubVtbl"}
+{"/rva":668512,"/size":0,"/vaddr":6443119456,"@id":"_IEnumConnectionPointsStubVtbl"}
 {"/rva":701704,"/size":0,"/vaddr":6443152648,"@id":"__imp_CStdStubBuffer_Connect"}
 {"/rva":701216,"/size":0,"/vaddr":6443152160,"@id":"__imp_atol"}
 {"/rva":700136,"/size":0,"/vaddr":6443151080,"@id":"api-ms-win-core-interlocked-l1-1-0_NULL_THUNK_DATA"}

@@ -18,7 +18,7 @@
 {"/rva":637552,"/size":64,"/vaddr":6443088496,"@id":"IAdviseSinkEx_RemoteOnClose_Thunk"}
 {"/rva":109676,"/size":96,"/vaddr":6442560620,"@id":"InitMbString"}
 {"/rva":418512,"/size":32,"/vaddr":6442869456,"@id":"VarUI8FromUI4"}
-{"/rva":670864,"/size":0,"/vaddr":6443121808,"@id":"_IAdviseSinkExStubVtbl"}
+{"/rva":670752,"/size":0,"/vaddr":6443121696,"@id":"_IAdviseSinkExStubVtbl"}
 {"/rva":860392,"/size":0,"/vaddr":6443311336,"@id":"__imp_HWND_UserMarshalExt"}
 {"/rva":701608,"/size":0,"/vaddr":6443152552,"@id":"__imp_SetErrorInfo"}
 {"/rva":702368,"/size":0,"/vaddr":6443153312,"@id":"__xl_z"}

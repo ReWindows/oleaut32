@@ -15,7 +15,7 @@
 {"/rva":380976,"/size":240,"/vaddr":6442831920,"@id":"VarImp"}
 {"/rva":412688,"/size":0,"/vaddr":6442863632,"@id":"VarR8FromBool"}
 {"/rva":417136,"/size":96,"/vaddr":6442868080,"@id":"VarUI2FromDisp"}
-{"/rva":666384,"/size":0,"/vaddr":6443117328,"@id":"__IPropertyBagStubVtbl"}
+{"/rva":667840,"/size":0,"/vaddr":6443118784,"@id":"__IPropertyBagStubVtbl"}
 {"/rva":700920,"/size":0,"/vaddr":6443151864,"@id":"__imp_GetSystemDirectoryW"}
 {"/rva":701008,"/size":0,"/vaddr":6443151952,"@id":"__imp_Wow64DisableWow64FsRedirection"}
 {"/rva":166845,"/size":18,"/vaddr":6442617789,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}

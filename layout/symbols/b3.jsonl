@@ -8,13 +8,13 @@
 {"/rva":816096,"/size":0,"/vaddr":6443267040,"@id":"?g_dwProcessNlsFlags@@3KA"}
 {"/rva":630244,"/size":52,"/vaddr":6443081188,"@id":"DispUnmarshalHresult"}
 {"/rva":79248,"/size":336,"/vaddr":6442530192,"@id":"DllGetClassObject"}
-{"/procedure_size":647,"/rva":31080,"/size":647,"/vaddr":6442482024,"@id":"ElemInfoTable::Layout"}
+{"/procedure_size":647,"/rva":31136,"/size":647,"/vaddr":6442482080,"@id":"ElemInfoTable::Layout"}
 {"/procedure_size":503,"/rva":108400,"/size":503,"/vaddr":6442559344,"@id":"HEAP::AllocChunk2"}
 {"/rva":448084,"/size":108,"/vaddr":6442899028,"@id":"HWND_UserUnmarshal"}
 {"/rva":638320,"/size":96,"/vaddr":6443089264,"@id":"STGMEDIUM_UserUnmarshal_XFG"}
 {"/rva":109472,"/size":64,"/vaddr":6442560416,"@id":"SafeArrayGetLBound"}
 {"/rva":416592,"/size":16,"/vaddr":6442867536,"@id":"VarUI1FromDate"}
-{"/rva":658976,"/size":0,"/vaddr":6443109920,"@id":"_ICreateErrorInfoProxyVtbl"}
+{"/rva":659136,"/size":0,"/vaddr":6443110080,"@id":"_ICreateErrorInfoProxyVtbl"}
 {"/rva":700856,"/size":0,"/vaddr":6443151800,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":700096,"/size":0,"/vaddr":6443151040,"@id":"__imp_GetProcessHeap"}
 {"/rva":699800,"/size":0,"/vaddr":6443150744,"@id":"__imp_NdrClientCall2"}

@@ -14,5 +14,5 @@
 {"/rva":467600,"/size":32,"/vaddr":6442918544,"@id":"VarCyFromI4"}
 {"/rva":701808,"/size":0,"/vaddr":6443152752,"@id":"__imp_ObjectStublessClient15"}
 {"/rva":701272,"/size":0,"/vaddr":6443152216,"@id":"__imp__o_remove"}
-{"/rva":662576,"/size":0,"/vaddr":6443113520,"@id":"_dcomoff_StubVtblList"}
+{"/rva":662880,"/size":0,"/vaddr":6443113824,"@id":"_dcomoff_StubVtblList"}
 {"/procedure_size":32,"/rva":171375,"/size":32,"/vaddr":6442622319,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}
