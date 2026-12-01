@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":109940,"/size":298,"@id":"?AddFuncDescr@ElemInfoTable@@QEAAJIGHPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315984,"/size":80,"@id":"?GetAllParamCustData@CTypeInfo2@@UEAAJIIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381520,"/size":80,"@id":"?GetName@CRecordInfo@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28640,"/size":2004,"@id":"?Invoke@CTypeInfo2@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14624,"/size":155,"@id":"?ReadHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279040,"/size":100,"@id":"?SetVarHelpContext@TYPE_DATA@@QEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483232,"/size":48,"@id":"?UM136@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483472,"/size":48,"@id":"?UM140@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529376,"/size":96,"@id":"UnivInvoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93248,"/size":132,"@id":"VarUI4FromStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132115,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::catch$42"}

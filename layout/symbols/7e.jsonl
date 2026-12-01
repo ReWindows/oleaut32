@@ -1,0 +1,11 @@
+{"/rva":237092,"/size":344,"/vaddr":6442688036,"@id":"??1DOCSTR_MGR@@QEAA@XZ"}
+{"/rva":560592,"/size":0,"/vaddr":6443011536,"@id":"??_7DYN_TYPEBIND@@6B@"}
+{"/rva":643072,"/size":0,"/vaddr":6443094016,"@id":"??_C@_0BB@OAJJJKFE@IPointerInactive?$AA@"}
+{"/rva":462192,"/size":80,"/vaddr":6442913136,"@id":"?Connect@CStubEnumVARIANT@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":278044,"/size":44,"/vaddr":6442728988,"@id":"?HvdefnOfHlnam@TYPE_DATA@@QEAAII@Z"}
+{"/rva":495952,"/size":48,"/vaddr":6442946896,"@id":"?UM377@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503200,"/size":48,"/vaddr":6442954144,"@id":"?UM512@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504976,"/size":48,"/vaddr":6442955920,"@id":"?UM546@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":605768,"/size":0,"/vaddr":6443056712,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":605672,"/size":0,"/vaddr":6443056616,"@id":"__imp_StringFromGUID2"}
+{"/procedure_size":140,"/rva":123940,"/size":140,"/vaddr":6442574884,"@id":"dllmain_crt_process_detach"}

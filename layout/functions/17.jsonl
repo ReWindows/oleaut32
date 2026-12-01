@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":97136,"/size":32,"@id":"?AddRef@CPDProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322736,"/size":176,"@id":"?SetVarHelpContext@CTypeInfo2@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279140,"/size":176,"@id":"?SetVarName@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51292,"/size":71,"@id":"?SysFreeStringImpl@@YAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489856,"/size":48,"@id":"?UM261@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500368,"/size":48,"@id":"?UM45@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518656,"/size":48,"@id":"?UM802@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66540,"/size":74,"@id":"GetRealClassFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408120,"/size":154,"@id":"LEGAL_DAY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362976,"/size":16,"@id":"VarI2FromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5808,"/size":80,"@id":"VarUI4FromDec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125752,"/size":24,"@id":"__scrt_dllmain_before_initialize_c"}

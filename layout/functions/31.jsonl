@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":480032,"/size":64,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105184,"/size":98,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488944,"/size":48,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517984,"/size":48,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528976,"/size":48,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66888,"/size":56,"@id":"OaDeleteCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128336,"/size":16,"@id":"VariantCopy"}

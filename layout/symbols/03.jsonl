@@ -1,0 +1,22 @@
+{"/rva":96672,"/size":0,"/vaddr":6442547616,"@id":"?AddressOfMember@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
+{"/rva":422444,"/size":212,"/vaddr":6442873388,"@id":"?Create@CStubUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":96720,"/size":0,"/vaddr":6442547664,"@id":"?PrepareForDestruction@STL_TYPEINFO@@UEAAXXZ"}
+{"/rva":260608,"/size":152,"/vaddr":6442711552,"@id":"?QueryInterface@STL_TYPEINFO@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":409080,"/size":48,"/vaddr":6442860024,"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"}
+{"/rva":96672,"/size":0,"/vaddr":6442547616,"@id":"?SetSchema@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":258528,"/size":112,"/vaddr":6442709472,"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
+{"/rva":534600,"/size":456,"/vaddr":6442985544,"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/rva":481888,"/size":48,"/vaddr":6442932832,"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":490432,"/size":48,"/vaddr":6442941376,"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":507376,"/size":48,"/vaddr":6442958320,"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521728,"/size":48,"/vaddr":6442972672,"@id":"?UM860@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":446,"/rva":532520,"/size":446,"/vaddr":6442983464,"@id":"SafeArrayReadData"}
+{"/procedure_size":104,"/rva":52856,"/size":104,"/vaddr":6442503800,"@id":"SafeBuffer::SafeBuffer"}
+{"/rva":44480,"/size":144,"/vaddr":6442495424,"@id":"SysFreeString"}
+{"/rva":366240,"/size":32,"/vaddr":6442817184,"@id":"VarUI4FromI2"}
+{"/rva":713280,"/size":0,"/vaddr":6443164224,"@id":"_IOleInPlaceObjectWindowlessStubVtbl"}
+{"/rva":570832,"/size":0,"/vaddr":6443021776,"@id":"_IOleUndoUnitProxyVtbl"}
+{"/rva":605864,"/size":0,"/vaddr":6443056808,"@id":"__imp_CreateFileA"}
+{"/rva":761968,"/size":0,"/vaddr":6443212912,"@id":"__imp_OleCreateFontIndirectExt"}
+{"/rva":124836,"/size":20,"/vaddr":6442575780,"@id":"__report_rangecheckfailure"}
+{"/procedure_size":25,"/rva":4976,"/size":25,"/vaddr":6442455920,"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''"}

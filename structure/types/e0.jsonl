@@ -1,0 +1,1 @@
+{"@id":"CPEVUnkImpl","confidence":"certain","evidence_symbol":"?Create@CProxEnumVARIANT@@SAPEAUIUnknown@@PEAU2@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CPEVUnkImpl","size":72,"source":"pe-allocation-vftable-dataflow"}

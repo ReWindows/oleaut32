@@ -1,0 +1,20 @@
+{"/rva":85176,"/size":120,"/vaddr":6442536120,"@id":"??_G?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAPEAXI@Z"}
+{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"?AllDepReady@GEN_DTINFO@@UEAAJXZ"}
+{"/rva":285712,"/size":20,"/vaddr":6442736656,"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"}
+{"/rva":52524,"/size":0,"/vaddr":6442503468,"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z"}
+{"/rva":96832,"/size":16,"/vaddr":6442547776,"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"}
+{"/rva":107504,"/size":0,"/vaddr":6442558448,"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z"}
+{"/rva":535056,"/size":300,"/vaddr":6442986000,"@id":"?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"}
+{"/rva":482608,"/size":48,"/vaddr":6442933552,"@id":"?UM124@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":488704,"/size":48,"/vaddr":6442939648,"@id":"?UM23@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":514672,"/size":48,"/vaddr":6442965616,"@id":"?UM728@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":517264,"/size":48,"/vaddr":6442968208,"@id":"?UM777@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":1652,"/rva":22048,"/size":1652,"/vaddr":6442472992,"@id":"CTypeLib2::ReadExisting"}
+{"/rva":398496,"/size":144,"/vaddr":6442849440,"@id":"SafeArrayAddRef"}
+{"/rva":364688,"/size":32,"/vaddr":6442815632,"@id":"VarR4FromUI1"}
+{"/rva":366352,"/size":64,"/vaddr":6442817296,"@id":"VarUI4FromR8"}
+{"/rva":570776,"/size":0,"/vaddr":6443021720,"@id":"_IProvideClassInfo2ProxyVtbl"}
+{"/rva":703120,"/size":0,"/vaddr":6443154064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-1"}
+{"/rva":607568,"/size":0,"/vaddr":6443058512,"@id":"__imp_NdrProxyForwardingFunction12"}
+{"/rva":632592,"/size":0,"/vaddr":6443083536,"@id":"__xmm@80000000000000008000000000000000"}
+{"/procedure_size":32,"/rva":543697,"/size":32,"/vaddr":6442994641,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54"}

@@ -1,0 +1,15 @@
+{"/rva":94880,"/size":0,"/vaddr":6442545824,"@id":"?AddRef@CStubRecordInfo@@UEAAKXZ"}
+{"/rva":11464,"/size":0,"/vaddr":6442462408,"@id":"?BstrFromRgbData@@YAJPEAEKPEAPEAG@Z"}
+{"/rva":248832,"/size":48,"/vaddr":6442699776,"@id":"?GetDynTypeMembers@GEN_DTINFO@@UEAAJPEAPEAVDYN_TYPEMEMBERS@@@Z"}
+{"/rva":453104,"/size":48,"/vaddr":6442904048,"@id":"?GetTypeInfoCount@CPTLibTypeLibImpl@@UEAAIXZ"}
+{"/rva":267268,"/size":36,"/vaddr":6442718212,"@id":"?HdefnOfIndex@DYN_BINDNAME_TABLE@@QEBAII@Z"}
+{"/rva":254752,"/size":612,"/vaddr":6442705696,"@id":"?LayOut@GEN_DTINFO@@UEAAJXZ"}
+{"/rva":225376,"/size":160,"/vaddr":6442676320,"@id":"?Open@GTLibStream@@SAJPEAUILockBytes@@KKPEAPEAUIStream@@@Z"}
+{"/rva":454400,"/size":200,"/vaddr":6442905344,"@id":"?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"?SetAlignment@STL_TYPEINFO@@UEAAJG@Z"}
+{"/rva":321952,"/size":368,"/vaddr":6442772896,"@id":"?SetTypeFlags@CTypeInfo2@@UEAAJI@Z"}
+{"/rva":504016,"/size":48,"/vaddr":6442954960,"@id":"?UM528@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":545468,"/size":0,"/vaddr":6442996412,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@@Z"}
+{"/procedure_size":49,"/rva":85520,"/size":49,"/vaddr":6442536464,"@id":"RefCountMap<tagSAFEARRAY * __ptr64>::Decrement"}
+{"/rva":365168,"/size":48,"/vaddr":6442816112,"@id":"VarR8FromUI8"}
+{"/rva":605712,"/size":0,"/vaddr":6443056656,"@id":"__imp_CoGetClassObject"}

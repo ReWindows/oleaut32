@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":233636,"/size":172,"@id":"?AddNameToTable@GENPROJ_TYPEBIND@@QEAAJPEADIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97216,"/size":32,"@id":"?AddRef@CStdDispUnkImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131264,"/size":16,"@id":"?AddRef@STL_TYPEINFO@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234656,"/size":496,"@id":"?BindModulesWithCaches@GENPROJ_TYPEBIND@@IEAAJHKIW4ACCESS@@0W4COMPSTATE@@PEAVEXBIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477360,"/size":112,"@id":"?Create@CStubSupportErrorInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70496,"/size":200,"@id":"?GetBestLcidMatch@@YAJPEAUHKEY__@@KPEAKPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369040,"/size":32,"@id":"?GetRefTypeOfImplType@CDispTypeInfo@@UEAAJIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382136,"/size":120,"@id":"?GrowByOne@?$LinearCookieSegManager@$0BN@@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230968,"/size":84,"@id":"?HlnamOfStrIfExist@NAMMGR@@QEAAIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483568,"/size":48,"@id":"?UM142@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491536,"/size":48,"@id":"?UM293@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494704,"/size":48,"@id":"?UM353@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229000,"/size":356,"@id":"AllocInvokeArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529472,"/size":32,"@id":"UnivQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127926,"/size":10,"@id":"_initialize_onexit_table"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132202,"/size":28,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

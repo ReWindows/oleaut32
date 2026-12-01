@@ -1,0 +1,22 @@
+{"@id":"?AddRef@STL_TYPEINFO@@UEAAKXZ","symbol_ids":["?AddRef@STL_TYPEINFO@@UEAAKXZ"]}
+{"@id":"?CalculateHklmOnlyClassicCOMCatalogGlobalOptionStatus@@YAJXZ","symbol_ids":["?CalculateHklmOnlyClassicCOMCatalogGlobalOptionStatus@@YAJXZ","CalculateHklmOnlyClassicCOMCatalogGlobalOptionStatus"]}
+{"@id":"?CreateTypeInfo@CTypeLib2@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z","symbol_ids":["?CreateTypeInfo@CTypeLib2@@UEAAJPEAGW4tagTYPEKIND@@PEAPEAUICreateTypeInfo@@@Z","CTypeLib2::CreateTypeInfo"]}
+{"@id":"?EquivTypeDefnsIgnoreByRef@@YAJPEAVTYPE_DATA@@HG0HGGPEAHH@Z","symbol_ids":["?EquivTypeDefnsIgnoreByRef@@YAJPEAVTYPE_DATA@@HG0HGGPEAHH@Z"]}
+{"@id":"?ErrOpen@@YAJPEBGPEAH@Z","symbol_ids":["?ErrOpen@@YAJPEBGPEAH@Z"]}
+{"@id":"?FindTypeLibUnqual@@YAJPEBGPEAULoadInfo@@@Z","symbol_ids":["?FindTypeLibUnqual@@YAJPEBGPEAULoadInfo@@@Z"]}
+{"@id":"?GetNlsFormat@@YAXKAEAPEAEK@Z","symbol_ids":["?GetNlsFormat@@YAXKAEAPEAEK@Z"]}
+{"@id":"?IsFunkyDispinterface@@YAJPEAVGEN_DTINFO@@PEAH@Z","symbol_ids":["?IsFunkyDispinterface@@YAJPEAVGEN_DTINFO@@PEAH@Z"]}
+{"@id":"?IsSub@FUNC_DEFN@@QEBAHXZ","symbol_ids":["?IsSub@FUNC_DEFN@@QEBAHXZ"]}
+{"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","symbol_ids":["?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z","wil::details::LogFailure"]}
+{"@id":"?Release@CPSupErrProxImpl@@UEAAKXZ","symbol_ids":["?Release@CPSupErrProxImpl@@UEAAKXZ"]}
+{"@id":"?SetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z","symbol_ids":["?SetVarCustData@CTypeInfo2@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"]}
+{"@id":"?UM182@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM182@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM328@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM328@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM630@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM630@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM957@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"LHashValOfNameSys","symbol_ids":["LHashValOfNameSys"]}
+{"@id":"VARIANT_UserMarshal64","symbol_ids":["VARIANT_UserMarshal64"]}
+{"@id":"VarBstrFromUI2","symbol_ids":["VarBstrFromUI2"]}
+{"@id":"VarDateFromR4","symbol_ids":["VarDateFromR4"]}
+{"@id":"VarIdiv","symbol_ids":["VarIdiv"]}
+{"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::dtor$0"]}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":253676,"/size":28,"@id":"?Hdllentrydefn@FUNC_DEFN@@QEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268128,"/size":156,"@id":"?ReadSz@STREAM@@QEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257792,"/size":112,"@id":"?SetTypeDescAlias@GEN_DTINFO@@UEAAJPEAUtagTYPEDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":48,"@id":"?UM490@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522832,"/size":48,"@id":"?UM881@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527920,"/size":48,"@id":"?UM977@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45616,"/size":132,"@id":"?_SafeArrayReleaseDescriptor@@YAXPEAUtagSAFEARRAY@@_NK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546256,"/size":208,"@id":"?erase@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398272,"/size":76,"@id":"STGMEDIUM_UserUnmarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127848,"/size":12,"@id":"__scrt_is_ucrt_dll_in_use"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542101,"/size":32,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::catch$40"}

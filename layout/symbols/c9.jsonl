@@ -1,0 +1,14 @@
+{"/rva":582704,"/size":0,"/vaddr":6443033648,"@id":"??_7CTypeInfo2@@6BITypeComp@@@"}
+{"/rva":507712,"/size":48,"/vaddr":6442958656,"@id":"?UM598@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512656,"/size":48,"/vaddr":6442963600,"@id":"?UM690@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518272,"/size":48,"/vaddr":6442969216,"@id":"?UM796@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520624,"/size":48,"/vaddr":6442971568,"@id":"?UM83@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528640,"/size":48,"/vaddr":6442979584,"@id":"?UM990@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528928,"/size":48,"/vaddr":6442979872,"@id":"?UM996@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":624192,"/size":0,"/vaddr":6443075136,"@id":"CLSID_GlobalOptions"}
+{"/procedure_size":351,"/rva":107120,"/size":351,"/vaddr":6442558064,"@id":"CTypeLib2::HnameOfStrW"}
+{"/rva":375248,"/size":60,"/vaddr":6442826192,"@id":"GetAltMonthNames"}
+{"/rva":641872,"/size":0,"/vaddr":6443092816,"@id":"IID_IFontDisp"}
+{"/rva":366336,"/size":16,"/vaddr":6442817280,"@id":"VarUI4FromR4"}
+{"/rva":607688,"/size":0,"/vaddr":6443058632,"@id":"__imp_VariantClear"}
+{"/rva":128454,"/size":133,"/vaddr":6442579398,"@id":"__imp_load_ReadStorageProperties"}

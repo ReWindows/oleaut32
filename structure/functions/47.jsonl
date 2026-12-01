@@ -1,0 +1,12 @@
+{"@id":"?AtlThrowImpl@ATL@@YAXJ@Z","symbol_ids":["?AtlThrowImpl@ATL@@YAXJ@Z"]}
+{"@id":"?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z","symbol_ids":["?ComputeSysSpecificOvfts@ElemInfoTable@@QEAAJPEAKW4tagSYSKIND@@1@Z","ElemInfoTable::ComputeSysSpecificOvfts"]}
+{"@id":"?ConvertBstrToA@@YAJPEAGPEAPEAD@Z","symbol_ids":["?ConvertBstrToA@@YAJPEAGPEAPEAD@Z"]}
+{"@id":"?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z","symbol_ids":["?GetLibStatistics@CPTLibTypeLibImpl@@UEAAJPEAK0@Z"]}
+{"@id":"?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z","symbol_ids":["?GetTypeInfoCount@CStdDisp@@UEAAJPEAI@Z"]}
+{"@id":"?InternalRelease@?$ComPtr@UITypeLibCatalogInternal@@@WRL@Microsoft@@IEAAKXZ","symbol_ids":["?InternalRelease@?$ComPtr@UITypeLibCatalogInternal@@@WRL@Microsoft@@IEAAKXZ"]}
+{"@id":"?UM230@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM230@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM351@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM351@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM730@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM730@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"DispatchClone","symbol_ids":["DispatchClone"]}
+{"@id":"NdrOleAllocate","symbol_ids":["NdrOleAllocate"]}
+{"@id":"VarCyFromStr","symbol_ids":["VarCyFromStr"]}

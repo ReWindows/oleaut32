@@ -1,0 +1,14 @@
+{"@id":"??_G?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAPEAXI@Z","symbol_ids":["??_G?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAPEAXI@Z"]}
+{"@id":"?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ","symbol_ids":["?GetSize@DYN_TYPEMEMBERS@@UEAAIXZ"]}
+{"@id":"?SBGetConfigValue@@YAHW4SBConfigValue@@@Z","symbol_ids":["?SBGetConfigValue@@YAHW4SBConfigValue@@@Z","SBGetConfigValue"]}
+{"@id":"?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?SetGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@@Z"]}
+{"@id":"?SetLcid@CTypeLib2@@UEAAJK@Z","symbol_ids":["?SetLcid@CTypeLib2@@UEAAJK@Z","CTypeLib2::SetLcid"]}
+{"@id":"?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z","symbol_ids":["?StructWrite@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"]}
+{"@id":"?UM124@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM124@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM23@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM23@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM728@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM728@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM777@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM777@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"SafeArrayAddRef","symbol_ids":["SafeArrayAddRef"]}
+{"@id":"VarR4FromUI1","symbol_ids":["VarR4FromUI1"]}
+{"@id":"VarUI4FromR8","symbol_ids":["VarUI4FromR8"]}
+{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54","`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$54"]}

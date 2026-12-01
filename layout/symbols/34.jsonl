@@ -1,0 +1,16 @@
+{"/rva":656096,"/size":0,"/vaddr":6443107040,"@id":"??_C@_1BG@JJLDIMLB@?$AAI?$AAT?$AAy?$AAp?$AAe?$AAI?$AAn?$AAf?$AAo?$AA2?$AA?$AA@"}
+{"/rva":18496,"/size":0,"/vaddr":6442469440,"@id":"?ReadHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
+{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"?SetVarName@STL_TYPEINFO@@UEAAJIPEAD@Z"}
+{"/rva":500944,"/size":48,"/vaddr":6442951888,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":427508,"/size":368,"/vaddr":6442878452,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
+{"/rva":371264,"/size":16,"/vaddr":6442822208,"@id":"CreateStdDispatch"}
+{"/rva":654992,"/size":0,"/vaddr":6443105936,"@id":"IID_IGenericTypeLibOLE"}
+{"/rva":556560,"/size":144,"/vaddr":6443007504,"@id":"ITypeLib_GetLibAttr_Stub"}
+{"/rva":130032,"/size":16,"/vaddr":6442580976,"@id":"IUnknown_Release_Proxy"}
+{"/rva":362640,"/size":64,"/vaddr":6442813584,"@id":"VarI1FromR8"}
+{"/rva":364480,"/size":64,"/vaddr":6442815424,"@id":"VarR4FromR8"}
+{"/rva":366128,"/size":80,"/vaddr":6442817072,"@id":"VarUI4FromDisp"}
+{"/rva":577520,"/size":0,"/vaddr":6443028464,"@id":"_IPropertyPage2StubVtbl"}
+{"/rva":131051,"/size":0,"/vaddr":6442581995,"@id":"__guard_ss_verify_failure_rcx"}
+{"/rva":661792,"/size":0,"/vaddr":6443112736,"@id":"__real@43e0000000000000"}
+{"/rva":125816,"/size":24,"/vaddr":6442576760,"@id":"__scrt_dllmain_crt_thread_detach"}

@@ -1,0 +1,15 @@
+{"/rva":655528,"/size":0,"/vaddr":6443106472,"@id":"??_C@_1CC@EBEPOD@?$AAM?$AAS?$AA?9?$AAD?$AAE?$AAF?$AAN?$AA_?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD?$AA?$AA@"}
+{"/rva":96672,"/size":0,"/vaddr":6442547616,"@id":"?GetImplTypeFlags@CDispTypeInfo@@UEAAJIPEAH@Z"}
+{"/rva":294380,"/size":88,"/vaddr":6442745324,"@id":"?HfdefnOfHmember@TYPE_DATA@@QEBAIKI@Z"}
+{"/rva":69856,"/size":0,"/vaddr":6442520800,"@id":"?Invoke@CUnivStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/rva":323104,"/size":320,"/vaddr":6442774048,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/rva":497440,"/size":48,"/vaddr":6442948384,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520240,"/size":48,"/vaddr":6442971184,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":553296,"/size":96,"/vaddr":6443004240,"@id":"IEnumConnections_Next_Proxy"}
+{"/procedure_size":238,"/rva":532968,"/size":238,"/vaddr":6442983912,"@id":"SafeArrayReadDataAndRelease"}
+{"/rva":359984,"/size":32,"/vaddr":6442810928,"@id":"VarBoolFromR4"}
+{"/rva":366496,"/size":16,"/vaddr":6442817440,"@id":"VarUI8FromDate"}
+{"/rva":128791,"/size":12,"/vaddr":6442579735,"@id":"__imp_load_HPALETTE_UserFreeExt"}
+{"/rva":128863,"/size":12,"/vaddr":6442579807,"@id":"__imp_load_OleTranslateColorExt"}
+{"/rva":607160,"/size":0,"/vaddr":6443058104,"@id":"__imp_memcmp"}
+{"/rva":127908,"/size":0,"/vaddr":6442578852,"@id":"_crt_atexit"}

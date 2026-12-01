@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":278144,"/size":72,"@id":"?PbConstVal@@YAPEAEPEAVTYPE_DATA@@PEAVVAR_DEFN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481216,"/size":48,"@id":"?UM101@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481696,"/size":48,"@id":"?UM107@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489232,"/size":48,"@id":"?UM24@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490192,"/size":48,"@id":"?UM268@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499888,"/size":48,"@id":"?UM450@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512320,"/size":48,"@id":"?UM684@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541392,"/size":176,"@id":"?Write@CStreamOnBuffer@@UEAAJPEBXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86744,"/size":50,"@id":"?_Erase@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397472,"/size":48,"@id":"OleLoadPicture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415264,"/size":32,"@id":"VarCyFromI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132016,"/size":32,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}

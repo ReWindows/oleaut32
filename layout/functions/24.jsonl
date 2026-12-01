@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":247184,"/size":128,"@id":"?EnsurePartsRead@DYN_TYPEROOT@@MEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250512,"/size":576,"@id":"?GetNames@GEN_DTINFO@@UEAAJJPEAPEAGIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216476,"/size":44,"@id":"?HrCurPos@@YAJHPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489760,"/size":48,"@id":"?UM25@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490144,"/size":48,"@id":"?UM267@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495712,"/size":48,"@id":"?UM372@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510256,"/size":48,"@id":"?UM645@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511744,"/size":48,"@id":"?UM673@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512848,"/size":48,"@id":"?UM694@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515872,"/size":48,"@id":"?UM750@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519616,"/size":48,"@id":"?UM820@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227392,"/size":80,"@id":"?Write@GTLibStream@@UEAAJPEBXKPEAK@Z"}

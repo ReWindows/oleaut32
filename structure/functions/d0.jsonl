@@ -1,0 +1,11 @@
+{"@id":"?AddImplType@CTypeInfo2@@UEAAJIK@Z","symbol_ids":["?AddImplType@CTypeInfo2@@UEAAJIK@Z","CTypeInfo2::AddImplType"]}
+{"@id":"?GetRefTypeOfImplType@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetRefTypeOfImplType@CStubTypeInfo@@QEAAJXZ"]}
+{"@id":"?GetTypeInfoOfGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfoOfGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"]}
+{"@id":"?UM374@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM374@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM457@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM457@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM613@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM613@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM718@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM718@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM724@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM724@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@AEBQEAG@Z","symbol_ids":["?find@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@2@AEBQEAG@Z","?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@AEBQEAUtagSAFEARRAY@@@Z","?find@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@@2@AEBQEAX@Z"]}
+{"@id":"VarDecFromBool","symbol_ids":["VarDecFromBool"]}
+{"@id":"VarI8FromR4","symbol_ids":["VarI8FromR4"]}

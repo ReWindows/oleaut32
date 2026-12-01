@@ -1,0 +1,24 @@
+{"/rva":110496,"/size":88,"/vaddr":6442561440,"@id":"?ConvertStringAlloc@@YAJKPEAPEAX@Z"}
+{"/rva":327552,"/size":496,"/vaddr":6442778496,"@id":"?GetDocumentation@CTypeLib2@@UEAAJHPEAPEAG0PEAK0@Z"}
+{"/rva":95808,"/size":144,"/vaddr":6442546752,"@id":"?RecordClear@CRecordInfo@@UEAAJPEAX@Z"}
+{"/rva":330144,"/size":16,"/vaddr":6442781088,"@id":"?SetHelpFileName@CTypeLib2@@UEAAJPEAG@Z"}
+{"/rva":491584,"/size":48,"/vaddr":6442942528,"@id":"?UM294@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":492208,"/size":48,"/vaddr":6442943152,"@id":"?UM306@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":496912,"/size":48,"/vaddr":6442947856,"@id":"?UM395@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":516496,"/size":48,"/vaddr":6442967440,"@id":"?UM762@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":521680,"/size":48,"/vaddr":6442972624,"@id":"?UM85@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525520,"/size":48,"/vaddr":6442976464,"@id":"?UM931@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":716904,"/size":0,"/vaddr":6443167848,"@id":"?cPopulation@CVtableSizeCache@@0KA"}
+{"/rva":655120,"/size":0,"/vaddr":6443106064,"@id":"?g_rgcb64BitAlignment@@3QBDB"}
+{"/rva":210284,"/size":1056,"/vaddr":6442661228,"@id":"FilterReferencedTypeInfos"}
+{"/rva":375308,"/size":208,"/vaddr":6442826252,"@id":"GetCurrentYear"}
+{"/procedure_size":597,"/rva":71160,"/size":597,"/vaddr":6442522104,"@id":"OpenTypeLibKey"}
+{"/rva":398640,"/size":320,"/vaddr":6442849584,"@id":"SafeArrayCreateEx"}
+{"/rva":222704,"/size":32,"/vaddr":6442673648,"@id":"SetOaNoCache"}
+{"/rva":128352,"/size":16,"/vaddr":6442579296,"@id":"VariantCopyInd"}
+{"/rva":606064,"/size":0,"/vaddr":6443057008,"@id":"__imp_GetModuleHandleW"}
+{"/rva":606416,"/size":0,"/vaddr":6443057360,"@id":"__imp_RegDeleteKeyExW"}
+{"/rva":607032,"/size":0,"/vaddr":6443057976,"@id":"__imp_strchr"}
+{"/rva":126696,"/size":172,"/vaddr":6442577640,"@id":"__security_init_cookie"}
+{"/procedure_size":32,"/rva":132083,"/size":32,"/vaddr":6442583027,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::catch$30"}
+{"/rva":606488,"/size":0,"/vaddr":6443057432,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

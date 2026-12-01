@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":437888,"/size":80,"@id":"?GetAllVarCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305428,"/size":236,"@id":"?SetItemCustomData@CTypeLib2@@QEAAJAEBU_GUID@@PEAUtagVARIANT@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484912,"/size":48,"@id":"?UM168@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489136,"/size":48,"@id":"?UM248@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494416,"/size":48,"@id":"?UM348@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517168,"/size":48,"@id":"?UM775@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517696,"/size":48,"@id":"?UM785@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426988,"/size":56,"@id":"?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375004,"/size":157,"@id":"GDMY2nDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553392,"/size":80,"@id":"IEnumOleUndoUnits_Next_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554592,"/size":80,"@id":"ITypeInfo_CreateInstance_Proxy"}

@@ -1,0 +1,24 @@
+{"/rva":27668,"/size":76,"/vaddr":6442478612,"@id":"??1FileLockBytesMemory@@IEAA@XZ"}
+{"/rva":34992,"/size":48,"/vaddr":6442485936,"@id":"?AddRef@CTypeInfo2@@UEAAKXZ"}
+{"/rva":479680,"/size":32,"/vaddr":6442930624,"@id":"?DebugServerRelease@CStubWrapper@@UEAAXPEAX@Z"}
+{"/rva":12480,"/size":40,"/vaddr":6442463424,"@id":"?EmptyTheList@InfodefOffsetsPatched@@QEAAXXZ"}
+{"/rva":215116,"/size":112,"/vaddr":6442666060,"@id":"?FastRegCreateSubKey@@YAJPEAUHKEY__@@PEAG1HK@Z"}
+{"/rva":473840,"/size":168,"/vaddr":6442924784,"@id":"?GetLibStatistics@CStubTypeLib@@QEAAJXZ"}
+{"/rva":19308,"/size":0,"/vaddr":6442470252,"@id":"?GetTypeInfoOfInfoRef@CTypeLib2@@QEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/rva":225244,"/size":132,"/vaddr":6442676188,"@id":"?LookupStream@GTLibStorage@@IEAAPEAUStreamInfo@@PEBD@Z"}
+{"/rva":96912,"/size":0,"/vaddr":6442547856,"@id":"?Revert@GTLibStorage@@UEAAJXZ"}
+{"/rva":494224,"/size":48,"/vaddr":6442945168,"@id":"?UM344@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":522880,"/size":48,"/vaddr":6442973824,"@id":"?UM882@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"?UnlockRegion@FileLockBytesMemory@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
+{"/rva":46904,"/size":728,"/vaddr":6442497848,"@id":"CoerceArg"}
+{"/rva":102240,"/size":304,"/vaddr":6442553184,"@id":"DosDateTimeToVariantTime"}
+{"/rva":129824,"/size":16,"/vaddr":6442580768,"@id":"ObjectStublessClient17"}
+{"/rva":129744,"/size":16,"/vaddr":6442580688,"@id":"ObjectStublessClient6"}
+{"/rva":365632,"/size":0,"/vaddr":6442816576,"@id":"VarI2FromBool"}
+{"/rva":365808,"/size":32,"/vaddr":6442816752,"@id":"VarUI2FromI1"}
+{"/rva":605840,"/size":0,"/vaddr":6443056784,"@id":"__imp_SetUnhandledExceptionFilter"}
+{"/rva":606664,"/size":0,"/vaddr":6443057608,"@id":"__imp_WindowsDeleteString"}
+{"/rva":661680,"/size":0,"/vaddr":6443112624,"@id":"__real@4000000000000000"}
+{"/procedure_size":25,"/rva":4944,"/size":25,"/vaddr":6442455888,"@id":"`dynamic initializer for 'SafeArrayDataRefCounts''"}
+{"/procedure_size":307,"/rva":124080,"/size":307,"/vaddr":6442575024,"@id":"dllmain_dispatch"}
+{"/rva":605920,"/size":0,"/vaddr":6443056864,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
