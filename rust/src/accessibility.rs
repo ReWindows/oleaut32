@@ -49,7 +49,7 @@ pub unsafe fn CProxyWrapper_AddRef(this: *mut CProxyWrapper) -> u32 {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCProxyWrapper@@QEAAPEAXI@Z
 pub unsafe fn CProxyWrapper_scalar_deleting_destructor(this: *mut CProxyWrapper, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x2d740);
+    let address = crate::resolve(0x2d750);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CProxyWrapper, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)

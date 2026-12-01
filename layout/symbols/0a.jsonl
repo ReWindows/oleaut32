@@ -1,20 +1,20 @@
-{"/rva":546924,"/size":0,"/vaddr":6442997868,"@id":"??A?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAAEAHAEBQEAG@Z"}
-{"/rva":148368,"/size":16,"/vaddr":6442599312,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
-{"/rva":486432,"/size":48,"/vaddr":6442937376,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":494256,"/size":48,"/vaddr":6442945200,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":495984,"/size":48,"/vaddr":6442946928,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":503376,"/size":48,"/vaddr":6442954320,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":127044,"/size":0,"/vaddr":6442577988,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/rva":148096,"/size":32,"/vaddr":6442599040,"@id":"DispCheckICall"}
-{"/rva":554576,"/size":0,"/vaddr":6443005520,"@id":"IEnumConnections_RemoteNext_Thunk"}
-{"/rva":562480,"/size":16,"/vaddr":6443013424,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
-{"/rva":149904,"/size":21,"/vaddr":6442600848,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
-{"/rva":107784,"/size":44,"/vaddr":6442558728,"@id":"TlbIndexOfParam"}
-{"/rva":578176,"/size":0,"/vaddr":6443029120,"@id":"_IErrorInfoStubVtbl"}
-{"/rva":620000,"/size":0,"/vaddr":6443070944,"@id":"__imp_CStdStubBuffer_Invoke"}
-{"/rva":142320,"/size":104,"/vaddr":6442593264,"@id":"__scrt_dllmain_exception_filter"}
-{"/procedure_size":27,"/rva":548331,"/size":27,"/vaddr":6442999275,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
-{"/procedure_size":7,"/rva":549478,"/size":7,"/vaddr":6443000422,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17"}
-{"/rva":144924,"/size":84,"/vaddr":6442595868,"@id":"sscanf_s"}
-{"/rva":618592,"/size":0,"/vaddr":6443069536,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}
-{"/rva":620184,"/size":0,"/vaddr":6443071128,"@id":"combase_NULL_THUNK_DATA"}
+{"/rva":547580,"/size":0,"/vaddr":6442998524,"@id":"??A?$map@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@@std@@QEAAAEAHAEBQEAG@Z"}
+{"/rva":148384,"/size":16,"/vaddr":6442599328,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/rva":487088,"/size":48,"/vaddr":6442938032,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":494912,"/size":48,"/vaddr":6442945856,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":496640,"/size":48,"/vaddr":6442947584,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504032,"/size":48,"/vaddr":6442954976,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":127060,"/size":0,"/vaddr":6442578004,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
+{"/rva":148112,"/size":32,"/vaddr":6442599056,"@id":"DispCheckICall"}
+{"/rva":555232,"/size":0,"/vaddr":6443006176,"@id":"IEnumConnections_RemoteNext_Thunk"}
+{"/rva":450208,"/size":16,"/vaddr":6442901152,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
+{"/rva":149920,"/size":21,"/vaddr":6442600864,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
+{"/rva":107800,"/size":44,"/vaddr":6442558744,"@id":"TlbIndexOfParam"}
+{"/rva":578224,"/size":0,"/vaddr":6443029168,"@id":"_IErrorInfoStubVtbl"}
+{"/rva":620048,"/size":0,"/vaddr":6443070992,"@id":"__imp_CStdStubBuffer_Invoke"}
+{"/rva":142336,"/size":104,"/vaddr":6442593280,"@id":"__scrt_dllmain_exception_filter"}
+{"/procedure_size":27,"/rva":548987,"/size":27,"/vaddr":6442999931,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
+{"/procedure_size":7,"/rva":550134,"/size":7,"/vaddr":6443001078,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$17"}
+{"/rva":144940,"/size":84,"/vaddr":6442595884,"@id":"sscanf_s"}
+{"/rva":618640,"/size":0,"/vaddr":6443069584,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":620232,"/size":0,"/vaddr":6443071176,"@id":"combase_NULL_THUNK_DATA"}
