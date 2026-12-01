@@ -1,17 +1,17 @@
-{"/rva":132640,"/size":16,"/vaddr":6442583584,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
-{"/rva":496480,"/size":48,"/vaddr":6442947424,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":504304,"/size":48,"/vaddr":6442955248,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":506032,"/size":48,"/vaddr":6442956976,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":513424,"/size":48,"/vaddr":6442964368,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":124548,"/size":0,"/vaddr":6442575492,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/rva":132272,"/size":32,"/vaddr":6442583216,"@id":"DispCheckICall"}
-{"/rva":566928,"/size":0,"/vaddr":6443017872,"@id":"IEnumConnections_RemoteNext_Thunk"}
-{"/rva":573504,"/size":16,"/vaddr":6443024448,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
-{"/rva":135552,"/size":22,"/vaddr":6442586496,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
-{"/rva":111444,"/size":44,"/vaddr":6442562388,"@id":"TlbIndexOfParam"}
+{"/rva":134448,"/size":16,"/vaddr":6442585392,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/rva":496512,"/size":48,"/vaddr":6442947456,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":504336,"/size":48,"/vaddr":6442955280,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":506064,"/size":48,"/vaddr":6442957008,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":513456,"/size":48,"/vaddr":6442964400,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":126356,"/size":0,"/vaddr":6442577300,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
+{"/rva":134080,"/size":32,"/vaddr":6442585024,"@id":"DispCheckICall"}
+{"/rva":566960,"/size":0,"/vaddr":6443017904,"@id":"IEnumConnections_RemoteNext_Thunk"}
+{"/rva":456880,"/size":16,"/vaddr":6442907824,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
+{"/rva":137360,"/size":22,"/vaddr":6442588304,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
+{"/rva":113252,"/size":44,"/vaddr":6442564196,"@id":"TlbIndexOfParam"}
 {"/rva":622240,"/size":0,"/vaddr":6443073184,"@id":"_IErrorInfoStubVtbl"}
-{"/procedure_size":84,"/rva":135748,"/size":84,"/vaddr":6442586692,"@id":"__DllMainCRTStartup$filt$0"}
+{"/procedure_size":84,"/rva":137556,"/size":84,"/vaddr":6442588500,"@id":"__DllMainCRTStartup$filt$0"}
 {"/rva":578768,"/size":0,"/vaddr":6443029712,"@id":"__imp_CStdStubBuffer_Invoke"}
-{"/procedure_size":27,"/rva":558501,"/size":27,"/vaddr":6443009445,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
+{"/procedure_size":27,"/rva":558533,"/size":27,"/vaddr":6443009477,"@id":"`RefCountMap<unsigned short * __ptr64>::Increment'::`1'::catch$0"}
 {"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}
 {"/rva":579208,"/size":0,"/vaddr":6443030152,"@id":"combase_NULL_THUNK_DATA"}
