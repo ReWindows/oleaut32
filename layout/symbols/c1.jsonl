@@ -1,21 +1,21 @@
 {"/rva":565584,"/size":0,"/vaddr":6443016528,"@id":"??_7CTypeLib2@@6BITypeLib2@@@"}
 {"/rva":611080,"/size":0,"/vaddr":6443062024,"@id":"??_7GEN_CPCONTAINER@@6B@"}
-{"/rva":637992,"/size":0,"/vaddr":6443088936,"@id":"??_C@_08KFPKLAKH@ReturnHr?$AA@"}
-{"/rva":224008,"/size":48,"/vaddr":6442674952,"@id":"?CbSizeChunkTrue@BLK_MGR@@AEBAII@Z"}
-{"/rva":479360,"/size":96,"/vaddr":6442930304,"@id":"?Connect@CStubSupportErrorInfo@@UEAAJPEAUIUnknown@@@Z"}
-{"/rva":310256,"/size":272,"/vaddr":6442761200,"@id":"?CreateInstance@CTypeInfo2@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":120892,"/size":0,"/vaddr":6442571836,"@id":"?LookupGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@PEAK@Z"}
-{"/rva":497248,"/size":48,"/vaddr":6442948192,"@id":"?UM361@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":497680,"/size":48,"/vaddr":6442948624,"@id":"?UM36@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515152,"/size":48,"/vaddr":6442966096,"@id":"?UM698@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515200,"/size":48,"/vaddr":6442966144,"@id":"?UM699@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":526288,"/size":48,"/vaddr":6442977232,"@id":"?UM906@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":530176,"/size":48,"/vaddr":6442981120,"@id":"?UM97@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":638040,"/size":0,"/vaddr":6443088984,"@id":"??_C@_08KFPKLAKH@ReturnHr?$AA@"}
+{"/rva":224136,"/size":48,"/vaddr":6442675080,"@id":"?CbSizeChunkTrue@BLK_MGR@@AEBAII@Z"}
+{"/rva":479568,"/size":88,"/vaddr":6442930512,"@id":"?Connect@CStubSupportErrorInfo@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":310384,"/size":272,"/vaddr":6442761328,"@id":"?CreateInstance@CTypeInfo2@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":120988,"/size":0,"/vaddr":6442571932,"@id":"?LookupGuidEntry@CTypeLib2@@QEAAJAEBU_GUID@@PEAK@Z"}
+{"/rva":497424,"/size":48,"/vaddr":6442948368,"@id":"?UM361@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497856,"/size":48,"/vaddr":6442948800,"@id":"?UM36@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515328,"/size":48,"/vaddr":6442966272,"@id":"?UM698@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515376,"/size":48,"/vaddr":6442966320,"@id":"?UM699@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526464,"/size":48,"/vaddr":6442977408,"@id":"?UM906@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530352,"/size":48,"/vaddr":6442981296,"@id":"?UM97@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":75168,"/size":0,"/vaddr":6442526112,"@id":"?Variant_ValidateBuffer@@YAXPEAKPEAEH@Z"}
 {"/procedure_size":314,"/rva":55936,"/size":314,"/vaddr":6442506880,"@id":"CTypeInfo2::QueryInterface"}
-{"/rva":555344,"/size":144,"/vaddr":6443006288,"@id":"ITypeLib_RemoteFindName_Thunk"}
-{"/rva":361648,"/size":16,"/vaddr":6442812592,"@id":"VarI4FromR4"}
-{"/rva":363952,"/size":16,"/vaddr":6442814896,"@id":"VarUI4FromDate"}
-{"/rva":144552,"/size":0,"/vaddr":6442595496,"@id":"_o_memset"}
-{"/procedure_size":7,"/rva":549231,"/size":7,"/vaddr":6443000175,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$22"}
-{"/procedure_size":7,"/rva":549294,"/size":7,"/vaddr":6443000238,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$31"}
+{"/rva":555488,"/size":144,"/vaddr":6443006432,"@id":"ITypeLib_RemoteFindName_Thunk"}
+{"/rva":361760,"/size":16,"/vaddr":6442812704,"@id":"VarI4FromR4"}
+{"/rva":364080,"/size":16,"/vaddr":6442815024,"@id":"VarUI4FromDate"}
+{"/rva":144648,"/size":0,"/vaddr":6442595592,"@id":"_o_memset"}
+{"/procedure_size":7,"/rva":549407,"/size":7,"/vaddr":6443000351,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$22"}
+{"/procedure_size":7,"/rva":549470,"/size":7,"/vaddr":6443000414,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$31"}

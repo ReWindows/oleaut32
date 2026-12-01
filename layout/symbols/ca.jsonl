@@ -1,20 +1,20 @@
 {"/rva":592832,"/size":0,"/vaddr":6443043776,"@id":"??_7CRecordInfo@@6BITypeChangeEvents@@@"}
-{"/rva":276516,"/size":56,"/vaddr":6442727460,"@id":"?GetHimptypeIfExists@IMPMGR@@QEAAIPEAUITypeInfo@@@Z"}
-{"/rva":149300,"/size":24,"/vaddr":6442600244,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/rva":149168,"/size":16,"/vaddr":6442600112,"@id":"?Release@CRecordInfo@@W7EAAKXZ"}
-{"/rva":552800,"/size":224,"/vaddr":6443003744,"@id":"?Release@GEN_CONNECTIONPOINT@@UEAAKXZ"}
-{"/rva":249088,"/size":160,"/vaddr":6442700032,"@id":"?SetFuncAndParamNames@GEN_DTINFO@@UEAAJIPEAPEAGI@Z"}
-{"/rva":277896,"/size":260,"/vaddr":6442728840,"@id":"?SetPtinfo@IMPMGR@@AEAAJIPEAUITypeInfo@@H@Z"}
-{"/rva":486496,"/size":48,"/vaddr":6442937440,"@id":"?UM158@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":494848,"/size":48,"/vaddr":6442945792,"@id":"?UM316@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519712,"/size":48,"/vaddr":6442970656,"@id":"?UM783@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":525856,"/size":48,"/vaddr":6442976800,"@id":"?UM899@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":647736,"/size":0,"/vaddr":6443098680,"@id":"IID__IPropertyBag"}
+{"/rva":276644,"/size":56,"/vaddr":6442727588,"@id":"?GetHimptypeIfExists@IMPMGR@@QEAAIPEAUITypeInfo@@@Z"}
+{"/rva":149412,"/size":24,"/vaddr":6442600356,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/rva":149296,"/size":16,"/vaddr":6442600240,"@id":"?Release@CRecordInfo@@W7EAAKXZ"}
+{"/rva":552976,"/size":224,"/vaddr":6443003920,"@id":"?Release@GEN_CONNECTIONPOINT@@UEAAKXZ"}
+{"/rva":249216,"/size":160,"/vaddr":6442700160,"@id":"?SetFuncAndParamNames@GEN_DTINFO@@UEAAJIPEAPEAGI@Z"}
+{"/rva":278024,"/size":260,"/vaddr":6442728968,"@id":"?SetPtinfo@IMPMGR@@AEAAJIPEAUITypeInfo@@H@Z"}
+{"/rva":486672,"/size":48,"/vaddr":6442937616,"@id":"?UM158@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":495024,"/size":48,"/vaddr":6442945968,"@id":"?UM316@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":519888,"/size":48,"/vaddr":6442970832,"@id":"?UM783@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":526032,"/size":48,"/vaddr":6442976976,"@id":"?UM899@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":647992,"/size":0,"/vaddr":6443098936,"@id":"IID__IPropertyBag"}
 {"/rva":33516,"/size":108,"/vaddr":6442484460,"@id":"MemAlloc"}
-{"/rva":360960,"/size":32,"/vaddr":6442811904,"@id":"VarI1FromUI1"}
-{"/rva":361664,"/size":0,"/vaddr":6442812608,"@id":"VarI4FromUI1"}
-{"/rva":614232,"/size":0,"/vaddr":6443065176,"@id":"__imp_LoadLibraryExW"}
-{"/rva":639264,"/size":0,"/vaddr":6443090208,"@id":"__real@42d6bcc41e900000"}
-{"/procedure_size":7,"/rva":544653,"/size":7,"/vaddr":6442995597,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$24"}
-{"/procedure_size":7,"/rva":549091,"/size":7,"/vaddr":6443000035,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$2"}
-{"/rva":614416,"/size":0,"/vaddr":6443065360,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":361072,"/size":32,"/vaddr":6442812016,"@id":"VarI1FromUI1"}
+{"/rva":364384,"/size":0,"/vaddr":6442815328,"@id":"VarI4FromUI1"}
+{"/rva":614256,"/size":0,"/vaddr":6443065200,"@id":"__imp_LoadLibraryExW"}
+{"/rva":639520,"/size":0,"/vaddr":6443090464,"@id":"__real@42d6bcc41e900000"}
+{"/procedure_size":7,"/rva":544829,"/size":7,"/vaddr":6442995773,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$24"}
+{"/procedure_size":7,"/rva":549267,"/size":7,"/vaddr":6443000211,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$2"}
+{"/rva":614432,"/size":0,"/vaddr":6443065376,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

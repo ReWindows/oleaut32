@@ -1,12 +1,13 @@
 {"/rva":591616,"/size":0,"/vaddr":6443042560,"@id":"??_7DYN_TYPEROOT@@6B@"}
-{"/rva":149648,"/size":0,"/vaddr":6442600592,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
-{"/rva":453728,"/size":336,"/vaddr":6442904672,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
+{"/rva":148496,"/size":0,"/vaddr":6442599440,"@id":"?AddRef@CStubEnumVARIANT@@UEAAKXZ"}
+{"/rva":453792,"/size":336,"/vaddr":6442904736,"@id":"?GetLibAttr@CPTLibTypeLibImpl@@UEAAJPEAPEAUtagTLIBATTR@@@Z"}
 {"/rva":60352,"/size":0,"/vaddr":6442511296,"@id":"?GetRefTypeInfo@CTypeInfo2@@UEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/rva":496096,"/size":48,"/vaddr":6442947040,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":498976,"/size":48,"/vaddr":6442949920,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":501520,"/size":48,"/vaddr":6442952464,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":505216,"/size":48,"/vaddr":6442956160,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515536,"/size":48,"/vaddr":6442966480,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":662416,"/size":0,"/vaddr":6443113360,"@id":"IID_ITypeChangeEvents"}
-{"/rva":614992,"/size":0,"/vaddr":6443065936,"@id":"__imp__ultow_s"}
-{"/procedure_size":7,"/rva":544597,"/size":7,"/vaddr":6442995541,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$16"}
+{"/rva":496272,"/size":48,"/vaddr":6442947216,"@id":"?UM33@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499152,"/size":48,"/vaddr":6442950096,"@id":"?UM394@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":501696,"/size":48,"/vaddr":6442952640,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":505392,"/size":48,"/vaddr":6442956336,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515712,"/size":48,"/vaddr":6442966656,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":662672,"/size":0,"/vaddr":6443113616,"@id":"IID_ITypeChangeEvents"}
+{"/rva":615032,"/size":0,"/vaddr":6443065976,"@id":"__imp__ultow_s"}
+{"/procedure_size":3,"/rva":150256,"/size":3,"/vaddr":6442601200,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
+{"/procedure_size":7,"/rva":544773,"/size":7,"/vaddr":6442995717,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$16"}

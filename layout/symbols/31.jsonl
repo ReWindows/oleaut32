@@ -1,11 +1,11 @@
-{"/rva":648248,"/size":0,"/vaddr":6443099192,"@id":"??_C@_0BB@CNNKPPFO@ICreateErrorInfo?$AA@"}
-{"/rva":482128,"/size":64,"/vaddr":6442933072,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":120368,"/size":0,"/vaddr":6442571312,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
-{"/rva":491056,"/size":48,"/vaddr":6442942000,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520096,"/size":48,"/vaddr":6442971040,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":531088,"/size":48,"/vaddr":6442982032,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":648504,"/size":0,"/vaddr":6443099448,"@id":"??_C@_0BB@CNNKPPFO@ICreateErrorInfo?$AA@"}
+{"/rva":482304,"/size":64,"/vaddr":6442933248,"@id":"?IsIIDSupported@CStubWrapper@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":120464,"/size":0,"/vaddr":6442571408,"@id":"?SetDocString@CTypeInfo2@@UEAAJPEAG@Z"}
+{"/rva":491232,"/size":48,"/vaddr":6442942176,"@id":"?UM244@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520272,"/size":48,"/vaddr":6442971216,"@id":"?UM790@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531264,"/size":48,"/vaddr":6442982208,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":22352,"/size":52,"/vaddr":6442473296,"@id":"OaDeleteCriticalSection"}
-{"/rva":563424,"/size":720,"/vaddr":6443014368,"@id":"VariantCopy"}
+{"/rva":563440,"/size":720,"/vaddr":6443014384,"@id":"VariantCopy"}
 {"/rva":580672,"/size":0,"/vaddr":6443031616,"@id":"_IPersistStreamInitProxyVtbl"}
 {"/rva":580768,"/size":0,"/vaddr":6443031712,"@id":"_IPictureProxyVtbl"}
-{"/procedure_size":7,"/rva":549308,"/size":7,"/vaddr":6443000252,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$33"}
+{"/procedure_size":7,"/rva":549484,"/size":7,"/vaddr":6443000428,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$33"}

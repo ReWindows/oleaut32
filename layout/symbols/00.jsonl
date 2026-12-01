@@ -1,18 +1,18 @@
-{"/rva":626136,"/size":0,"/vaddr":6443077080,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserEr@"}
-{"/rva":477360,"/size":84,"/vaddr":6442928304,"@id":"?IsIIDSupported@CStubTypeLib@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":195348,"/size":332,"/vaddr":6442646292,"@id":"?OpenTypeStream@GenericTypeLibOLE@@QEAAJIW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
-{"/rva":456992,"/size":0,"/vaddr":6442907936,"@id":"?Release@CPTCompTypeCompImpl@@UEAAKXZ"}
-{"/rva":317344,"/size":288,"/vaddr":6442768288,"@id":"?SetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/rva":483040,"/size":48,"/vaddr":6442933984,"@id":"?UM1014@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518512,"/size":48,"/vaddr":6442969456,"@id":"?UM760@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":525184,"/size":48,"/vaddr":6442976128,"@id":"?UM886@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":529840,"/size":48,"/vaddr":6442980784,"@id":"?UM973@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":542136,"/size":152,"/vaddr":6442993080,"@id":"?Win32ScodeFromWin16Scode@@YAJJ@Z"}
+{"/rva":626184,"/size":0,"/vaddr":6443077128,"@id":"??_C@_0CC@PFEPDMDC@SOFTWARE?2Microsoft?2OLEAUT?2UserEr@"}
+{"/rva":477472,"/size":84,"/vaddr":6442928416,"@id":"?IsIIDSupported@CStubTypeLib@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":195476,"/size":332,"/vaddr":6442646420,"@id":"?OpenTypeStream@GenericTypeLibOLE@@QEAAJIW4STREAM_OPEN_MODE@@PEAPEAVSTREAM@@@Z"}
+{"/rva":459504,"/size":0,"/vaddr":6442910448,"@id":"?Release@CPTCompTypeCompImpl@@UEAAKXZ"}
+{"/rva":317472,"/size":288,"/vaddr":6442768416,"@id":"?SetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/rva":483216,"/size":48,"/vaddr":6442934160,"@id":"?UM1014@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518688,"/size":48,"/vaddr":6442969632,"@id":"?UM760@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525360,"/size":48,"/vaddr":6442976304,"@id":"?UM886@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":530016,"/size":48,"/vaddr":6442980960,"@id":"?UM973@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":542312,"/size":152,"/vaddr":6442993256,"@id":"?Win32ScodeFromWin16Scode@@YAJJ@Z"}
 {"/procedure_size":3033,"/rva":34416,"/size":3033,"/vaddr":6442485360,"@id":"HEAP::Map32To64"}
-{"/rva":100128,"/size":1136,"/vaddr":6442551072,"@id":"LPSAFEARRAY_UserMarshal64"}
-{"/rva":399760,"/size":32,"/vaddr":6442850704,"@id":"VarDecFromUI4"}
-{"/rva":614376,"/size":0,"/vaddr":6443065320,"@id":"__imp_NlsGetCacheUpdateCount"}
+{"/rva":100224,"/size":1136,"/vaddr":6442551168,"@id":"LPSAFEARRAY_UserMarshal64"}
+{"/rva":399888,"/size":32,"/vaddr":6442850832,"@id":"VarDecFromUI4"}
+{"/rva":614392,"/size":0,"/vaddr":6443065336,"@id":"__imp_NlsGetCacheUpdateCount"}
 {"/rva":615520,"/size":0,"/vaddr":6443066464,"@id":"__imp_ObjectStublessClient22"}
-{"/rva":614536,"/size":0,"/vaddr":6443065480,"@id":"__imp_OpenThreadToken"}
-{"/procedure_size":7,"/rva":544527,"/size":7,"/vaddr":6442995471,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$6"}
-{"/procedure_size":7,"/rva":549119,"/size":7,"/vaddr":6443000063,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$6"}
+{"/rva":614544,"/size":0,"/vaddr":6443065488,"@id":"__imp_OpenThreadToken"}
+{"/procedure_size":7,"/rva":544703,"/size":7,"/vaddr":6442995647,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<unsigned short * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$6"}
+{"/procedure_size":7,"/rva":549295,"/size":7,"/vaddr":6443000239,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$6"}

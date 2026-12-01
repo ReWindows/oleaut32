@@ -88,6 +88,7 @@
 #include "utilities/InitOnceHolder.h"
 #include "utilities/PROPERTY_NODE.h"
 #include "utilities/SHEAP_MGR.h"
+#include "controls/CAllowedOutOfProcIIDList.h"
 #include "utilities/CProxEnumVARIANT.h"
 #include "utilities/CProxSupportErrorInfo.h"
 #include "utilities/CProxTypeComp.h"
