@@ -6,7 +6,6 @@
 {"@id":"?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z","symbol_ids":["?AfterTypeChange@CRecordInfo@@UEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"]}
 {"@id":"?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z","symbol_ids":["?Create@SHEAP_MGR@@SAJPEAPEAV1@I@Z"]}
 {"@id":"?Disconnect@CPriv@CProxUniv@@UEAAXXZ","symbol_ids":["?Disconnect@CPriv@CProxUniv@@UEAAXXZ"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?IsReady@GEN_DTINFO@@UEAAHXZ","symbol_ids":["?IsReady@GEN_DTINFO@@UEAAHXZ"]}
 {"@id":"?NotReady@GEN_DTINFO@@UEAAJXZ","symbol_ids":["?NotReady@GEN_DTINFO@@UEAAJXZ"]}
 {"@id":"?SetHelpStringContext@CTypeLib2@@UEAAJK@Z","symbol_ids":["?SetHelpStringContext@CTypeLib2@@UEAAJK@Z"]}
