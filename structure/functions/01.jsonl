@@ -12,6 +12,7 @@
 {"@id":"?UM842@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM842@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM947@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM947@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@PEAU32@@Z","symbol_ids":["?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@PEAU32@@Z","?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@PEAU32@@Z","?_Min@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@SAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@PEAU32@@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FixBadDerefInTypelibConstData@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FixBadDerefInTypelibConstData@@@details@wil@@QEAA_NXZ"]}
 {"@id":"CStdStubBuffer_QueryInterface","symbol_ids":["CStdStubBuffer_QueryInterface"]}
 {"@id":"HACCEL_UserMarshal","symbol_ids":["HACCEL_UserMarshal","HDC_UserMarshal","HFONT_UserMarshal","HRGN_UserMarshal"]}
 {"@id":"UnivGetIDsOfNames","symbol_ids":["UnivGetIDsOfNames"]}
