@@ -1,17 +1,9 @@
-{"/rva":460112,"/size":16,"/vaddr":6442911056,"@id":"?AddRef@CTypeLib2@@W7EAAKXZ"}
-{"/rva":375648,"/size":0,"/vaddr":6442826592,"@id":"?AddVarDesc@STL_TYPEINFO@@UEAAJIPEAUtagVARDESC@@@Z"}
-{"/rva":523520,"/size":0,"/vaddr":6442974464,"@id":"?Connect@CPSupErrProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/rva":527632,"/size":704,"/vaddr":6442978576,"@id":"?GetDllEntry@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
-{"/rva":543504,"/size":32,"/vaddr":6442994448,"@id":"?QueryInterface@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":649856,"/size":144,"/vaddr":6443100800,"@id":"?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":593104,"/size":64,"/vaddr":6443044048,"@id":"?UM412@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":619344,"/size":64,"/vaddr":6443070288,"@id":"?UM782@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":619600,"/size":64,"/vaddr":6443070544,"@id":"?UM786@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":195,"/rva":298788,"/size":195,"/vaddr":6442749732,"@id":"AppendAmPm"}
-{"/procedure_size":263,"/rva":503616,"/size":263,"/vaddr":6442954560,"@id":"DayOfMNN"}
-{"/rva":500864,"/size":16,"/vaddr":6442951808,"@id":"HRGN_UserMarshal"}
-{"/rva":291184,"/size":64,"/vaddr":6442742128,"@id":"VarI2FromR8"}
-{"/rva":718408,"/size":0,"/vaddr":6443169352,"@id":"__imp__o___std_exception_destroy"}
-{"/rva":826352,"/size":0,"/vaddr":6443277296,"@id":"g_header_init_WilInitialize_ResultMacros_DesktopOrSystem"}
-{"/procedure_size":15,"/rva":569152,"/size":15,"/vaddr":6443020096,"@id":"wil::scope_exit<`CStubWrapper::Invoke'::`8'::<lambda_1> >"}
-{"/rva":717456,"/size":0,"/vaddr":6443168400,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":51,"/rva":291056,"/size":51,"/vaddr":6442742000,"@id":"VarI2FromR8"}
+{"/procedure_size":732,"/rva":117968,"/size":732,"/vaddr":6442568912,"@id":"sub_0001CCD0"}
+{"/procedure_size":613,"/rva":122512,"/size":613,"/vaddr":6442573456,"@id":"sub_0001DE90"}
+{"/rva":219432,"/size":59,"/vaddr":6442670376,"@id":"sub_00035928"}
+{"/rva":324416,"/size":6,"/vaddr":6442775360,"@id":"sub_0004F340"}
+{"/rva":324608,"/size":6,"/vaddr":6442775552,"@id":"sub_0004F400"}
+{"/procedure_size":33,"/rva":332272,"/size":33,"/vaddr":6442783216,"@id":"sub_000511F0"}
+{"/procedure_size":451,"/rva":395552,"/size":451,"/vaddr":6442846496,"@id":"sub_00060920"}
+{"/procedure_size":87,"/rva":502960,"/size":87,"/vaddr":6442953904,"@id":"sub_0007ACB0"}

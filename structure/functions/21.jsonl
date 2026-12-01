@@ -1,12 +1,4 @@
-{"@id":"?AddRef@CDispTypeInfo@@UEAAKXZ","symbol_ids":["?AddRef@CDispTypeInfo@@UEAAKXZ","?AddRef@COleAutomationPSFactory@@UEAAKXZ","?AddRef@CStubDisp@@UEAAKXZ","?AddRef@CStubEnumVARIANT@@UEAAKXZ","?AddRef@CStubSupportErrorInfo@@UEAAKXZ","?AddRef@CStubTypeComp@@UEAAKXZ","?AddRef@CStubTypeInfo@@UEAAKXZ","?AddRef@CStubTypeLib@@UEAAKXZ","?AddRef@CStubWrapper@@UEAAKXZ","?AddRef@FileLockBytes@@UEAAKXZ","?AddRef@FileLockBytesMemory@@UEAAKXZ","?AddRef@GEN_CONNECTIONPOINT@@UEAAKXZ","?AddRef@GEN_CPCONTAINER@@UEAAKXZ","?AddRef@GTLibStorage@@UEAAKXZ","?AddRef@GTLibStream@@UEAAKXZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_56775829@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_56775829@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z","symbol_ids":["?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z"]}
-{"@id":"?UM1015@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1015@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM419@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM419@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM98@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM98@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z","symbol_ids":["?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z","?_Extract@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@U_Iterator_base0@2@@2@@Z"]}
-{"@id":"CStdStubBuffer_AddRef","symbol_ids":["CStdStubBuffer_AddRef"]}
-{"@id":"IAdviseSinkEx_RemoteOnRename_Thunk","symbol_ids":["IAdviseSinkEx_RemoteOnRename_Thunk"]}
-{"@id":"ReleaseInvokeArgs","symbol_ids":["ReleaseInvokeArgs"]}
-{"@id":"initialize_msvcrt_compatibility","symbol_ids":["initialize_msvcrt_compatibility"]}
-{"@id":"wmemset","symbol_ids":["wmemset"]}
+{"@id":"sub_000527A8","symbol_ids":["sub_000527A8"]}
+{"@id":"sub_00093570","symbol_ids":["sub_00093570"]}
+{"@id":"sub_000959B0","symbol_ids":["sub_000959B0"]}
+{"@id":"sub_000989B0","symbol_ids":["sub_000989B0"]}

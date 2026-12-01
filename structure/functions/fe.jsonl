@@ -1,9 +1,9 @@
-{"@id":"?AddRef@CTypeLib2@@W7EAAKXZ","symbol_ids":["?AddRef@CTypeLib2@@W7EAAKXZ"]}
-{"@id":"?GetDllEntry@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z","symbol_ids":["?GetDllEntry@CPTITypeInfoImpl@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"]}
-{"@id":"?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@GEN_CONNECTIONPOINT@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?UM412@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM412@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM782@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM782@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?UM786@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM786@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"AppendAmPm","symbol_ids":["AppendAmPm"]}
-{"@id":"DayOfMNN","symbol_ids":["DayOfMNN"]}
 {"@id":"VarI2FromR8","symbol_ids":["VarI2FromR8"]}
+{"@id":"sub_0001CCD0","symbol_ids":["sub_0001CCD0"]}
+{"@id":"sub_0001DE90","symbol_ids":["sub_0001DE90"]}
+{"@id":"sub_00035928","symbol_ids":["sub_00035928"]}
+{"@id":"sub_0004F340","symbol_ids":["sub_0004F340"]}
+{"@id":"sub_0004F400","symbol_ids":["sub_0004F400"]}
+{"@id":"sub_000511F0","symbol_ids":["sub_000511F0"]}
+{"@id":"sub_00060920","symbol_ids":["sub_00060920"]}
+{"@id":"sub_0007ACB0","symbol_ids":["sub_0007ACB0"]}
