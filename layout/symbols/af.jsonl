@@ -1,12 +1,12 @@
-{"/rva":82828,"/size":0,"/vaddr":6442533772,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
+{"/rva":83148,"/size":0,"/vaddr":6442534092,"@id":"??$Read@G@SafeBuffer@@QEAAGXZ"}
 {"/rva":564696,"/size":0,"/vaddr":6443015640,"@id":"??_7CStubUniv@@6BIReleaseMarshalBuffers@@@"}
-{"/rva":475536,"/size":176,"/vaddr":6442926480,"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/rva":479728,"/size":48,"/vaddr":6442930672,"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":486544,"/size":48,"/vaddr":6442937488,"@id":"?UM239@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":490672,"/size":48,"/vaddr":6442941616,"@id":"?UM317@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":491920,"/size":48,"/vaddr":6442942864,"@id":"?UM340@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":496960,"/size":48,"/vaddr":6442947904,"@id":"?UM435@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":498352,"/size":48,"/vaddr":6442949296,"@id":"?UM461@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":475696,"/size":176,"/vaddr":6442926640,"@id":"?Invoke@CStubSupportErrorInfo@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/rva":479792,"/size":48,"/vaddr":6442930736,"@id":"?UM10@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":486608,"/size":48,"/vaddr":6442937552,"@id":"?UM239@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":490736,"/size":48,"/vaddr":6442941680,"@id":"?UM317@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":491984,"/size":48,"/vaddr":6442942928,"@id":"?UM340@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497024,"/size":48,"/vaddr":6442947968,"@id":"?UM435@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":498416,"/size":48,"/vaddr":6442949360,"@id":"?UM461@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":648196,"/size":0,"/vaddr":6443099140,"@id":"?rcbTYPEDESC@CTypeLib2@@2QBEB"}
 {"/rva":620656,"/size":0,"/vaddr":6443071600,"@id":"IID_ICreateTypeInfo"}
 {"/rva":344272,"/size":240,"/vaddr":6442795216,"@id":"VarImp"}
@@ -14,5 +14,5 @@
 {"/rva":362080,"/size":80,"/vaddr":6442813024,"@id":"VarUI2FromDisp"}
 {"/rva":570560,"/size":0,"/vaddr":6443021504,"@id":"__IPropertyBagStubVtbl"}
 {"/rva":610616,"/size":0,"/vaddr":6443061560,"@id":"__imp_GetSystemDirectoryW"}
-{"/rva":133680,"/size":32,"/vaddr":6442584624,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}
+{"/rva":134048,"/size":32,"/vaddr":6442584992,"@id":"__imp_load_CLIPFORMAT_UserSizeExt"}
 {"/rva":662680,"/size":0,"/vaddr":6443113624,"@id":"__real@c060100000000000"}

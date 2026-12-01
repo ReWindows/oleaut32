@@ -5,16 +5,16 @@
 {"/rva":258352,"/size":56,"/vaddr":6442709296,"@id":"?GetBucketOfHlnam@GENPROJ_BINDNAME_TABLE@@IEBAII@Z"}
 {"/rva":258444,"/size":136,"/vaddr":6442709388,"@id":"?IndexOfHlnam@GENPROJ_BINDNAME_TABLE@@QEBAII@Z"}
 {"/rva":198112,"/size":144,"/vaddr":6442649056,"@id":"?Release@GenericTypeLibOLE@@UEAAKXZ"}
-{"/rva":521344,"/size":48,"/vaddr":6442972288,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":549520,"/size":64,"/vaddr":6443000464,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
-{"/rva":132632,"/size":0,"/vaddr":6442583576,"@id":"IsHPALETTE_UserMarshalExtPresent"}
-{"/rva":132632,"/size":0,"/vaddr":6442583576,"@id":"IsMonikerLoadTypeLibPresent"}
-{"/rva":93856,"/size":508,"/vaddr":6442544800,"@id":"OpenClassesRootKeyExW"}
+{"/rva":521408,"/size":48,"/vaddr":6442972352,"@id":"?UM893@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":549616,"/size":64,"/vaddr":6443000560,"@id":"IQuickActivate_RemoteQuickActivate_Thunk"}
+{"/rva":133000,"/size":0,"/vaddr":6442583944,"@id":"IsHPALETTE_UserMarshalExtPresent"}
+{"/rva":133000,"/size":0,"/vaddr":6442583944,"@id":"IsMonikerLoadTypeLibPresent"}
+{"/rva":94176,"/size":460,"/vaddr":6442545120,"@id":"OpenClassesRootKeyExW"}
 {"/rva":346448,"/size":80,"/vaddr":6442797392,"@id":"VarR4CmpR8"}
 {"/rva":580176,"/size":0,"/vaddr":6443031120,"@id":"_IPropertyPageStubVtbl"}
 {"/rva":610360,"/size":0,"/vaddr":6443061304,"@id":"__imp_RegSetValueExA"}
 {"/rva":664656,"/size":0,"/vaddr":6443115600,"@id":"__rtc_izz"}
 {"/rva":714528,"/size":0,"/vaddr":6443165472,"@id":"__security_cookie_complement"}
-{"/procedure_size":7,"/rva":544979,"/size":7,"/vaddr":6442995923,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}
+{"/procedure_size":7,"/rva":545043,"/size":7,"/vaddr":6442995987,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$18"}
 {"/rva":609104,"/size":0,"/vaddr":6443060048,"@id":"g_rgfdescTypeattr"}
 {"/rva":608736,"/size":0,"/vaddr":6443059680,"@id":"g_rgfdescVardesc"}
