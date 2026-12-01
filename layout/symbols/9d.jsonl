@@ -1,10 +1,10 @@
 {"/rva":646280,"/size":0,"/vaddr":6443097224,"@id":"??_C@_0O@PIPPKJFJ@IPropertyBag2?$AA@"}
 {"/rva":655184,"/size":0,"/vaddr":6443106128,"@id":"??_R4type_info@@6B@"}
-{"/rva":248592,"/size":352,"/vaddr":6442699536,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
-{"/rva":98000,"/size":16,"/vaddr":6442548944,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
-{"/rva":517504,"/size":48,"/vaddr":6442968448,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":358484,"/size":1169,"/vaddr":6442809428,"@id":"BRECORD_UserUnmarshal"}
+{"/rva":248544,"/size":352,"/vaddr":6442699488,"@id":"?DefineFuncAsDllEntry@GEN_DTINFO@@UEAAJIPEAG0@Z"}
+{"/rva":98112,"/size":16,"/vaddr":6442549056,"@id":"?SetHelpContext@CTypeLib2@@UEAAJK@Z"}
+{"/rva":517440,"/size":48,"/vaddr":6442968384,"@id":"?UM742@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":358436,"/size":1169,"/vaddr":6442809380,"@id":"BRECORD_UserUnmarshal"}
 {"/rva":627072,"/size":0,"/vaddr":6443078016,"@id":"IID_CTypeInfo2"}
-{"/rva":352672,"/size":64,"/vaddr":6442803616,"@id":"VarCyFix"}
-{"/rva":420800,"/size":128,"/vaddr":6442871744,"@id":"VarFormatDateTime"}
+{"/rva":352624,"/size":64,"/vaddr":6442803568,"@id":"VarCyFix"}
+{"/rva":420752,"/size":128,"/vaddr":6442871696,"@id":"VarFormatDateTime"}
 {"/rva":611904,"/size":0,"/vaddr":6443062848,"@id":"__imp_RtlLookupFunctionEntry"}
