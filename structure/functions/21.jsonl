@@ -1,7 +1,6 @@
 {"@id":"?AddRef@CDispTypeInfo@@UEAAKXZ","symbol_ids":["?AddRef@CDispTypeInfo@@UEAAKXZ","?AddRef@COleAutomationPSFactory@@UEAAKXZ","?AddRef@CStubDisp@@UEAAKXZ","?AddRef@CStubEnumVARIANT@@UEAAKXZ","?AddRef@CStubSupportErrorInfo@@UEAAKXZ","?AddRef@CStubTypeComp@@UEAAKXZ","?AddRef@CStubTypeInfo@@UEAAKXZ","?AddRef@CStubTypeLib@@UEAAKXZ","?AddRef@CStubWrapper@@UEAAKXZ","?AddRef@FileLockBytes@@UEAAKXZ","?AddRef@FileLockBytesMemory@@UEAAKXZ","?AddRef@GEN_CONNECTIONPOINT@@UEAAKXZ","?AddRef@GEN_CPCONTAINER@@UEAAKXZ","?AddRef@GTLibStorage@@UEAAKXZ","?AddRef@GTLibStream@@UEAAKXZ"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_56775829@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_56775829@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z","symbol_ids":["?Read@DOCFILE_STREAM@@UEAAJPEAXK@Z"]}
-{"@id":"?RestoreByRefTarget@@YAXPEAUtagVARIANT@@0@Z","symbol_ids":["?RestoreByRefTarget@@YAXPEAUtagVARIANT@@0@Z"]}
 {"@id":"?UM1015@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM1015@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM419@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM419@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM98@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM98@@YAJPEAVCProxUniv@@ZZ"]}
