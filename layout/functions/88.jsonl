@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":175312,"/size":60,"@id":"?DeleteHsz@GenericTypeLibOLE@@IEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196580,"/size":204,"@id":"?FastRegSetValueEx@@YAJPEAUHKEY__@@PEBGK1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313312,"/size":64,"@id":"?GetAllCustData@CTypeLib2@@UEAAJPEAUtagCUSTDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303216,"/size":432,"@id":"?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372064,"/size":176,"@id":"?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31096,"/size":931,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561500,"/size":136,"@id":"?IsUserHiveOK@@YAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429612,"/size":140,"@id":"?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8592,"/size":112,"@id":"?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542312,"/size":476,"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523616,"/size":48,"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533792,"/size":48,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98224,"/size":76,"@id":"OleTranslateColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92992,"/size":32,"@id":"SysStringLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572480,"/size":32,"@id":"VariantInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122310,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558503,"/size":12,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175536,"/size":60,"@id":"?DeleteHsz@GenericTypeLibOLE@@IEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196804,"/size":204,"@id":"?FastRegSetValueEx@@YAJPEAUHKEY__@@PEBGK1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313536,"/size":64,"@id":"?GetAllCustData@CTypeLib2@@UEAAJPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303440,"/size":432,"@id":"?GetDllEntry@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAG1PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372288,"/size":176,"@id":"?GetFieldNoCopy@CRecordInfo@@UEAAJPEAXPEBGPEAUtagVARIANT@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31208,"/size":931,"@id":"?GetFuncDescInternal@CTypeInfo2@@QEAAJIPEAPEAUtagFUNCDESC@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561708,"/size":136,"@id":"?IsUserHiveOK@@YAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429836,"/size":140,"@id":"?Lookup@CVtableSizeCache@@CAPEAUVtableSize@1@AEBU_GUID@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8608,"/size":112,"@id":"?QueryInterface@CDispWrapper@CDispStubWrapper@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542520,"/size":476,"@id":"?SafeArrayReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523824,"/size":48,"@id":"?UM712@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534000,"/size":48,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98320,"/size":76,"@id":"OleTranslateColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93088,"/size":32,"@id":"SysStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572704,"/size":32,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122502,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558711,"/size":12,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert'::`1'::dtor$0"}
