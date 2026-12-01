@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91696,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278256,"/size":128,"@id":"?EnsurePartsRead@DYN_TYPEROOT@@MEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282064,"/size":672,"@id":"?GetNames@GEN_DTINFO@@UEAAJJPEAPEAGIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278336,"/size":128,"@id":"?EnsurePartsRead@DYN_TYPEROOT@@MEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282144,"/size":672,"@id":"?GetNames@GEN_DTINFO@@UEAAJJPEAPEAGIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78124,"/size":60,"@id":"?HrCurPos@@YAJHPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565120,"/size":64,"@id":"?UM25@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565632,"/size":64,"@id":"?UM267@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573056,"/size":64,"@id":"?UM372@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592448,"/size":64,"@id":"?UM645@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594432,"/size":64,"@id":"?UM673@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595904,"/size":64,"@id":"?UM694@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599936,"/size":64,"@id":"?UM750@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604928,"/size":64,"@id":"?UM820@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257392,"/size":96,"@id":"?Write@GTLibStream@@UEAAJPEBXKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634572,"/size":30,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565152,"/size":64,"@id":"?UM25@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565664,"/size":64,"@id":"?UM267@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573088,"/size":64,"@id":"?UM372@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592480,"/size":64,"@id":"?UM645@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594464,"/size":64,"@id":"?UM673@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595936,"/size":64,"@id":"?UM694@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599968,"/size":64,"@id":"?UM750@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604960,"/size":64,"@id":"?UM820@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257472,"/size":96,"@id":"?Write@GTLibStream@@UEAAJPEBXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634604,"/size":30,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$1"}

@@ -1,17 +1,17 @@
-{"/rva":248496,"/size":0,"/vaddr":6442699440,"@id":"#ordinal504"}
+{"/rva":248576,"/size":0,"/vaddr":6442699520,"@id":"#ordinal504"}
 {"/rva":153536,"/size":112,"/vaddr":6442604480,"@id":"?GetTypeInfo@CTypeLib2@@UEAAJIPEAPEAUITypeInfo@@@Z"}
-{"/rva":594112,"/size":64,"/vaddr":6443045056,"@id":"?UM669@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":594624,"/size":64,"/vaddr":6443045568,"@id":"?UM676@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":613376,"/size":64,"/vaddr":6443064320,"@id":"?UM93@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":594144,"/size":64,"/vaddr":6443045088,"@id":"?UM669@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":594656,"/size":64,"/vaddr":6443045600,"@id":"?UM676@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":613408,"/size":64,"/vaddr":6443064352,"@id":"?UM93@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":811944,"/size":0,"/vaddr":6443262888,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":404744,"/size":248,"/vaddr":6442855688,"@id":"CLEANLOCALSTORAGE_UserMarshal"}
+{"/rva":404776,"/size":248,"/vaddr":6442855720,"@id":"CLEANLOCALSTORAGE_UserMarshal"}
 {"/procedure_size":60,"/rva":33232,"/size":60,"/vaddr":6442484176,"@id":"CTypeInfo2::ReleaseFuncDesc"}
 {"/rva":160032,"/size":0,"/vaddr":6442610976,"@id":"CreateTypeLib2"}
-{"/rva":630456,"/size":144,"/vaddr":6443081400,"@id":"DispUnmarshalInterface"}
+{"/rva":630488,"/size":144,"/vaddr":6443081432,"@id":"DispUnmarshalInterface"}
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsCLIPFORMAT_UserSizeExtPresent"}
 {"/rva":166172,"/size":0,"/vaddr":6442617116,"@id":"IsOleTranslateColorExtPresent"}
 {"/procedure_size":253,"/rva":6252,"/size":253,"/vaddr":6442457196,"@id":"RefCountMap<unsigned short *>::Increment"}
-{"/rva":449968,"/size":92,"/vaddr":6442900912,"@id":"Thunk_SafeArrayDestroyData"}
+{"/rva":450000,"/size":92,"/vaddr":6442900944,"@id":"Thunk_SafeArrayDestroyData"}
 {"/rva":701288,"/size":0,"/vaddr":6443152232,"@id":"__imp_strcpy_s"}
 {"/rva":808816,"/size":0,"/vaddr":6443259760,"@id":"__isa_available"}
 {"/rva":745440,"/size":0,"/vaddr":6443196384,"@id":"__xmm@00000145000001270000010a000000ec"}
