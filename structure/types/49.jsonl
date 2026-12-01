@@ -1,0 +1,1 @@
+{"@id":"CProxUniv::CPriv","confidence":"certain","evidence_symbol":"?Create@CProxUniv@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAU2@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"CProxUniv::CPriv","size":104,"source":"pe-allocation-vftable-dataflow"}
