@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":372180,"/size":572,"@id":"?GetInvokeArgs@CDispTypeInfo@@AEAAJPEAUtagMETHODDATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagINVOKEARGS@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456240,"/size":44,"@id":"?IsIIDSupported@CStubUniv@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516368,"/size":48,"@id":"?UM135@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521264,"/size":48,"@id":"?UM228@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555968,"/size":48,"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401728,"/size":96,"@id":"CLIPFORMAT_UserMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584000,"/size":64,"@id":"IPersistMemory_RemoteSave_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83232,"/size":576,"@id":"SafeArrayRedim"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199868,"/size":103,"@id":"StripDirsFromEnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193904,"/size":144,"@id":"UnRegisterTypeLib"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428512,"/size":8032,"@id":"VarFormatFromTokens"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578181,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373172,"/size":572,"@id":"?GetInvokeArgs@CDispTypeInfo@@AEAAJPEAUtagMETHODDATA@@GPEAUtagDISPPARAMS@@PEAPEAUtagINVOKEARGS@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457648,"/size":44,"@id":"?IsIIDSupported@CStubUniv@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517776,"/size":48,"@id":"?UM135@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522672,"/size":48,"@id":"?UM228@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557376,"/size":48,"@id":"?UM880@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402720,"/size":96,"@id":"CLIPFORMAT_UserMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585408,"/size":64,"@id":"IPersistMemory_RemoteSave_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83216,"/size":576,"@id":"SafeArrayRedim"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200860,"/size":103,"@id":"StripDirsFromEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":144,"@id":"UnRegisterTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429808,"/size":8144,"@id":"VarFormatFromTokens"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579589,"/size":12,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$0"}

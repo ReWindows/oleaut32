@@ -1,18 +1,18 @@
-{"/rva":105304,"/size":56,"/vaddr":6442556248,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":683488,"/size":0,"/vaddr":6443134432,"@id":"??_C@_0BG@HONLDILG@_IPerPropertyBrowsing?$AA@"}
-{"/rva":692192,"/size":0,"/vaddr":6443143136,"@id":"??_R2type_info@@8"}
-{"/rva":205828,"/size":48,"/vaddr":6442656772,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
-{"/rva":96032,"/size":0,"/vaddr":6442546976,"@id":"?LockServer@CStubRecordInfoCF@@UEAAJH@Z"}
-{"/rva":529520,"/size":48,"/vaddr":6442980464,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":557504,"/size":48,"/vaddr":6443008448,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":558320,"/size":48,"/vaddr":6443009264,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":107368,"/size":56,"/vaddr":6442558312,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/rva":683920,"/size":0,"/vaddr":6443134864,"@id":"??_C@_0BG@HONLDILG@_IPerPropertyBrowsing?$AA@"}
+{"/rva":692864,"/size":0,"/vaddr":6443143808,"@id":"??_R2type_info@@8"}
+{"/rva":206820,"/size":48,"/vaddr":6442657764,"@id":"?IsUnqualifiable@@YAHPEAVGEN_DTINFO@@@Z"}
+{"/rva":96016,"/size":0,"/vaddr":6442546960,"@id":"?LockServer@CStubRecordInfoCF@@UEAAJH@Z"}
+{"/rva":530928,"/size":48,"/vaddr":6442981872,"@id":"?UM384@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":558912,"/size":48,"/vaddr":6443009856,"@id":"?UM909@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":559728,"/size":48,"/vaddr":6443010672,"@id":"?UM924@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":761988,"/size":0,"/vaddr":6443212932,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
-{"/rva":358796,"/size":368,"/vaddr":6442809740,"@id":"BRECORD_UserSize"}
-{"/rva":112080,"/size":16,"/vaddr":6442563024,"@id":"ObjectStublessClient15"}
-{"/rva":363680,"/size":0,"/vaddr":6442814624,"@id":"VarBoolFromI2"}
-{"/rva":377904,"/size":160,"/vaddr":6442828848,"@id":"VariantTimeToDosDateTime"}
-{"/rva":647816,"/size":0,"/vaddr":6443098760,"@id":"__imp_InitOnceComplete"}
+{"/rva":359788,"/size":368,"/vaddr":6442810732,"@id":"BRECORD_UserSize"}
+{"/rva":114144,"/size":16,"/vaddr":6442565088,"@id":"ObjectStublessClient15"}
+{"/rva":364672,"/size":0,"/vaddr":6442815616,"@id":"VarBoolFromI2"}
+{"/rva":378896,"/size":160,"/vaddr":6442829840,"@id":"VariantTimeToDosDateTime"}
+{"/rva":647808,"/size":0,"/vaddr":6443098752,"@id":"__imp_InitOnceComplete"}
 {"/rva":649256,"/size":0,"/vaddr":6443100200,"@id":"__scrt_stdio_legacy_msvcrt_compatibility"}
-{"/procedure_size":40,"/rva":576651,"/size":40,"/vaddr":6443027595,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
-{"/procedure_size":40,"/rva":576651,"/size":40,"/vaddr":6443027595,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/procedure_size":40,"/rva":578059,"/size":40,"/vaddr":6443029003,"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<tagSAFEARRAY * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<tagSAFEARRAY * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
+{"/procedure_size":40,"/rva":578059,"/size":40,"/vaddr":6443029003,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_hint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$77"}
 {"/rva":766904,"/size":0,"/vaddr":6443217848,"@id":"g_pWNetGetConnection"}
