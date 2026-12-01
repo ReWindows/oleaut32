@@ -1,22 +1,23 @@
-{"/rva":273740,"/size":284,"/vaddr":6442724684,"@id":"??1DYN_TYPEROOT@@IEAA@XZ"}
-{"/rva":677720,"/size":0,"/vaddr":6443128664,"@id":"??_7GenericTypeLibOLE@@6BICreateTypeLib@@@"}
-{"/rva":55232,"/size":160,"/vaddr":6442506176,"@id":"?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z"}
-{"/rva":518496,"/size":80,"/vaddr":6442969440,"@id":"?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
-{"/rva":278592,"/size":560,"/vaddr":6442729536,"@id":"?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
-{"/rva":334656,"/size":2536,"/vaddr":6442785600,"@id":"?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
-{"/rva":287840,"/size":304,"/vaddr":6442738784,"@id":"?Read@DYN_TYPEROOT@@MEAAJXZ"}
-{"/rva":122656,"/size":16,"/vaddr":6442573600,"@id":"?SetElementTimes@GTLibStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z"}
-{"/rva":234064,"/size":40,"/vaddr":6442685008,"@id":"?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z"}
-{"/rva":586528,"/size":64,"/vaddr":6443037472,"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":588384,"/size":64,"/vaddr":6443039328,"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":595360,"/size":64,"/vaddr":6443046304,"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":171,"/rva":80208,"/size":171,"/vaddr":6442531152,"@id":"CProxyWrapper::QueryInterface"}
-{"/procedure_size":702,"/rva":148060,"/size":702,"/vaddr":6442599004,"@id":"ElemInfoTable32Bit::Write"}
-{"/rva":642560,"/size":64,"/vaddr":6443093504,"@id":"IPersistMemory_Save_Proxy"}
-{"/rva":90040,"/size":136,"/vaddr":6442540984,"@id":"LoadRegTypeLibIsolated"}
-{"/rva":120384,"/size":152,"/vaddr":6442571328,"@id":"VarDecCmp"}
-{"/rva":416336,"/size":32,"/vaddr":6442867280,"@id":"VarR8FromI4"}
-{"/rva":701408,"/size":0,"/vaddr":6443152352,"@id":"__imp__o__cexit"}
-{"/rva":162768,"/size":56,"/vaddr":6442613712,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/procedure_size":12,"/rva":171600,"/size":12,"/vaddr":6442622544,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":12,"/rva":171632,"/size":12,"/vaddr":6442622576,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":279316,"/size":284,"/vaddr":6442730260,"@id":"??1DYN_TYPEROOT@@IEAA@XZ"}
+{"/rva":681816,"/size":0,"/vaddr":6443132760,"@id":"??_7GenericTypeLibOLE@@6BICreateTypeLib@@@"}
+{"/rva":53312,"/size":160,"/vaddr":6442504256,"@id":"?AllocCachedMem@APP_DATA@@QEAAPEAXK@Z"}
+{"/rva":524016,"/size":80,"/vaddr":6442974960,"@id":"?GetAllCustData@CPTLibTypeLibImpl@@UEAAJPEAUtagCUSTDATA@@@Z"}
+{"/rva":286528,"/size":560,"/vaddr":6442737472,"@id":"?GetDocumentation@GEN_DTINFO@@UEAAJJPEAPEAG0PEAK0@Z"}
+{"/rva":352496,"/size":2536,"/vaddr":6442803440,"@id":"?Invoke@GEN_DTINFO@@UEAAJPEAXJGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"}
+{"/rva":298832,"/size":304,"/vaddr":6442749776,"@id":"?Read@DYN_TYPEROOT@@MEAAJXZ"}
+{"/rva":123040,"/size":16,"/vaddr":6442573984,"@id":"?SetElementTimes@GTLibStorage@@UEAAJPEBGPEBU_FILETIME@@11@Z"}
+{"/rva":238208,"/size":40,"/vaddr":6442689152,"@id":"?SetLibFlags@GenericTypeLibOLE@@UEAAJI@Z"}
+{"/rva":592048,"/size":64,"/vaddr":6443042992,"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":593904,"/size":64,"/vaddr":6443044848,"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":600880,"/size":64,"/vaddr":6443051824,"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":171,"/rva":78368,"/size":171,"/vaddr":6442529312,"@id":"CProxyWrapper::QueryInterface"}
+{"/procedure_size":702,"/rva":148444,"/size":702,"/vaddr":6442599388,"@id":"ElemInfoTable32Bit::Write"}
+{"/rva":648080,"/size":64,"/vaddr":6443099024,"@id":"IPersistMemory_Save_Proxy"}
+{"/rva":88200,"/size":136,"/vaddr":6442539144,"@id":"LoadRegTypeLibIsolated"}
+{"/rva":120768,"/size":152,"/vaddr":6442571712,"@id":"VarDecCmp"}
+{"/rva":421856,"/size":32,"/vaddr":6442872800,"@id":"VarR8FromI4"}
+{"/rva":705544,"/size":0,"/vaddr":6443156488,"@id":"__imp__o__cexit"}
+{"/rva":163140,"/size":56,"/vaddr":6442614084,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/rva":820544,"/size":0,"/vaddr":6443271488,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/procedure_size":12,"/rva":176016,"/size":12,"/vaddr":6442626960,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":12,"/rva":176048,"/size":12,"/vaddr":6442626992,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
