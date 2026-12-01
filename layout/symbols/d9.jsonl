@@ -1,15 +1,15 @@
 {"/rva":726600,"/size":0,"/vaddr":6443177544,"@id":"??_C@_13CACJPPAP@?$AAh@"}
 {"/rva":125632,"/size":16,"/vaddr":6442576576,"@id":"?GetImplTypeFlags@CDispTypeInfo@@UEAAJIPEAH@Z"}
-{"/rva":337952,"/size":96,"/vaddr":6442788896,"@id":"?HfdefnOfHmember@TYPE_DATA@@QEBAIKI@Z"}
+{"/rva":338864,"/size":96,"/vaddr":6442789808,"@id":"?HfdefnOfHmember@TYPE_DATA@@QEBAIKI@Z"}
 {"/rva":88064,"/size":680,"/vaddr":6442539008,"@id":"?Invoke@CUnivStubWrapper@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
-{"/rva":361872,"/size":320,"/vaddr":6442812816,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
-{"/rva":585904,"/size":64,"/vaddr":6443036848,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":616304,"/size":64,"/vaddr":6443067248,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":653552,"/size":112,"/vaddr":6443104496,"@id":"IEnumConnections_Next_Proxy"}
+{"/rva":362816,"/size":320,"/vaddr":6442813760,"@id":"?SetVarName@CTypeInfo2@@UEAAJIPEAG@Z"}
+{"/rva":587168,"/size":64,"/vaddr":6443038112,"@id":"?UM404@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":617568,"/size":64,"/vaddr":6443068512,"@id":"?UM832@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":654816,"/size":112,"/vaddr":6443105760,"@id":"IEnumConnections_Next_Proxy"}
 {"/procedure_size":56,"/rva":110352,"/size":56,"/vaddr":6442561296,"@id":"RefCountMap<void *>::Decrement"}
-{"/procedure_size":247,"/rva":632676,"/size":247,"/vaddr":6443083620,"@id":"SafeArrayReadDataAndRelease"}
-{"/rva":421328,"/size":48,"/vaddr":6442872272,"@id":"VarBoolFromR4"}
-{"/rva":428768,"/size":16,"/vaddr":6442879712,"@id":"VarUI8FromDate"}
+{"/procedure_size":247,"/rva":633940,"/size":247,"/vaddr":6443084884,"@id":"SafeArrayReadDataAndRelease"}
+{"/rva":422592,"/size":48,"/vaddr":6442873536,"@id":"VarBoolFromR4"}
+{"/rva":430032,"/size":16,"/vaddr":6442880976,"@id":"VarUI8FromDate"}
 {"/rva":168429,"/size":18,"/vaddr":6442619373,"@id":"__imp_load_HPALETTE_UserFreeExt"}
 {"/rva":168537,"/size":18,"/vaddr":6442619481,"@id":"__imp_load_OleTranslateColorExt"}
 {"/rva":713800,"/size":0,"/vaddr":6443164744,"@id":"__imp_memcmp"}

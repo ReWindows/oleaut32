@@ -4,6 +4,7 @@
 {"@id":"?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z","symbol_ids":["?GetAddressOfDllentry@ENTRYMGR@@QEAAJIPEAPEAX@Z"]}
 {"@id":"?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?Release@CProxyWrapper@@UEAAKXZ","symbol_ids":["?Release@CProxyWrapper@@UEAAKXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_920801593@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_920801593@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?UM634@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM634@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM664@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM664@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"DllCanUnloadNow","symbol_ids":["DllCanUnloadNow"]}
