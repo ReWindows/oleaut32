@@ -1,16 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":145376,"/size":16,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247724,"/size":212,"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476064,"/size":88,"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7200,"/size":82,"@id":"?Div96By32@@YAKPEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126964,"/size":131,"@id":"?InitializeUserCalendars@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624988,"/size":272,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323080,"/size":204,"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538272,"/size":64,"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549216,"/size":64,"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559008,"/size":64,"@id":"?UM516@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525360,"/size":28,"@id":"CStdStubBuffer2_Release"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388748,"/size":148,"@id":"ConvUI8FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455792,"/size":288,"@id":"VarFormatCurrency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449600,"/size":48,"@id":"VarR4FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146100,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608109,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147056,"/size":16,"@id":"?AddRef@CRecordInfo@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249212,"/size":212,"@id":"?BuildCmptHuffmanTree@DOCSTR_MGR@@AEAAJPEAUHUFFMAN_TREE_MEM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491360,"/size":88,"@id":"?Connect@CPDProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":82,"@id":"?Div96By32@@YAKPEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127140,"/size":131,"@id":"?InitializeUserCalendars@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391860,"/size":272,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324568,"/size":204,"@id":"?ReleaseOutParamResources@@YAJPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138164,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3303536952@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553568,"/size":64,"@id":"?UM223@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564512,"/size":64,"@id":"?UM379@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574304,"/size":64,"@id":"?UM516@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540656,"/size":28,"@id":"CStdStubBuffer2_Release"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404044,"/size":148,"@id":"ConvUI8FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471088,"/size":288,"@id":"VarFormatCurrency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464896,"/size":48,"@id":"VarR4FromCy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147780,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623405,"/size":37,"@id":"`std::_Tree<std::_Tmap_traits<unsigned short *,int,std::less<unsigned short *>,throwingAllocator<std::pair<unsigned short * const,int> >,0> >::_Insert_nohint<std::pair<unsigned short * const,int> &,std::_Tree_node<std::pair<unsigned short * const,int>,void *> *>'::`1'::catch$20"}
