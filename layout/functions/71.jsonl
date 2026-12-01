@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474332,"/size":144,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273280,"/size":68,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508096,"/size":48,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509152,"/size":48,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519040,"/size":48,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520048,"/size":48,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529888,"/size":48,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531808,"/size":48,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192360,"/size":312,"@id":"LoadTypeLib1LockBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129104,"/size":16,"@id":"NdrOleFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557039,"/size":12,"@id":"`RefCountMap<unsigned short * __ptr64>::Decrement'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474700,"/size":144,"@id":"?Create@CStubTypeInfo@@SAJPEAUIUnknown@@PEAPEAUIRpcStubBuffer@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273584,"/size":68,"@id":"?IsHresultSub@FUNC_DEFN@@QEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508576,"/size":48,"@id":"?UM382@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509632,"/size":48,"@id":"?UM401@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519520,"/size":48,"@id":"?UM588@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520528,"/size":48,"@id":"?UM606@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530368,"/size":48,"@id":"?UM791@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532288,"/size":48,"@id":"?UM827@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192632,"/size":312,"@id":"LoadTypeLib1LockBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131856,"/size":16,"@id":"NdrOleFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557519,"/size":12,"@id":"`RefCountMap<unsigned short * __ptr64>::Decrement'::`1'::dtor$0"}
