@@ -1,12 +1,12 @@
 {"/rva":610720,"/size":0,"/vaddr":6443061664,"@id":"??_7CStreamOnBuffer@@6B@"}
-{"/rva":459524,"/size":148,"/vaddr":6442910468,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
-{"/rva":144192,"/size":16,"/vaddr":6442595136,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":549796,"/size":48,"/vaddr":6443000740,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
-{"/rva":481456,"/size":48,"/vaddr":6442932400,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":504784,"/size":48,"/vaddr":6442955728,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":79728,"/size":44,"/vaddr":6442530672,"@id":"BSTR_UserFree"}
-{"/rva":362096,"/size":32,"/vaddr":6442813040,"@id":"VarUI1FromI1"}
-{"/rva":143312,"/size":12,"/vaddr":6442594256,"@id":"__CxxFrameHandler3"}
+{"/rva":460028,"/size":148,"/vaddr":6442910972,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":146864,"/size":16,"/vaddr":6442597808,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":550292,"/size":48,"/vaddr":6443001236,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
+{"/rva":481952,"/size":48,"/vaddr":6442932896,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":505280,"/size":48,"/vaddr":6442956224,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":79952,"/size":44,"/vaddr":6442530896,"@id":"BSTR_UserFree"}
+{"/rva":362560,"/size":32,"/vaddr":6442813504,"@id":"VarUI1FromI1"}
+{"/rva":145968,"/size":12,"/vaddr":6442596912,"@id":"__CxxFrameHandler3"}
 {"/rva":613616,"/size":0,"/vaddr":6443064560,"@id":"__imp_lstrcmpiA"}
 {"/rva":615032,"/size":0,"/vaddr":6443065976,"@id":"__imp_modf"}
-{"/procedure_size":7,"/rva":543320,"/size":7,"/vaddr":6442994264,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$5"}
+{"/procedure_size":7,"/rva":543816,"/size":7,"/vaddr":6442994760,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<void * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$5"}
