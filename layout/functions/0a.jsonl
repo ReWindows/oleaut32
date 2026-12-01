@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113232,"/size":716,"@id":"#ordinal501"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535208,"/size":28,"@id":"??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535304,"/size":28,"@id":"??0CPTLibProxImpl@@QEAA@PEAVCProxTypeLib@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333608,"/size":72,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352080,"/size":16,"@id":"?Release@GenericTypeLibOLE@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571664,"/size":64,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582096,"/size":64,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584400,"/size":64,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594256,"/size":64,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571760,"/size":64,"@id":"?UM153@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582192,"/size":64,"@id":"?UM301@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584496,"/size":64,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594352,"/size":64,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220176,"/size":384,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654048,"/size":32,"@id":"DispCheckICall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654208,"/size":32,"@id":"DispCheckICall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227308,"/size":68,"@id":"TlbIndexOfParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320500,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655262,"/size":30,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655422,"/size":30,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324524,"/size":84,"@id":"sscanf_s"}

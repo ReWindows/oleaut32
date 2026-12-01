@@ -1,15 +1,15 @@
-{"/rva":516432,"/size":32,"/vaddr":6442967376,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
-{"/rva":543168,"/size":496,"/vaddr":6442994112,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
+{"/rva":516528,"/size":32,"/vaddr":6442967472,"@id":"?AddRef@CPDDispImpl@@UEAAKXZ"}
+{"/rva":543264,"/size":496,"/vaddr":6442994208,"@id":"?BindType@CPTCompTypeCompImpl@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
 {"/rva":350240,"/size":56,"/vaddr":6442801184,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
 {"/rva":314672,"/size":24,"/vaddr":6442765616,"@id":"?Release@CStdDisp@@UEAAKXZ"}
-{"/rva":408432,"/size":240,"/vaddr":6442859376,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
-{"/rva":571472,"/size":64,"/vaddr":6443022416,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":595856,"/size":64,"/vaddr":6443046800,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":626960,"/size":64,"/vaddr":6443077904,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":408464,"/size":240,"/vaddr":6442859408,"@id":"?SetFuncDocString@GEN_DTINFO@@UEAAJIPEAG@Z"}
+{"/rva":571568,"/size":64,"/vaddr":6443022512,"@id":"?UM150@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":595952,"/size":64,"/vaddr":6443046896,"@id":"?UM496@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":627056,"/size":64,"/vaddr":6443078000,"@id":"?UM933@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":281712,"/size":212,"/vaddr":6442732656,"@id":"?Unmarshal@CRecordInfo@@UEAAJPEAXKKPEAEPEAK@Z"}
-{"/rva":752696,"/size":0,"/vaddr":6443203640,"@id":"CLSID_GenericTypeLibOLE"}
+{"/rva":752712,"/size":0,"/vaddr":6443203656,"@id":"CLSID_GenericTypeLibOLE"}
 {"/rva":56272,"/size":112,"/vaddr":6442507216,"@id":"IsDBCS"}
-{"/rva":499728,"/size":144,"/vaddr":6442950672,"@id":"OleLoadPictureFileEx"}
+{"/rva":499824,"/size":144,"/vaddr":6442950768,"@id":"OleLoadPictureFileEx"}
 {"/rva":669632,"/size":0,"/vaddr":6443120576,"@id":"__IErrorLogStubVtbl"}
-{"/rva":714656,"/size":0,"/vaddr":6443165600,"@id":"__imp_ObjectStublessClient7"}
-{"/procedure_size":12,"/rva":654768,"/size":12,"/vaddr":6443105712,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}
+{"/rva":714664,"/size":0,"/vaddr":6443165608,"@id":"__imp_ObjectStublessClient7"}
+{"/procedure_size":12,"/rva":654928,"/size":12,"/vaddr":6443105872,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}
