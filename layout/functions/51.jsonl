@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107904,"/size":16,"@id":"?GetAlignment@DYN_TYPEBIND@@UEAAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243600,"/size":720,"@id":"?GetRefTypeInfo@GEN_DTINFO@@UEAAJKPEAPEAUITypeInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298084,"/size":532,"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119056,"/size":55,"@id":"?Realloc@HEAP@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498336,"/size":48,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521808,"/size":48,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198532,"/size":1552,"@id":"?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107696,"/size":16,"@id":"?GetAlignment@DYN_TYPEBIND@@UEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243584,"/size":720,"@id":"?GetRefTypeInfo@GEN_DTINFO@@UEAAJKPEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298068,"/size":532,"@id":"?MakeWriteable@CTypeLib2@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118848,"/size":55,"@id":"?Realloc@HEAP@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498352,"/size":48,"@id":"?UM236@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521824,"/size":48,"@id":"?UM678@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198548,"/size":1552,"@id":"?Write@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23520,"/size":28,"@id":"SafeArraySetIID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344896,"/size":48,"@id":"VarCyAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125159,"/size":12,"@id":"__imp_load_STGMEDIUM_UserSizeExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124184,"/size":6,"@id":"_cexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554274,"/size":27,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344880,"/size":48,"@id":"VarCyAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124951,"/size":12,"@id":"__imp_load_STGMEDIUM_UserSizeExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123976,"/size":6,"@id":"_cexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554290,"/size":27,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$15"}
