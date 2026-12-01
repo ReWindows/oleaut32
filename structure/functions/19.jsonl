@@ -15,4 +15,5 @@
 {"@id":"?UM696@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM696@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UninitLoadInfo@@YAXPEAULoadInfo@@@Z","symbol_ids":["?UninitLoadInfo@@YAXPEAULoadInfo@@@Z","UninitLoadInfo"]}
 {"@id":"NdrProxyForwardingFunction8","symbol_ids":["NdrProxyForwardingFunction8"]}
+{"@id":"_Init_thread_header","symbol_ids":["_Init_thread_header"]}
 {"@id":"__scrt_dllmain_crt_thread_attach","symbol_ids":["__scrt_dllmain_crt_thread_attach"]}
