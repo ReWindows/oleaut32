@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":277952,"/size":48,"@id":"??1PROPERTY_NODE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259212,"/size":68,"@id":"?Access@DEFN@@QEAA?AW4ACCESS@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476368,"/size":272,"@id":"?BindType@CStubTypeComp@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270128,"/size":140,"@id":"?GetRefTypeOfImplType@TYPE_DATA@@QEAAJIPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444816,"/size":96,"@id":"?GetVarCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435216,"/size":32,"@id":"?QueryInterface@CPEVEnumVARIANTImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52656,"/size":16,"@id":"?ReleaseTypeAttr@CTypeInfo2@@UEAAXPEAUtagTYPEATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502592,"/size":48,"@id":"?UM502@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353239,"/size":101,"@id":"BRECORD_UserUnmarshal$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358832,"/size":32,"@id":"VarI1FromUI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358976,"/size":32,"@id":"VarI2FromI4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136032,"/size":20,"@id":"__imp_load_SetOleautModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547060,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278640,"/size":48,"@id":"??1PROPERTY_NODE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259900,"/size":68,"@id":"?Access@DEFN@@QEAA?AW4ACCESS@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477128,"/size":280,"@id":"?BindType@CStubTypeComp@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270816,"/size":140,"@id":"?GetRefTypeOfImplType@TYPE_DATA@@QEAAJIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445824,"/size":96,"@id":"?GetVarCustData@CPTITypeInfoImpl@@UEAAJIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459088,"/size":32,"@id":"?QueryInterface@CPEVEnumVARIANTImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52192,"/size":16,"@id":"?ReleaseTypeAttr@CTypeInfo2@@UEAAXPEAUtagTYPEATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503616,"/size":48,"@id":"?UM502@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354159,"/size":101,"@id":"BRECORD_UserUnmarshal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359792,"/size":32,"@id":"VarI1FromUI8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359952,"/size":32,"@id":"VarI2FromI4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140624,"/size":20,"@id":"__imp_load_SetOleautModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548084,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$25"}

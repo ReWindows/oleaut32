@@ -1,30 +1,30 @@
-{"/rva":648112,"/size":0,"/vaddr":6443099056,"@id":"??_C@_0O@PKIACBHD@_IPropertyBag?$AA@"}
-{"/rva":306544,"/size":276,"/vaddr":6442757488,"@id":"?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
-{"/rva":33860,"/size":156,"/vaddr":6442484804,"@id":"?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z"}
-{"/rva":59728,"/size":0,"/vaddr":6442510672,"@id":"?Destroy@CTypeInfo2@@QEAAXXZ"}
-{"/rva":239832,"/size":392,"/vaddr":6442690776,"@id":"?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z"}
-{"/rva":312272,"/size":336,"/vaddr":6442763216,"@id":"?GetFuncCustDataInternal@CTypeInfo2@@QEAAJIKIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
-{"/rva":243088,"/size":816,"/vaddr":6442694032,"@id":"?GetTypeAttr@GEN_DTINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
-{"/rva":112304,"/size":0,"/vaddr":6442563248,"@id":"?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z"}
-{"/rva":365572,"/size":60,"/vaddr":6442816516,"@id":"?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z"}
-{"/rva":138416,"/size":16,"/vaddr":6442589360,"@id":"?Release@STL_TYPEINFO@@W7EAAKXZ"}
-{"/rva":254960,"/size":96,"/vaddr":6442705904,"@id":"?SetModified@STL_TYPEINFO@@QEAAJH@Z"}
-{"/rva":138144,"/size":0,"/vaddr":6442589088,"@id":"?SetSize@GTLibStream@@UEAAJT_ULARGE_INTEGER@@@Z"}
-{"/rva":485648,"/size":48,"/vaddr":6442936592,"@id":"?UM183@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":492992,"/size":48,"/vaddr":6442943936,"@id":"?UM322@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":499904,"/size":48,"/vaddr":6442950848,"@id":"?UM452@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":502736,"/size":48,"/vaddr":6442953680,"@id":"?UM505@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":510416,"/size":48,"/vaddr":6442961360,"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":519488,"/size":48,"/vaddr":6442970432,"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":81,"/rva":28120,"/size":81,"/vaddr":6442479064,"@id":"CStubWrapper::~CStubWrapper"}
+{"/rva":648160,"/size":0,"/vaddr":6443099104,"@id":"??_C@_0O@PKIACBHD@_IPropertyBag?$AA@"}
+{"/rva":307232,"/size":276,"/vaddr":6442758176,"@id":"?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"}
+{"/rva":33396,"/size":156,"/vaddr":6442484340,"@id":"?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z"}
+{"/rva":59264,"/size":0,"/vaddr":6442510208,"@id":"?Destroy@CTypeInfo2@@QEAAXXZ"}
+{"/rva":240520,"/size":392,"/vaddr":6442691464,"@id":"?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z"}
+{"/rva":312960,"/size":336,"/vaddr":6442763904,"@id":"?GetFuncCustDataInternal@CTypeInfo2@@QEAAJIKIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"}
+{"/rva":243776,"/size":816,"/vaddr":6442694720,"@id":"?GetTypeAttr@GEN_DTINFO@@UEAAJPEAPEAUtagTYPEATTR@@@Z"}
+{"/rva":116896,"/size":0,"/vaddr":6442567840,"@id":"?HnameOfStrW@CTypeLib2@@QEAAJPEAGPEAK@Z"}
+{"/rva":366548,"/size":60,"/vaddr":6442817492,"@id":"?PmdataOfDispid@CDispTypeInfo@@AEAAJJGPEAPEAUtagMETHODDATA@@@Z"}
+{"/rva":142992,"/size":16,"/vaddr":6442593936,"@id":"?Release@STL_TYPEINFO@@W7EAAKXZ"}
+{"/rva":255648,"/size":96,"/vaddr":6442706592,"@id":"?SetModified@STL_TYPEINFO@@QEAAJH@Z"}
+{"/rva":142736,"/size":0,"/vaddr":6442593680,"@id":"?SetSize@GTLibStream@@UEAAJT_ULARGE_INTEGER@@@Z"}
+{"/rva":486672,"/size":48,"/vaddr":6442937616,"@id":"?UM183@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":494016,"/size":48,"/vaddr":6442944960,"@id":"?UM322@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":500928,"/size":48,"/vaddr":6442951872,"@id":"?UM452@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":503760,"/size":48,"/vaddr":6442954704,"@id":"?UM505@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511440,"/size":48,"/vaddr":6442962384,"@id":"?UM64@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520512,"/size":48,"/vaddr":6442971456,"@id":"?UM81@@YAJPEAVCProxUniv@@ZZ"}
+{"/procedure_size":81,"/rva":27656,"/size":81,"/vaddr":6442478600,"@id":"CStubWrapper::~CStubWrapper"}
 {"/procedure_size":355,"/rva":14412,"/size":355,"/vaddr":6442465356,"@id":"MulPower10"}
-{"/procedure_size":161,"/rva":71024,"/size":161,"/vaddr":6442521968,"@id":"SafeArraySize3"}
-{"/procedure_size":165,"/rva":86804,"/size":165,"/vaddr":6442537748,"@id":"SafeArray_ValidateVt"}
-{"/rva":331328,"/size":488,"/vaddr":6442782272,"@id":"VarRound"}
+{"/procedure_size":161,"/rva":70560,"/size":161,"/vaddr":6442521504,"@id":"SafeArraySize3"}
+{"/procedure_size":165,"/rva":88852,"/size":165,"/vaddr":6442539796,"@id":"SafeArray_ValidateVt"}
+{"/rva":332016,"/size":488,"/vaddr":6442782960,"@id":"VarRound"}
 {"/rva":614688,"/size":0,"/vaddr":6443065632,"@id":"__imp_EnterCriticalSection"}
 {"/rva":615624,"/size":0,"/vaddr":6443066568,"@id":"__imp_NdrProxyForwardingFunction9"}
-{"/rva":129956,"/size":16,"/vaddr":6442580900,"@id":"__local_stdio_printf_options"}
-{"/rva":638944,"/size":0,"/vaddr":6443089888,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
-{"/procedure_size":27,"/rva":545803,"/size":27,"/vaddr":6442996747,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0"}
-{"/procedure_size":32,"/rva":543741,"/size":32,"/vaddr":6442994685,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
-{"/rva":134404,"/size":12,"/vaddr":6442585348,"@id":"pow"}
+{"/rva":134548,"/size":16,"/vaddr":6442585492,"@id":"__local_stdio_printf_options"}
+{"/rva":638992,"/size":0,"/vaddr":6443089936,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
+{"/procedure_size":27,"/rva":546827,"/size":27,"/vaddr":6442997771,"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":544765,"/size":32,"/vaddr":6442995709,"@id":"`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Insert_nohint<std::pair<void * __ptr64 const,int> & __ptr64,std::_Tree_node<std::pair<void * __ptr64 const,int>,void * __ptr64> * __ptr64>'::`1'::catch$0"}
+{"/rva":138996,"/size":12,"/vaddr":6442589940,"@id":"pow"}
