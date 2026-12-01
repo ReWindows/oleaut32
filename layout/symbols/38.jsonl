@@ -1,14 +1,14 @@
 {"/rva":65200,"/size":0,"/vaddr":6442516144,"@id":"??_ECStubWrapper@@UEAAPEAXI@Z"}
-{"/rva":119872,"/size":16,"/vaddr":6442570816,"@id":"?AddRef@GenericTypeLibOLE@@W7EAAKXZ"}
+{"/rva":120864,"/size":16,"/vaddr":6442571808,"@id":"?AddRef@GenericTypeLibOLE@@W7EAAKXZ"}
 {"/rva":16288,"/size":232,"/vaddr":6442467232,"@id":"?DpMul@@YAXAEAUDBLPREC@@0@Z"}
 {"/rva":236064,"/size":64,"/vaddr":6442687008,"@id":"?SetGuid@GEN_DTINFO@@UEAAJAEBU_GUID@@@Z"}
-{"/rva":494384,"/size":48,"/vaddr":6442945328,"@id":"?UM209@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":505040,"/size":48,"/vaddr":6442955984,"@id":"?UM40@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":520928,"/size":48,"/vaddr":6442971872,"@id":"?UM708@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":523856,"/size":48,"/vaddr":6442974800,"@id":"?UM763@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":529424,"/size":48,"/vaddr":6442980368,"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":494368,"/size":48,"/vaddr":6442945312,"@id":"?UM209@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":505024,"/size":48,"/vaddr":6442955968,"@id":"?UM40@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520912,"/size":48,"/vaddr":6442971856,"@id":"?UM708@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":523840,"/size":48,"/vaddr":6442974784,"@id":"?UM763@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":529408,"/size":48,"/vaddr":6442980352,"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":387968,"/size":476,"/vaddr":6442838912,"@id":"?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":544412,"/size":612,"/vaddr":6442995356,"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/rva":544396,"/size":612,"/vaddr":6442995340,"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
 {"/procedure_size":414,"/rva":22060,"/size":414,"/vaddr":6442473004,"@id":"CNumInfo::Create"}
 {"/procedure_size":174,"/rva":193584,"/size":174,"/vaddr":6442644528,"@id":"RegisterInterface"}
 {"/rva":411184,"/size":128,"/vaddr":6442862128,"@id":"VarI4FromCy"}
@@ -16,4 +16,4 @@
 {"/rva":619936,"/size":0,"/vaddr":6443070880,"@id":"__imp_ObjectStublessClient21"}
 {"/rva":618792,"/size":0,"/vaddr":6443069736,"@id":"__imp_RegQueryValueExW"}
 {"/rva":619520,"/size":0,"/vaddr":6443070464,"@id":"__imp__cexit"}
-{"/rva":117398,"/size":133,"/vaddr":6442568342,"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary"}
+{"/rva":118390,"/size":133,"/vaddr":6442569334,"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary"}

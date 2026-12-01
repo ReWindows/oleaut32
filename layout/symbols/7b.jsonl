@@ -1,12 +1,12 @@
 {"/rva":92948,"/size":52,"/vaddr":6442543892,"@id":"??0?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
 {"/rva":443024,"/size":24,"/vaddr":6442893968,"@id":"?AddRef@CPTITypeInfoImpl@@UEAAKXZ"}
 {"/rva":208068,"/size":176,"/vaddr":6442659012,"@id":"?BstrWOfHlnam@NAMMGR@@QEBAJIPEAPEAG@Z"}
-{"/rva":482636,"/size":276,"/vaddr":6442933580,"@id":"?IsName@CStubTypeLib@@QEAAJXZ"}
-{"/rva":490688,"/size":48,"/vaddr":6442941632,"@id":"?UM139@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":497120,"/size":48,"/vaddr":6442948064,"@id":"?UM260@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500000,"/size":48,"/vaddr":6442950944,"@id":"?UM315@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511376,"/size":48,"/vaddr":6442962320,"@id":"?UM529@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511856,"/size":48,"/vaddr":6442962800,"@id":"?UM538@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":482588,"/size":276,"/vaddr":6442933532,"@id":"?IsName@CStubTypeLib@@QEAAJXZ"}
+{"/rva":490672,"/size":48,"/vaddr":6442941616,"@id":"?UM139@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497104,"/size":48,"/vaddr":6442948048,"@id":"?UM260@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":499984,"/size":48,"/vaddr":6442950928,"@id":"?UM315@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511360,"/size":48,"/vaddr":6442962304,"@id":"?UM529@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511840,"/size":48,"/vaddr":6442962784,"@id":"?UM538@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":269196,"/size":484,"/vaddr":6442720140,"@id":"?VerifyProperties@@YAJPEAVDYN_TYPEROOT@@PEAUPROPERTY_NODE@@@Z"}
 {"/rva":6484,"/size":0,"/vaddr":6442457428,"@id":"?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@XZ"}
 {"/rva":347836,"/size":460,"/vaddr":6442798780,"@id":"BRECORD_UserMarshal64"}
@@ -18,4 +18,4 @@
 {"/rva":358288,"/size":0,"/vaddr":6442809232,"@id":"VarI8FromUI4"}
 {"/rva":584752,"/size":0,"/vaddr":6443035696,"@id":"_IPictureDispProxyVtbl"}
 {"/rva":619312,"/size":0,"/vaddr":6443070256,"@id":"__imp_pow"}
-{"/rva":118456,"/size":0,"/vaddr":6442569400,"@id":"__vcrt_thread_detach"}
+{"/rva":119448,"/size":0,"/vaddr":6442570392,"@id":"__vcrt_thread_detach"}

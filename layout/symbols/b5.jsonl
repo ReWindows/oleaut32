@@ -2,18 +2,18 @@
 {"/rva":310976,"/size":256,"/vaddr":6442761920,"@id":"?BindType@CTypeLib2@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAPEAUITypeComp@@@Z"}
 {"/rva":263460,"/size":240,"/vaddr":6442714404,"@id":"?BuildBindNameTable@DYN_TYPEMEMBERS@@QEAAJXZ"}
 {"/rva":374240,"/size":496,"/vaddr":6442825184,"@id":"?FieldClear@CRecordInfo@@UEAAJPEAUtagTYPEDESC@@PEAXK@Z"}
-{"/rva":464544,"/size":16,"/vaddr":6442915488,"@id":"?Release@CPTCompProxImpl@@UEAAKXZ"}
-{"/rva":511472,"/size":48,"/vaddr":6442962416,"@id":"?UM530@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":511568,"/size":48,"/vaddr":6442962512,"@id":"?UM532@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":515456,"/size":48,"/vaddr":6442966400,"@id":"?UM605@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":528368,"/size":48,"/vaddr":6442979312,"@id":"?UM848@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":464512,"/size":16,"/vaddr":6442915456,"@id":"?Release@CPTCompProxImpl@@UEAAKXZ"}
+{"/rva":511456,"/size":48,"/vaddr":6442962400,"@id":"?UM530@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":511552,"/size":48,"/vaddr":6442962496,"@id":"?UM532@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":515440,"/size":48,"/vaddr":6442966384,"@id":"?UM605@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":528352,"/size":48,"/vaddr":6442979296,"@id":"?UM848@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":220360,"/size":204,"/vaddr":6442671304,"@id":"?Write@DOCSTR_MGR@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":237584,"/size":224,"/vaddr":6442688528,"@id":"?WriteFixed@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
 {"/rva":635384,"/size":0,"/vaddr":6443086328,"@id":"CLSID_OldFont"}
-{"/rva":118128,"/size":16,"/vaddr":6442569072,"@id":"ObjectStublessClient9"}
+{"/rva":119120,"/size":16,"/vaddr":6442570064,"@id":"ObjectStublessClient9"}
 {"/procedure_size":51,"/rva":5020,"/size":51,"/vaddr":6442455964,"@id":"RefCountMap<unsigned short * __ptr64>::Get"}
 {"/rva":356176,"/size":64,"/vaddr":6442807120,"@id":"VarDateFromUI2"}
 {"/rva":7152,"/size":400,"/vaddr":6442458096,"@id":"VarDecFromR8"}
 {"/rva":358832,"/size":32,"/vaddr":6442809776,"@id":"VarR4FromUI2"}
 {"/rva":360192,"/size":32,"/vaddr":6442811136,"@id":"VarUI2FromUI4"}
-{"/rva":715176,"/size":0,"/vaddr":6443166120,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":715128,"/size":0,"/vaddr":6443166072,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}

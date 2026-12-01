@@ -1,6 +1,6 @@
 {"/rva":644352,"/size":0,"/vaddr":6443095296,"@id":"??_C@_0DE@JMNBGILD@Input?5value?$CIs?$CJ?5too?5large?3?5suspec@"}
-{"/rva":101904,"/size":16,"/vaddr":6442552848,"@id":"?AddRef@CStreamOnBuffer@@UEAAKXZ"}
-{"/rva":479660,"/size":252,"/vaddr":6442930604,"@id":"?GetAllCustData@CStubTypeLib@@QEAAJXZ"}
+{"/rva":102896,"/size":16,"/vaddr":6442553840,"@id":"?AddRef@CStreamOnBuffer@@UEAAKXZ"}
+{"/rva":479612,"/size":252,"/vaddr":6442930556,"@id":"?GetAllCustData@CStubTypeLib@@QEAAJXZ"}
 {"/rva":447952,"/size":448,"/vaddr":6442898896,"@id":"?GetFuncDesc@CPTITypeInfoImpl@@UEAAJIPEAPEAUtagFUNCDESC@@@Z"}
 {"/rva":253664,"/size":720,"/vaddr":6442704608,"@id":"?GetFuncDescOfHfdefn@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z"}
 {"/rva":302720,"/size":96,"/vaddr":6442753664,"@id":"?GetParamCustData@CTypeInfo2@@UEAAJIIAEBU_GUID@@PEAUtagVARIANT@@@Z"}
@@ -9,14 +9,14 @@
 {"/rva":281588,"/size":108,"/vaddr":6442732532,"@id":"?Read@DYN_BINDNAME_TABLE@@QEAAJPEAVSTREAM@@@Z"}
 {"/rva":442416,"/size":0,"/vaddr":6442893360,"@id":"?Release@CPSupErrSupImpl@@UEAAKXZ"}
 {"/rva":309344,"/size":132,"/vaddr":6442760288,"@id":"?SetVersion@CTypeInfo2@@UEAAJGG@Z"}
-{"/rva":531728,"/size":48,"/vaddr":6442982672,"@id":"?UM910@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":531712,"/size":48,"/vaddr":6442982656,"@id":"?UM910@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":730496,"/size":0,"/vaddr":6443181440,"@id":"?critsec@CVtableSizeCache@@0U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":556880,"/size":48,"/vaddr":6443007824,"@id":"IAdviseSinkEx_RemoteOnDataChange_Thunk"}
+{"/rva":556864,"/size":48,"/vaddr":6443007808,"@id":"IAdviseSinkEx_RemoteOnDataChange_Thunk"}
 {"/rva":643240,"/size":0,"/vaddr":6443094184,"@id":"IID_IReleaseMarshalBuffers"}
-{"/rva":558800,"/size":128,"/vaddr":6443009744,"@id":"ITypeLib_RemoteGetDocumentation_Thunk"}
+{"/rva":558784,"/size":128,"/vaddr":6443009728,"@id":"ITypeLib_RemoteGetDocumentation_Thunk"}
 {"/rva":95408,"/size":48,"/vaddr":6442546352,"@id":"SafeArrayUnaccessData"}
 {"/rva":358944,"/size":0,"/vaddr":6442809888,"@id":"VarDateFromI2"}
 {"/rva":588576,"/size":0,"/vaddr":6443039520,"@id":"_IPointerInactiveStubVtbl"}
-{"/rva":715656,"/size":0,"/vaddr":6443166600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
+{"/rva":715608,"/size":0,"/vaddr":6443166552,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":618536,"/size":0,"/vaddr":6443069480,"@id":"__imp_GetEnvironmentVariableA"}
 {"/rva":618568,"/size":0,"/vaddr":6443069512,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}
