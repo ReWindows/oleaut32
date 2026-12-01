@@ -1,17 +1,14 @@
-{"/rva":605200,"/size":0,"/vaddr":6443056144,"@id":"??_C@_0BG@KDDIDCFI@ReleaseMarshalBuffers?$AA@"}
-{"/rva":591712,"/size":0,"/vaddr":6443042656,"@id":"??_C@_1BC@IFJOCMDA@?$AA?2?$AAF?$AAo?$AAr?$AAw?$AAa?$AAr?$AAd?$AA?$AA@"}
-{"/rva":557072,"/size":64,"/vaddr":6443008016,"@id":"??_Gout_of_range@std@@UEAAPEAXI@Z"}
-{"/rva":727200,"/size":0,"/vaddr":6443178144,"@id":"??_R0?AVexception@@@8"}
-{"/rva":445832,"/size":132,"/vaddr":6442896776,"@id":"?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
-{"/rva":374032,"/size":84,"/vaddr":6442824976,"@id":"?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z"}
-{"/rva":483216,"/size":96,"/vaddr":6442934160,"@id":"?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
-{"/rva":512864,"/size":48,"/vaddr":6442963808,"@id":"?UM462@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":531440,"/size":48,"/vaddr":6442982384,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":531728,"/size":48,"/vaddr":6442982672,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":131244,"/size":0,"/vaddr":6442582188,"@id":"IsHWND_UserUnmarshalExtPresent"}
-{"/rva":133120,"/size":16,"/vaddr":6442584064,"@id":"NdrProxyForwardingFunction3"}
-{"/procedure_size":42,"/rva":98476,"/size":42,"/vaddr":6442549420,"@id":"SafeBuffer::Read<unsigned __int64>"}
-{"/rva":578584,"/size":0,"/vaddr":6443029528,"@id":"__imp_InitializeCriticalSection"}
-{"/rva":579144,"/size":0,"/vaddr":6443030088,"@id":"__imp_ObjectStublessClient26"}
-{"/rva":607320,"/size":0,"/vaddr":6443058264,"@id":"__real@4146924100000000"}
-{"/rva":618400,"/size":0,"/vaddr":6443069344,"@id":"dcomoff_ProxyFileInfo"}
+{"/rva":604344,"/size":0,"/vaddr":6443055288,"@id":"??_C@_0BG@KDDIDCFI@ReleaseMarshalBuffers?$AA@"}
+{"/rva":588800,"/size":0,"/vaddr":6443039744,"@id":"??_C@_1BC@IFJOCMDA@?$AA?2?$AAF?$AAo?$AAr?$AAw?$AAa?$AAr?$AAd?$AA?$AA@"}
+{"/rva":451896,"/size":132,"/vaddr":6442902840,"@id":"?DoReleaseDanglingTypeDesc@@YAXPEAUtagTYPEDESC@@@Z"}
+{"/rva":394624,"/size":84,"/vaddr":6442845568,"@id":"?GetTypeInfo@CRecordInfo@@UEAAJPEAPEAUITypeInfo@@@Z"}
+{"/rva":489648,"/size":96,"/vaddr":6442940592,"@id":"?IsIIDSupported@CStubTypeInfo@@UEAAPEAUIRpcStubBuffer@@AEBU_GUID@@@Z"}
+{"/rva":519792,"/size":48,"/vaddr":6442970736,"@id":"?UM462@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":538368,"/size":48,"/vaddr":6442989312,"@id":"?UM810@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":538656,"/size":48,"/vaddr":6442989600,"@id":"?UM816@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":136572,"/size":0,"/vaddr":6442587516,"@id":"IsHWND_UserUnmarshalExtPresent"}
+{"/rva":138448,"/size":16,"/vaddr":6442589392,"@id":"NdrProxyForwardingFunction3"}
+{"/procedure_size":42,"/rva":79912,"/size":42,"/vaddr":6442530856,"@id":"SafeBuffer::Read<unsigned __int64>"}
+{"/rva":579136,"/size":0,"/vaddr":6443030080,"@id":"__imp_ObjectStublessClient26"}
+{"/rva":606016,"/size":0,"/vaddr":6443056960,"@id":"__real@4146924100000000"}
+{"/rva":614592,"/size":0,"/vaddr":6443065536,"@id":"dcomoff_ProxyFileInfo"}

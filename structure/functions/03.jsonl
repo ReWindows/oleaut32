@@ -3,7 +3,6 @@
 {"@id":"?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z","symbol_ids":["?RebasePoolPointersInArray@@YAXQEAPEAGHPEAUtagDATEINFO@@_J@Z"]}
 {"@id":"?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z","symbol_ids":["?SetVarHelpContext@GEN_DTINFO@@UEAAJIK@Z"]}
 {"@id":"?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z","symbol_ids":["?StructRead@@YAJPEAUIStream@@PEAUtagFIELD_DESC@@PEAXW4tagSYSKIND@@@Z"]}
-{"@id":"?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z","symbol_ids":["?ULongAdd_RpcRaiseIfFailed@@YAXKKPEAK@Z"]}
 {"@id":"?UM110@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM110@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM272@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM272@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM591@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM591@@YAJPEAVCProxUniv@@ZZ"]}
@@ -11,6 +10,4 @@
 {"@id":"SafeArrayReadData","symbol_ids":["SafeArrayReadData"]}
 {"@id":"SysFreeString","symbol_ids":["SysFreeString"]}
 {"@id":"VarUI4FromI2","symbol_ids":["VarUI4FromI2"]}
-{"@id":"__dllonexit","symbol_ids":["__dllonexit"]}
 {"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}
-{"@id":"`dynamic initializer for 'SafeArrayDescriptorRefCounts''","symbol_ids":["`dynamic initializer for 'SafeArrayDescriptorRefCounts''"]}

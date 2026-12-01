@@ -1,9 +1,6 @@
-{"@id":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAA@PEBD@Z","symbol_ids":["??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAA@PEBD@Z"]}
 {"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z","symbol_ids":["?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"]}
 {"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM557@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM837@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@AEBQEAG@Z","symbol_ids":["?find@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@AEBQEAG@Z","?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@AEBQEAUtagSAFEARRAY@@@Z","?find@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@QEAA?AViterator@12@AEBQEAX@Z"]}
 {"@id":"ObjectStublessClient3","symbol_ids":["ObjectStublessClient3"]}
 {"@id":"SafeArrayCreate","symbol_ids":["SafeArrayCreate"]}
-{"@id":"`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1","symbol_ids":["`RefCountMap<void * __ptr64>::Increment'::`1'::dtor$1"]}
 {"@id":"floorf","symbol_ids":["floorf"]}

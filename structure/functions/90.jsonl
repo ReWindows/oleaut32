@@ -4,7 +4,7 @@
 {"@id":"?UM513@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM513@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM68@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM68@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM740@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM740@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?Unload@HEAP@@QEAAXXZ","symbol_ids":["?Unload@HEAP@@QEAAXXZ"]}
+{"@id":"?Unload@HEAP@@QEAAXXZ","symbol_ids":["?Unload@HEAP@@QEAAXXZ","HEAP::Unload"]}
 {"@id":"NdrProxyForwardingFunction5","symbol_ids":["NdrProxyForwardingFunction5"]}
 {"@id":"UnRegisterTypeLibForUser","symbol_ids":["UnRegisterTypeLibForUser"]}
 {"@id":"VarUI2FromDec","symbol_ids":["VarUI2FromDec"]}

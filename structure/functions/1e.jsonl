@@ -6,12 +6,9 @@
 {"@id":"?UM416@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM416@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM862@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM862@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z","symbol_ids":["?WriteParts@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"]}
-{"@id":"?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAAAEAV12@PEBD_K@Z","symbol_ids":["?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAAAEAV12@PEBD_K@Z"]}
 {"@id":"CLEANLOCALSTORAGE_UserSize","symbol_ids":["CLEANLOCALSTORAGE_UserSize"]}
 {"@id":"MemFree","symbol_ids":["MemFree"]}
 {"@id":"NdrProxyForwardingFunction6","symbol_ids":["NdrProxyForwardingFunction6"]}
 {"@id":"VarR4FromStr","symbol_ids":["VarR4FromStr"]}
 {"@id":"VarSub","symbol_ids":["VarSub"]}
 {"@id":"__imp_load_OleIconToCursorExt","symbol_ids":["__imp_load_OleIconToCursorExt"]}
-{"@id":"_onexit","symbol_ids":["_onexit"]}
-{"@id":"`std::basic_string<char,std::char_traits<char>,std::allocator<char>,_STL70>::_Copy'::`1'::catch$1","symbol_ids":["`std::basic_string<char,std::char_traits<char>,std::allocator<char>,_STL70>::_Copy'::`1'::catch$1"]}

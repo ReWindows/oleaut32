@@ -11,4 +11,3 @@
 {"@id":"HWND_UserMarshal","symbol_ids":["HWND_UserMarshal"]}
 {"@id":"ObjectStublessClient7","symbol_ids":["ObjectStublessClient7"]}
 {"@id":"VarI2FromDec","symbol_ids":["VarI2FromDec"]}
-{"@id":"`RefCountMap<void * __ptr64>::Decrement'::`1'::dtor$0","symbol_ids":["`RefCountMap<void * __ptr64>::Decrement'::`1'::dtor$0"]}

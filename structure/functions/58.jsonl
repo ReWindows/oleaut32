@@ -9,4 +9,3 @@
 {"@id":"DispMarshalHresult","symbol_ids":["DispMarshalHresult"]}
 {"@id":"OleLoadPicture","symbol_ids":["OleLoadPicture"]}
 {"@id":"VarCyFromI4","symbol_ids":["VarCyFromI4"]}
-{"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0","symbol_ids":["`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"]}

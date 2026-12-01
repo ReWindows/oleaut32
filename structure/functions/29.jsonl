@@ -1,6 +1,7 @@
 {"@id":"??_GCProxTypeComp@@QEAAPEAXI@Z","symbol_ids":["??_GCProxTypeComp@@QEAAPEAXI@Z"]}
 {"@id":"?CreateProxy@CPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z","symbol_ids":["?CreateProxy@CPSFactory@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcProxyBuffer@@PEAPEAX@Z","CPSFactory::CreateProxy"]}
 {"@id":"?GetInsensitiveCompTbl@@YAXKW4tagSYSKIND@@PEAD@Z","symbol_ids":["?GetInsensitiveCompTbl@@YAXKW4tagSYSKIND@@PEAD@Z"]}
+{"@id":"?GetTokenElevationType@@YAJPEAXPEAW4_TOKEN_ELEVATION_TYPE@@@Z","symbol_ids":["?GetTokenElevationType@@YAJPEAXPEAW4_TOKEN_ELEVATION_TYPE@@@Z"]}
 {"@id":"?HfdefnNextOfHlnam@TYPE_DATA@@QEAAIIIPEAW4tagINVOKEKIND@@@Z","symbol_ids":["?HfdefnNextOfHlnam@TYPE_DATA@@QEAAIIIPEAW4tagINVOKEKIND@@@Z"]}
 {"@id":"?Release@CRecordInfo@@WBI@EAAKXZ","symbol_ids":["?Release@CRecordInfo@@WBI@EAAKXZ"]}
 {"@id":"?SearchScale@@YAHKKH@Z","symbol_ids":["?SearchScale@@YAHKKH@Z"]}
@@ -12,4 +13,3 @@
 {"@id":"SafeArrayCopyData","symbol_ids":["SafeArrayCopyData"]}
 {"@id":"ValidateMemid","symbol_ids":["ValidateMemid"]}
 {"@id":"VarInt","symbol_ids":["VarInt"]}
-{"@id":"`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0#1","symbol_ids":["`std::_Tree<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0","`std::_Tree<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0","`std::_Tree<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode'::`1'::catch$0"]}

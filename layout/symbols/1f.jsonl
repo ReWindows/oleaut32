@@ -1,16 +1,13 @@
-{"/rva":127228,"/size":108,"/vaddr":6442578172,"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ"}
-{"/rva":640128,"/size":0,"/vaddr":6443091072,"@id":"??_C@_09DHGOCOJ@IFontDisp?$AA@"}
-{"/rva":136976,"/size":0,"/vaddr":6442587920,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
-{"/rva":451376,"/size":0,"/vaddr":6442902320,"@id":"?GetMops@CTypeInfo2@@UEAAJJPEAPEAG@Z"}
-{"/rva":83284,"/size":0,"/vaddr":6442534228,"@id":"?InitProcessData@@YAJXZ"}
-{"/rva":135440,"/size":16,"/vaddr":6442586384,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":283640,"/size":208,"/vaddr":6442734584,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
-{"/rva":362448,"/size":128,"/vaddr":6442813392,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
-{"/rva":496256,"/size":48,"/vaddr":6442947200,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":500000,"/size":48,"/vaddr":6442950944,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":537632,"/size":48,"/vaddr":6442988576,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":133456,"/size":16,"/vaddr":6442584400,"@id":"ObjectStublessClient29"}
-{"/procedure_size":42,"/rva":98380,"/size":42,"/vaddr":6442549324,"@id":"SafeBuffer::Read<unsigned short>"}
-{"/rva":702696,"/size":0,"/vaddr":6443153640,"@id":"_CTA2?AVlogic_error@std@@"}
-{"/rva":578360,"/size":0,"/vaddr":6443029304,"@id":"__imp_GetCurrentProcessId"}
-{"/rva":579392,"/size":0,"/vaddr":6443030336,"@id":"__imp_memcpy_s"}
+{"/rva":636336,"/size":0,"/vaddr":6443087280,"@id":"??_C@_09DHGOCOJ@IFontDisp?$AA@"}
+{"/rva":142480,"/size":0,"/vaddr":6442593424,"@id":"?AddRef@CPriv@CProxUniv@@UEAAKXZ"}
+{"/rva":254656,"/size":0,"/vaddr":6442705600,"@id":"?GetMops@CTypeInfo2@@UEAAJJPEAPEAG@Z"}
+{"/rva":13184,"/size":0,"/vaddr":6442464128,"@id":"?InitProcessData@@YAJXZ"}
+{"/rva":140960,"/size":16,"/vaddr":6442591904,"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":306664,"/size":208,"/vaddr":6442757608,"@id":"?Read@ENTRYMGR@@QEAAJPEAVSTREAM@@@Z"}
+{"/rva":383360,"/size":128,"/vaddr":6442834304,"@id":"?Release@CStdDispUnkImpl@@UEAAKXZ"}
+{"/rva":503184,"/size":48,"/vaddr":6442954128,"@id":"?UM149@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":506928,"/size":48,"/vaddr":6442957872,"@id":"?UM21@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":544560,"/size":48,"/vaddr":6442995504,"@id":"?UM927@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":138784,"/size":16,"/vaddr":6442589728,"@id":"ObjectStublessClient29"}
+{"/procedure_size":42,"/rva":79816,"/size":42,"/vaddr":6442530760,"@id":"SafeBuffer::Read<unsigned short>"}
+{"/rva":578328,"/size":0,"/vaddr":6443029272,"@id":"__imp_GetCurrentProcessId"}

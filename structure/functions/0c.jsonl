@@ -12,5 +12,4 @@
 {"@id":"?UM923@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM923@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"CStdStubBuffer_Invoke","symbol_ids":["CStdStubBuffer_Invoke"]}
 {"@id":"VARIANT_UserFree64","symbol_ids":["VARIANT_UserFree64"]}
-{"@id":"VariantClearWorker","symbol_ids":["VariantClearWorker"]}
 {"@id":"_IPropertyBag_RemoteRead_Thunk","symbol_ids":["_IPropertyBag_RemoteRead_Thunk"]}

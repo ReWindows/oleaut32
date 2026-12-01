@@ -3,12 +3,11 @@
 {"@id":"?GetVarDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagVARDESC@@@Z","symbol_ids":["?GetVarDesc@CDispTypeInfo@@UEAAJIPEAPEAUtagVARDESC@@@Z"]}
 {"@id":"?Init@GenericTypeLibOLE@@UEAAJXZ","symbol_ids":["?Init@GenericTypeLibOLE@@UEAAJXZ"]}
 {"@id":"?MakeLaidOut@DYN_TYPEMEMBERS@@UEAAJXZ","symbol_ids":["?MakeLaidOut@DYN_TYPEMEMBERS@@UEAAJXZ"]}
-{"@id":"?ReadBytes@CTypeLib2@@QEAAJPEAXK@Z","symbol_ids":["?ReadBytes@CTypeLib2@@QEAAJPEAXK@Z","CTypeLib2::ReadBytes"]}
+{"@id":"?ReadBytes@CTypeLib2@@QEAAJPEAXK@Z","symbol_ids":["?ReadBytes@CTypeLib2@@QEAAJPEAXK@Z"]}
 {"@id":"?StringOfHchunk@TYPE_DATA@@QEAAJIPEAPEAD@Z","symbol_ids":["?StringOfHchunk@TYPE_DATA@@QEAAJIPEAPEAD@Z"]}
 {"@id":"?UM363@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM363@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM433@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM433@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM764@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM764@@YAJPEAVCProxUniv@@ZZ"]}
-{"@id":"?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@2@@Z","symbol_ids":["?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAAXPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@2@@Z","?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAAXPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@2@@Z","?_Lrotate@?$_Tree@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@std@@IEAAXPEAU_Node@?$_Tree_nod@V?$_Tmap_traits@PEAXHU?$less@PEAX@std@@V?$throwingAllocator@U?$pair@QEAXH@std@@@@$0A@@std@@@2@@Z"]}
 {"@id":"BRECORD_UserUnmarshal64","symbol_ids":["BRECORD_UserUnmarshal64"]}
 {"@id":"CStdStubBuffer_Connect","symbol_ids":["CStdStubBuffer_Connect"]}
 {"@id":"DispatchGetSysKind","symbol_ids":["DispatchGetSysKind"]}

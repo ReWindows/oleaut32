@@ -8,7 +8,5 @@
 {"@id":"?UM979@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM979@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM983@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM983@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?WriteSeek@CTypeLib2@@QEAAJK@Z","symbol_ids":["?WriteSeek@CTypeLib2@@QEAAJK@Z"]}
-{"@id":"?erase@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAAAEAV12@_K0@Z","symbol_ids":["?erase@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@V_STL70@@@std@@QEAAAEAV12@_K0@Z"]}
 {"@id":"ITypeInfo_GetVarDesc_Proxy","symbol_ids":["ITypeInfo_GetVarDesc_Proxy"]}
 {"@id":"VarDecFromI8","symbol_ids":["VarDecFromI8"]}
-{"@id":"`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$2","symbol_ids":["`RefCountMap<tagSAFEARRAY * __ptr64>::Increment'::`1'::dtor$2"]}

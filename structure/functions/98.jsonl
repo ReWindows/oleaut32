@@ -13,4 +13,3 @@
 {"@id":"?UM714@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM714@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"SysAllocString","symbol_ids":["SysAllocString"]}
 {"@id":"VarBstrFromCy","symbol_ids":["VarBstrFromCy"]}
-{"@id":"`dynamic initializer for 'BstrRefCounts''","symbol_ids":["`dynamic initializer for 'BstrRefCounts''"]}
