@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":555872,"/size":64,"@id":"??_Elogic_error@std@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554184,"/size":544,"@id":"?GetPrimaryInterface@@YAJPEAUITypeInfo@@PEAPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374684,"/size":52,"@id":"?Make32BitCookieFrom64BitPtr@Map64To32@@QEAAK_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186136,"/size":120,"@id":"?SetDirectory@GenericTypeLibOLE@@IEAAJPEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374668,"/size":52,"@id":"?Make32BitCookieFrom64BitPtr@Map64To32@@QEAAK_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186120,"/size":120,"@id":"?SetDirectory@GenericTypeLibOLE@@IEAAJPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492288,"/size":48,"@id":"?UM1017@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492864,"/size":48,"@id":"?UM106@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504624,"/size":48,"@id":"?UM329@@YAJPEAVCProxUniv@@ZZ"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":529584,"/size":48,"@id":"?UM798@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537408,"/size":48,"@id":"?UM944@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6976,"/size":112,"@id":"IDispatch_RemoteInvoke_Thunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194128,"/size":148,"@id":"SetVarConversionLocaleSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116338,"/size":14,"@id":"_amsg_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194112,"/size":148,"@id":"SetVarConversionLocaleSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116546,"/size":14,"@id":"_amsg_exit"}

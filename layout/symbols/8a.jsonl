@@ -1,9 +1,9 @@
 {"/rva":646896,"/size":0,"/vaddr":6443097840,"@id":"??_7GENPROJ_TYPEBIND@@6B@"}
-{"/rva":442256,"/size":0,"/vaddr":6442893200,"@id":"?Connect@CPEVProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/rva":123008,"/size":0,"/vaddr":6442573952,"@id":"?GetEmbeddedTypeInfo@GEN_DTINFO@@UEAAJPEAGPEAPEAVTYPEINFO@@@Z"}
-{"/rva":184336,"/size":352,"/vaddr":6442635280,"@id":"?ReadString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@PEAI@Z"}
-{"/rva":414840,"/size":176,"/vaddr":6442865784,"@id":"?RenderInt@@YA_JHHHPEAG0@Z"}
-{"/rva":110128,"/size":92,"/vaddr":6442561072,"@id":"?SetLcidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@K@Z"}
+{"/rva":442240,"/size":0,"/vaddr":6442893184,"@id":"?Connect@CPEVProxImpl@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
+{"/rva":123216,"/size":0,"/vaddr":6442574160,"@id":"?GetEmbeddedTypeInfo@GEN_DTINFO@@UEAAJPEAGPEAPEAVTYPEINFO@@@Z"}
+{"/rva":184320,"/size":352,"/vaddr":6442635264,"@id":"?ReadString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@PEAI@Z"}
+{"/rva":414824,"/size":176,"/vaddr":6442865768,"@id":"?RenderInt@@YA_JHHHPEAG0@Z"}
+{"/rva":110336,"/size":92,"/vaddr":6442561280,"@id":"?SetLcidOfLoadedTypelib@OLE_TYPEMGR@@QEAAXPEAUITypeLib@@K@Z"}
 {"/rva":498816,"/size":48,"/vaddr":6442949760,"@id":"?UM219@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":501456,"/size":48,"/vaddr":6442952400,"@id":"?UM269@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":506256,"/size":48,"/vaddr":6442957200,"@id":"?UM35@@YAJPEAVCProxUniv@@ZZ"}
@@ -12,7 +12,7 @@
 {"/rva":530448,"/size":48,"/vaddr":6442981392,"@id":"?UM813@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":534768,"/size":48,"/vaddr":6442985712,"@id":"?UM895@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":535680,"/size":48,"/vaddr":6442986624,"@id":"?UM911@@YAJPEAVCProxUniv@@ZZ"}
-{"/procedure_size":226,"/rva":410412,"/size":226,"/vaddr":6442861356,"@id":"FirstDay"}
-{"/rva":338976,"/size":48,"/vaddr":6442789920,"@id":"VarCyNeg"}
-{"/rva":355072,"/size":96,"/vaddr":6442806016,"@id":"VarR8FromDisp"}
+{"/procedure_size":226,"/rva":410396,"/size":226,"/vaddr":6442861340,"@id":"FirstDay"}
+{"/rva":338960,"/size":48,"/vaddr":6442789904,"@id":"VarCyNeg"}
+{"/rva":355056,"/size":96,"/vaddr":6442806000,"@id":"VarR8FromDisp"}
 {"/rva":628544,"/size":0,"/vaddr":6443079488,"@id":"_IOleControlSiteProxyVtbl"}

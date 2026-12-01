@@ -1,7 +1,7 @@
 {"/rva":639456,"/size":0,"/vaddr":6443090400,"@id":"??_C@_0BM@KNAMCPGI@IOleInPlaceObjectWindowless?$AA@"}
-{"/rva":77392,"/size":144,"/vaddr":6442528336,"@id":"??_GCProxyWrapper@@QEAAPEAXI@Z"}
+{"/rva":77600,"/size":144,"/vaddr":6442528544,"@id":"??_GCProxyWrapper@@QEAAPEAXI@Z"}
 {"/rva":467968,"/size":124,"/vaddr":6442918912,"@id":"?Connect@CStubDisp@@UEAAJPEAUIUnknown@@@Z"}
-{"/rva":315072,"/size":368,"/vaddr":6442766016,"@id":"?GetHelpFile@CTypeLib2@@QEAAJKPEAPEAG@Z"}
+{"/rva":315056,"/size":368,"/vaddr":6442766000,"@id":"?GetHelpFile@CTypeLib2@@QEAAJKPEAPEAG@Z"}
 {"/rva":493488,"/size":48,"/vaddr":6442944432,"@id":"?UM118@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":517536,"/size":48,"/vaddr":6442968480,"@id":"?UM571@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":520368,"/size":48,"/vaddr":6442971312,"@id":"?UM624@@YAJPEAVCProxUniv@@ZZ"}
@@ -10,10 +10,10 @@
 {"/rva":464236,"/size":296,"/vaddr":6442915180,"@id":"?WriteLibAttr@@YAJPEAUIStream@@PEAUtagTLIBATTR@@@Z"}
 {"/rva":644416,"/size":0,"/vaddr":6443095360,"@id":"?dblPower10@@3QBNB"}
 {"/procedure_size":931,"/rva":32856,"/size":931,"/vaddr":6442483800,"@id":"CTypeInfo2::GetFuncDescInternal"}
-{"/rva":110704,"/size":112,"/vaddr":6442561648,"@id":"GetPathEnd"}
+{"/rva":110912,"/size":112,"/vaddr":6442561856,"@id":"GetPathEnd"}
 {"/rva":630992,"/size":0,"/vaddr":6443081936,"@id":"IID_IOleParentUndoUnit"}
-{"/rva":118196,"/size":0,"/vaddr":6442569140,"@id":"IsSxsOleAut32MapConfiguredClsidToReferenceClsidPresent"}
-{"/rva":354816,"/size":32,"/vaddr":6442805760,"@id":"VarR4FromI1"}
+{"/rva":118404,"/size":0,"/vaddr":6442569348,"@id":"IsSxsOleAut32MapConfiguredClsidToReferenceClsidPresent"}
+{"/rva":354800,"/size":32,"/vaddr":6442805744,"@id":"VarR4FromI1"}
 {"/rva":627296,"/size":0,"/vaddr":6443078240,"@id":"_IOleInPlaceObjectWindowlessProxyVtbl"}
-{"/rva":118080,"/size":32,"/vaddr":6442569024,"@id":"__imp_load_OleLoadPictureExt"}
-{"/rva":117856,"/size":32,"/vaddr":6442568800,"@id":"__imp_load_OleLoadPictureFileExt"}
+{"/rva":118288,"/size":32,"/vaddr":6442569232,"@id":"__imp_load_OleLoadPictureExt"}
+{"/rva":118064,"/size":32,"/vaddr":6442569008,"@id":"__imp_load_OleLoadPictureFileExt"}
