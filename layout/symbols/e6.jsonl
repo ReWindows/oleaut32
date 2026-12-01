@@ -1,0 +1,13 @@
+{"/rva":661032,"/size":0,"/vaddr":6443111976,"@id":"??_C@_1BI@DOHGAGFI@?$AAM?$AAS?$AA?9?$AAT?$AAY?$AAP?$AAE?$AAB?$AAI?$AAN?$AAD?$AA?$AA@"}
+{"/rva":464944,"/size":0,"/vaddr":6442915888,"@id":"?AddRef@CPSupErrSupImpl@@UEAAKXZ"}
+{"/rva":20132,"/size":88,"/vaddr":6442471076,"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ"}
+{"/rva":238032,"/size":16,"/vaddr":6442688976,"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/rva":501040,"/size":48,"/vaddr":6442951984,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":520000,"/size":48,"/vaddr":6442970944,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527008,"/size":48,"/vaddr":6442977952,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":114784,"/size":16,"/vaddr":6442565728,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/procedure_size":165,"/rva":394880,"/size":165,"/vaddr":6442845824,"@id":"DayOfMN"}
+{"/procedure_size":349,"/rva":334572,"/size":349,"/vaddr":6442785516,"@id":"GetIntegerI8"}
+{"/rva":629960,"/size":0,"/vaddr":6443080904,"@id":"IID_IOleInPlaceObject"}
+{"/rva":487572,"/size":548,"/vaddr":6442938516,"@id":"NdrpRegisterInterface"}
+{"/rva":336608,"/size":416,"/vaddr":6442787552,"@id":"VarOr"}

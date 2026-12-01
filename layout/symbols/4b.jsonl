@@ -1,0 +1,10 @@
+{"/rva":655776,"/size":0,"/vaddr":6443106720,"@id":"??_7CStreamOnBuffer@@6B@"}
+{"/rva":466012,"/size":148,"/vaddr":6442916956,"@id":"?Create@CStubDisp@@SAJPEAUIUnknown@@AEBU_GUID@@PEAPEAUIRpcStubBuffer@@@Z"}
+{"/rva":116432,"/size":16,"/vaddr":6442567376,"@id":"?QueryInterface@CTypeLib2@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":92176,"/size":48,"/vaddr":6442543120,"@id":"?ResumeImpersonate@@YAXPEAX@Z"}
+{"/rva":489664,"/size":48,"/vaddr":6442940608,"@id":"?UM1007@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":512992,"/size":48,"/vaddr":6442963936,"@id":"?UM525@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":72832,"/size":48,"/vaddr":6442523776,"@id":"BSTR_UserFree"}
+{"/rva":355616,"/size":32,"/vaddr":6442806560,"@id":"VarUI1FromI1"}
+{"/rva":569352,"/size":0,"/vaddr":6443020296,"@id":"__imp_lstrcmpiA"}
+{"/rva":570968,"/size":0,"/vaddr":6443021912,"@id":"__imp_modf"}

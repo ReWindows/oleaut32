@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23280,"/size":96,"@id":"?Disconnect@CProxyWrapper@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459744,"/size":336,"@id":"?GetTypeInfoOfGuid@CPTLibTypeLibImpl@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551168,"/size":128,"@id":"?Read@CStreamOnBuffer@@UEAAJPEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317712,"/size":24,"@id":"?SetHelpStringDll@CTypeLib2@@UEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493600,"/size":48,"@id":"?UM15@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504400,"/size":48,"@id":"?UM364@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516208,"/size":48,"@id":"?UM586@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518992,"/size":48,"@id":"?UM638@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534016,"/size":48,"@id":"?UM91@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536560,"/size":48,"@id":"?UM968@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112464,"/size":16,"@id":"CreateErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337320,"/size":554,"@id":"HardTypeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563200,"/size":160,"@id":"ITypeLib_IsName_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399788,"/size":815,"@id":"IsRepublicEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85232,"/size":236,"@id":"LPSAFEARRAY_UserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352080,"/size":32,"@id":"VarCyFromUI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339056,"/size":60,"@id":"VarCySub"}

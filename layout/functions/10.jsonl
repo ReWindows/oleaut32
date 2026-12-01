@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":118688,"/size":16,"@id":"?DebugServerQueryInterface@CStubDisp@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180964,"/size":48,"@id":"?InvalidateNameCache@GenericTypeLibOLE@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489952,"/size":48,"@id":"?UM1012@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500032,"/size":48,"@id":"?UM281@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199168,"/size":320,"@id":"MakeAbsolutePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114752,"/size":16,"@id":"ObjectStublessClient20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75728,"/size":32,"@id":"SysStringByteLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109884,"/size":612,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113328,"/size":32,"@id":"__imp_load_HPALETTE_UserMarshalExt"}

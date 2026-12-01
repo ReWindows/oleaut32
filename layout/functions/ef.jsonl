@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":299920,"/size":840,"@id":"?BindHname@CTypeInfo2@@QEAAJPEAGKKGHPEAPEAUITypeInfo@@PEAW4tagDESCKIND@@PEATtagBINDPTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266840,"/size":304,"@id":"?HimptypeAlloc@IMPMGR@@AEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461040,"/size":96,"@id":"?QueryInterface@CPTCompTypeCompImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263916,"/size":108,"@id":"?SetVarDocString@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520336,"/size":48,"@id":"?UM663@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528112,"/size":48,"@id":"?UM809@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532912,"/size":48,"@id":"?UM89@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537088,"/size":48,"@id":"?UM978@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198048,"/size":268,"@id":"RegisterInterfaceWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79728,"/size":632,"@id":"VARIANT_UserUnmarshal64"}

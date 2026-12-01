@@ -1,0 +1,12 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.0",
+      "key": "1436498077-BDDC9705B64C49A9B7ECAB2D02FA66E5-1",
+      "sha256": "07d29cef946e0878720ee664b9d4e4138f698b1e771a0d016a3b3819fb7f7616"
+    }
+  ],
+  "format": 2,
+  "module": "oleaut32"
+}

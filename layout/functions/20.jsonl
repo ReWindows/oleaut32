@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":360536,"/size":232,"@id":"?Create@CStdDisp@@SAJPEAUIUnknown@@PEAXPEAUITypeInfo@@PEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486192,"/size":208,"@id":"?Invoke@CStubTypeComp@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237600,"/size":240,"@id":"?ReadFixed@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535120,"/size":48,"@id":"?UM940@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240768,"/size":256,"@id":"?WriteToStream@DYN_TYPEROOT@@MEAAJPEAVSTREAM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6280,"/size":57,"@id":"ConvI4FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118774,"/size":54,"@id":"LPSAFEARRAY_Unmarshal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85776,"/size":16,"@id":"LPSAFEARRAY_UserSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391152,"/size":96,"@id":"SafeArrayGetRecordInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392768,"/size":48,"@id":"VarDecFromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355696,"/size":64,"@id":"VarUI1FromR8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7632,"/size":32,"@id":"VarUI4FromI8"}

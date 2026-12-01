@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":118480,"/size":32,"@id":"?AddRef@CPDProxImpl@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309776,"/size":192,"@id":"?SetVarHelpContext@CTypeInfo2@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264128,"/size":180,"@id":"?SetVarName@TYPE_DATA@@QEAAJIPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498976,"/size":48,"@id":"?UM261@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509488,"/size":48,"@id":"?UM45@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527776,"/size":48,"@id":"?UM802@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16628,"/size":74,"@id":"GetRealClassFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400644,"/size":154,"@id":"LEGAL_DAY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353520,"/size":16,"@id":"VarI2FromI1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9104,"/size":96,"@id":"VarUI4FromDec"}

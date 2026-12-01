@@ -1,0 +1,14 @@
+{"@id":"?AddRef@GenericTypeLibOLE@@W7EAAKXZ","symbol_ids":["?AddRef@GenericTypeLibOLE@@W7EAAKXZ"]}
+{"@id":"?DpMul@@YAXAEAUDBLPREC@@0@Z","symbol_ids":["?DpMul@@YAXAEAUDBLPREC@@0@Z"]}
+{"@id":"?GetLibIdOfRegLib@@YAJPEAGGGK00PEAPEAG@Z","symbol_ids":["?GetLibIdOfRegLib@@YAJPEAGGGK00PEAPEAG@Z"]}
+{"@id":"?SetGuid@GEN_DTINFO@@UEAAJAEBU_GUID@@@Z","symbol_ids":["?SetGuid@GEN_DTINFO@@UEAAJAEBU_GUID@@@Z"]}
+{"@id":"?UM209@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM209@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM40@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM40@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM708@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM708@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM763@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM763@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UM868@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM868@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z","symbol_ids":["?UnmarshalInterface@CStubRecordInfo@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z","symbol_ids":["?VariantReadAndRelease@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"]}
+{"@id":"RegisterInterface","symbol_ids":["RegisterInterface"]}
+{"@id":"VarI4FromCy","symbol_ids":["VarI4FromCy"]}
+{"@id":"__imp_load_SxsOleAut32RedirectTypeLibrary","symbol_ids":["__imp_load_SxsOleAut32RedirectTypeLibrary"]}
