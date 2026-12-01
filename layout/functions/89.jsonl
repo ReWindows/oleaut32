@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":366208,"/size":24,"@id":"?AddRef@CStdDisp@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23008,"/size":189,"@id":"?Connect@CProxyWrapper@@UEAAJPEAUIRpcChannelBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465164,"/size":468,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545868,"/size":218,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465212,"/size":468,"@id":"?GetDllEntry@CStubTypeInfo@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545836,"/size":218,"@id":"?Increment@?$RefCountMap@PEAX@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231304,"/size":620,"@id":"?ProcessDocStrings@DOCSTR_MGR@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517744,"/size":48,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517712,"/size":48,"@id":"?UM787@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305940,"/size":76,"@id":"?WriteHeap@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80480,"/size":340,"@id":"SysReAllocStringLen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362320,"/size":64,"@id":"VarUI8FromR8"}

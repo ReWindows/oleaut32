@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280844,"/size":208,"@id":"?GetSizeAlignmentOfHtdefnNonUdt@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@HIPEAI1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486016,"/size":48,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510064,"/size":48,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485984,"/size":48,"@id":"?UM18@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510032,"/size":48,"@id":"?UM642@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428936,"/size":272,"@id":"DllMain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92384,"/size":160,"@id":"VarBstrFromI4"}

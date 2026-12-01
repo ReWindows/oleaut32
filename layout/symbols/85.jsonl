@@ -1,12 +1,12 @@
 {"/rva":185492,"/size":600,"/vaddr":6442636436,"@id":"??0GenericTypeLibOLE@@IEAA@XZ"}
 {"/rva":131760,"/size":16,"/vaddr":6442582704,"@id":"??_U@YAPEAX_K@Z"}
-{"/rva":471408,"/size":104,"/vaddr":6442922352,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
+{"/rva":471456,"/size":104,"/vaddr":6442922400,"@id":"?Connect@CStubTypeLib@@UEAAJPEAUIUnknown@@@Z"}
 {"/rva":377312,"/size":64,"/vaddr":6442828256,"@id":"?GetGuid@CRecordInfo@@UEAAJPEAU_GUID@@@Z"}
 {"/rva":291584,"/size":1216,"/vaddr":6442742528,"@id":"?GetIDsOfNames@GEN_DTINFO@@UEAAJPEAPEAGIPEAJ@Z"}
 {"/rva":420108,"/size":68,"/vaddr":6442871052,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
-{"/rva":485248,"/size":48,"/vaddr":6442936192,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":494608,"/size":48,"/vaddr":6442945552,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":525376,"/size":48,"/vaddr":6442976320,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":485216,"/size":48,"/vaddr":6442936160,"@id":"?UM175@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":494576,"/size":48,"/vaddr":6442945520,"@id":"?UM352@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":525344,"/size":48,"/vaddr":6442976288,"@id":"?UM92@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":296976,"/size":128,"/vaddr":6442747920,"@id":"?VariantVtOfHtdefn@GEN_DTINFO@@QEAAJIPEAVTYPE_DATA@@HPEAGPEAU_GUID@@PEAPEAUIRecordInfo@@1@Z"}
 {"/rva":648232,"/size":0,"/vaddr":6443099176,"@id":"IID_IOleUndoManager"}
 {"/rva":559152,"/size":68,"/vaddr":6443010096,"@id":"ITypeLib_GetLibAttr_Proxy"}
@@ -20,5 +20,5 @@
 {"/rva":614128,"/size":0,"/vaddr":6443065072,"@id":"__imp__lwrite"}
 {"/rva":615008,"/size":0,"/vaddr":6443065952,"@id":"__imp__o_fmod"}
 {"/rva":638912,"/size":0,"/vaddr":6443089856,"@id":"__real@41dfffffffe00000"}
-{"/procedure_size":7,"/rva":546727,"/size":7,"/vaddr":6442997671,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$24"}
+{"/procedure_size":7,"/rva":546695,"/size":7,"/vaddr":6442997639,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<unsigned short * __ptr64,int,std::less<unsigned short * __ptr64>,throwingAllocator<std::pair<unsigned short * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$24"}
 {"/rva":134380,"/size":12,"/vaddr":6442585324,"@id":"fmod"}

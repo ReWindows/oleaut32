@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":297368,"/size":56,"@id":"?GetBucketOfHlnam@DYN_BINDNAME_TABLE@@IEBAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443136,"/size":368,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443072,"/size":368,"@id":"?GetRefTypeOfImplType@CPTITypeInfoImpl@@UEAAJIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185452,"/size":40,"@id":"?RaiseShieldException@SafeBuffer@@QEAAXPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44832,"/size":56,"@id":"?ReadTypeDescrs@CTypeLib2@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138672,"/size":16,"@id":"?Release@CTypeLib2@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197680,"/size":464,"@id":"?SaveAllChanges@GenericTypeLibOLE@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525856,"/size":48,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525824,"/size":48,"@id":"?UM939@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346112,"/size":112,"@id":"VarCyInt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398496,"/size":128,"@id":"VarUI8FromDec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98176,"/size":64,"@id":"__delayLoadHelper2"}

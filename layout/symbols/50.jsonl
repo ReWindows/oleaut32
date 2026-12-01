@@ -1,15 +1,15 @@
-{"/rva":543496,"/size":0,"/vaddr":6442994440,"@id":"??$_Insert_nohint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
+{"/rva":543464,"/size":0,"/vaddr":6442994408,"@id":"??$_Insert_nohint@AEAU?$pair@QEAUtagSAFEARRAY@@H@std@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAUtagSAFEARRAY@@H@1@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z"}
 {"/rva":184324,"/size":120,"/vaddr":6442635268,"@id":"?ComputeCbVARDESC@CTypeLib2@@QEAAJPEAUtagVarDescr@@W4tagSYSKIND@@PEAK@Z"}
 {"/rva":27840,"/size":0,"/vaddr":6442478784,"@id":"?Disconnect@CStubWrapper@@UEAAXXZ"}
 {"/rva":321296,"/size":168,"/vaddr":6442772240,"@id":"?GetDocumentation2@CTypeLib2@@UEAAJHKPEAPEAGPEAK0@Z"}
 {"/rva":378256,"/size":432,"/vaddr":6442829200,"@id":"?IndexOfField@CRecordInfo@@UEAAJPEBGPEAK@Z"}
 {"/rva":276508,"/size":100,"/vaddr":6442727452,"@id":"?RegisterDeclRefDep@IMPMGR@@QEAAJPEAUITypeInfo@@@Z"}
 {"/rva":426260,"/size":184,"/vaddr":6442877204,"@id":"?ReleasePSFunctionInArgs@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
-{"/rva":480832,"/size":48,"/vaddr":6442931776,"@id":"?UM1013@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":491248,"/size":48,"/vaddr":6442942192,"@id":"?UM289@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":497920,"/size":48,"/vaddr":6442948864,"@id":"?UM414@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":518368,"/size":48,"/vaddr":6442969312,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":527296,"/size":48,"/vaddr":6442978240,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":480800,"/size":48,"/vaddr":6442931744,"@id":"?UM1013@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":491216,"/size":48,"/vaddr":6442942160,"@id":"?UM289@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":497888,"/size":48,"/vaddr":6442948832,"@id":"?UM414@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":518336,"/size":48,"/vaddr":6442969280,"@id":"?UM799@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":527264,"/size":48,"/vaddr":6442978208,"@id":"?UM966@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":206080,"/size":32,"/vaddr":6442657024,"@id":"OaEnablePerUserTLibRegistration"}
 {"/rva":136832,"/size":16,"/vaddr":6442587776,"@id":"ObjectStublessClient13"}
 {"/rva":577104,"/size":0,"/vaddr":6443028048,"@id":"_IQuickActivateStubVtbl"}
@@ -17,5 +17,5 @@
 {"/rva":615456,"/size":0,"/vaddr":6443066400,"@id":"__imp_ObjectStublessClient27"}
 {"/rva":615240,"/size":0,"/vaddr":6443066184,"@id":"__imp__configure_narrow_argv"}
 {"/rva":615952,"/size":0,"/vaddr":6443066896,"@id":"__xc_a"}
-{"/procedure_size":7,"/rva":547162,"/size":7,"/vaddr":6442998106,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"}
-{"/procedure_size":7,"/rva":547169,"/size":7,"/vaddr":6442998113,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$36"}
+{"/procedure_size":7,"/rva":547130,"/size":7,"/vaddr":6442998074,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$35"}
+{"/procedure_size":7,"/rva":547137,"/size":7,"/vaddr":6442998081,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<void * __ptr64,int,std::less<void * __ptr64>,throwingAllocator<std::pair<void * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$36"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248384,"/size":112,"@id":"?SetFuncHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481456,"/size":48,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503872,"/size":48,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521200,"/size":48,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524608,"/size":48,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481424,"/size":48,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503840,"/size":48,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521168,"/size":48,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524576,"/size":48,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249872,"/size":192,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107008,"/size":40,"@id":"IsolateFilename"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137264,"/size":16,"@id":"NdrStubCall2"}

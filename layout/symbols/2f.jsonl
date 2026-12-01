@@ -1,18 +1,18 @@
-{"/rva":543960,"/size":60,"/vaddr":6442994904,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/rva":543928,"/size":60,"/vaddr":6442994872,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
 {"/rva":650060,"/size":0,"/vaddr":6443101004,"@id":"??_C@_05NLIGBFJM@IFont?$AA@"}
 {"/rva":649512,"/size":0,"/vaddr":6443100456,"@id":"??_C@_0BF@CINFDNBL@IPerPropertyBrowsing?$AA@"}
 {"/rva":665032,"/size":0,"/vaddr":6443115976,"@id":"??_C@_1M@LJEPBICI@?$AAU?$AAs?$AAe?$AAr?$AA2?$AA?$AA@"}
 {"/rva":138688,"/size":0,"/vaddr":6442589632,"@id":"?ReleaseMarshalData@CRecordInfo@@UEAAJPEAUIStream@@@Z"}
 {"/rva":217264,"/size":92,"/vaddr":6442668208,"@id":"?Seek@GTLibStream@@UEAAJT_LARGE_INTEGER@@KPEAT_ULARGE_INTEGER@@@Z"}
 {"/rva":112880,"/size":80,"/vaddr":6442563824,"@id":"?SetGuid@CTypeLib2@@UEAAJAEBU_GUID@@@Z"}
-{"/rva":487504,"/size":48,"/vaddr":6442938448,"@id":"?UM218@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":524464,"/size":48,"/vaddr":6442975408,"@id":"?UM912@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":540164,"/size":164,"/vaddr":6442991108,"@id":"DispMarshalInterface"}
+{"/rva":487472,"/size":48,"/vaddr":6442938416,"@id":"?UM218@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":524432,"/size":48,"/vaddr":6442975376,"@id":"?UM912@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":540132,"/size":164,"/vaddr":6442991076,"@id":"DispMarshalInterface"}
 {"/rva":98240,"/size":80,"/vaddr":6442549184,"@id":"IEnumVARIANT_RemoteNext_Thunk"}
 {"/rva":357872,"/size":64,"/vaddr":6442808816,"@id":"VarDateFromI1"}
 {"/rva":361680,"/size":48,"/vaddr":6442812624,"@id":"VarUI4FromCy"}
 {"/rva":718128,"/size":0,"/vaddr":6443169072,"@id":"_IPersistPropertyBagStubVtbl"}
 {"/rva":615880,"/size":0,"/vaddr":6443066824,"@id":"__imp_RtlRunOnceBeginInitialize"}
 {"/rva":616040,"/size":0,"/vaddr":6443066984,"@id":"__xp_z"}
-{"/procedure_size":7,"/rva":546952,"/size":7,"/vaddr":6442997896,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$5"}
+{"/procedure_size":7,"/rva":546920,"/size":7,"/vaddr":6442997864,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode0'::`1'::dtor$5"}
 {"/rva":274292,"/size":316,"/vaddr":6442725236,"@id":"oWNetGetConnection"}

@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":439744,"/size":864,"@id":"?GetDocumentationX@CPTITypeInfoImpl@@EEAAJJPEAPEAG0PEAK0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439680,"/size":864,"@id":"?GetDocumentationX@CPTITypeInfoImpl@@EEAAJJPEAPEAG0PEAK0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229872,"/size":208,"@id":"?GetEncodedDocStrOfHst@DOCSTR_MGR@@QEAAJIPEAPEADPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268820,"/size":100,"@id":"?GetFuncDesc@TYPE_DATA@@QEAAJIPEAPEAUtagFUNCDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138544,"/size":32,"@id":"?GetTypeKind@DYN_TYPEMEMBERS@@UEAA?AW4tagTYPEKIND@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221088,"/size":52,"@id":"?HgnamOfHlnam@NAMMGR@@QEAAJIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194672,"/size":212,"@id":"?QHteRef@GenericTypeLibOLE@@IEAAPEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485968,"/size":48,"@id":"?UM189@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513136,"/size":48,"@id":"?UM6@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520096,"/size":48,"@id":"?UM830@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523888,"/size":48,"@id":"?UM901@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485936,"/size":48,"@id":"?UM189@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513104,"/size":48,"@id":"?UM6@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520064,"/size":48,"@id":"?UM830@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523856,"/size":48,"@id":"?UM901@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354688,"/size":85,"@id":"ConvUI4FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552960,"/size":48,"@id":"ITypeInfo_RemoteGetVarDesc_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552928,"/size":48,"@id":"ITypeInfo_RemoteGetVarDesc_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136720,"/size":16,"@id":"ObjectStublessClient28"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395456,"/size":16,"@id":"SafeArrayReleaseDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542444,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542412,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buynode<std::piecewise_construct_t const & __ptr64,std::tuple<tagSAFEARRAY * __ptr64 const & __ptr64>,std::tuple<> >'::`1'::dtor$17"}

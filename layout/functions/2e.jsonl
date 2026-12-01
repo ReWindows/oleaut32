@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":421360,"/size":96,"@id":"?Connect@CStubUniv@@UEAAJPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438316,"/size":628,"@id":"?GetCustDataProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@KPEAUtagCUSTDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438252,"/size":628,"@id":"?GetCustDataProxy@@YAJPEAK0AEBU_GUID@@PEAUIRpcChannelBuffer@@KPEAUtagCUSTDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258296,"/size":204,"@id":"?RemoveNameFromTableOfIbucket@GENPROJ_BINDNAME_TABLE@@IEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484960,"/size":48,"@id":"?UM16@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515728,"/size":48,"@id":"?UM749@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521104,"/size":48,"@id":"?UM84@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521392,"/size":48,"@id":"?UM855@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551776,"/size":80,"@id":"IEnumConnectionPoints_RemoteNext_Thunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484928,"/size":48,"@id":"?UM16@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515696,"/size":48,"@id":"?UM749@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521072,"/size":48,"@id":"?UM84@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521360,"/size":48,"@id":"?UM855@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551744,"/size":80,"@id":"IEnumConnectionPoints_RemoteNext_Thunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358352,"/size":48,"@id":"VarI1FromCy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546559,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546527,"/size":7,"@id":"`std::_Tree_comp_alloc<std::_Tmap_traits<tagSAFEARRAY * __ptr64,int,std::less<tagSAFEARRAY * __ptr64>,throwingAllocator<std::pair<tagSAFEARRAY * __ptr64 const,int> >,0> >::_Buyheadnode'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137756,"/size":12,"@id":"memcmp"}

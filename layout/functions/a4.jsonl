@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":310112,"/size":144,"@id":"?DeleteFuncDescByMemId@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207956,"/size":280,"@id":"?ErrOpenFile@@YAJPEBGPEAHPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258500,"/size":400,"@id":"?SetTableSize@GENPROJ_BINDNAME_TABLE@@IEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489424,"/size":48,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490624,"/size":48,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510496,"/size":48,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489392,"/size":48,"@id":"?UM254@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490592,"/size":48,"@id":"?UM277@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510464,"/size":48,"@id":"?UM650@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17216,"/size":40,"@id":"LoadRegTypeLib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98904,"/size":328,"@id":"MapHalfWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346224,"/size":368,"@id":"VarCyMul"}
