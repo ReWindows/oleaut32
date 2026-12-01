@@ -11,3 +11,4 @@
 {"@id":"VarI8FromR8","symbol_ids":["VarI8FromR8"]}
 {"@id":"_CxxThrowException","symbol_ids":["_CxxThrowException"]}
 {"@id":"_RTC_Terminate","symbol_ids":["_RTC_Terminate"]}
+{"@id":"wil::details::`dynamic initializer for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic initializer for 'g_processLocalData''"]}

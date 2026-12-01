@@ -1,5 +1,6 @@
 {"@id":"??0SafeBuffer@@QEAA@PEAKPEAE@Z","symbol_ids":["??0SafeBuffer@@QEAA@PEAKPEAE@Z","SafeBuffer::SafeBuffer"]}
-{"@id":"?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z","symbol_ids":["?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z","CreateFileLockBytesOnHFILE"]}
+{"@id":"?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z","symbol_ids":["?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z"]}
+{"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","wil::details_abi::SemaphoreValue::GetValueFromSemaphore"]}
 {"@id":"?Release@CTypeInfo2@@W7EAAKXZ","symbol_ids":["?Release@CTypeInfo2@@W7EAAKXZ"]}
 {"@id":"?UM200@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM200@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM310@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM310@@YAJPEAVCProxUniv@@ZZ"]}

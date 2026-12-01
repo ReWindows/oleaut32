@@ -7,6 +7,7 @@
 {"@id":"?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z","symbol_ids":["?TokenizeNumericFormat@@YAJPEAEHHHHHHI@Z"]}
 {"@id":"?UM11@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM11@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM597@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM597@@YAJPEAVCProxUniv@@ZZ"]}
+{"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"]}
 {"@id":"GetRecordInfoFromGuids","symbol_ids":["GetRecordInfoFromGuids"]}
 {"@id":"IClassFactory2_RemoteCreateInstanceLic_Thunk","symbol_ids":["IClassFactory2_RemoteCreateInstanceLic_Thunk"]}
 {"@id":"ITypeComp_Bind_Proxy","symbol_ids":["ITypeComp_Bind_Proxy"]}

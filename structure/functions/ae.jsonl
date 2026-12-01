@@ -1,3 +1,4 @@
+{"@id":"<lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>"]}
 {"@id":"??$_Insert_nohint@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAGH@1@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@@Z","symbol_ids":["??$_Insert_nohint@AEAU?$pair@QEAGH@std@@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@PEAGHU?$less@PEAG@std@@V?$throwingAllocator@U?$pair@QEAGH@std@@@@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAGH@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@QEAGH@1@PEAU?$_Tree_node@U?$pair@QEAGH@std@@PEAX@1@@Z"]}
 {"@id":"?AlignmentTdesckind@DYN_TYPEMEMBERS@@QEAAGW4TYPEDESCKIND@@@Z","symbol_ids":["?AlignmentTdesckind@DYN_TYPEMEMBERS@@QEAAGW4TYPEDESCKIND@@@Z"]}
 {"@id":"?Free@BLK_DESC@@QEAAXXZ","symbol_ids":["?Free@BLK_DESC@@QEAAXXZ"]}
@@ -14,3 +15,4 @@
 {"@id":"HPALETTE_UserMarshal","symbol_ids":["HPALETTE_UserMarshal"]}
 {"@id":"ITypeComp_RemoteBind_Thunk","symbol_ids":["ITypeComp_RemoteBind_Thunk"]}
 {"@id":"__imp_load_CLIPFORMAT_UserFreeExt","symbol_ids":["__imp_load_CLIPFORMAT_UserFreeExt"]}
+{"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}

@@ -7,3 +7,4 @@
 {"@id":"BRECORD_UserFree","symbol_ids":["BRECORD_UserFree"]}
 {"@id":"DispGetIDsOfNames","symbol_ids":["DispGetIDsOfNames"]}
 {"@id":"VarDecCmpR8","symbol_ids":["VarDecCmpR8"]}
+{"@id":"wil_details_StagingConfig_FireNotification","symbol_ids":["wil_details_StagingConfig_FireNotification"]}

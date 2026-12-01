@@ -1,8 +1,10 @@
+{"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"]}
 {"@id":"??1CCritSecLock@ATL@@QEAA@XZ","symbol_ids":["??1CCritSecLock@ATL@@QEAA@XZ"]}
 {"@id":"?CreateStream@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z","symbol_ids":["?CreateStream@GTLibStorage@@UEAAJPEBGKKKPEAPEAUIStream@@@Z"]}
 {"@id":"?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z","symbol_ids":["?GetPos@DOCFILE_STREAM@@UEAAJPEAJ@Z"]}
 {"@id":"?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ","symbol_ids":["?GetTypeInfoCount@CStubTypeLib@@QEAAJXZ"]}
 {"@id":"?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z","symbol_ids":["?Invoke@CStdDisp@@UEAAJJAEBU_GUID@@KGPEAUtagDISPPARAMS@@PEAUtagVARIANT@@PEAUtagEXCEPINFO@@PEAI@Z"]}
+{"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z","symbol_ids":["?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"]}
 {"@id":"?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z","symbol_ids":["?QueryProtocol@DEFN_TYPEBIND@@UEAAPEAXPEBG@Z"]}
 {"@id":"?UM185@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM185@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM455@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM455@@YAJPEAVCProxUniv@@ZZ"]}

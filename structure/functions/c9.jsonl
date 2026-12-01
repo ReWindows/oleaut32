@@ -9,3 +9,4 @@
 {"@id":"VarUI4FromR4","symbol_ids":["VarUI4FromR4"]}
 {"@id":"__imp_load_ReadStorageProperties","symbol_ids":["__imp_load_ReadStorageProperties"]}
 {"@id":"`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0","symbol_ids":["`RefCountMap<unsigned short *>::Increment'::`1'::dtor$0"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

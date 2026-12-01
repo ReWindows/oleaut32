@@ -1,9 +1,11 @@
+{"@id":"<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>"]}
 {"@id":"?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z","symbol_ids":["?Create@CTypeLib2@@SAJHPEAUILockBytes@@PEAXPEBGHW4tagSYSKIND@@PEAPEAV1@@Z","CTypeLib2::Create"]}
 {"@id":"?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z","symbol_ids":["?FindName@GenericTypeLibOLE@@UEAAJPEAGKPEAPEAUITypeInfo@@PEAJ0@Z"]}
 {"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z","symbol_ids":["?FreeProcessHeap@details@wil@@YAXPEAX@Z"]}
 {"@id":"?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z","symbol_ids":["?GetAllImplTypeCustData@CPTITypeInfoImpl@@UEAAJIPEAUtagCUSTDATA@@@Z"]}
 {"@id":"?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z","symbol_ids":["?GetRegLibOfLibId@@YAJPEAGPEAPEAUITypeLib@@@Z"]}
 {"@id":"?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z","symbol_ids":["?GetSizeAlignmentOfArray@DYN_TYPEMEMBERS@@QEAAJW4tagTYPEKIND@@IPEAI1@Z"]}
+{"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?SetName@CTypeInfo2@@UEAAJPEAG@Z","symbol_ids":["?SetName@CTypeInfo2@@UEAAJPEAG@Z"]}
 {"@id":"?UM415@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM415@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM611@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM611@@YAJPEAVCProxUniv@@ZZ"]}
