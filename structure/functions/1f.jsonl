@@ -1,4 +1,5 @@
 {"@id":"??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","symbol_ids":["??1?$RefCountMap@PEAUtagSAFEARRAY@@@@QEAA@XZ","RefCountMap<tagSAFEARRAY *>::~RefCountMap<tagSAFEARRAY *>"]}
+{"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
 {"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
 {"@id":"?InitProcessData@@YAJXZ","symbol_ids":["?InitProcessData@@YAJXZ","InitProcessData"]}
 {"@id":"?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CRecordInfo@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"]}

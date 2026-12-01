@@ -1,5 +1,5 @@
 {"@id":"?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z","symbol_ids":["?AddressOfMember@CTypeInfo2@@UEAAJJW4tagINVOKEKIND@@PEAPEAX@Z"]}
-{"@id":"?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z","symbol_ids":["?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z","HEAP::CheckForInfodefOffset"]}
+{"@id":"?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z","symbol_ids":["?CheckForInfodefOffset@HEAP@@SAXPEAVCTypeLib2@@THTYPE@@KW4tagSYSKIND@@PEAPEAVInfodefOffsetsPatched@@PEAJ@Z"]}
 {"@id":"?Destroy@CTypeInfo2@@QEAAXXZ","symbol_ids":["?Destroy@CTypeInfo2@@QEAAXXZ","CTypeInfo2::Destroy"]}
 {"@id":"?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z","symbol_ids":["?GetEntMgr@DYN_TYPEROOT@@QEAAJPEAPEAVENTRYMGR@@@Z"]}
 {"@id":"?GetFuncCustDataInternal@CTypeInfo2@@QEAAJIKIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z","symbol_ids":["?GetFuncCustDataInternal@CTypeInfo2@@QEAAJIKIPEBU_GUID@@PEAUtagVARIANT@@PEAUtagCUSTDATA@@@Z"]}

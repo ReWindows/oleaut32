@@ -1,9 +1,10 @@
 {"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
-{"@id":"?AddImplType@CTypeInfo2@@UEAAJIK@Z","symbol_ids":["?AddImplType@CTypeInfo2@@UEAAJIK@Z","CTypeInfo2::AddImplType"]}
+{"@id":"?AddImplType@CTypeInfo2@@UEAAJIK@Z","symbol_ids":["?AddImplType@CTypeInfo2@@UEAAJIK@Z"]}
 {"@id":"?GetRefTypeOfImplType@CStubTypeInfo@@QEAAJXZ","symbol_ids":["?GetRefTypeOfImplType@CStubTypeInfo@@QEAAJXZ"]}
 {"@id":"?GetTypeInfoOfGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z","symbol_ids":["?GetTypeInfoOfGuid@GenericTypeLibOLE@@UEAAJAEBU_GUID@@PEAPEAUITypeInfo@@@Z"]}
 {"@id":"?ReleaseMarshalData@CStubRecordInfo@@UEAAJPEAUIStream@@@Z","symbol_ids":["?ReleaseMarshalData@CStubRecordInfo@@UEAAJPEAUIStream@@@Z"]}
 {"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ","StringCchPrintfW"]}
+{"@id":"?TypeChangeProlog@CTypeInfo2@@QEAAJW4tagCHANGEKIND@@@Z","symbol_ids":["?TypeChangeProlog@CTypeInfo2@@QEAAJW4tagCHANGEKIND@@@Z","CTypeInfo2::TypeChangeProlog"]}
 {"@id":"?UM374@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM374@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM457@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM457@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM613@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM613@@YAJPEAVCProxUniv@@ZZ"]}

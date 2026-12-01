@@ -6,6 +6,6 @@
 {"@id":"?Open@GTLibStream@@SAJPEAUILockBytes@@KKPEAPEAUIStream@@@Z","symbol_ids":["?Open@GTLibStream@@SAJPEAUILockBytes@@KKPEAPEAUIStream@@@Z"]}
 {"@id":"?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPTLibUnkImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?SetAlignment@STL_TYPEINFO@@UEAAJG@Z","symbol_ids":["?SetAlignment@STL_TYPEINFO@@UEAAJG@Z"]}
-{"@id":"?SetTypeFlags@CTypeInfo2@@UEAAJI@Z","symbol_ids":["?SetTypeFlags@CTypeInfo2@@UEAAJI@Z","CTypeInfo2::SetTypeFlags"]}
+{"@id":"?SetTypeFlags@CTypeInfo2@@UEAAJI@Z","symbol_ids":["?SetTypeFlags@CTypeInfo2@@UEAAJI@Z"]}
 {"@id":"?UM528@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM528@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"VarR8FromUI8","symbol_ids":["VarR8FromUI8"]}

@@ -1,4 +1,5 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"]}
+{"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ","??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"]}
+{"@id":"??1HString@Wrappers@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??1HString@Wrappers@WRL@Microsoft@@QEAA@XZ"]}
 {"@id":"?CacheFuncDescs@CProxUniv@@QEAAJPEAUITypeInfo@@@Z","symbol_ids":["?CacheFuncDescs@CProxUniv@@QEAAJPEAUITypeInfo@@@Z"]}
 {"@id":"?DeleteImplType@CTypeInfo2@@UEAAJI@Z","symbol_ids":["?DeleteImplType@CTypeInfo2@@UEAAJI@Z"]}
 {"@id":"?GetTimeStamp@@YAXPEAG@Z","symbol_ids":["?GetTimeStamp@@YAXPEAG@Z"]}

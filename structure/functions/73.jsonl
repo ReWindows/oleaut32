@@ -6,7 +6,7 @@
 {"@id":"?GetIDsOfNames@CPTITypeInfoImpl@@UEAAJPEAPEAGIPEAJ@Z","symbol_ids":["?GetIDsOfNames@CPTITypeInfoImpl@@UEAAJPEAPEAGIPEAJ@Z"]}
 {"@id":"?GetNamesInternal@CTypeInfo2@@QEAAJJPEAPEAGIPEAIH@Z","symbol_ids":["?GetNamesInternal@CTypeInfo2@@QEAAJJPEAPEAGIPEAIH@Z","CTypeInfo2::GetNamesInternal"]}
 {"@id":"?GetVarIndexOfMemid@ElemInfoTable@@QEAAJJPEAI@Z","symbol_ids":["?GetVarIndexOfMemid@ElemInfoTable@@QEAAJJPEAI@Z"]}
-{"@id":"?Init@CDateInfo@@AEAAJKKPEAPEAD@Z","symbol_ids":["?Init@CDateInfo@@AEAAJKKPEAPEAD@Z","CDateInfo::Init"]}
+{"@id":"?Init@CDateInfo@@AEAAJKKPEAPEAD@Z","symbol_ids":["?Init@CDateInfo@@AEAAJKKPEAPEAD@Z"]}
 {"@id":"?LoadStdole2_WithSyskind@@YAJPEAPEAUITypeLib@@W4tagSYSKIND@@@Z","symbol_ids":["?LoadStdole2_WithSyskind@@YAJPEAPEAUITypeLib@@W4tagSYSKIND@@@Z"]}
 {"@id":"?OkToChangeType@GDTINFO_CP@@QEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z","symbol_ids":["?OkToChangeType@GDTINFO_CP@@QEAAJW4tagCHANGEKIND@@PEAUITypeInfo@@PEAG@Z"]}
 {"@id":"?ReleaseTypeAttr@CPTITypeInfoImpl@@UEAAXPEAUtagTYPEATTR@@@Z","symbol_ids":["?ReleaseTypeAttr@CPTITypeInfoImpl@@UEAAXPEAUtagTYPEATTR@@@Z"]}

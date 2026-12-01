@@ -1,9 +1,10 @@
 {"@id":"??$_Erase_tree@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@std@@@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAXAEAV?$throwingAllocator@U?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@std@@@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z","symbol_ids":["??$_Erase_tree@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@std@@@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAXAEAV?$throwingAllocator@U?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@std@@@@PEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@1@@Z","??$_Erase_tree@V?$throwingAllocator@U?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXH@std@@@std@@@std@@QEAAXAEAV?$throwingAllocator@U?$_Tree_node@U?$pair@QEAXH@std@@PEAX@std@@@@PEAU?$_Tree_node@U?$pair@QEAXH@std@@PEAX@1@@Z"]}
+{"@id":"??1?$ComPtr@UITypeInfo@@@WRL@Microsoft@@QEAA@XZ","symbol_ids":["??1?$ComPtr@UITypeInfo@@@WRL@Microsoft@@QEAA@XZ"]}
 {"@id":"??1GEN_DTINFO@@MEAA@XZ","symbol_ids":["??1GEN_DTINFO@@MEAA@XZ"]}
 {"@id":"??_GDYN_TYPEROOT@@IEAAPEAXI@Z","symbol_ids":["??_GDYN_TYPEROOT@@IEAAPEAXI@Z"]}
 {"@id":"?GetTypeAttr@CTypeInfo2@@UEAAJPEAPEAUtagTYPEATTR@@@Z","symbol_ids":["?GetTypeAttr@CTypeInfo2@@UEAAJPEAPEAUtagTYPEATTR@@@Z","CTypeInfo2::GetTypeAttr"]}
 {"@id":"?OpenForReadOnly@GTLibStorage@@SAJPEAUILockBytes@@PEAPEAUIStorage@@@Z","symbol_ids":["?OpenForReadOnly@GTLibStorage@@SAJPEAUILockBytes@@PEAPEAUIStorage@@@Z"]}
-{"@id":"?SafeGetLocaleInfo@@YAJKKPEAGH@Z","symbol_ids":["?SafeGetLocaleInfo@@YAJKKPEAGH@Z","SafeGetLocaleInfo"]}
+{"@id":"?SafeGetLocaleInfo@@YAJKKPEAGH@Z","symbol_ids":["?SafeGetLocaleInfo@@YAJKKPEAGH@Z"]}
 {"@id":"?SetFuncHelpContext@TYPE_DATA@@QEAAJIK@Z","symbol_ids":["?SetFuncHelpContext@TYPE_DATA@@QEAAJIK@Z"]}
 {"@id":"?UM271@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM271@@YAJPEAVCProxUniv@@ZZ"]}
 {"@id":"?UM437@@YAJPEAVCProxUniv@@ZZ","symbol_ids":["?UM437@@YAJPEAVCProxUniv@@ZZ"]}

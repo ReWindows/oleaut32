@@ -2,7 +2,7 @@
 {"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"]}
 {"@id":"?FreeFuncDesc@@YAXPEAUtagFUNCDESC@@@Z","symbol_ids":["?FreeFuncDesc@@YAXPEAUtagFUNCDESC@@@Z"]}
 {"@id":"?GetMarshalSizeMax@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z","symbol_ids":["?GetMarshalSizeMax@CStubRecordInfo@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"]}
-{"@id":"?GetSizeOfTypeDescrAdditionalBytes@CTypeLib2@@QEAAJTHTYPE@@W4tagSYSKIND@@PEAK@Z","symbol_ids":["?GetSizeOfTypeDescrAdditionalBytes@CTypeLib2@@QEAAJTHTYPE@@W4tagSYSKIND@@PEAK@Z","CTypeLib2::GetSizeOfTypeDescrAdditionalBytes"]}
+{"@id":"?GetSizeOfTypeDescrAdditionalBytes@CTypeLib2@@QEAAJTHTYPE@@W4tagSYSKIND@@PEAK@Z","symbol_ids":["?GetSizeOfTypeDescrAdditionalBytes@CTypeLib2@@QEAAJTHTYPE@@W4tagSYSKIND@@PEAK@Z"]}
 {"@id":"?HimptypeNext@IMPMGR@@QEBAII@Z","symbol_ids":["?HimptypeNext@IMPMGR@@QEBAII@Z"]}
 {"@id":"?QszLibIdOrFile@GenericTypeLibOLE@@IEAAPEAGXZ","symbol_ids":["?QszLibIdOrFile@GenericTypeLibOLE@@IEAAPEAGXZ"]}
 {"@id":"?SetPos@DOCFILE_STREAM@@UEAAJJ@Z","symbol_ids":["?SetPos@DOCFILE_STREAM@@UEAAJJ@Z"]}

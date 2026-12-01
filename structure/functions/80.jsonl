@@ -1,3 +1,4 @@
+{"@id":"<lambda_0b8918c8d591a6fb6e3d6c9ae74901e1>::operator()","symbol_ids":["<lambda_0b8918c8d591a6fb6e3d6c9ae74901e1>::operator()","<lambda_67f099d9231b3b943b48243ff4ef6d3c>::operator()","<lambda_840f61fd43bc63bb202adad368535ef5>::operator()","<lambda_dd4b5ff229a6afea5db0646946b9e3b5>::operator()","<lambda_ef950654a799e67c64b69332389fc11e>::operator()","<lambda_f1e2f7090d5af85d85041f417f253116>::operator()"]}
 {"@id":"?Call@CStreamOnBuffer@@UEAAJXZ","symbol_ids":["?Call@CStreamOnBuffer@@UEAAJXZ"]}
 {"@id":"?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CPDProxImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z","symbol_ids":["?ReadAt@FileLockBytes@@UEAAJT_ULARGE_INTEGER@@PEAXKPEAK@Z","FileLockBytes::ReadAt"]}

@@ -14,3 +14,4 @@
 {"@id":"VarDateFromUI1","symbol_ids":["VarDateFromUI1","VarR8FromUI1"]}
 {"@id":"__crt_debugger_hook","symbol_ids":["__crt_debugger_hook"]}
 {"@id":"nDays2HD","symbol_ids":["nDays2HD"]}
+{"@id":"wil::details::lambda_call<<lambda_67f099d9231b3b943b48243ff4ef6d3c> >::~lambda_call<<lambda_67f099d9231b3b943b48243ff4ef6d3c> >","symbol_ids":["wil::details::lambda_call<<lambda_67f099d9231b3b943b48243ff4ef6d3c> >::~lambda_call<<lambda_67f099d9231b3b943b48243ff4ef6d3c> >","wil::details::lambda_call<<lambda_840f61fd43bc63bb202adad368535ef5> >::~lambda_call<<lambda_840f61fd43bc63bb202adad368535ef5> >"]}

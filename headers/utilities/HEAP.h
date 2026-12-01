@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from oleaut32.dll by Windissect. 15 member(s).
+// Reconstructed from oleaut32.dll by Windissect. 16 member(s).
 class HEAP {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,6 +16,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Map64To32@HEAP@@QEAAJPEAVCTypeLib2@@PEAV1@PEAKK@Z
     long Map64To32(CTypeLib2*, HEAP *, unsigned long *, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?QtrOfHandle@HEAP@@QEBAPEAEK@Z
+    unsigned char * QtrOfHandle(unsigned long) const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReadHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z
     long ReadHeader(CTypeLib2*);
