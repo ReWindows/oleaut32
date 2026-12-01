@@ -15,3 +15,4 @@
 {"@id":"CStdStubBuffer_Invoke","symbol_ids":["CStdStubBuffer_Invoke"]}
 {"@id":"VARIANT_UserFree64","symbol_ids":["VARIANT_UserFree64"]}
 {"@id":"_IPropertyBag_RemoteRead_Thunk","symbol_ids":["_IPropertyBag_RemoteRead_Thunk"]}
+{"@id":"wmemcmp","symbol_ids":["wmemcmp"]}
