@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":614448,"/size":64,"@id":"?UM710@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626032,"/size":64,"@id":"?UM874@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359212,"/size":304,"@id":"?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656320,"/size":80,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655536,"/size":80,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144496,"/size":256,"@id":"SafeArrayAllocDescriptorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434604,"/size":180,"@id":"TraceTypeLibLoad"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482064,"/size":32,"@id":"VarI8FromBool"}

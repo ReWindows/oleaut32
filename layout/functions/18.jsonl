@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":595312,"/size":64,"@id":"?UM441@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600240,"/size":64,"@id":"?UM510@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614000,"/size":64,"@id":"?UM704@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658736,"/size":4,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657952,"/size":4,"@id":"`GetAllowedList'::`2'::`dynamic atexit destructor for 's_Lock''"}

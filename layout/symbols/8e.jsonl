@@ -13,6 +13,6 @@
 {"/rva":202944,"/size":404,"/vaddr":6442653888,"@id":"?SetTypeFlags@CTypeInfo2@@UEAAJI@Z"}
 {"/rva":601456,"/size":64,"/vaddr":6443052400,"@id":"?UM528@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":482784,"/size":64,"/vaddr":6442933728,"@id":"VarR8FromUI8"}
-{"/rva":811192,"/size":0,"/vaddr":6443262136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-0"}
-{"/rva":810672,"/size":0,"/vaddr":6443261616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":811144,"/size":0,"/vaddr":6443262088,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-private-l1-1-0"}
+{"/rva":810624,"/size":0,"/vaddr":6443261568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":872528,"/size":0,"/vaddr":6443323472,"@id":"__imp_CoGetClassObject"}

@@ -12,7 +12,7 @@
 {"/rva":828352,"/size":0,"/vaddr":6443279296,"@id":"Feature_DisableTypeLibMonikerFallbackForPp__private_lastUsedTickCount"}
 {"/rva":749192,"/size":0,"/vaddr":6443200136,"@id":"GUID_NULL"}
 {"/procedure_size":102,"/rva":216092,"/size":102,"/vaddr":6442667036,"@id":"GetRealClassFactory"}
-{"/rva":804545,"/size":0,"/vaddr":6443255489,"@id":"HWND_UserFree#1"}
+{"/rva":804497,"/size":0,"/vaddr":6443255441,"@id":"HWND_UserFree#1"}
 {"/rva":742064,"/size":0,"/vaddr":6443193008,"@id":"IID_IOleControlSite"}
 {"/procedure_size":162,"/rva":240680,"/size":162,"/vaddr":6442691624,"@id":"LEGAL_DAY"}
 {"/rva":288176,"/size":16,"/vaddr":6442739120,"@id":"VarI2FromI1"}

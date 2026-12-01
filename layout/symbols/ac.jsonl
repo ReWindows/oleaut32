@@ -15,4 +15,4 @@
 {"/rva":823296,"/size":0,"/vaddr":6443274240,"@id":"_ITypeInfo2ProxyVtbl"}
 {"/rva":716704,"/size":0,"/vaddr":6443167648,"@id":"__imp_CreateProxyFromTypeInfo"}
 {"/rva":717528,"/size":0,"/vaddr":6443168472,"@id":"__imp_RegQueryInfoKeyA"}
-{"/rva":657328,"/size":32,"/vaddr":6443108272,"@id":"_guard_dispatch_icall"}
+{"/rva":656544,"/size":32,"/vaddr":6443107488,"@id":"_guard_dispatch_icall"}

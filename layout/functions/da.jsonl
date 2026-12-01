@@ -8,7 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":621680,"/size":64,"@id":"?UM812@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631792,"/size":64,"@id":"?UM955@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634096,"/size":64,"@id":"?UM988@@YAJPEAVCProxUniv@@ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653504,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_2864392507@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487840,"/size":202,"@id":"HY2nDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63012,"/size":476,"@id":"LoadRegTypeLib_WithSyskind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133984,"/size":16,"@id":"SysAddRefString"}

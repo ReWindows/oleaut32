@@ -14,6 +14,6 @@
 {"/rva":742224,"/size":0,"/vaddr":6443193168,"@id":"IID_IOleUndoUnit"}
 {"/procedure_size":66,"/rva":354908,"/size":66,"/vaddr":6442805852,"@id":"StringValidateDestAndLengthW"}
 {"/rva":472016,"/size":688,"/vaddr":6442922960,"@id":"VarNeg"}
-{"/rva":811092,"/size":0,"/vaddr":6443262036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
+{"/rva":811044,"/size":0,"/vaddr":6443261988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
 {"/rva":825676,"/size":0,"/vaddr":6443276620,"@id":"__isa_enabled"}
 {"/procedure_size":39,"/rva":569368,"/size":39,"/vaddr":6443020312,"@id":"wil::details::lambda_call<`CUnivStubWrapper::Invoke'::`8'::<lambda_1> >::~lambda_call<`CUnivStubWrapper::Invoke'::`8'::<lambda_1> >"}

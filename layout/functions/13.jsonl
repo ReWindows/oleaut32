@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":600304,"/size":64,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10584,"/size":184,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503348,"/size":56,"@id":"AdjustUDSTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654224,"/size":64,"@id":"IPersistMemory_Load_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654720,"/size":240,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653472,"/size":64,"@id":"IPersistMemory_Load_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653968,"/size":240,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269120,"/size":176,"@id":"ITypeInfo_GetTypeAttr_Stub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291264,"/size":16,"@id":"VarI1FromR4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482720,"/size":32,"@id":"VarR8FromUI2"}

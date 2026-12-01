@@ -12,4 +12,4 @@
 {"/rva":502144,"/size":144,"/vaddr":6442953088,"@id":"OleLoadPictureFileEx"}
 {"/rva":673728,"/size":0,"/vaddr":6443124672,"@id":"__IErrorLogStubVtbl"}
 {"/rva":718880,"/size":0,"/vaddr":6443169824,"@id":"__imp_ObjectStublessClient7"}
-{"/procedure_size":12,"/rva":657404,"/size":12,"/vaddr":6443108348,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":656620,"/size":12,"/vaddr":6443107564,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$0"}

@@ -18,5 +18,5 @@
 {"/rva":651616,"/size":144,"/vaddr":6443102560,"@id":"ITypeLib_RemoteFindName_Thunk"}
 {"/rva":268576,"/size":16,"/vaddr":6442719520,"@id":"VarI4FromR4"}
 {"/rva":483136,"/size":16,"/vaddr":6442934080,"@id":"VarUI4FromDate"}
-{"/procedure_size":12,"/rva":657458,"/size":12,"/vaddr":6443108402,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":656674,"/size":12,"/vaddr":6443107618,"@id":"`RefCountMap<void *>::Increment'::`1'::dtor$2"}
 {"/procedure_size":39,"/rva":569368,"/size":39,"/vaddr":6443020312,"@id":"wil::details::lambda_call<`CStubWrapper::Invoke'::`8'::<lambda_1> >::~lambda_call<`CStubWrapper::Invoke'::`8'::<lambda_1> >"}

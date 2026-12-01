@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":357360,"/size":96,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359996,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272480,"/size":96,"@id":"ITypeInfo_GetNames_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658496,"/size":38,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657712,"/size":38,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

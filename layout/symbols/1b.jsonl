@@ -19,4 +19,4 @@
 {"/rva":718096,"/size":0,"/vaddr":6443169040,"@id":"__imp__o__seh_filter_dll"}
 {"/rva":322198,"/size":18,"/vaddr":6442773142,"@id":"__imp_load_IIDFromString"}
 {"/rva":321314,"/size":12,"/vaddr":6442772258,"@id":"_o___stdio_common_vswprintf_s"}
-{"/rva":796648,"/size":0,"/vaddr":6443247592,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
+{"/rva":796592,"/size":0,"/vaddr":6443247536,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}

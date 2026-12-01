@@ -7,7 +7,7 @@
 {"/rva":587696,"/size":64,"/vaddr":6443038640,"@id":"?UM334@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":597552,"/size":64,"/vaddr":6443048496,"@id":"?UM473@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":262168,"/size":388,"/vaddr":6442713112,"@id":"?VerifyPropFuncs@ElemInfoTable@@QEAAJPEAVCTypeLib2@@PEAUtagFuncDescr@@1@Z"}
-{"/rva":657104,"/size":32,"/vaddr":6443108048,"@id":"DispCheckICall"}
+{"/rva":656320,"/size":32,"/vaddr":6443107264,"@id":"DispCheckICall"}
 {"/rva":272032,"/size":80,"/vaddr":6442722976,"@id":"IEnumConnections_RemoteNext_Thunk"}
 {"/rva":275520,"/size":16,"/vaddr":6442726464,"@id":"ITypeInfo_ReleaseTypeAttr_Proxy"}
 {"/rva":651248,"/size":32,"/vaddr":6443102192,"@id":"ITypeLib_LocalReleaseTLibAttr_Thunk"}
@@ -15,7 +15,7 @@
 {"/rva":673392,"/size":0,"/vaddr":6443124336,"@id":"_IErrorInfoStubVtbl"}
 {"/rva":718680,"/size":0,"/vaddr":6443169624,"@id":"__imp_CStdStubBuffer_Invoke"}
 {"/rva":317444,"/size":104,"/vaddr":6442768388,"@id":"__scrt_dllmain_exception_filter"}
-{"/procedure_size":30,"/rva":658315,"/size":30,"/vaddr":6443109259,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"}
+{"/procedure_size":30,"/rva":657531,"/size":30,"/vaddr":6443108475,"@id":"`RefCountMap<tagSAFEARRAY *>::Increment'::`1'::dtor$1"}
 {"/rva":321740,"/size":100,"/vaddr":6442772684,"@id":"sscanf_s"}
 {"/rva":717264,"/size":0,"/vaddr":6443168208,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}
 {"/rva":719128,"/size":0,"/vaddr":6443170072,"@id":"combase_NULL_THUNK_DATA"}

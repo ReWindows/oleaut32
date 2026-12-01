@@ -9,7 +9,7 @@
 {"/rva":354220,"/size":148,"/vaddr":6442805164,"@id":"?SetTypeDocString@GenericTypeLibOLE@@QEAAJIPEAG@Z"}
 {"/rva":589680,"/size":64,"/vaddr":6443040624,"@id":"?UM362@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":613872,"/size":64,"/vaddr":6443064816,"@id":"?UM702@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":804624,"/size":0,"/vaddr":6443255568,"@id":"HWND_UserMarshal#1"}
+{"/rva":804576,"/size":0,"/vaddr":6443255520,"@id":"HWND_UserMarshal#1"}
 {"/rva":324144,"/size":16,"/vaddr":6442775088,"@id":"NdrProxyForwardingFunction12"}
 {"/rva":261696,"/size":32,"/vaddr":6442712640,"@id":"VarUI1FromUI2"}
 {"/rva":823616,"/size":0,"/vaddr":6443274560,"@id":"_IPersistPropertyBag2StubVtbl"}

@@ -11,6 +11,6 @@
 {"/rva":631408,"/size":64,"/vaddr":6443082352,"@id":"?UM94@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":631536,"/size":64,"/vaddr":6443082480,"@id":"?UM951@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":731664,"/size":0,"/vaddr":6443182608,"@id":"?ulPower10@@3QB_KB"}
-{"/rva":804709,"/size":0,"/vaddr":6443255653,"@id":"HWND_UserSize#1"}
+{"/rva":804661,"/size":0,"/vaddr":6443255605,"@id":"HWND_UserSize#1"}
 {"/rva":481824,"/size":0,"/vaddr":6442932768,"@id":"VarI2FromUI1"}
 {"/rva":321172,"/size":12,"/vaddr":6442772116,"@id":"_get_startup_argv_mode"}

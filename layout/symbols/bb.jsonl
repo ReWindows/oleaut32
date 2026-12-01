@@ -15,7 +15,7 @@
 {"/rva":272672,"/size":32,"/vaddr":6442723616,"@id":"VarCyFromI2"}
 {"/rva":287440,"/size":32,"/vaddr":6442738384,"@id":"VarCyFromUI2"}
 {"/rva":289120,"/size":0,"/vaddr":6442740064,"@id":"VarDateFromUI1"}
-{"/rva":810852,"/size":0,"/vaddr":6443261796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":810804,"/size":0,"/vaddr":6443261748,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":319976,"/size":20,"/vaddr":6442770920,"@id":"__crt_debugger_hook"}
 {"/rva":872512,"/size":0,"/vaddr":6443323456,"@id":"__imp_CLSIDFromString"}
 {"/rva":733024,"/size":0,"/vaddr":6443183968,"@id":"__real@41effffffff00000"}

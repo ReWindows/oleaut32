@@ -14,4 +14,4 @@
 {"/rva":718600,"/size":0,"/vaddr":6443169544,"@id":"__imp_EqualSid"}
 {"/rva":718864,"/size":0,"/vaddr":6443169808,"@id":"__imp_ObjectStublessClient23"}
 {"/rva":322765,"/size":18,"/vaddr":6442773709,"@id":"__imp_load_HPALETTE_UserSizeExt"}
-{"/rva":778176,"/size":0,"/vaddr":6443229120,"@id":"__rtc_iaa"}
+{"/rva":778144,"/size":0,"/vaddr":6443229088,"@id":"__rtc_iaa"}

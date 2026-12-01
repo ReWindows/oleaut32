@@ -10,7 +10,7 @@
 {"/rva":742000,"/size":0,"/vaddr":6443192944,"@id":"IID_IEnumConnectionPoints"}
 {"/rva":291376,"/size":272,"/vaddr":6442742320,"@id":"ITypeInfo_GetDocumentation_Proxy"}
 {"/rva":503120,"/size":16,"/vaddr":6442954064,"@id":"VarDecFromDate"}
-{"/rva":656648,"/size":36,"/vaddr":6443107592,"@id":"__GSHandlerCheck"}
+{"/rva":655864,"/size":36,"/vaddr":6443106808,"@id":"__GSHandlerCheck"}
 {"/rva":872576,"/size":0,"/vaddr":6443323520,"@id":"__imp_WindowsGetStringRawBuffer"}
 {"/rva":718392,"/size":0,"/vaddr":6443169336,"@id":"__imp__o___stdio_common_vswprintf_s"}
 {"/rva":322801,"/size":18,"/vaddr":6442773745,"@id":"__imp_load_HWND_UserMarshalExt"}

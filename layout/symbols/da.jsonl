@@ -12,7 +12,6 @@
 {"/rva":634096,"/size":64,"/vaddr":6443085040,"@id":"?UM988@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":394208,"/size":0,"/vaddr":6442845152,"@id":"?UnlockRegion@CStreamOnBuffer@@UEAAJT_ULARGE_INTEGER@@0K@Z"}
 {"/rva":750536,"/size":0,"/vaddr":6443201480,"@id":"?__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_1@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":653504,"/size":96,"/vaddr":6443104448,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_2864392507@@@details@wil@@QEAA_NXZ"}
 {"/rva":825912,"/size":0,"/vaddr":6443276856,"@id":"?dwBucketSize@@3PAKA"}
 {"/rva":757400,"/size":0,"/vaddr":6443208344,"@id":"?rcbPARAMDESCEX@CTypeLib2@@2QBEB"}
 {"/procedure_size":202,"/rva":487840,"/size":202,"/vaddr":6442938784,"@id":"HY2nDays"}
@@ -20,8 +19,8 @@
 {"/rva":63012,"/size":476,"/vaddr":6442513956,"@id":"LoadRegTypeLib_WithSyskind"}
 {"/rva":133984,"/size":16,"/vaddr":6442584928,"@id":"SysAddRefString"}
 {"/rva":671456,"/size":0,"/vaddr":6443122400,"@id":"_IEnumVARIANTProxyVtbl"}
-{"/rva":810612,"/size":0,"/vaddr":6443261556,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":811312,"/size":0,"/vaddr":6443262256,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":810564,"/size":0,"/vaddr":6443261508,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":811264,"/size":0,"/vaddr":6443262208,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":717160,"/size":0,"/vaddr":6443168104,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":735000,"/size":0,"/vaddr":6443185944,"@id":"__real@40f5180000000000"}
 {"/rva":674368,"/size":0,"/vaddr":6443125312,"@id":"_dcomoa_BaseIIDList"}

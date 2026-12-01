@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623344,"/size":64,"@id":"?UM836@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314064,"/size":204,"@id":"VarI8FromDec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286880,"/size":60,"@id":"VarI8FromR8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657040,"/size":12,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656256,"/size":12,"@id":"_CxxThrowException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320436,"/size":68,"@id":"_RTC_Terminate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

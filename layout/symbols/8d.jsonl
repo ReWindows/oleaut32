@@ -13,7 +13,7 @@
 {"/rva":595888,"/size":64,"/vaddr":6443046832,"@id":"?UM44@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":598896,"/size":64,"/vaddr":6443049840,"@id":"?UM492@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":459296,"/size":160,"/vaddr":6442910240,"@id":"ClearCustData"}
-{"/rva":796480,"/size":0,"/vaddr":6443247424,"@id":"Feature_FixBadDerefInTypelibConstData__descriptor"}
+{"/rva":796448,"/size":0,"/vaddr":6443247392,"@id":"Feature_FixBadDerefInTypelibConstData__descriptor"}
 {"/rva":501520,"/size":96,"/vaddr":6442952464,"@id":"HWND_UserMarshal"}
 {"/rva":677840,"/size":0,"/vaddr":6443128784,"@id":"IOleInPlaceSiteWindowless_table"}
 {"/rva":394208,"/size":0,"/vaddr":6442845152,"@id":"ITypeInfo_GetIDsOfNames_Proxy"}

@@ -15,7 +15,7 @@
 {"/rva":830308,"/size":0,"/vaddr":6443281252,"@id":"?g_fSBCS@@3HA"}
 {"/rva":501008,"/size":0,"/vaddr":6442951952,"@id":"HDC_UserFree"}
 {"/rva":749368,"/size":0,"/vaddr":6443200312,"@id":"IID_IStorage"}
-{"/procedure_size":38,"/rva":658221,"/size":38,"/vaddr":6443109165,"@id":"LPSAFEARRAY_UserSize64$fin$0"}
-{"/rva":810752,"/size":0,"/vaddr":6443261696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/procedure_size":38,"/rva":657437,"/size":38,"/vaddr":6443108381,"@id":"LPSAFEARRAY_UserSize64$fin$0"}
+{"/rva":810704,"/size":0,"/vaddr":6443261648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":717200,"/size":0,"/vaddr":6443168144,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":717808,"/size":0,"/vaddr":6443168752,"@id":"__imp_SetEvent"}

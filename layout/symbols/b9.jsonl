@@ -22,4 +22,4 @@
 {"/rva":272480,"/size":96,"/vaddr":6442723424,"@id":"ITypeInfo_GetNames_Proxy"}
 {"/rva":673280,"/size":0,"/vaddr":6443124224,"@id":"_ITypeInfo2StubVtbl"}
 {"/rva":718256,"/size":0,"/vaddr":6443169200,"@id":"__imp__o_strcat_s"}
-{"/procedure_size":38,"/rva":658496,"/size":38,"/vaddr":6443109440,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/procedure_size":38,"/rva":657712,"/size":38,"/vaddr":6443108656,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

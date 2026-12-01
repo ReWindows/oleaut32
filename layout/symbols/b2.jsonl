@@ -11,7 +11,7 @@
 {"/rva":609200,"/size":64,"/vaddr":6443060144,"@id":"?UM637@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":828920,"/size":0,"/vaddr":6443279864,"@id":"?g_fOaPerUserTlibReg@@3HA"}
 {"/rva":828792,"/size":0,"/vaddr":6443279736,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
-{"/rva":804747,"/size":0,"/vaddr":6443255691,"@id":"HWND_UserSize64"}
+{"/rva":804699,"/size":0,"/vaddr":6443255643,"@id":"HWND_UserSize64"}
 {"/rva":742208,"/size":0,"/vaddr":6443193152,"@id":"IID_IPerPropertyBrowsing"}
 {"/rva":742144,"/size":0,"/vaddr":6443193088,"@id":"IID_IViewObjectEx"}
 {"/rva":774104,"/size":0,"/vaddr":6443225048,"@id":"__DefaultResolveDelayLoadedAPIFlags"}

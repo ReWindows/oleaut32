@@ -15,9 +15,9 @@
 {"/rva":828624,"/size":0,"/vaddr":6443279568,"@id":"?wil_details_kernelbaseModuleHandle@?1??wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z@4PEAUHINSTANCE__@@EA"}
 {"/rva":310640,"/size":32,"/vaddr":6442761584,"@id":"CStdStubBuffer2_Release"}
 {"/procedure_size":159,"/rva":269376,"/size":159,"/vaddr":6442720320,"@id":"ConvUI8FromR8"}
-{"/rva":796600,"/size":0,"/vaddr":6443247544,"@id":"Feature_Servicing_MSRC106852RegressionFix__descriptor"}
+{"/rva":796568,"/size":0,"/vaddr":6443247512,"@id":"Feature_Servicing_MSRC106852RegressionFix__descriptor"}
 {"/rva":501008,"/size":0,"/vaddr":6442951952,"@id":"HACCEL_UserFree"}
 {"/rva":507952,"/size":304,"/vaddr":6442958896,"@id":"VarFormatCurrency"}
 {"/rva":279760,"/size":48,"/vaddr":6442730704,"@id":"VarR4FromCy"}
-{"/procedure_size":54,"/rva":658061,"/size":54,"/vaddr":6443109005,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/procedure_size":54,"/rva":657277,"/size":54,"/vaddr":6443108221,"@id":"`dllmain_dispatch'::`1'::filt$0"}
 {"/rva":716848,"/size":0,"/vaddr":6443167792,"@id":"api-ms-win-core-datetime-l1-1-0_NULL_THUNK_DATA"}

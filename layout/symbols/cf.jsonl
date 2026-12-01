@@ -22,6 +22,6 @@
 {"/rva":717440,"/size":0,"/vaddr":6443168384,"@id":"__imp_SetThreadToken"}
 {"/rva":719096,"/size":0,"/vaddr":6443170040,"@id":"__imp_WdtpInterfacePointer_UserUnmarshal64"}
 {"/rva":719400,"/size":0,"/vaddr":6443170344,"@id":"__xi_a"}
-{"/rva":698272,"/size":0,"/vaddr":6443149216,"@id":"g_rgpfnDisp"}
-{"/rva":796968,"/size":0,"/vaddr":6443247912,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":690080,"/size":0,"/vaddr":6443141024,"@id":"g_rgpfnDisp"}
+{"/rva":796912,"/size":0,"/vaddr":6443247856,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":718552,"/size":0,"/vaddr":6443169496,"@id":"api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA"}

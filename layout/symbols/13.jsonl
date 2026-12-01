@@ -12,13 +12,13 @@
 {"/rva":600304,"/size":64,"/vaddr":6443051248,"@id":"?UM511@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":10584,"/size":184,"/vaddr":6442461528,"@id":"?UpdateInfoDefOfName@CTypeInfo2@@QEAAXK@Z"}
 {"/procedure_size":56,"/rva":503348,"/size":56,"/vaddr":6442954292,"@id":"AdjustUDSTime"}
-{"/rva":654224,"/size":64,"/vaddr":6443105168,"@id":"IPersistMemory_Load_Proxy"}
-{"/rva":654720,"/size":240,"/vaddr":6443105664,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
+{"/rva":653472,"/size":64,"/vaddr":6443104416,"@id":"IPersistMemory_Load_Proxy"}
+{"/rva":653968,"/size":240,"/vaddr":6443104912,"@id":"ITypeInfo2_GetDocumentation2_Proxy"}
 {"/rva":269120,"/size":176,"/vaddr":6442720064,"@id":"ITypeInfo_GetTypeAttr_Stub"}
 {"/rva":256944,"/size":16,"/vaddr":6442707888,"@id":"ITypeInfo_ReleaseVarDesc_Proxy"}
 {"/rva":291264,"/size":16,"/vaddr":6442742208,"@id":"VarI1FromR4"}
 {"/rva":482720,"/size":32,"/vaddr":6442933664,"@id":"VarR8FromUI2"}
-{"/rva":796208,"/size":0,"/vaddr":6443247152,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
-{"/rva":796800,"/size":0,"/vaddr":6443247744,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":796176,"/size":0,"/vaddr":6443247120,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
+{"/rva":796744,"/size":0,"/vaddr":6443247688,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":718896,"/size":0,"/vaddr":6443169840,"@id":"__imp_ObjectStublessClient13"}
 {"/procedure_size":208,"/rva":318992,"/size":208,"/vaddr":6442769936,"@id":"__scrt_initialize_thread_safe_statics"}

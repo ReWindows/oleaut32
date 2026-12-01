@@ -17,11 +17,11 @@
 {"/rva":460392,"/size":56,"/vaddr":6442911336,"@id":"?WriteHeader@HEAP@@QEAAJPEAVCTypeLib2@@@Z"}
 {"/rva":828888,"/size":0,"/vaddr":6443279832,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":826368,"/size":0,"/vaddr":6443277312,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
-{"/rva":653920,"/size":80,"/vaddr":6443104864,"@id":"IClassFactory2_CreateInstanceLic_Proxy"}
+{"/rva":653168,"/size":80,"/vaddr":6443104112,"@id":"IClassFactory2_CreateInstanceLic_Proxy"}
 {"/rva":269072,"/size":48,"/vaddr":6442720016,"@id":"ITypeInfo_RemoteGetTypeAttr_Thunk"}
-{"/rva":655968,"/size":196,"/vaddr":6443106912,"@id":"ITypeLib_FindName_Proxy"}
+{"/rva":655184,"/size":196,"/vaddr":6443106128,"@id":"ITypeLib_FindName_Proxy"}
 {"/rva":207048,"/size":88,"/vaddr":6442657992,"@id":"IndexOfParam"}
-{"/procedure_size":38,"/rva":657911,"/size":38,"/vaddr":6443108855,"@id":"LPSAFEARRAY_Marshal$fin$0"}
+{"/procedure_size":38,"/rva":657127,"/size":38,"/vaddr":6443108071,"@id":"LPSAFEARRAY_Marshal$fin$0"}
 {"/rva":323520,"/size":16,"/vaddr":6442774464,"@id":"ObjectStublessClient5"}
 {"/procedure_size":1746,"/rva":177032,"/size":1746,"/vaddr":6442627976,"@id":"RenderDate"}
 {"/rva":635152,"/size":48,"/vaddr":6443086096,"@id":"UnivGetTypeInfo"}

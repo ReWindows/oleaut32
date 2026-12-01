@@ -21,7 +21,7 @@
 {"/rva":143792,"/size":336,"/vaddr":6442594736,"@id":"SafeArrayCreateEx"}
 {"/rva":297520,"/size":32,"/vaddr":6442748464,"@id":"SetOaNoCache"}
 {"/rva":434400,"/size":204,"/vaddr":6442885344,"@id":"TraceGetDocumentationDllLoad"}
-{"/rva":658752,"/size":672,"/vaddr":6443109696,"@id":"VariantCopyInd"}
+{"/rva":657968,"/size":672,"/vaddr":6443108912,"@id":"VariantCopyInd"}
 {"/rva":717168,"/size":0,"/vaddr":6443168112,"@id":"__imp_GetModuleHandleW"}
 {"/rva":717552,"/size":0,"/vaddr":6443168496,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":718336,"/size":0,"/vaddr":6443169280,"@id":"__imp_strchr"}

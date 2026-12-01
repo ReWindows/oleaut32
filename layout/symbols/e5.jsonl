@@ -10,14 +10,14 @@
 {"/rva":323776,"/size":16,"/vaddr":6442774720,"@id":"ObjectStublessClient27"}
 {"/rva":282336,"/size":32,"/vaddr":6442733280,"@id":"VarI2FromUI4"}
 {"/rva":257504,"/size":3600,"/vaddr":6442708448,"@id":"VarMul"}
-{"/rva":811052,"/size":0,"/vaddr":6443261996,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":811004,"/size":0,"/vaddr":6443261948,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
 {"/rva":828200,"/size":0,"/vaddr":6443279144,"@id":"__hmod__api_ms_win_core_winrt_string_l1_1_0_dll"}
 {"/rva":718656,"/size":0,"/vaddr":6443169600,"@id":"__imp_CoDoesOtherSideSupportUDTMarshaling"}
 {"/rva":717592,"/size":0,"/vaddr":6443168536,"@id":"__imp_RegCreateKeyExA"}
 {"/rva":718448,"/size":0,"/vaddr":6443169392,"@id":"__imp___CxxFrameHandler4"}
 {"/rva":718072,"/size":0,"/vaddr":6443169016,"@id":"__imp__ltow_s"}
 {"/rva":718248,"/size":0,"/vaddr":6443169192,"@id":"__imp_remove"}
-{"/rva":778192,"/size":0,"/vaddr":6443229136,"@id":"__rtc_taa"}
+{"/rva":778160,"/size":0,"/vaddr":6443229104,"@id":"__rtc_taa"}
 {"/rva":321460,"/size":0,"/vaddr":6442772404,"@id":"_o_ceil"}
 {"/rva":365468,"/size":100,"/vaddr":6442816412,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
 {"/rva":718008,"/size":0,"/vaddr":6443168952,"@id":"api-ms-win-core-wow64-l1-1-1_NULL_THUNK_DATA"}

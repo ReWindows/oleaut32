@@ -7,6 +7,6 @@
 {"/rva":634736,"/size":64,"/vaddr":6443085680,"@id":"?UM997@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":828376,"/size":0,"/vaddr":6443279320,"@id":"Feature_Standalone_26_02_NonSec__private_cppFeatureState"}
 {"/rva":121060,"/size":60,"/vaddr":6442572004,"@id":"OaDeleteCriticalSection"}
-{"/rva":659424,"/size":736,"/vaddr":6443110368,"@id":"VariantCopy"}
+{"/rva":658640,"/size":736,"/vaddr":6443109584,"@id":"VariantCopy"}
 {"/rva":681536,"/size":0,"/vaddr":6443132480,"@id":"_IPersistStreamInitProxyVtbl"}
 {"/rva":681376,"/size":0,"/vaddr":6443132320,"@id":"_IPictureProxyVtbl"}

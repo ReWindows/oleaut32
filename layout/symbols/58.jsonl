@@ -11,7 +11,6 @@
 {"/rva":595952,"/size":64,"/vaddr":6443046896,"@id":"?UM450@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":612528,"/size":64,"/vaddr":6443063472,"@id":"?UM684@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":648016,"/size":184,"/vaddr":6443098960,"@id":"?Write@CStreamOnBuffer@@UEAAJPEBXKPEAK@Z"}
-{"/rva":833376,"/size":0,"/vaddr":6443284320,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_2864392507@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_2864392507@@@details@3@XZ@4V453@A"}
 {"/rva":646424,"/size":44,"/vaddr":6443097368,"@id":"DispMarshalHresult"}
 {"/rva":282560,"/size":48,"/vaddr":6442733504,"@id":"OleLoadPicture"}
 {"/procedure_size":87,"/rva":354780,"/size":87,"/vaddr":6442805724,"@id":"StringVPrintfWorkerW"}
@@ -19,4 +18,4 @@
 {"/rva":718856,"/size":0,"/vaddr":6443169800,"@id":"__imp_ObjectStublessClient15"}
 {"/rva":718248,"/size":0,"/vaddr":6443169192,"@id":"__imp__o_remove"}
 {"/rva":674960,"/size":0,"/vaddr":6443125904,"@id":"_dcomoff_StubVtblList"}
-{"/procedure_size":32,"/rva":657873,"/size":32,"/vaddr":6443108817,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":657089,"/size":32,"/vaddr":6443108033,"@id":"`ATL::CCriticalSection::CCriticalSection'::`1'::filt$0"}

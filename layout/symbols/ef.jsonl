@@ -14,7 +14,7 @@
 {"/procedure_size":303,"/rva":248544,"/size":303,"/vaddr":6442699488,"@id":"RegisterInterfaceWorker"}
 {"/rva":138992,"/size":1904,"/vaddr":6442589936,"@id":"VARIANT_UserUnmarshal64"}
 {"/rva":678688,"/size":0,"/vaddr":6443129632,"@id":"_IPicture2StubVtbl"}
-{"/rva":810532,"/size":0,"/vaddr":6443261476,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
+{"/rva":810484,"/size":0,"/vaddr":6443261428,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":719272,"/size":0,"/vaddr":6443170216,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":718648,"/size":0,"/vaddr":6443169592,"@id":"__imp_WdtpInterfacePointer_UserUnmarshal"}
 {"/rva":718592,"/size":0,"/vaddr":6443169536,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

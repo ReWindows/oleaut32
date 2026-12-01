@@ -16,6 +16,6 @@
 {"/rva":671904,"/size":0,"/vaddr":6443122848,"@id":"__IErrorLogProxyVtbl"}
 {"/rva":718264,"/size":0,"/vaddr":6443169208,"@id":"__imp__o_strcpy_s"}
 {"/rva":321290,"/size":12,"/vaddr":6442772234,"@id":"_o___stdio_common_vsscanf"}
-{"/procedure_size":38,"/rva":657649,"/size":38,"/vaddr":6443108593,"@id":"`BRECORD_ValidateBuffer'::`1'::fin$0"}
+{"/procedure_size":38,"/rva":656865,"/size":38,"/vaddr":6443107809,"@id":"`BRECORD_ValidateBuffer'::`1'::fin$0"}
 {"/procedure_size":96,"/rva":488700,"/size":96,"/vaddr":6442939644,"@id":"nDays2HY"}
 {"/rva":718520,"/size":0,"/vaddr":6443169464,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}

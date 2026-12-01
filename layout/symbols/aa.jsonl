@@ -11,5 +11,5 @@
 {"/rva":682208,"/size":0,"/vaddr":6443133152,"@id":"_IOleControlProxyVtbl"}
 {"/rva":828216,"/size":0,"/vaddr":6443279160,"@id":"__hmod__ext_ms_win_ole32_oleautomation_l1_1_0_dll"}
 {"/rva":828544,"/size":0,"/vaddr":6443279488,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
-{"/rva":657064,"/size":12,"/vaddr":6443108008,"@id":"memcpy"}
+{"/rva":656280,"/size":12,"/vaddr":6443107224,"@id":"memcpy"}
 {"/rva":364084,"/size":244,"/vaddr":6442815028,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

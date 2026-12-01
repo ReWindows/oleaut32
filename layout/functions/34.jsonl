@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":597360,"/size":64,"@id":"?UM470@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516424,"/size":380,"@id":"?VarVtOfUDT@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312992,"/size":12,"@id":"CreateStdDispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656164,"/size":156,"@id":"ITypeLib_GetLibAttr_Stub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655380,"/size":156,"@id":"ITypeLib_GetLibAttr_Stub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324288,"/size":16,"@id":"IUnknown_Release_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480376,"/size":80,"@id":"IsArabic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658189,"/size":26,"@id":"LPSAFEARRAY_UserMarshal64$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657405,"/size":26,"@id":"LPSAFEARRAY_UserMarshal64$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315776,"/size":64,"@id":"VarI1FromR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287584,"/size":64,"@id":"VarR4FromR8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483152,"/size":64,"@id":"VarUI4FromDisp"}

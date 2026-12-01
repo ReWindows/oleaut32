@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":618288,"/size":64,"@id":"?UM765@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515948,"/size":476,"@id":"?VarVtOfTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235896,"/size":638,"@id":"EditStrFromReal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654000,"/size":112,"@id":"IEnumConnectionPoints_Next_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653248,"/size":112,"@id":"IEnumConnectionPoints_Next_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502416,"/size":80,"@id":"OleSavePictureFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67440,"/size":2624,"@id":"VarDateFromStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321532,"/size":108,"@id":"_vsnwprintf"}

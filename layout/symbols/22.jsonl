@@ -11,7 +11,7 @@
 {"/rva":359212,"/size":304,"/vaddr":6442810156,"@id":"?WriteString@GenericTypeLibOLE@@IEAAJPEAVSTREAM@@I@Z"}
 {"/rva":828872,"/size":0,"/vaddr":6443279816,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":741968,"/size":0,"/vaddr":6443192912,"@id":"IID_IOleInPlaceSiteEx"}
-{"/rva":656320,"/size":80,"/vaddr":6443107264,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
+{"/rva":655536,"/size":80,"/vaddr":6443106480,"@id":"ITypeLib_GetTypeInfoCount_Proxy"}
 {"/rva":322380,"/size":0,"/vaddr":6442773324,"@id":"IsSTGMEDIUM_UserUnmarshalExtPresent"}
 {"/rva":144496,"/size":256,"/vaddr":6442595440,"@id":"SafeArrayAllocDescriptorEx"}
 {"/rva":434604,"/size":180,"/vaddr":6442885548,"@id":"TraceTypeLibLoad"}
@@ -19,10 +19,10 @@
 {"/rva":676576,"/size":0,"/vaddr":6443127520,"@id":"_IConnectionPointContainerStubVtbl"}
 {"/rva":680880,"/size":0,"/vaddr":6443131824,"@id":"_IFontEventsDispProxyVtbl"}
 {"/rva":680960,"/size":0,"/vaddr":6443131904,"@id":"_IOleParentUndoUnitProxyVtbl"}
-{"/rva":776651,"/size":0,"/vaddr":6443227595,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":776619,"/size":0,"/vaddr":6443227563,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":717232,"/size":0,"/vaddr":6443168176,"@id":"__imp_FormatMessageW"}
 {"/rva":872888,"/size":0,"/vaddr":6443323832,"@id":"__imp_SxsOleAut32MapConfiguredClsidToReferenceClsid"}
 {"/rva":322306,"/size":18,"/vaddr":6442773250,"@id":"__imp_load_CoUnmarshalHresult"}
 {"/rva":324412,"/size":0,"/vaddr":6442775356,"@id":"__scrt_stub_for_acrt_thread_attach"}
 {"/rva":321290,"/size":0,"/vaddr":6442772234,"@id":"__stdio_common_vsscanf"}
-{"/procedure_size":12,"/rva":658297,"/size":12,"/vaddr":6443109241,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":657513,"/size":12,"/vaddr":6443108457,"@id":"`std::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > >::_Tree_temp_node<throwingAllocator<std::_Tree_node<std::pair<unsigned short * const,int>,void *> > ><std::piecewise_construct_t const &,std::tuple<unsigned short * const &>,std::tuple<> >'::`1'::dtor$1"}

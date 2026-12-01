@@ -13,7 +13,7 @@
 {"/rva":742048,"/size":0,"/vaddr":6443192992,"@id":"IID_IOleControl"}
 {"/rva":314064,"/size":204,"/vaddr":6442765008,"@id":"VarI8FromDec"}
 {"/rva":286880,"/size":60,"/vaddr":6442737824,"@id":"VarI8FromR8"}
-{"/rva":657040,"/size":12,"/vaddr":6443107984,"@id":"_CxxThrowException"}
+{"/rva":656256,"/size":12,"/vaddr":6443107200,"@id":"_CxxThrowException"}
 {"/rva":678512,"/size":0,"/vaddr":6443129456,"@id":"_IProvideMultipleClassInfoStubVtbl"}
 {"/rva":320436,"/size":68,"/vaddr":6442771380,"@id":"_RTC_Terminate"}
 {"/procedure_size":12,"/rva":6192,"/size":12,"/vaddr":6442457136,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

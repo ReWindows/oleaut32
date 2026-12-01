@@ -13,7 +13,7 @@
 {"/rva":615280,"/size":64,"/vaddr":6443066224,"@id":"?UM722@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":828728,"/size":0,"/vaddr":6443279672,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":501040,"/size":0,"/vaddr":6442951984,"@id":"HDC_UserSize"}
-{"/rva":804583,"/size":0,"/vaddr":6443255527,"@id":"HWND_UserFree64"}
+{"/rva":804535,"/size":0,"/vaddr":6443255479,"@id":"HWND_UserFree64"}
 {"/rva":314528,"/size":148,"/vaddr":6442765472,"@id":"VarDateFromDec"}
 {"/rva":231520,"/size":624,"/vaddr":6442682464,"@id":"VarDecFromR4"}
 {"/rva":672496,"/size":0,"/vaddr":6443123440,"@id":"_IDispatchStubVtbl"}

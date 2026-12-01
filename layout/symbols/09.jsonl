@@ -15,7 +15,7 @@
 {"/rva":481440,"/size":64,"/vaddr":6442932384,"@id":"VarDateFromUI4"}
 {"/rva":275456,"/size":32,"/vaddr":6442726400,"@id":"VarI4FromUI8"}
 {"/rva":73936,"/size":164,"/vaddr":6442524880,"@id":"VarR8FromStr"}
-{"/rva":833392,"/size":0,"/vaddr":6443284336,"@id":"__dyn_tls_init_callback"}
+{"/rva":833360,"/size":0,"/vaddr":6443284304,"@id":"__dyn_tls_init_callback"}
 {"/rva":716840,"/size":0,"/vaddr":6443167784,"@id":"__imp_GetDateFormatW"}
 {"/rva":717912,"/size":0,"/vaddr":6443168856,"@id":"__imp_GetTickCount"}
 {"/rva":717464,"/size":0,"/vaddr":6443168408,"@id":"__imp_IsProcessorFeaturePresent"}

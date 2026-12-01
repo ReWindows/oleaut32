@@ -10,7 +10,7 @@
 {"/rva":116304,"/size":112,"/vaddr":6442567248,"@id":"?_SafeArrayFreeData@@YAXPEAX@Z"}
 {"/rva":750488,"/size":0,"/vaddr":6443201432,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/procedure_size":39,"/rva":233296,"/size":39,"/vaddr":6442684240,"@id":"FFullyQualified"}
-{"/rva":653872,"/size":48,"/vaddr":6443104816,"@id":"IAdviseSinkEx_OnViewStatusChange_Proxy"}
+{"/rva":653120,"/size":48,"/vaddr":6443104064,"@id":"IAdviseSinkEx_OnViewStatusChange_Proxy"}
 {"/rva":190560,"/size":132,"/vaddr":6442641504,"@id":"VerifyLcid"}
 {"/rva":718496,"/size":0,"/vaddr":6443169440,"@id":"__imp__initterm"}
 {"/rva":322783,"/size":18,"/vaddr":6442773727,"@id":"__imp_load_STGMEDIUM_UserMarshalExt"}

@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":628144,"/size":64,"@id":"?UM903@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275136,"/size":96,"@id":"OleTranslateColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165408,"/size":32,"@id":"SysStringLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660752,"/size":14,"@id":"VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659968,"/size":14,"@id":"VariantInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324424,"/size":24,"@id":"__scrt_stub_for_is_c_termination_complete"}

@@ -17,7 +17,7 @@
 {"/rva":581552,"/size":64,"/vaddr":6443032496,"@id":"?UM247@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":617584,"/size":64,"/vaddr":6443068528,"@id":"?UM755@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":323616,"/size":16,"/vaddr":6442774560,"@id":"CStdStubBuffer_IsIIDSupported"}
-{"/rva":653712,"/size":48,"/vaddr":6443104656,"@id":"IAdviseSinkEx_OnRename_Proxy"}
+{"/rva":652960,"/size":48,"/vaddr":6443103904,"@id":"IAdviseSinkEx_OnRename_Proxy"}
 {"/rva":292416,"/size":148,"/vaddr":6442743360,"@id":"OACreateTypeLib2"}
 {"/rva":213856,"/size":880,"/vaddr":6442664800,"@id":"VARIANT_UserSize64"}
 {"/rva":481152,"/size":64,"/vaddr":6442932096,"@id":"VarDateFromI4"}

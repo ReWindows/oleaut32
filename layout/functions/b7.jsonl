@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":634928,"/size":64,"@id":"?UM99@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250000,"/size":160,"@id":"ITypeInfo_GetFuncDesc_Stub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481504,"/size":96,"@id":"VarDateFromUI8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658464,"/size":12,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657680,"/size":12,"@id":"`dynamic atexit destructor for 'SafeArrayDescriptorRefCounts''"}

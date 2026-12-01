@@ -17,7 +17,7 @@
 {"/rva":631920,"/size":64,"/vaddr":6443082864,"@id":"?UM957@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":322380,"/size":0,"/vaddr":6442773324,"@id":"IsRegisterActiveObjectExtPresent"}
 {"/rva":10768,"/size":164,"/vaddr":6442461712,"@id":"LHashValOfNameSys"}
-{"/procedure_size":38,"/rva":657829,"/size":38,"/vaddr":6443108773,"@id":"LPSAFEARRAY_Size$fin$0"}
+{"/procedure_size":38,"/rva":657045,"/size":38,"/vaddr":6443107989,"@id":"LPSAFEARRAY_Size$fin$0"}
 {"/rva":304016,"/size":1028,"/vaddr":6442754960,"@id":"VARIANT_UserMarshal64"}
 {"/rva":274016,"/size":16,"/vaddr":6442724960,"@id":"VarBstrFromUI2"}
 {"/rva":481280,"/size":48,"/vaddr":6442932224,"@id":"VarDateFromR4"}

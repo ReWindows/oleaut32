@@ -8,7 +8,6 @@
 {"/rva":202800,"/size":144,"/vaddr":6442653744,"@id":"?SetVersion@CTypeLib2@@UEAAJGG@Z"}
 {"/rva":598000,"/size":64,"/vaddr":6443048944,"@id":"?UM47@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":245832,"/size":68,"/vaddr":6442696776,"@id":"?find@?$_Tree@V?$_Tmap_traits@PEAUtagSAFEARRAY@@HU?$less@PEAUtagSAFEARRAY@@@std@@V?$throwingAllocator@U?$pair@QEAUtagSAFEARRAY@@H@std@@@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@@2@AEBQEAUtagSAFEARRAY@@@Z"}
-{"/rva":830956,"/size":0,"/vaddr":6443281900,"@id":"Feature_2864392507__private_lastUsedTickCount"}
 {"/rva":52512,"/size":1268,"/vaddr":6442503456,"@id":"LoadTypeLibEx"}
 {"/rva":64720,"/size":288,"/vaddr":6442515664,"@id":"SystemTimeToVariantTime"}
 {"/rva":283424,"/size":32,"/vaddr":6442734368,"@id":"VarR8FromI1"}

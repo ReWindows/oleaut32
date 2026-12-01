@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":624048,"/size":64,"@id":"?UM846@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215944,"/size":141,"@id":"CreateRealStub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64628,"/size":92,"@id":"ErrPackDate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654608,"/size":112,"@id":"ITypeComp_BindType_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653856,"/size":112,"@id":"ITypeComp_BindType_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282608,"/size":144,"@id":"OleLoadPictureEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310752,"/size":908,"@id":"VarCyFromDec"}

@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":632432,"/size":64,"@id":"?UM964@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214736,"/size":96,"@id":"BSTR_UserSize64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65876,"/size":396,"@id":"GetDateInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655632,"/size":240,"@id":"ITypeLib2_GetDocumentation2_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654848,"/size":240,"@id":"ITypeLib2_GetDocumentation2_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140896,"/size":172,"@id":"SafeArrayDestroyDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478064,"/size":16,"@id":"VarDecAdd"}

@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":515888,"/size":60,"@id":"?VarVtOfIface@@YAJPEAUITypeInfo@@PEAUtagTYPEATTR@@PEAGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487636,"/size":195,"@id":"GDMY2nDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268976,"/size":96,"@id":"IEnumOleUndoUnits_Next_Proxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654960,"/size":84,"@id":"ITypeInfo_CreateInstance_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654208,"/size":84,"@id":"ITypeInfo_CreateInstance_Proxy"}

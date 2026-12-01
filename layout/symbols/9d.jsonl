@@ -8,6 +8,6 @@
 {"/rva":730552,"/size":0,"/vaddr":6443181496,"@id":"IID_CTypeInfo2"}
 {"/rva":476480,"/size":64,"/vaddr":6442927424,"@id":"VarCyFix"}
 {"/rva":508256,"/size":144,"/vaddr":6442959200,"@id":"VarFormatDateTime"}
-{"/rva":796672,"/size":0,"/vaddr":6443247616,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":796616,"/size":0,"/vaddr":6443247560,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":719200,"/size":0,"/vaddr":6443170144,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":828504,"/size":0,"/vaddr":6443279448,"@id":"g_wil_details_internalRecordFeatureUsage"}

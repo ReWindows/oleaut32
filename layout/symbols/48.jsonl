@@ -10,7 +10,7 @@
 {"/rva":604016,"/size":64,"/vaddr":6443054960,"@id":"?UM564@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":605872,"/size":64,"/vaddr":6443056816,"@id":"?UM590@@YAJPEAVCProxUniv@@ZZ"}
 {"/rva":612848,"/size":64,"/vaddr":6443063792,"@id":"?UM689@@YAJPEAVCProxUniv@@ZZ"}
-{"/rva":654288,"/size":64,"/vaddr":6443105232,"@id":"IPersistMemory_Save_Proxy"}
+{"/rva":653536,"/size":64,"/vaddr":6443104480,"@id":"IPersistMemory_Save_Proxy"}
 {"/rva":246292,"/size":140,"/vaddr":6442697236,"@id":"LoadRegTypeLibIsolated"}
 {"/rva":186352,"/size":160,"/vaddr":6442637296,"@id":"VarDecCmp"}
 {"/rva":482656,"/size":32,"/vaddr":6442933600,"@id":"VarR8FromI4"}
@@ -18,5 +18,5 @@
 {"/rva":317548,"/size":56,"/vaddr":6442768492,"@id":"__scrt_dllmain_uninitialize_c"}
 {"/rva":828456,"/size":0,"/vaddr":6443279400,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
 {"/rva":828440,"/size":0,"/vaddr":6443279384,"@id":"g_wil_details_featureProcessUsageHook"}
-{"/procedure_size":59,"/rva":658544,"/size":59,"/vaddr":6443109488,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":27,"/rva":658624,"/size":27,"/vaddr":6443109568,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/procedure_size":59,"/rva":657760,"/size":59,"/vaddr":6443108704,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":27,"/rva":657840,"/size":27,"/vaddr":6443108784,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

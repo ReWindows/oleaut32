@@ -16,6 +16,6 @@
 {"/rva":200656,"/size":48,"/vaddr":6442651600,"@id":"SafeArrayUnaccessData"}
 {"/rva":315696,"/size":0,"/vaddr":6442766640,"@id":"VarDateFromI2"}
 {"/rva":677728,"/size":0,"/vaddr":6443128672,"@id":"_IPointerInactiveStubVtbl"}
-{"/rva":811012,"/size":0,"/vaddr":6443261956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
+{"/rva":810964,"/size":0,"/vaddr":6443261908,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":717320,"/size":0,"/vaddr":6443168264,"@id":"__imp_GetEnvironmentVariableA"}
 {"/rva":717352,"/size":0,"/vaddr":6443168296,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}

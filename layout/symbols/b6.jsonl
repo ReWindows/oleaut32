@@ -14,7 +14,7 @@
 {"/procedure_size":854,"/rva":504664,"/size":854,"/vaddr":6442955608,"@id":"IsBuddhistYear"}
 {"/rva":322380,"/size":0,"/vaddr":6442773324,"@id":"IsCLIPFORMAT_UserMarshalExtPresent"}
 {"/rva":315360,"/size":32,"/vaddr":6442766304,"@id":"VarUI8FromI1"}
-{"/rva":810952,"/size":0,"/vaddr":6443261896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":810904,"/size":0,"/vaddr":6443261848,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":716992,"/size":0,"/vaddr":6443167936,"@id":"__imp_GetFileSize"}
 {"/rva":718416,"/size":0,"/vaddr":6443169360,"@id":"__imp___std_type_info_destroy_list"}
 {"/rva":718296,"/size":0,"/vaddr":6443169240,"@id":"__imp_wcsncpy_s"}

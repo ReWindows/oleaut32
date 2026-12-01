@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":633968,"/size":64,"@id":"?UM986@@YAJPEAVCProxUniv@@ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119344,"/size":608,"@id":"?Unload@ElemInfoTable@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500816,"/size":96,"@id":"CLIPFORMAT_UserSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655392,"/size":240,"@id":"ITypeInfo_GetDllEntry_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654608,"/size":240,"@id":"ITypeInfo_GetDllEntry_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19808,"/size":1168,"@id":"VariantVtOfTypedesc"}

@@ -9,7 +9,7 @@
 {"/rva":619760,"/size":64,"/vaddr":6443070704,"@id":"?UM786@@YAJPEAVCProxUniv@@ZZ"}
 {"/procedure_size":195,"/rva":298452,"/size":195,"/vaddr":6442749396,"@id":"AppendAmPm"}
 {"/procedure_size":263,"/rva":503776,"/size":263,"/vaddr":6442954720,"@id":"DayOfMNN"}
-{"/rva":796528,"/size":0,"/vaddr":6443247472,"@id":"Feature_DisableTypeLibMonikerFallbackForPp__descriptor"}
+{"/rva":796496,"/size":0,"/vaddr":6443247440,"@id":"Feature_DisableTypeLibMonikerFallbackForPp__descriptor"}
 {"/rva":501024,"/size":16,"/vaddr":6442951968,"@id":"HRGN_UserMarshal"}
 {"/rva":291168,"/size":64,"/vaddr":6442742112,"@id":"VarI2FromR8"}
 {"/rva":718424,"/size":0,"/vaddr":6443169368,"@id":"__imp__o___std_exception_destroy"}
