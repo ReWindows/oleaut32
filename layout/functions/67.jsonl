@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":103504,"/size":652,"@id":"?CopyTypeDesc@@YAJPEAUITypeInfo@@PEAUtagTYPEDESC@@PEAVCRecordInfo@@1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474228,"/size":216,"@id":"?Div96By64@@YAKPEAKTSPLIT64@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429356,"/size":32,"@id":"?HfdefnFirstOfHlnam@TYPE_DATA@@QEAAIIPEAW4tagINVOKEKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510320,"/size":368,"@id":"?Invoke@CStubUniv@@UEAAJPEAUtagRPCOLEMESSAGE@@PEAUIRpcChannelBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520912,"/size":576,"@id":"?Next@CPEVEnumVARIANTImpl@@UEAAJKPEAUtagVARIANT@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352232,"/size":164,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644064,"/size":32,"@id":"?RewindBuffer@CStreamOnBuffer@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587600,"/size":64,"@id":"?UM385@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588880,"/size":64,"@id":"?UM402@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591120,"/size":64,"@id":"?UM434@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598800,"/size":64,"@id":"?UM542@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601104,"/size":64,"@id":"?UM575@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637612,"/size":656,"@id":"?UnmarshalErrorInfo@@YAJPEAUIStream@@W4tagSYSKIND@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649072,"/size":64,"@id":"IAdviseSinkEx_OnViewChange_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324548,"/size":18,"@id":"__imp_load_WindowsGetStringRawBuffer"}

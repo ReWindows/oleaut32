@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":372128,"/size":400,"@id":"#ordinal502"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299684,"/size":140,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407552,"/size":176,"@id":"?SetFuncHelpContext@GEN_DTINFO@@UEAAJIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567760,"/size":64,"@id":"?UM103@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597648,"/size":64,"@id":"?UM526@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620752,"/size":64,"@id":"?UM851@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625296,"/size":64,"@id":"?UM915@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409376,"/size":192,"@id":"?Write@DYN_TYPEROOT@@MEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186188,"/size":44,"@id":"IsolateFilename"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326720,"/size":12,"@id":"NdrStubCall2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326032,"/size":16,"@id":"ObjectStublessClient12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513972,"/size":1452,"@id":"ProxyMethod"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109792,"/size":48,"@id":"QueryPathOfRegTypeLib"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239568,"/size":304,"@id":"VarBstrFromR4"}

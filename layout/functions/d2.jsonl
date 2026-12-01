@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":376532,"/size":412,"@id":"?SortStreamInfo@GTLibStorage@@IEAAXPEAUStreamInfo@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599824,"/size":64,"@id":"?UM557@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619728,"/size":64,"@id":"?UM837@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326128,"/size":16,"@id":"ObjectStublessClient3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84848,"/size":592,"@id":"SafeArrayCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320260,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323872,"/size":12,"@id":"_o_floor"}

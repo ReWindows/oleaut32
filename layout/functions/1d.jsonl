@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":216564,"/size":160,"@id":"??0SafeBuffer@@QEAA@PEAKPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166924,"/size":472,"@id":"?CreateFileLockBytesOnHFILE@@YAJHHKKPEAPEAXPEAPEAUILockBytes@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110120,"/size":396,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223100,"/size":52,"@id":"?PGuid@CTypeLib2@@QEAAPEBU_GUID@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466112,"/size":16,"@id":"?Release@CTypeInfo2@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574608,"/size":64,"@id":"?UM200@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582352,"/size":64,"@id":"?UM310@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600272,"/size":64,"@id":"?UM563@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601488,"/size":64,"@id":"?UM580@@YAJPEAVCProxUniv@@ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534784,"/size":40,"@id":"TypedescReadOrWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323908,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319872,"/size":64,"@id":"__scrt_acquire_startup_lock"}

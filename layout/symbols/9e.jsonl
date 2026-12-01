@@ -1,0 +1,13 @@
+{"/rva":412364,"/size":36,"/vaddr":6442863308,"@id":"??1CDefnTypeComp@@UEAA@XZ"}
+{"/rva":683584,"/size":0,"/vaddr":6443134528,"@id":"??_7CDefnTypeComp@@6B@"}
+{"/rva":665592,"/size":0,"/vaddr":6443116536,"@id":"??_7FileLockBytesMemory@@6B@"}
+{"/rva":335932,"/size":200,"/vaddr":6442786876,"@id":"?GetBinddescOfSzName@GenericTypeLibOLE@@QEAAJPEADPEAUGENPROJ_BIND_DESC@@@Z"}
+{"/rva":519616,"/size":32,"/vaddr":6442970560,"@id":"?QueryInterface@CPDDispImpl@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":351824,"/size":144,"/vaddr":6442802768,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FixNonAtomicAccessInCombaseAndRpcss@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":245856,"/size":0,"/vaddr":6442696800,"@id":"?_Lrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAUtagSAFEARRAY@@H@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@QEAUtagSAFEARRAY@@H@std@@PEAX@2@@Z"}
+{"/rva":737872,"/size":0,"/vaddr":6443188816,"@id":"IID_IPointerInactive"}
+{"/rva":237104,"/size":144,"/vaddr":6442688048,"@id":"SafeArrayAllocDescriptor"}
+{"/rva":308944,"/size":80,"/vaddr":6442759888,"@id":"VarUI1FromCy"}
+{"/rva":258880,"/size":0,"/vaddr":6442709824,"@id":"VarUI1FromI2"}
+{"/rva":325439,"/size":18,"/vaddr":6442776383,"@id":"__imp_load_HWND_UserUnmarshalExt"}
+{"/procedure_size":126,"/rva":321320,"/size":126,"/vaddr":6442772264,"@id":"capture_current_context"}

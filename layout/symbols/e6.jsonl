@@ -1,0 +1,16 @@
+{"/rva":745736,"/size":0,"/vaddr":6443196680,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
+{"/rva":645200,"/size":0,"/vaddr":6443096144,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":520400,"/size":0,"/vaddr":6442971344,"@id":"?AddRef@CPSupErrSupImpl@@UEAAKXZ"}
+{"/rva":177060,"/size":108,"/vaddr":6442628004,"@id":"?Release@OLE_TYPEMGR@@QEAAXXZ"}
+{"/rva":406896,"/size":16,"/vaddr":6442857840,"@id":"?ReleaseVarDesc@GEN_DTINFO@@UEAAXPEAUtagVARDESC@@@Z"}
+{"/rva":581648,"/size":64,"/vaddr":6443032592,"@id":"?UM300@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":606928,"/size":64,"/vaddr":6443057872,"@id":"?UM657@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":616272,"/size":64,"/vaddr":6443067216,"@id":"?UM789@@YAJPEAVCProxUniv@@ZZ"}
+{"/rva":357584,"/size":208,"/vaddr":6442808528,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/rva":325952,"/size":16,"/vaddr":6442776896,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/procedure_size":158,"/rva":500784,"/size":158,"/vaddr":6442951728,"@id":"DayOfMN"}
+{"/procedure_size":340,"/rva":7884,"/size":340,"/vaddr":6442458828,"@id":"GetIntegerI8"}
+{"/rva":732952,"/size":0,"/vaddr":6443183896,"@id":"IID_IOleInPlaceObject"}
+{"/rva":564160,"/size":620,"/vaddr":6443015104,"@id":"NdrpRegisterInterface"}
+{"/rva":7456,"/size":428,"/vaddr":6442458400,"@id":"VarOr"}
+{"/rva":773820,"/size":0,"/vaddr":6443224764,"@id":"_Init_thread_epoch"}
